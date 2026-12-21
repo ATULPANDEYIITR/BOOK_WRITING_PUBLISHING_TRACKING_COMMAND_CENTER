@@ -1,108 +1,65 @@
-# Research Dossier
+# Research dossier
 
-**Book ID:** CR-001
-**Book Title:** The Architecture of an Unsolved Murder
-**Category:** Crime
+**Book ID:** CR-001  
+**Title:** The Architecture of an Unsolved Murder  
+**Author:** Atul Pandey  
+**Research access date:** 21 December 2026  
+**Research status:** Core reference set assembled
 
-## Research Purpose
+## Research purpose
 
-This research dossier supports the development of **The Architecture of an Unsolved Murder**. Research should remain directly connected to the book's title, subject, chapter structure, and intended analytical scope.
+The story is fictional. Research supports plausible treatment of crime-scene documentation, evidence continuity, forensic limitations, digital image handling, eyewitness identification, and the current Indian statutory context. No real murder has been used as the plot template.
 
-Research should prioritize reliable primary and secondary sources. Important claims should be traceable to evidence. Conflicting interpretations should be recorded rather than silently removed.
+## Research questions
 
-## Research Questions
+1. What can a first scene record reliably establish?
+2. Why should scene photographs, measurements, sketches, and notes be treated as complementary records?
+3. How does chain of custody protect the identity and integrity of an item?
+4. What are the limits of a low-resolution photograph or a witness's memory?
+5. How should a narrative distinguish evidence, inference, and proof?
+6. What is the current statutory context in India for crime-scene forensics and electronic records?
+7. How can archives, transfer records, and building plans affect the reconstruction of a historic event?
 
-Research material will be added during the research stage.
+## Research findings applied to the narrative
 
-## Historical and Background Context
+### Scene documentation
 
-Research material will be added during the research stage.
+NIJ guidance describes crime-scene documentation through photography, physical measurements, evidence identification and collection, and continuity records. Scene walkthrough and documentation help minimise disturbance and loss. The story therefore treats the first report as a partial record rather than an omniscient account.
 
-## Key Concepts
+### Chain of custody
 
-Research material will be added during the research stage.
+A chain-of-custody record tracks the location, preservation, packaging, custodian, and transfer of an item. The novel uses evidence sleeves, logs, witnessed transfers, and separate records for original images and derivative copies. These are narrative descriptions of broad safeguards, not a procedural manual.
 
-## Major Scholars and Thinkers
+### Forensic limitations
 
-Research material will be added during the research stage.
+The National Academies' forensic science report explains the need for scientifically grounded methods, training, and consistent standards. The book avoids assigning a specific identity from an ambiguous image or treating an unpreserved stain as a scientific result.
 
-## Primary Sources
+### Eyewitness memory
 
-Research material will be added during the research stage.
+The National Academies' report on eyewitness identification describes the importance of proper collection methods and procedures. Nandita's memory is therefore recorded as qualified. Her sincere belief is not converted into a certain identification.
 
-## Secondary Sources
+### Digital evidence
 
-Research material will be added during the research stage.
+NIJ and NIST publications address recognition, documentation, preservation, acquisition, examination, and reporting of digital evidence. The fictional laboratory keeps the original scan, records derivative processing, and preserves a traceable file history.
 
-## Important Events and Developments
+### Indian statutory context
 
-Research material will be added during the research stage.
+The Bharatiya Nagarik Suraksha Sanhita, 2023, section 176(3), contains a provision for forensic-expert visits and videography in qualifying offences punishable by seven years or more, from the date notified by a State Government within the statutory five-year period and subject to facility arrangements. It is not described in the story as an unconditional rule operating identically everywhere.
 
-## Organizations and Institutions
+The Bharatiya Sakshya Adhiniyam, 2023, sections 61–63, addresses electronic and digital records and conditions relating to computer outputs. The Act came into force on 1 July 2024. The narrative does not attempt to provide legal advice or a court-specific admissibility opinion.
 
-Research material will be added during the research stage.
+## Source quality and limitations
 
-## Important People
+Priority was given to official NIJ and NIST publications, National Academies reports, Government of India legal texts on India Code, and an Indian forensic guidance resource. US publications are used for broad scientific and evidence-management principles only. Their legal rules are not applied to the fictional Indian setting. Statutory provisions may depend on notifications, rules, jurisdiction, amendments, and case facts.
 
-Research material will be added during the research stage.
+## Fictional case facts
 
-## Data and Statistics
+Vardhigarh, Kesar House, Room Seventeen, Devendra Malik, the River Register, the 37 households, all characters, dates, documents, statements, and plot events are invented. No real person is implied by the fictional names.
 
-Research material will be added during the research stage.
+## Remaining checks before publication
 
-## Case Studies
-
-Research material will be added during the research stage.
-
-## Competing Interpretations
-
-Research material will be added during the research stage.
-
-## Critical Issues
-
-Research material will be added during the research stage.
-
-## Examples
-
-Research material will be added during the research stage.
-
-## Useful Quotations
-
-Research material will be added during the research stage.
-
-## Tables and Figures
-
-Research material will be added during the research stage.
-
-## Source Evaluation
-
-Research material will be added during the research stage.
-
-## Research Gaps
-
-Research material will be added during the research stage.
-
-## Chapter Connections
-
-Research material will be added during the research stage.
-
-## Reference List
-
-Research material will be added during the research stage.
-
-## Research Quality Checklist
-
-- Sources identified
-- Sources evaluated
-- Important claims supported
-- Conflicting interpretations recorded
-- Research gaps identified
-- Chapter relevance checked
-- References recorded
-- Publication details captured
-
-## Research Status
-
-**Status:** Not Started
-
-**Last Updated:**
+- Verify all bibliography links and edition details at final proof stage.
+- Check any later legal references against current official law.
+- Ensure no new passage accidentally converts a lead into proof.
+- Confirm figure captions and all references against the final typeset PDF.
+- Have the final manuscript reviewed independently for continuity, grammar, style, and factual accuracy.

@@ -1,0 +1,49 @@
+name: Build CR-001 Print Package
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/**"
+      - ".github/workflows/build-book-cr001.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-print-package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install publishing tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-texgyre poppler-utils librsvg2-bin
+
+      - name: Build PDF, EPUB and metrics
+        run: |
+          python BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/build_book.py
+          test -s BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.pdf
+          test -s BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.epub
+          test -s BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK_METRICS.md
+
+      - name: Upload print package
+        uses: actions/upload-artifact@v4
+        with:
+          name: CR-001-print-package
+          path: |
+            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.pdf
+            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.epub
+            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/MANUSCRIPT.md
+            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK_METRICS.md
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,23 @@
+title: "The Architecture of an Unsolved Murder"
+subtitle: "A literary crime novel"
+author: "Atul Pandey"
+language: "en"
+genre: "Crime fiction"
+fiction_status: "Entirely fictional characters, city, case, records and events"
+book_id: "CR-001"
+edition: "First manuscript edition"
+year: 2026
+planned_chapters: 28
+narrative_word_target: 30000
+narrative_word_count_at_commit: 25466
+trim_size: "5.5 x 8.5 inches"
+body_font: "TeX Gyre Pagella"
+body_font_size: "10.5pt"
+line_spacing: 1.12
+page_numbers: "Centered footer on every PDF page"
+isbn: "To be assigned by publisher"
+publisher: "To be selected"
+cover_art: "../07_TABLES_AND_FIGURES/FIGURES/cover.svg"
+publication_date: "Not assigned"
+editorial_status: "Draft assembled; independent copyedit and proofread required"
+print_status: "Not approved for commercial print until final pagination, proofing, ISBN and printer specifications are confirmed"
