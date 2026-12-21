@@ -409,6 +409,55 @@ The ring remained a question.
 The public record would not use it as a name.
 
 
+The image examination was presented to the prosecutor in a short technical briefing. Ritesh explained the difference between the original print, the preservation scan, and the contrast-adjusted image. He showed the original at full size and then displayed the derivative. The reflected hand was easier to see after adjustment, but no new detail had been created.
+
+The prosecutor asked whether the ring could be matched to Bedi's ring.
+
+Ritesh said the design appeared similar to the one visible in the public photograph, but the resolution and angle were insufficient for an individual identification. The reflected image did not show the setting clearly. The hand could have belonged to another person wearing a similar ring.
+
+The prosecutor asked whether the photograph's date could be established.
+
+Ritesh said the print paper and process were consistent with the period, but the date written on the back was not authenticated. Harish Vyas remembered taking staff photographs at Kesar House, but he could not identify the exact occasion. The original negative had not been found.
+
+The prosecutor asked whether the image could show where the person had stood.
+
+Ritesh said it could support a broad interpretation that the person was near the cabinet. It could not provide a precise position or prove that the person had access to the service passage.
+
+The prosecutor asked whether the image should be included in the public exhibition.
+
+Ira said it should not. The photograph was a relevant lead, but public display could invite visitors to treat it as an identification. The archive should show the measured plan and the old photographs of the building's circulation instead.
+
+The prosecutor agreed.
+
+Bedi's lawyer requested a copy of the laboratory report and asked whether the newspaper's side-by-side image comparison had been examined. Ritesh said it had not been produced as forensic evidence. It was a public image comparison and could not be used to establish identity.
+
+The lawyer asked whether the police would issue a correction.
+
+The prosecutor said the police had not published the comparison. The newspaper had. The police would not comment on the editorial decision.
+
+The meeting ended without a new identification.
+
+Afterwards, Nandita asked Ritesh whether the photograph could be returned to her. He said the original would remain in secure custody while the investigation was active, but she would receive a certified copy and a receipt. She asked for the receipt to include the original description, not just the evidence number.
+
+Ritesh agreed.
+
+The laboratory report was amended to include the handover details. It described the original print, its sleeve, its condition, the scan process, and the derivative image. It also recorded the limitations of the source history.
+
+Nandita read the report and said that it was the first time the photograph had been described without being made to tell a story.
+
+She asked Ira whether it would ever be used to identify the person.
+
+Ira said it might remain a lead, but the image could not support a reliable identification on its own.
+
+Nandita nodded. She said that was what she had been trying to say.
+
+The photograph had been important because it suggested that someone else had been in the corridor. It had not been strong enough to identify who.
+
+The public had wanted a face.
+
+The file now contained a careful description of a reflection.
+
+
 
 ---
 
