@@ -208,6 +208,51 @@ Both were necessary.
 
 The room was beginning to tell a more complicated story, but it was not speaking for the dead.
 
+Leela asked the station to provide the medical report in its original form, not the summary that appeared in the closure file. The original report had been stored in a district hospital archive. The first set of pages contained the examination findings. The annexure that described the internal examination was missing. A later typed summary had been prepared from the available pages.
+
+The medical officer who signed the report had died. A second doctor had assisted with the examination but could not be located. The hospital record clerk said that the annexure might have been filed separately because the district hospital had changed its record system.
+
+Leela did not attempt to infer a cause of death from the incomplete report. She prepared a list of the findings that remained legible and the parts that could not be checked. The summary used a phrase that sounded more certain than the original note. It did not include the limitations that the doctor had written in the margin.
+
+Samar asked whether the medical report could be reviewed by a current forensic pathologist.
+
+Leela said a review could assess the wording and identify whether the old summary accurately reflected the original findings. It could not replace a missing examination or produce a reliable time of death from an incomplete record.
+
+The current pathologist reviewed the surviving pages and agreed that the summary had compressed the original language. The cause of death remained consistent with the report's stated conclusion, but the precise mechanism and timing could not be independently reassessed from the surviving material.
+
+The review did not overturn the original medical finding. It clarified what the report could support.
+
+Ramesh Malik asked whether the family could see the report. Samar explained that the family could request the relevant record through the appropriate process. The medical details would be handled with care because they related to a deceased person and formed part of the investigation.
+
+Ramesh said that the family had been told the death was an accident and later that the room was locked. Nobody had explained the medical uncertainty.
+
+The new review was shared with the family. It did not give them a new answer. It gave them a more accurate account of the limits of the old one.
+
+Leela also reviewed the inventory of the room. The list included a paper bundle, a desk calendar, a wall clock, a chair, and a small envelope. The inventory did not state whether the calendar had been removed before the room was photographed. The clock had no serial number. The envelope had no seal record. The paper bundle had been listed as "unidentified documents" and later marked "not required".
+
+The team asked the record room to locate the bundle. A dispatch slip showed that it had been transferred to the archive. The archive catalogue contained no matching accession. The bundle might have been returned to the family or destroyed under a retention process, but no receipt or destruction certificate could be found.
+
+Leela said the missing bundle could have contained useful context, but the team could not assume what it contained.
+
+Samar added it to the missing-record schedule.
+
+The forensic review now included the medical report, the photographs, the key ring, the pencil, the paper fragment, and the inventory. Each item had a different level of completeness. The team prepared a table showing which were original, which were copies, which had a documented chain of custody, and which had only an old description.
+
+The table was less dramatic than a scientific conclusion. It made it harder for anyone to claim that every item had been examined and found irrelevant.
+
+Leela said that forensic work often involved learning what could no longer be known. A missing annexure was not a negative result. A lost photograph was not evidence that the wall had been blank. A clock with an uncertain condition could not provide a precise time.
+
+Ira asked whether the old case had been unsolvable from the start.
+
+Leela said that was not a conclusion she could make. The first investigation might have found more if the scene had been documented differently. It might still have lacked enough evidence to identify a killer. The surviving record did not permit a counterfactual answer.
+
+The team added the report to the supplementary file.
+
+The evidence did not become stronger because the gaps were described.
+
+It became more honest.
+
+
 
 ---
 
