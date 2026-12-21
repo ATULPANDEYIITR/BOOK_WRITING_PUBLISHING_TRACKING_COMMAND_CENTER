@@ -296,6 +296,60 @@ For each source, record the publication date separately from the event date; jur
 **Official record:** https://www.indiacode.nic.in/indiacode/handle/123456789/20062  
 **Use and limitation:** Sections 143 and 144 address trafficking of persons and exploitation of a trafficked person. The Act came into force on 1 July 2024. Check the version in force at the relevant time and consult related labour, child-protection, and procedural law.
 
+### S-065. UNESCO. 1970. *Convention on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property*.
+
+**Source type:** International treaty / primary legal source  
+**Official record:** https://www.unesco.org/en/legal-affairs/convention-means-prohibiting-and-preventing-illicit-import-export-and-transfer-ownership-cultural  
+**Use and limitation:** Establishes cooperation and national measures against illicit import, export, and transfer of cultural property. Its application depends on treaty participation, national implementation, the relevant object category, and the date of the transfer.
+
+### S-066. International Institute for the Unification of Private Law. 1995. *Convention on Stolen or Illegally Exported Cultural Objects*.
+
+**Source type:** International convention / primary legal source  
+**Official record:** https://www.unidroit.org/instruments/cultural-property/1995-convention/  
+**Use and limitation:** Addresses restitution of stolen cultural objects and return of illegally exported objects under defined conditions, including due-diligence considerations and time limits. State participation and domestic procedures matter.
+
+### S-067. UNESCO. 1954. *Convention for the Protection of Cultural Property in the Event of Armed Conflict*.
+
+**Source type:** International treaty / primary legal source  
+**Official record:** https://www.unesco.org/en/legal-affairs/convention-protection-cultural-property-event-armed-conflict  
+**Use and limitation:** Establishes protections for cultural property during armed conflict. Apply with the relevant Protocols and treaty status.
+
+### S-068. UNESCO. 1999. *Second Protocol to the Hague Convention of 1954 for the Protection of Cultural Property in the Event of Armed Conflict*.
+
+**Source type:** International treaty / primary legal source  
+**Official record:** https://www.unesco.org/en/legal-affairs/second-protocol-hague-convention-1954-protection-cultural-property-event-armed-conflict  
+**Use and limitation:** Adds rules and mechanisms for protection of cultural property in armed conflict. Check party status and domestic implementation.
+
+### S-069. Government of India. 1972. *The Antiquities and Art Treasures Act, 1972*. India Code.
+
+**Source type:** National legislation / primary legal source  
+**Official record:** https://www.indiacode.nic.in/indiacode/handle/123456789/1743  
+**Use and limitation:** Governs specified antiquities and art treasures, including licensing, registration, and export controls. The statutory definition and rules must be checked against the applicable date.
+
+### S-070. Government of India. 1958. *The Ancient Monuments and Archaeological Sites and Remains Act, 1958*. India Code.
+
+**Source type:** National legislation / primary legal source  
+**Official record:** https://www.indiacode.nic.in/indiacode/handle/123456789/1660  
+**Use and limitation:** Provides the Indian framework for protected monuments and archaeological sites and remains. Relevant permissions and prohibited or regulated areas depend on statutory status and rules.
+
+### S-071. INTERPOL. “Stolen Works of Art Database.”
+
+**Source type:** International law-enforcement information resource  
+**Official record:** https://www.interpol.int/en/Crimes/Cultural-heritage-crime/Stolen-Works-of-Art-Database  
+**Use and limitation:** Supports identification of objects reported stolen. Absence from the database does not prove lawful ownership or establish complete coverage.
+
+### S-072. United Nations Security Council. 2017. *Resolution 2347 (2017)*. S/RES/2347.
+
+**Source type:** Security Council resolution / primary international instrument  
+**Official record:** https://undocs.org/S/RES/2347(2017)  
+**Use and limitation:** Addresses protection of cultural heritage and the role of illicit trafficking in certain threats to peace and security. It does not imply that every cultural-property offence is connected to terrorism or armed conflict.
+
+### S-073. UNESCO. 2003. *Convention for the Safeguarding of the Intangible Cultural Heritage*.
+
+**Source type:** International treaty / primary legal source  
+**Official record:** https://ich.unesco.org/en/convention  
+**Use and limitation:** Addresses living cultural heritage and safeguarding practices. It is relevant to community context but is distinct from legal rules governing title to physical antiquities.
+
 ## Chapter-level research map
 
 Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapter 7: ILO (2015; 2022; 2024), IOM (2024), UNODC (2018; 2021; 2023), with reference periods and estimation limits stated clearly. Chapter 8: UNODC (2018a; 2018b; 2021; 2023) and Varese (2011), with a focus on extortion, coercive protection, victim impacts, homicide classifications, and rights safeguards. Chapter 9: UNCAC (2003), OECD (2026), and UNODC (2021), distinguishing individual corruption, institutional vulnerability, regulatory capture, and broader state capture. Chapter 10: UNODC World Drug Report 2026; WHO treatment, harm-reduction, and overdose guidance; the 1961, 1971, and 1988 drug-control treaties; India's NDPS Act and NCB Annual Report 2025, with enforcement measures distinguished from health and prevalence estimates. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
@@ -343,3 +397,8 @@ This book is for scholarship, public understanding, justice, prevention, and ins
 ### Chapter 11 research map
 
 Chapter 11: UNODC Global Report on Trafficking in Persons 2026; Palermo Protocol; ILO Forced Labour Convention No. 29 and 2025 indicators; ILO 2022 global estimates (2021 reference period); and India's Bharatiya Nyaya Sanhita sections 143–144. Keep trafficking, migrant smuggling, and forced labour analytically distinct. Treat detected victims and convictions as administrative observations, not prevalence estimates.
+
+
+### Chapter 14 research map
+
+Chapter 14: UNESCO 1970 Convention, UNIDROIT 1995 Convention, Hague Convention 1954 and 1999 Second Protocol, UNSC Resolution 2347 (2017), UNESCO Intangible Cultural Heritage Convention (2003), INTERPOL Stolen Works of Art Database, and India's Antiquities and Art Treasures Act 1972 and Ancient Monuments and Archaeological Sites and Remains Act 1958. Distinguish legal title, provenance gaps, ethical claims, and criminal findings.
