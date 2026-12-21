@@ -304,7 +304,100 @@ For a man who remembered the engineering plans and the work orders, his memory o
 
 That, too, was a question.
 
+Bedi asked Ira to meet him a second time after the prosecutor's office requested a formal interview. He said he wanted to correct something she had written in her notes. The meeting took place at the same engineering office, but his lawyer was present. Samar had advised Ira not to conduct an investigative interview. She agreed to attend only as a witness to the conversation and to provide her notes afterward.
+
+Bedi began by saying that he had not threatened Farid. He had reminded him that the department could not guarantee the family's housing allotment if he refused to complete the plan. He said this was a statement about administrative procedure, not a threat.
+
+Ira asked whether the allotment had been at risk.
+
+Bedi said that Farid had been given a staff quarter under a temporary arrangement and that the department reviewed such allotments when an employee's conduct was under inquiry. He said he had simply reminded Farid of the rules.
+
+"Did you know he had not inspected the closure?" Ira asked.
+
+Bedi said the contractor had completed the work. He had no reason to believe the panel remained accessible.
+
+"Then why did Farid ask for an inspection?"
+
+"Draftsmen ask for many things."
+
+"Did you refuse?"
+
+"I do not remember."
+
+His lawyer asked Ira not to repeat the same question.
+
+She changed the subject. She asked whether Bedi had met Dev Malik in the plan room on the night of the death. Bedi said he had spoken to Dev several times during that week. He could not remember the room. He said Dev had been angry about the register and had accused him of withholding the records.
+
+"Did you tell Dev the register was being reviewed?" Ira asked.
+
+"Yes."
+
+"Did you tell him the original would be returned?"
+
+"I cannot remember the exact words."
+
+"Did he threaten to go to the press?"
+
+Bedi said Dev had said he would send the matter to a lawyer and that he would not let the file disappear.
+
+"Did you believe he had proof of wrongdoing?"
+
+Bedi said he believed Dev had a table of discrepancies, not proof of theft. He said the table was incomplete and that the survey corrections had not been reconciled.
+
+"Why did you not provide the completion file?"
+
+"It was not in my office."
+
+"Who held it?"
+
+"The department."
+
+"Which officer?"
+
+"I do not know."
+
+The lawyer intervened again. He said the meeting was not a formal statement and that his client would not answer questions that assumed facts not in evidence.
+
+Bedi then said something that Ira had not expected. He said he had been at Kesar House after Dev's death because he had wanted to ensure that the records wing was closed. He said he had not entered Room Seventeen after the body was found. He said the police had already secured the room.
+
+Samar asked whether Bedi had used the rear stair.
+
+Bedi said he might have used it on earlier visits. He did not remember whether he had used it that night.
+
+The answer was consistent with the fact that he knew the building. It did not establish the time or purpose of his movement.
+
+Ira asked whether he remembered seeing Farid at the building.
+
+Bedi said Farid had arrived after the police and had asked about the panel. He said Farid had been upset. He did not remember whether Farid had stayed until the room was closed.
+
+"Did you ask him to prepare a final plan?"
+
+"I asked for a plan that matched the approved work."
+
+"Did you ask him to draw a wall he had not measured?"
+
+"I asked him to prepare the approved plan."
+
+The wording was precise. It did not answer the question.
+
+After the meeting, Ira wrote a supplementary note while the conversation was fresh. She listed the exact phrases she remembered and separated them from her interpretation. She sent the note to Samar and the prosecutor. Bedi's lawyer later stated that the conversation had been mischaracterised and that the engineer had not admitted any wrongdoing.
+
+The second interview did not produce a confession. It did show that Bedi remembered the dispute with Dev, the request for a final plan, and Farid's concern about the panel. His memory of the exact room and route remained uncertain.
+
+The prosecutor added the account to the file and asked that Bedi be formally interviewed under the relevant procedure. Bedi agreed to appear with counsel but declined to make a written statement.
+
+Ira left the office with the feeling that she had been given a more exact map of Bedi's words and no clearer view of the night itself.
+
+He had been part of the records transfer. He had approved the work order. He knew the building. He had discussed the plan with Farid. He had met Dev during the period when the register was missing.
+
+Those facts mattered.
+
+They did not yet prove the act of killing.
+
+The last survey had become a survey of a man's memory. It was no more reliable simply because he had been an engineer.
+
 It was not yet proof.
+
 
 ---
 

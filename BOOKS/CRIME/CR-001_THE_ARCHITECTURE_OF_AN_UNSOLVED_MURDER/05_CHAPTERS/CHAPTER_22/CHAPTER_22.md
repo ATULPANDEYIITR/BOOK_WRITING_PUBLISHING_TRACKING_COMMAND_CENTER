@@ -124,7 +124,52 @@ The key had been kept in a place that the archive inventory did not describe. Th
 
 The hidden register had not been protected by an elaborate secret.
 
+The conservation laboratory assigned the River Register a permanent examination number. The original cover was photographed under normal light and then under a low-angle lamp to reveal marks impressed by earlier writing. The binding was old but stable. The paper edges were softened. Several pages had been folded to fit the narrow space beneath the map chest.
+
+Leela did not allow the pages to be removed from the binding. The register was supported on a cradle, and each page was turned with a thin sheet of archival paper. The conservator recorded tears, stains, missing corners, and places where the ink had transferred to the opposite page. No cleaning was attempted until the full condition record had been completed.
+
+The first section contained the household index. It listed thirty-seven names with their original parcel numbers and new relocation references. The second section contained maps. The third contained compensation figures, payment authorisations, and correction slips. The last pages included a list of officials who had handled the project. Some names appeared only once. Others appeared across several transfers.
+
+The original schedule was not a simple account book. It was a working record of a process that had been revised repeatedly. The pages included pencil calculations and blue-ink corrections. A few entries carried red marks that corresponded to a later survey. The order of the sheets suggested that the register had been used over several months, not created as a single final document.
+
+Ira and Devika prepared a digital comparison. Each household entry was linked to the surviving map, the public compensation schedule, and any receipt supplied by the family. The comparison was not designed to prove fraud. It was designed to identify which records could be matched and where a discrepancy remained.
+
+Some entries were resolved quickly. A parcel number had changed after a road alignment. The correction slip survived. The payment schedule had not been updated, but the family receipt matched the revised amount. Other entries were more difficult. A name was repeated with a different spelling. A payment appeared under one parcel number while the land record used another. A receipt was missing. In two cases, a later transfer appeared to have been recorded before the original household had signed an acknowledgement.
+
+The register contained a note in Dev's handwriting: "Do not combine entries without checking original map."
+
+Ira recognised the phrase from the way her father had spoken about measurements. She wondered whether Dev had worked with him closely. The documents showed that they had both handled the same files. They did not show how much they trusted one another.
+
+Samar asked for the last page to be examined. It contained an annotation beside Nalin Bedi's name. The note read: "Technical clearance required before schedule can be finalised." It was not a direct accusation. It showed that the register had not been considered complete when Dev last worked on it.
+
+The next page contained a list of missing items: the original field notebook, the payment vouchers, and the signed completion schedule. The list was dated three days before Dev's death. A final line said: "Copy index before transfer."
+
+The note supported the view that Dev had been preparing a copy of the register's index before the material was moved. It did not establish whether he had hidden the original before or after the final meeting with Bedi.
+
+Ira asked whether the order of the pages could be used to establish when the register had been hidden. The conservator said that the folds and stains showed the register had been stored in a narrow space. They did not provide a precise date. The false base could have been opened more than once. There was no reliable record of who had access to the map chest after the archive closed.
+
+The small key found with the index sheet was compared with the lock. It operated the cabinet. The key's metal showed wear consistent with repeated use, but the wear could not be dated. The lock was old and had been repaired. The key did not prove who had used it.
+
+The register was scanned page by page. The digital file was saved in two locations and assigned checksums. The original was returned to a protective box. The public archive would receive a certified copy after the families' personal details had been reviewed.
+
+Sumer Bedi's lawyer asked whether the register would be shared with the redevelopment company. The archive director said the company could request access under the ordinary rules, but the original would not be removed from secure storage. The lawyer asked whether the names of the households would be made public. The director said only with appropriate review and consent.
+
+Aamir asked whether his grandmother's entry could be corrected if the spelling was wrong. Ira said the original should remain visible, with a later correction added beside it. Removing the old spelling would erase the path through which the family had been recorded.
+
+The final evidence note described the register's condition, the place where it had been found, and the steps taken to preserve it. It did not call the document proof of a crime. It described the entries that required further audit.
+
+The register had survived because it had been placed in a drawer that nobody had measured properly. The same error that had hidden the service passage had also hidden the cabinet's false base. The building and the archive had failed in parallel.
+
+When Ira closed the file, she felt that the mystery had become more difficult, not less. The register explained why Dev had been worried. It supplied a motive for conflict. It showed that Bedi had been involved in the transfer. It did not show what happened in Room Seventeen.
+
+The last page of the register contained Dev's initials.
+
+They were small, precise, and unremarkable.
+
+The dead man had been trying to keep the record complete.
+
 It had been protected by the fact that nobody had been looking closely enough at the drawers.
+
 
 ---
 

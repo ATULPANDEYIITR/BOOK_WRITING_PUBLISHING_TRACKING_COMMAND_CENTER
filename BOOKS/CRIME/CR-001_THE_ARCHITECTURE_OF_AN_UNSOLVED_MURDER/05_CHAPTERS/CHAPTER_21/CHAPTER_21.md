@@ -140,7 +140,64 @@ A building could hide a compartment without being designed as a hiding place. A 
 
 But Dev's note had directed them to the survey room.
 
+The discovery in the map cabinet forced the municipal corporation to review every item scheduled for removal from Kesar House. The furniture list had been prepared from a brief visual inspection. It did not describe false bases, hidden compartments, or the old records-return system. The board asked the archive to send a team to make a full inventory before any more objects were moved.
+
+Ira joined the team because she had measured the rooms and knew where the later alterations had been made. The archive director brought two cataloguers. Salim opened the cupboards and described which shelves had been used by which department. The work was slow. Every drawer was emptied onto a numbered table, photographed, and checked against the inventory. The process produced several boxes of old forms and a bundle of letters that had been placed behind a cabinet during a previous repair.
+
+One of the letters was addressed to Dev. It had never been posted. The writer was a resident of the river settlement who wanted to know whether the parcel number on his receipt could be corrected. The letter had a date from the month before Dev died. The archive director said it belonged with the River Relocation Papers, not the building inventory. It was logged separately and returned to the archive.
+
+The discovery made Ira wonder how many other records had been hidden by ordinary office habits. A cupboard was moved because a wall needed painting. A bundle was placed behind a cabinet because there was no free shelf. A document was put in a drawer because the clerk planned to return to it. Over time, these temporary arrangements became the only surviving location of a record.
+
+The map cabinet was photographed in place before it was moved to the laboratory store. The false base was measured. The keyhole was examined. The key marked 17A was photographed beside the lock, but it did not fit. The smaller unlabelled key found in the cloth pouch fitted the lock. The key itself had no visible maker's mark. It could not be dated. The lock and key were stored separately.
+
+The index sheet found below the drawer described the River Register as "held in survey room, map chest". Dev had written the note in blue ink. The writing was consistent with the notes already recovered. The sentence made it more likely that he had deliberately hidden the material in the survey room. It did not show when he had done so or who else knew.
+
+Samar asked whether the index sheet could be used to show that Dev had moved the register before he died. The document examiner said that the paper and ink were compatible with the period, and the handwriting was consistent with known samples. No test could assign an exact date. The archive's transfer records showed that the map chest had remained in the building, but did not record who had access to it.
+
+The discovery was reported to the municipal commissioner. Sumer Bedi asked for a meeting and said the project should not be stopped because of old furniture. The commissioner replied that the board had ordered the inventory and that the work would continue until the records were safe.
+
+Sumer then asked Ira whether the hidden compartment had been deliberately built to conceal evidence.
+
+She said the compartment was part of a later modification to the cabinet. It could have been used for storage. The documents found inside were relevant to the old inquiry, but the cabinet itself did not prove a crime.
+
+"Then why is it being treated as a crime scene?" he asked.
+
+"It isn't. It is being documented as a source of records."
+
+He said the distinction would not survive in the newspaper. Ira replied that the report would state the distinction clearly.
+
+At the next meeting, the archive director proposed a new storage plan for Kesar House's remaining records. Every box would receive a unique identifier. Every transfer would have a receiving signature and a date. Every temporary movement would have an expected return date. If a document were copied, the copy would be linked to the original reference. The plan was modest, but it addressed the exact failures that had complicated the old inquiry.
+
+Salim said that the building had never had enough cupboards. The archive director said that was not a reason to store documents without a record.
+
+The work continued into the evening. Ira found a small pencil mark on the inside of the survey-room cabinet. It showed the number 17A and a line pointing towards the lower drawer. The mark was faint and might have been written by Dev or an earlier clerk. It was photographed and added to the building record.
+
+The survey room now had a second connection to the register. The false base held the original schedule. The pencil mark showed that someone had wanted the drawer to be remembered. The key in the pouch gave a way to open it. None of these clues identified the person who had hidden the register, but together they suggested a deliberate arrangement.
+
+Ira asked Salim whether Dev had ever asked him to keep a key.
+
+Salim said he remembered a small key being left in the caretaker's office. He had assumed it belonged to a cabinet. He could not remember whether it was the same key found in the pouch.
+
+"Did anyone ask you to keep it safe?" she asked.
+
+"No. He only said not to throw it away."
+
+"When?"
+
+"Before he died. I think."
+
+The answer was too uncertain to establish a date. Samar recorded it as a new recollection and asked Salim not to repeat it until he had reviewed the statement.
+
+The house of paper had begun to give up its contents. The work did not reveal a single hidden vault or a dramatic cache of stolen documents. It revealed the ordinary places where people had put records when the official system had failed them.
+
+The cabinet had hidden the register.
+
+The register had preserved the names.
+
+The names had brought the families back to the building.
+
 And the map chest was not what its measurements said it was.
+
 
 ---
 

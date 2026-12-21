@@ -144,7 +144,72 @@ The city had bought land and promised compensation.
 
 The people had received a set of papers and been told to trust the figures.
 
+The reconciliation group began to receive requests from families who had heard about the recovered register through the local newspaper. Some had lived in the original river settlement. Others were children or grandchildren of people who had been moved. They brought receipts, letters, ration cards, and copies of old notices. Many of the papers had been folded into envelopes and kept for years without being read.
+
+The archive created a public desk for the review. Each family received a reference number. The staff copied the documents and returned the originals. The entries were not changed immediately. A correction was proposed only after the source material had been checked.
+
+One family had a receipt showing the same amount as the register, but the parcel number differed by one digit. The land office found a correction slip showing that the number had been changed after the survey. The discrepancy was resolved.
+
+Another family had a receipt for a lower amount than the public schedule. The accounts section located a voucher showing that a portion had been deducted for a road improvement contribution. The family said they had never consented to the deduction. The officer could not find a signed consent form. The entry remained unresolved.
+
+A third family had no receipt at all. The register showed that compensation had been approved, but the payment ledger contained no corresponding transfer. The accounts section said the payment might have been made in cash through the relief office. No signed acknowledgement survived. The family asked whether it could claim the amount now. The legal-aid representative said the answer depended on the current process and the evidence available.
+
+The group did not add the unresolved amounts together to produce a dramatic total. The records were too incomplete. Each case had to be checked individually.
+
+Aamir began helping the archive with the digital index. He entered household names and parcel references, but he was instructed not to alter any original field. If a spelling was corrected, the old spelling remained in the source column. The system recorded the date and name of the person making the correction.
+
+Ira asked him why he was doing the work.
+
+"My grandmother wants the receipt to mean something," he said. "She has kept it longer than I have been alive."
+
+The public meeting was held in the same building where the relocation scheme had first been explained. The commissioner attended with representatives from the archive, accounts, land records, and engineering departments. Families sat on the left side of the hall. The redevelopment company sent two lawyers and Sumer Bedi.
+
+The chair asked the archive director to explain the recovered register. He said it was a historical working record that linked household entries, land references, and compensation amounts. It contained discrepancies that required further audit. The original had been preserved, and a certified digital copy was available for review under controlled conditions.
+
+A resident asked whether the register proved that officials had taken money.
+
+The director said it did not prove that by itself. It showed differences between records and identified cases where supporting documents were missing. The audit would determine which differences had legitimate explanations and which remained unsupported.
+
+The resident said that the same answer had been given eighteen years earlier.
+
+The chair acknowledged the frustration and asked the accounts officer to explain the missing vouchers. The officer said some records had been transferred to another department and that the search was continuing. He could not provide a date for completion.
+
+Sumer asked whether the heritage board would allow the redevelopment to proceed while the audit continued. The chair said the building and the compensation review were separate matters. The records wing would remain protected until the documentation was complete. The redevelopment would be considered after the conservation assessment.
+
+A woman from the old settlement stood and said her father had died without knowing whether he had received the right amount. She held up a receipt that had turned yellow at the edges.
+
+"He kept this because he thought the government would ask for it again," she said. "We kept it because he told us not to throw it away. Now you tell us the record is incomplete."
+
+The accounts officer said the department would search for the supporting voucher.
+
+The woman replied that the search should have happened when her father was alive.
+
+No one answered.
+
+Ira listened from the back. The River Register was no longer a hidden document. It had become a public obligation. The archive could preserve the pages, but the departments still had to answer the entries.
+
+After the meeting, Sumer approached Ira. He said the board had allowed the compensation issue to become part of a planning dispute.
+
+"These are separate matters," she said.
+
+"They are being discussed in the same room."
+
+"Because they happened in the same city."
+
+He said the redevelopment would bring employment and improve the area. She said that could be considered without destroying the records wing. He said preservation would cost money. She replied that the board had to decide whether the building's history justified the cost.
+
+Sumer asked whether the case would ever be solved.
+
+Ira said she did not know.
+
+He looked at her for a moment, then left.
+
+The public reconciliation had not delivered a verdict or a cheque. It had done something smaller and more demanding. It had returned a question to the people whose names were recorded in the register.
+
+The city had to answer them one by one.
+
 Now the figures had to be checked against the lives they were supposed to represent.
+
 
 ---
 
