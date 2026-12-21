@@ -260,6 +260,43 @@ The cabinet had hidden a compartment. The compartment had held papers and a key.
 The building was not a puzzle box with one secret mechanism. It was an office full of ordinary storage decisions, some of which had become important because the records of those decisions had been lost.
 
 
+The furniture officer found another record in the municipal property store. It was a disposal list prepared when the old archive had been reorganised. The list described several cabinets as "empty, transfer to Kesar House". One item was marked "false base repaired". The date was 2001, seven years before Dev's death.
+
+The property officer said the note could refer to any cabinet in the building. The list did not include the cabinet's accession number. Ira compared its dimensions with the cabinet recovered from the map room. They were similar, but not unique. She asked the officer to search for the original purchase file.
+
+The file was found in a ledger from the 1960s. It showed that the cabinet had been supplied with a lower compartment used for rolled survey plans. The compartment was not a secret feature. It had been part of the original design. The later inventory had omitted it because the furniture form had been simplified.
+
+The discovery changed the likely history of the hiding place. The compartment had existed for decades. It could have been used by clerks long before Dev worked in the archive. The fact that the register was found there did not establish who placed it inside.
+
+Samar asked the retired property officer who had overseen the 2001 repair. The officer remembered that a carpenter had repaired the cabinet after the base began to sag. He did not remember whether the false base had been opened. The carpenter's invoice was missing.
+
+The archive director requested that the cabinet be retained as a historical object. The redevelopment company argued that the cabinet was not part of the building's protected fabric. The heritage board ruled that it could be removed from the building only under an inventory and conservation record.
+
+The cabinet's ownership was then checked. The original purchase ledger showed that it belonged to the municipal archive. The later property list had transferred its custody to Kesar House but not its ownership. The redevelopment company had no claim to it.
+
+The legal officer prepared a note explaining the distinction. The cabinet remained with the archive. The register and key were held separately under their respective records.
+
+Ira asked whether the cabinet should be displayed in the new reading room.
+
+The curator said it could be displayed, but the false base should remain closed so visitors would not handle the compartment. A small diagram could show how the cabinet had been constructed. The public text would explain that the recovered register had been found inside, but it would not suggest that the compartment had been built for concealment.
+
+The board approved the display. The cabinet was moved on a padded trolley, photographed before and after, and placed in the reading room. Its accession number was restored to the catalogue.
+
+Samar told Ira that the cabinet had become one of the most thoroughly documented pieces of furniture in the city.
+
+"It was always in the inventory," she said. "It was simply described badly."
+
+He laughed. "You have made that sentence your profession."
+
+The cabinet now had a recorded source, a custody history, a condition report, and a clear public description. The register had been preserved. The key remained unexplained.
+
+The archive had learned that an ordinary object could carry an important document without having been designed as a secret place. It was not necessary to invent a hidden architect to explain the compartment.
+
+The mystery was not how the cabinet had been built.
+
+It was who had used it and when.
+
+
 
 ---
 
