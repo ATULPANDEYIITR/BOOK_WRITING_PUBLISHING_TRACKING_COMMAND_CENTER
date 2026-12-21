@@ -298,6 +298,39 @@ Ira watched people use the register in a way Dev had intended. They were connect
 The committee's next report would not solve every claim. It would show which documents had been found and which were still missing. That was a beginning the families could verify.
 
 
+The second reconciliation hearing brought together the accounts officer, the land surveyor, the archive director, Neha, and representatives of the families. The committee had received more than twenty requests since the first public meeting. Some related to the thirty-seven marked entries. Others concerned households whose names were absent from the recovered register.
+
+The chair began by separating the claims into three groups: entries that matched the original receipt and voucher, entries where a supporting document was missing, and entries where the land measurement itself required review. The committee would not combine the groups into one figure.
+
+Rafiq Ansari's daughter presented the relocation agreement and receipt. The accounts officer confirmed that the payment voucher had not been found. The land surveyor said the revised parcel measurement might explain a portion of the difference, but the original field book was still missing. The committee directed the department to search the district store and to provide a written update within thirty days.
+
+A second family produced two receipts with the same household number but different parcel references. The accounts officer said one could be a correction. The family said they had received no explanation at the time. The committee asked the land office to identify the correction slip and provide a certified extract.
+
+The meeting became tense when the redevelopment representative argued that the claims process should not delay the Kesar House project. The chair said the preservation decision had already been made. The redevelopment schedule and compensation claims would proceed separately.
+
+A resident asked whether the committee was more concerned about the building than the people who had lost their homes. Neha replied that the committee's task was to review the records, but the archive would provide the documents needed for individual claims. She said the families should not be required to choose between preserving the building and recovering their records.
+
+Zubeida spoke last. She said that her husband had died believing the family had received the amount due. She had been told to accept the receipt and stop asking questions. Now the register showed a different figure, but the government still could not explain the difference.
+
+The accounts officer said the review was ongoing.
+
+Zubeida asked who would answer her if the voucher was never found.
+
+The chair said the committee would issue a reasoned decision based on the available records. The absence of a voucher would be recorded. The family would be told what further evidence could be submitted.
+
+The answer was not a promise of payment. It was a promise that the claim would not be closed silently.
+
+After the meeting, Aamir helped several families complete their document requests. One elderly man had brought a folded map that had been stored in a tin box for decades. It showed a parcel boundary that had been omitted from the current public map. The archive photographed it and returned the original. The land office agreed to compare the map with the later survey.
+
+The families began to understand that the register could support a claim but could not substitute for every missing document. Some entries would be resolved. Others might remain uncertain. The process would take time.
+
+Ira watched the meeting end. The old story of Kesar House had been built around a dead man and a locked room. The recovered register had shown that the building also contained the records of living families. The public hearing made that part of the story harder to ignore.
+
+The committee scheduled another review.
+
+The work had moved from recovery to accountability, though the final outcome remained uncertain.
+
+
 
 ---
 
