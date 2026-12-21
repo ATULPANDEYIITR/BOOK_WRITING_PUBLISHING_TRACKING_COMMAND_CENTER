@@ -10,9 +10,9 @@
 
 | Measure | Minimum | Working target | Verified current |
 |---|---:|---:|---:|
-| Main-text words | 150,000 | 165,000 | 56,122 |
+| Main-text words | 150,000 | 165,000 | 96,612 |
 | Print-interior pages | 500 | 525+ | 0 / not built |
-| Planned chapters | 34 | 34 | 11 substantive drafts |
+| Planned chapters | 34 | 34 | 19 substantive drafts |
 | Fully reviewed chapters | All 34 | All 34 | 0 |
 
 Main-text counting excludes front matter, preface, introduction, notes, bibliography, glossary, appendices, captions, and index. The 500-page requirement is measured from the final rendered interior PDF, not estimated. Every interior page must display a page number.
@@ -39,7 +39,7 @@ Main-text counting excludes front matter, preface, introduction, notes, bibliogr
 
 ## Current manuscript
 
-Chapter 1, **A Theory of Hidden Markets**, contains a 71,613-word substantive first draft and chapter references. It requires independent fact-checking, subject review, and editing. Chapters 2–34 remain planned and are not counted as drafted.
+Chapters 1–19 contain **96,612 measured main-text words** across 19 substantive first drafts, with chapter-specific reference lists. All 19 require independent fact-checking, subject-matter review, and editing. Chapters 20–34 remain planned. No chapter is marked fully reviewed or publication-ready.
 
 ## Research policy
 
