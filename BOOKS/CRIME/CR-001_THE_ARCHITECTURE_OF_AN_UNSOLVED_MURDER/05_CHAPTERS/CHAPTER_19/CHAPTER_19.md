@@ -202,6 +202,49 @@ It still could not tell them what happened in the room.
 
 The case was not moving towards a courtroom. It was moving towards a better record of what had happened to the evidence. The distinction was unsatisfying, but it was the work that remained possible.
 
+The prosecutor prepared a written assessment for the superintendent. It did not determine guilt. It listed the new material, its source, and the questions that remained. The assessment was intended to prevent the investigation from drifting into a collection of interesting but disconnected facts.
+
+The first category concerned the building. The 1964 plan showed the service recess. The 1998 renovation record described a removable timber panel. The 2008 official plan showed a continuous wall. The measured survey confirmed the passage. The completion certificate was missing. This category established that the original scene description had omitted a physical route.
+
+The second category concerned the River Register. The transfer form and catalogue history showed that the register had left the archive for technical verification. A return entry appeared in the catalogue without a receipt. The register was later recovered from a concealed compartment. The discrepancies in the household schedules provided context for Dev's work, but did not establish a criminal motive or a murder.
+
+The third category concerned witnesses. Nandita's corrected statement preserved her uncertainty. Javed described the construction of the panel but did not see anyone use it on the night. Pawan remembered an engineer and a vehicle but could not identify the person. Farid's letter described Bedi leaving through the rear stair, but the statement could not be tested by its author.
+
+The fourth category concerned physical and photographic evidence. The old photographs were incomplete. The original negatives were not located. The medical annexure was missing. The surviving key and inventory were not sufficient to establish the condition of the door or the route used.
+
+The fifth category concerned Bedi. He had signed the transfer form and approved the engineering plan. He admitted knowing about the passage and visiting Kesar House. He denied being present on the night of the death and denied killing Dev. His statements about the transfer and the completion of the work remained subject to documentary verification.
+
+The assessment concluded that the new material justified continued investigation and preservation of the records. It did not establish a complete chain of events from the last time Dev was seen alive to the discovery of his body.
+
+Samar read the assessment and asked whether the police should interview Farid's former assistant. The assistant had worked in the engineering office and might know who prepared the completion certificate. The prosecutor agreed.
+
+The assistant, Prakash Malhotra, was located in a neighbouring district. He remembered preparing file copies for Bedi but did not remember the specific Kesar House plan. He said the department often used a standard phrase, "work completed as per approved drawing", even when the inspection report was separate. He could not say whether a physical inspection had taken place.
+
+He remembered that Farid had once asked for a drawing to be returned because the wall dimensions were wrong. The assistant said he had given the paper to Bedi's office. He did not know whether Bedi had returned it.
+
+Samar asked for the date.
+
+Prakash said it might have been before the death or shortly after. He could not be certain.
+
+The assistant's statement was recorded. The office diary was searched. The relevant page was missing. A duplicate index listed the drawing as "returned to draughting section", but no receipt identified the recipient.
+
+The new interview added another transfer event. It did not establish what happened to the original.
+
+Ira asked the prosecutor whether the case would ever produce a charge if the records continued to be missing.
+
+The prosecutor said that the absence of documents could be a reason to pursue other evidence, but it could not be replaced by speculation. The investigation needed reliable links between a person and the act. The building showed access. The register showed an administrative conflict. The letter suggested presence. The rest remained unresolved.
+
+The meeting ended with a direction to continue searching the district record rooms and the retired contractor's papers. The prosecutor asked Samar to avoid public statements that named Bedi as the killer.
+
+Samar agreed.
+
+He returned to the station and updated the supplementary file. The old closure report remained. The new assessment was placed behind it. The status was marked "Further inquiry directed".
+
+The case had moved again, but not towards a courtroom.
+
+It had moved towards a more exact account of what the police did and did not know.
+
+
 
 ---
 
