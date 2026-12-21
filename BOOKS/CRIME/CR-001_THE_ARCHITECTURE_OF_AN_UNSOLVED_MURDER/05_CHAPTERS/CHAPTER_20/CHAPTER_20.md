@@ -339,6 +339,59 @@ She had not become certain.
 She had become able to say what she remembered without apologising for what she did not.
 
 
+Rupa asked Nandita whether she wanted to attend the first public tour. Nandita said she did not want to be introduced as the witness from the old case. She had worked in the archive for thirty-one years and did not want her entire life reduced to one uncertain memory.
+
+Rupa said the guide could simply explain that she had helped identify the old staff records.
+
+Nandita agreed to attend for a short time.
+
+Before the tour, she met the archive director and asked to see the final captions. She checked the spelling of Dev's name and asked that the caption describe his work accurately. The first version said he had "exposed irregularities in the River Relocation scheme". Nandita objected. Dev had found discrepancies and tried to preserve the records. The archive could not state that he had exposed wrongdoing unless the audit established it.
+
+The caption was revised to say that Dev had maintained the historical property records and had preserved an index to the River Relocation Papers. The note explained that the recovered register contained entries under review.
+
+Nandita approved the new wording.
+
+During the tour, one visitor asked whether she was the person who had seen someone leaving through the courtyard. Nandita said she had given a statement to the police, but she did not identify a person. The visitor asked whether she believed it was Bedi.
+
+Nandita said that she had believed it might be him, but she could not be certain.
+
+The visitor said that the newspaper had shown a photograph of the ring.
+
+Nandita replied that the photograph did not identify the person. She asked the visitor not to treat the image as proof.
+
+The guide moved the group to the display of the old plans. The visitor looked disappointed, but listened.
+
+After the tour, Rupa asked her mother whether she had found it difficult to speak publicly.
+
+Nandita said she had. She had been afraid that the visitors would ask questions she could not answer. She was relieved that the guide had used the same careful wording as the file.
+
+Rupa said that people wanted a face and a motive.
+
+Nandita said that people wanted to be certain because uncertainty was uncomfortable. She had lived with the uncertainty for eighteen years. She did not want to replace it with a story that was easier to tell but less true.
+
+She then spoke about her own decision to remain silent after the first statement. She had been a clerk with two children and a small salary. She had worried that an argument with the police could affect her employment. She had also believed that the case would be resolved without her having to speak again.
+
+When the file closed, she thought the matter would disappear. It did not. It remained in her memory, and the old statement continued to exist in the records. She had learned that a document could outlive the person who signed it.
+
+Rupa asked whether she blamed herself.
+
+Nandita said she had been wrong to sign without checking the wording. She had tried to correct it later. She could not change the fact that the first statement had entered the file. She could only provide a more accurate account now.
+
+The archive director thanked her for attending. He asked whether she wanted her name included in the exhibition note. She said no. The display should focus on the building and the records, not on her.
+
+Rupa took a photograph of her mother standing beside the old catalogue cabinet. Nandita asked her not to post it online. She wanted to keep it within the family.
+
+They left the building before the next tour began.
+
+On the way home, Rupa asked whether her mother felt the matter was finished.
+
+Nandita said the investigation was not finished, the compensation review was not finished, and the building work was not finished. But she had finished correcting her own statement. She had said what she remembered and what she could not know.
+
+That was enough for her.
+
+For the first time, she could enter the archive without feeling that the photograph was waiting behind every shelf.
+
+
 
 ---
 
