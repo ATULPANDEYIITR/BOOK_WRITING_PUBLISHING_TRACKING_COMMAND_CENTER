@@ -391,6 +391,33 @@ The separation was accepted.
 The register had two lives now: one as a record of households and compensation, another as material relevant to an old investigation. The same page could matter to both, but it had to be read in the correct context.
 
 
+The first family to submit a complete claim was the household of Rafiq Ansari, whose old plot lay near the bend of the river. His daughter brought the original relocation agreement, a receipt, and a letter from the relief office. The documents were kept in a plastic folder inside a metal trunk. The agreement showed an approved amount. The receipt showed a lower figure. The letter referred to a revised plot measurement, but the revised map was missing.
+
+Neha Kulkarni checked the documents and explained that the claim would need a certified copy of the revised survey. Rafiq's daughter said the family had asked for the map before but had been told it was held by Engineering Records. The office had not found it.
+
+Aamir compared the household number with the recovered register. The number appeared in the third section, beside a blue triangle and a note that read "measure after alignment". The note suggested that Dev had been waiting for a revised survey before accepting the entry as final.
+
+Ira asked whether the map could be reconstructed from the road records. The land office supplied a later cadastral sheet. It showed the new road and the relocation plot, but not the original river parcel. The surveyor who prepared it had used a new benchmark. The old boundary could not be placed precisely without the missing field book.
+
+Rafiq's daughter asked whether the family had lost the difference in compensation because the road had changed.
+
+Ira said the records did not establish that. The road correction might explain a change in the plot area, but it did not explain the difference between the approved amount and the receipt. The accounts office would need to provide the voucher and the rule used for any deduction.
+
+The claim was entered as "supporting survey and payment records awaited". The family received a reference number and a date for the next update.
+
+After the meeting, Aamir said that Dev's index had not been a list of accused officials. It had been a list of things he did not yet understand.
+
+Ira agreed. The archive had become a place where unresolved questions could be located rather than silently closed.
+
+The committee decided to invite retired survey staff to identify the old benchmark system. A notice was placed in the municipal pension office. The first response came from a former chainman who remembered the river survey but had not worked on the compensation schedule. He agreed to review the old map and explain the field symbols.
+
+The process was slow, but it was moving in a direction the families could follow. Every missing paper now had a named office responsible for searching. Every unresolved amount had a reference. Every family could ask for a written status.
+
+The River Register could not return the old houses.
+
+It could stop the city from pretending that no one remembered where they had been.
+
+
 
 ---
 
