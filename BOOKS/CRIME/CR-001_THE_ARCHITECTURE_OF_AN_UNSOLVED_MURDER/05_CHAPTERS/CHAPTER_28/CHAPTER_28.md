@@ -305,6 +305,69 @@ The murder was unsolved.
 The record was not finished.
 
 
+A year after the first survey, Ira returned to Vardhigarh for the archive's annual review. The building was open to visitors three days a week. The front rooms were used for reading and public consultation. The plan room held the exhibition. The service passage remained visible behind glass. The roof had survived the monsoon without a major leak.
+
+The archive director showed her the new transfer register. Every movement required a named custodian, an expected return date, and a signed receipt. A digital status could not be changed to returned until the physical receipt was scanned. The system had been introduced first for the River Relocation collection and later expanded to other records.
+
+Aamir had helped the residents' association prepare several claims. Some had been resolved. Others were awaiting land measurements or payment vouchers. Zubeida had received a written decision explaining which part of her claim could be supported and which remained under review. She was not satisfied with the delay, but she had a document that identified the next step.
+
+Nandita continued to volunteer at the archive. She had helped create the cross-reference index for older household names. Her own corrected statement remained in the police file. She had not been asked to identify anyone again.
+
+Samar had been transferred. The new investigating officer, Kavita Rao, had reviewed the supplementary file and asked the district record room to continue the search for the missing completion certificate. A clerk found an old correspondence index that referred to a packet returned to Engineering Records. The packet number was incomplete. The search had not yet located the packet itself.
+
+Ira asked whether this could change the case.
+
+Kavita said it might clarify the document chain. It might not identify the person who caused Dev's death. The inquiry would continue as long as the records offered reasonable leads.
+
+The prosecutor had not authorised a charge. Bedi continued to deny responsibility. His lawyer had provided a written response to the new survey and disputed the interpretation of Farid's letter. The police had not resolved those disputes.
+
+Ira accepted the update. She had learned not to treat every new document as the final one.
+
+She walked through Room Seventeen alone. The old clock mount remained. The eastern wall was protected. The public door opened easily now because the frame had been repaired. The room no longer needed the phrase "locked from within" to describe it.
+
+A visitor stopped at the doorway and asked whether this was where the man had been found.
+
+Ira said yes.
+
+"Did they find the killer?"
+
+"No."
+
+"Do they know how the person left?"
+
+"They know the building had another route. They do not know who used it."
+
+The visitor looked through the glass at the service passage. "Then why is it important?"
+
+"Because the first record said the room had only one entrance. That description was incomplete."
+
+The visitor nodded and moved on.
+
+Ira returned to the plan room and checked the display captions. One had become loose at the corner. She asked the curator to replace the mounting strip. The label for Farid's working section identified it as a family-held drawing whose source and date were recorded, but whose exact purpose remained uncertain. The official plan was described as a reproduction accepted into the insurance file. The measured plan showed the present condition.
+
+The captions did not say which person was guilty.
+
+They showed how the building had been described at different times.
+
+Before leaving, Ira opened her notebook and wrote a final line beneath the survey references: "Do not allow a later summary to erase the source."
+
+She closed the book.
+
+Outside, the city moved through its ordinary work. The river road was being repaired. A new drain was under construction near the old market. The archive's reading room had filled with students. People were still asking for old records because their present lives depended on them.
+
+The criminal case remained open.
+
+The public record had improved.
+
+The building stood as evidence that a room could be described incorrectly without being changed, and that a document could remain authentic while the conclusion drawn from it was false.
+
+Ira left through the front gate.
+
+Behind her, Room Seventeen was no longer a room with one door.
+
+It was a room whose history could be read.
+
+
 
 ---
 
