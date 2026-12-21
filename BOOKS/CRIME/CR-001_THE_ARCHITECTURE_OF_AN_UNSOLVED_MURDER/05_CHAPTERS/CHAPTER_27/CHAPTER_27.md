@@ -318,6 +318,57 @@ Zubeida told Ira that her husband would have wanted to see the catalogue. He had
 That was not justice in the full sense. It was a beginning that could be checked.
 
 
+The first annual review of the River Register was held in the archive reading room. The group included the archive director, the accounts officer, a land-records officer, a legal-aid representative, and two members of the residents' association. The purpose was to check whether the public catalogue had made it easier for families to obtain the documents they needed.
+
+The archive director reported that several households had obtained certified extracts. Some claims had been resolved through surviving correction slips. Others were still waiting for payment vouchers. A small number remained unresolved because the original supporting files could not be located.
+
+The residents' representative said that families were being asked to visit different offices and repeat the same information. She asked whether a single reference number could be used across the archive, land office, and accounts department.
+
+The accounts officer said that the departments used different systems. He agreed that a shared reference could be created for each household claim, but it would not replace the internal file number of each office.
+
+The legal-aid representative said that the family should receive a written status after every review. A request should not disappear simply because a department had not found the supporting record.
+
+The group agreed to create a tracking sheet. It listed the household, the archive reference, the land office reference, the accounts reference, the status of the documents, and the next action required. The sheet did not include personal financial details. Each family could request a copy of its own entry.
+
+Aamir helped test the system with Zubeida's claim. The archive reference linked to the River Register page. The land office reference linked to the old parcel map. The accounts reference linked to the payment summary. The missing voucher was recorded as a separate outstanding item.
+
+Zubeida said the system was still complicated, but at least each office could see what the previous office had done.
+
+The accounts officer said the system would take time to implement. The residents' representative said the families had already spent enough time waiting.
+
+The director asked whether the archive should remain responsible for coordinating the process. The legal-aid representative said the archive could provide the source documents, but the municipality had to own the claims process. The director agreed.
+
+The review also considered whether the digital catalogue should be expanded. Researchers wanted the full map series. Families wanted access to the entries that related to their own households. The archive could publish the maps after reviewing any personal information and ensuring that the original documents were not exposed to unnecessary handling.
+
+The director said the archive would release a second set of images after the next conservation review. The digital files would carry a note stating that they were preservation copies and that the transcription was a finding aid. The original page remained the authoritative source.
+
+Meera Bhasin suggested that the archive include the old transfer form in the exhibition. She said visitors should understand that the register had not simply vanished. It had been transferred without a clear return record. The form showed how the gap had entered the system.
+
+Nandita agreed but asked that the staff names be displayed only where their roles were already part of the public record. She did not want the exhibition to turn every clerk who had handled the file into a suspect.
+
+The director accepted the suggestion. The transfer form would be displayed with the names of the departments and the relevant dates, but private statements would remain in the case file.
+
+The annual review ended with a short list of actions. The municipality would provide written updates to each household. The archive would release the second set of digital maps. The accounts office would continue searching for missing vouchers. The residents' association would nominate one person to attend the next review.
+
+After the meeting, Zubeida asked Ira whether the city had learned anything.
+
+Ira said the system now required a record of each transfer and a response to each request.
+
+"Will it stop people from losing papers?" Zubeida asked.
+
+"It should make it harder," Ira said.
+
+Zubeida looked at the catalogue screen. "My husband kept one receipt. The city had a hundred offices and still could not find its own record."
+
+Ira did not have an answer.
+
+The public record had been restored, but the families still had to pursue the claims. Some would receive a correction. Others might receive a decision that no further payment was due. The archive could make the evidence available. It could not guarantee justice.
+
+The annual review was not a final settlement.
+
+It was a promise that the unanswered entries would remain visible.
+
+
 
 ---
 
