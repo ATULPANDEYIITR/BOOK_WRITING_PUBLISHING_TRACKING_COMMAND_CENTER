@@ -468,6 +468,65 @@ It was not becoming more certain.
 
 He had not asked who had checked.
 
+Samar's briefing was reviewed by the district legal officer, who asked whether the police had identified every person with access to Kesar House after office hours. Samar said they had not. The old key register was incomplete, and the caretaker's cabinet had no reliable record of duplicate keys.
+
+The legal officer asked for a list of persons who had been interviewed, persons who had been located, and persons who could no longer be traced. Samar prepared the list. It included the watchman, the archive supervisor, the first responding officers, the engineer, the retired mason, the former draftsmen, and the clerks who had worked in the records wing. Several had died. Others had moved away. A few could not remember the events clearly.
+
+The list revealed that one person had not yet been interviewed: the municipal storekeeper who had issued the master key to the engineering section. His name appeared in a repair requisition. He had retired to a town outside Vardhigarh.
+
+Samar contacted him. The storekeeper said that the master key had been issued to the engineering section for the 1998 renovation and had not been returned to the store immediately. The department kept it in a cabinet. He did not know which officer had carried it on the night of Dev's death.
+
+"Was there a duplicate?" Samar asked.
+
+"There may have been."
+
+"Was it recorded?"
+
+"Not always."
+
+"Could the key have opened the service panel?"
+
+"The panel had its own screws. The key would not open it."
+
+"Could it open the rear stair door?"
+
+"Possibly. The door had a common lock used by the maintenance staff."
+
+The storekeeper said he had not been asked to provide a key log at the time of the death. He had been told that the building was secure. He had signed a statement about the master key but did not remember the details.
+
+Samar asked him to review the old statement. The storekeeper corrected one line. It said that the key had been returned to the municipal store. He said he had not personally received it. He had been told by an assistant that the key was back in the cabinet.
+
+The corrected statement was recorded.
+
+The interview did not establish who had held the key. It showed that the old key register had not captured every handover. Samar added the storekeeper's account to the evidence schedule.
+
+The deputy superintendent asked whether the police should search the former engineering office for an old lock or key.
+
+Samar said the locks had been replaced and the building records had been moved. The current key could not be compared with the old one. A search might locate paperwork, but it would not establish use.
+
+The deputy asked whether that was worth the time.
+
+Samar said the missing records were relevant to the access question. He recommended a limited search of the remaining engineering files and the store inventory.
+
+The search found a master-key receipt from 2008, but it was unsigned. The key number matched the entry in the repair requisition. The file also contained a note that the rear stair door had been serviced during the monsoon. The service report did not say whether the lock had been replaced or merely lubricated.
+
+The repair note was dated two weeks before Dev's death. It was not evidence that the door had been open on the night. It showed that the lock had been in use and that the engineering section had access to the rear route.
+
+The legal officer asked whether the new material justified a charge.
+
+Samar said it did not identify a person who had used the route. It supported the fact that the access system was not fully documented.
+
+The officer agreed that the material should be preserved and considered with the other evidence.
+
+Samar returned to the station and reviewed the original case summary. It said that the building had been secured after office hours and that no unauthorised person had entered. The summary had no reference to the master key or the rear stair.
+
+The new evidence did not prove that someone had entered after hours.
+
+It showed that the original statement about access had not been supported by a complete key record.
+
+The distinction would remain in the supplementary report.
+
+
 
 ---
 
