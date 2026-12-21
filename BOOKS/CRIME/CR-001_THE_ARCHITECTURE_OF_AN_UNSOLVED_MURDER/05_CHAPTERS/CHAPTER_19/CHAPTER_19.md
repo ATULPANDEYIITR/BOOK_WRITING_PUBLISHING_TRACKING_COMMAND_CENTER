@@ -76,7 +76,75 @@ The evidence could not speak for Dev. The records could only say what had been w
 
 The work now was to make sure that the next record did not repeat the same silence.
 
+The legal officer asked Samar to divide the evidence into three columns.
+
+The first column was for what could be established directly. The second was for what could reasonably be inferred from those facts. The third was for what remained unknown. The exercise appeared simple until Samar tried to place the photograph in one of the columns.
+
+The photograph itself was established. Its source was Nandita. Its condition had been recorded. The reflected hand and ring-like feature were visible. The identity of the person was not established. The date was uncertain. The photograph could be included as a lead, but not used as an identification.
+
+The same problem applied to the River Register. The transfer form showed that the document had moved out of the archive. The original had not been located. The recovered index showed discrepancies in several entries. Those facts supported an inquiry into the compensation records. They did not establish that Bedi had taken money or that the missing register had been removed for that reason.
+
+The passage was a physical feature of the building. The measured drawing showed the connection between Room Seventeen and the plan room. It did not prove who had used the route.
+
+The lawyer asked Samar to read the old closure note. It said that no further action was warranted at that stage. The document did not identify a person, establish a cause of death beyond the medical report, or explain why the service passage had not been inspected.
+
+"Can you reopen the investigation?" the officer asked.
+
+"We can submit new material for review."
+
+"Can you charge someone?"
+
+"Not on the present evidence."
+
+"Then what is the purpose of the exercise?"
+
+"To establish what the old case did not establish."
+
+The legal officer said that an investigation could not be restarted merely because a building plan was inaccurate. There had to be a lawful basis and a material connection to the death. The new material could be reviewed. The prosecutor would decide whether further steps were justified.
+
+Samar returned to the station and prepared a supplementary report. He did not describe Bedi as the killer. He described the inconsistencies in the plans, the missing completion certificate, the recovered register, and the new witness statements. He noted that some recollections had been recorded eighteen years after the event and required careful assessment.
+
+Ira read the report and asked whether it would be published.
+
+"Not now," Samar said. "It is an investigative document."
+
+"Could someone ask for it?"
+
+"Under the applicable procedure, perhaps. That does not mean every detail should be made public while the inquiry is under review."
+
+She accepted the answer. The families in the River Register had already lived with incomplete records. She did not want their personal information published without a reason.
+
+The prosecutor requested additional material on the old scene. Leela prepared a separate report on the limitations of the surviving forensic items. The two documents were kept apart. One dealt with the physical scene and the surviving objects. The other dealt with the building and the archival record.
+
+The legal officer asked that the reports not be combined into a single narrative of guilt. He said that a report could explain a discrepancy and still leave the ultimate question open.
+
+That evening, Ira received an email from the heritage board. The redevelopment company had asked whether the investigation would delay the project. The board requested a note on the minimum preservation requirements.
+
+She prepared a technical response. It said the records wing should not be dismantled until the old drawings, the service route, and the recovered material had been documented. She asked for the plan room and rear stair to remain accessible to the conservation team. She did not request that the entire building be preserved as a crime scene.
+
+Sumer Bedi sent a reply through the company's lawyer. He said the heritage board was exceeding its mandate and that the building was unsafe. The letter described the old case as "a closed matter being revived without sufficient basis."
+
+Ira forwarded it to Samar.
+
+He replied that the letter should be kept with the project correspondence and not treated as evidence of wrongdoing.
+
+The distinction irritated her. Sumer's words felt like an attempt to silence the inquiry. But Samar was right: a letter opposing delay did not prove a murder or a conspiracy. It showed the company's position.
+
+Ira began to see how easily the investigation could become a mirror of the original failure. Every document could be interpreted in the direction someone already believed. The police wanted a suspect. The heritage board wanted a building preserved. The company wanted the project to proceed. The families wanted the compensation corrected. Each group had a reason to select the facts that supported its immediate need.
+
+The evidence had to remain separate from those needs.
+
+She created a document register with columns for source, date, custodian, authenticity status, and limitations. The register contained the old plans, new survey, transfer form, photographs, statements, and laboratory reports. Every entry linked to the file where the item was stored.
+
+Samar reviewed the register and said it was more useful than a narrative summary.
+
+"People can argue about the interpretation," he said. "They should not have to argue about where the document came from."
+
+That was the first thing they agreed on without qualification.
+
+The case was not moving towards a courtroom. It was moving towards a better record of what had happened to the evidence. The distinction was unsatisfying, but it was the work that remained possible.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
