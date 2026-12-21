@@ -257,6 +257,47 @@ It was a small act.
 It was also the kind of act Dev had spent his life performing.
 
 
+The public archive's digital catalogue received more requests than the director had expected. Researchers wanted the plans. Families wanted the compensation extracts. Journalists wanted the transfer history. Students wanted the photograph of Dev. The archive had to decide which material could be released immediately and which required a review.
+
+The director created three access levels. Public records could be downloaded without restriction. Personal records required a request from the affected household or a lawful basis. Material connected to the ongoing police inquiry remained under controlled access. The catalogue showed the reason for each restriction.
+
+Aamir helped explain the system at the community centre. He said the archive was not refusing access to the River Register. It was protecting family information and preserving the original document. A public extract could be used to identify a claim. An unredacted copy could be supplied where the requester had a legitimate reason and the necessary authority.
+
+The first online request came from a researcher in another state. The researcher wanted the full register for a study of flood relocation. The archive provided the redacted access copy and a note describing the missing pages and unresolved symbols. The researcher asked whether the blue triangles could be interpreted as fraud markers. The archivist replied that the legend was missing and the symbols could only be treated as review marks.
+
+The second request came from a family whose name appeared in the register under an older spelling. The archive supplied a certified extract and a note explaining the alternate spelling. The family used the record to obtain a copy of its original land agreement.
+
+The third request came from a journalist asking for Bedi's interview statement. The police declined to release it while the investigation remained active. The archive did not hold the statement and referred the request to the investigating authority.
+
+The public catalogue therefore became a guide to what existed, where it was held, and who could request it. It did not make every record immediately public.
+
+Nandita reviewed the entry for Dev. She asked that his work on the River Relocation index be described accurately and that his death not be reduced to the phrase "locked-room murder". The director revised the description. It stated that Dev had died in Room Seventeen and that the circumstances remained under investigation.
+
+Nandita read the new entry. She said it was accurate.
+
+A local newspaper published a follow-up article. It reported that the archive had recovered the register and that the building's measured survey showed an omitted passage. The headline said "Hidden Door Reopens Old Murder Case". The article itself explained that the route was a former service passage and that its use during the death had not been established.
+
+Ira asked the editor to correct the headline. The editor said it reflected the public interest. Ira replied that a headline could create a false impression even when the body of the article was careful.
+
+The paper changed the online headline to "Service Passage Reopens Questions in Old Case". The printed edition could not be changed.
+
+The board's communications officer asked whether Ira wanted to respond. She said the public display and the archive catalogue were more important than another statement. She did not want to become the public interpreter of every new report.
+
+At the next archive session, a student asked whether a building could lie.
+
+The archivist said buildings did not write reports. People drew them, altered them, and used them. A plan could be wrong because the person who prepared it had incomplete information or because a later user copied it without checking.
+
+The student asked whether a false plan was evidence of a crime.
+
+The archivist said it could be evidence of an error, an omission, or something more serious, depending on the surrounding facts. The document had to be examined with its source and history.
+
+Ira listened from the reading room. The answer was the one she wanted the public to understand.
+
+The archive had not solved the murder.
+
+It had made the record more difficult to misuse.
+
+
 
 ---
 
