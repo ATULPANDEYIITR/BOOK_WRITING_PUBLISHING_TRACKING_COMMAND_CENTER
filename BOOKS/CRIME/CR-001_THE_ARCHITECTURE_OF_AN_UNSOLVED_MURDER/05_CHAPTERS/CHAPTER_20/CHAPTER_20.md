@@ -428,6 +428,35 @@ Nandita closed the drawer.
 For the first time in years, she no longer felt that the photograph required her to solve the case.
 
 
+Ananya asked the archive director whether Nandita's corrected statement could be used as an example in the staff training programme. The director said the archive could use a fictionalised example, but Nandita's actual statement should remain in the restricted case file.
+
+Nandita agreed to help write the fictional version. It described a witness who had seen a person from a distance in poor light and had been asked whether the figure was a named official. The witness replied that the person might have been the official but could not be certain. The statement summary converted the answer into a definite identification.
+
+The training note explained how the difference could occur. A witness might answer a leading question tentatively. The recorder might summarise the answer too strongly. The witness might sign without reading the entire statement. A later investigator might rely on the summary without locating the original notes.
+
+The note recommended that statements be read back, uncertainty recorded in the witness's own language, and any later correction attached to the original rather than replacing it.
+
+Nandita asked that the example not suggest that the officer had deliberately misrepresented her. The note described the process failure without assigning motive.
+
+The archive director approved it for internal training. A copy was also shared with the police training unit after the prosecutor agreed.
+
+Ananya said her mother had turned an unpleasant memory into something useful. Nandita said that was not why she had corrected the statement. She had done it because the record was wrong. The training note was a separate consequence.
+
+At the next archive staff meeting, a junior clerk asked whether every statement needed to be read back word for word. The director said yes where the statement was intended to be signed as an accurate account. A summary could be used, but the witness should be able to correct it before signing.
+
+Nandita listened quietly. She had spent years telling clerks to check names and transfer numbers. The new training made her feel that accuracy applied to people as much as it did to documents.
+
+She continued volunteering at the archive, but she no longer reviewed the case photographs. She did not want the reflected hand to become part of her daily work. She focused on the household index and the source records.
+
+Ananya asked whether she was afraid of forgetting Dev.
+
+Nandita said she had already forgotten many ordinary details. She no longer remembered what he ate at lunch or how he sounded when he laughed. She remembered his insistence that names be written correctly. She remembered the way he checked a transfer receipt. She remembered the photograph.
+
+The memory was incomplete, but it was hers.
+
+She did not need to make it more certain to keep it.
+
+
 
 ---
 
