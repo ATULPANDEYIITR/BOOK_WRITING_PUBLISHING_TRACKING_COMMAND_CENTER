@@ -320,6 +320,53 @@ It was not yet a solution.
 It was a way to keep the questions from being closed a second time.
 
 
+The public audit received its first formal objection from the former relief officer, who said the register had been prepared for internal reconciliation and should not be used to suggest that any payment had been withheld. He asked the municipality to remove the word "discrepancy" from the public summary.
+
+The archive director said the summary did not accuse anyone. It described differences between the surviving records. The officer said that the word could damage the reputation of retired staff. The director replied that the catalogue could not be changed to avoid discomfort. It could be clarified, but the source entries had to remain visible.
+
+The legal officer reviewed the wording. He suggested that the public report use "unreconciled difference" where the evidence was incomplete and reserve "unsupported payment" for entries in which no supporting record could be located after a documented search. The committee accepted the language.
+
+Ira thought the revision improved the report. It distinguished a missing record from a proven irregularity. The families might still be frustrated, but the archive would not overstate the findings.
+
+A second audit team was created to review the accounts entries. It consisted of a retired accountant, a current municipal officer, and a representative of the residents' association. The team used the River Register as a cross-reference, then searched the payment ledger and the land records separately. It prepared a status for each household.
+
+The first progress report showed that some entries had been reconciled through revised parcel maps. Several required original vouchers. A smaller group had receipts that did not match the payment summary. A few could not be reviewed because the supporting records had been destroyed under the retention schedule. The report did not estimate a total loss.
+
+A councillor asked why the audit was taking so long. The accountant said that the records were old and had been kept in different departments. Each entry required a separate comparison. A total could be produced quickly, but it would not be reliable.
+
+The councillor asked whether a special fund could be created to pay the families while the review continued. The legal officer said that would require a separate decision by the municipality. The audit team could not recommend payments without confirming the basis of each claim.
+
+Zubeida attended the meeting with her grandson. She said that the city had been able to move people quickly during the flood, but it had taken years to explain what they had been paid. She asked whether the municipal commissioner would meet the families.
+
+The commissioner agreed to a public meeting after the first audit stage.
+
+Aamir asked whether the families could appoint one representative to follow the process. The committee agreed that the residents' association could nominate a person to receive progress updates, but each family would remain responsible for its own claim.
+
+The public meeting was held in the old quarter. The commissioner said that the recovered register had allowed the city to identify entries that required further examination. He said the municipality would not assume that every difference was a wrongful payment. It would review each claim and provide a written decision.
+
+A resident asked whether the city would apologise for losing the register.
+
+The commissioner said the administration regretted that the records had not been preserved and that the transfer process had been incomplete. He said the archive had recovered the original and that a new procedure would prevent similar losses.
+
+The resident replied that the procedure would help future families, not those whose homes had already been moved.
+
+The commissioner acknowledged that.
+
+Zubeida said the families did not need another statement about future procedure. They needed a record of what had happened to their own entries.
+
+The commissioner agreed to provide individual responses after the audit.
+
+The meeting did not resolve the claims. It created a timetable and a public record of the commitment. The archive director published the minutes. The names of families who had not consented to public disclosure were withheld.
+
+Sumer Bedi's company asked whether the audit would affect the Kesar House redevelopment. The municipality said the audit related to the compensation programme and would proceed separately. The heritage board had already approved the preservation of the records wing.
+
+The two processes continued in parallel.
+
+The city had to account for the land it had taken.
+
+It also had to account for the records it had failed to keep.
+
+
 
 ---
 
