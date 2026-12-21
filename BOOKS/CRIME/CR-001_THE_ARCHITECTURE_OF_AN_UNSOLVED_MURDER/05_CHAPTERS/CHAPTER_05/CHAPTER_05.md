@@ -276,7 +276,70 @@ Dev had tried to keep the names connected to the land and the money.
 
 The archive had recovered the pages.
 
+The first reconciliation table was not enough to answer the question of how the figures had changed. Ira asked the archive director for the names of the surveyors who had measured the relocation plots. One of the older files listed a junior surveyor named Arun Prakash. He had retired to a village outside Vardhigarh. The archive supplied an address from his service record.
+
+Arun received them in a courtyard shaded by a neem tree. He was in his late seventies, with a walking stick beside his chair and a habit of looking at documents from the bottom upwards. He asked Ira to explain the project before he examined the register. When she showed him the map, he recognised the river bend and the old settlement blocks.
+
+"That was not a simple survey," he said. "The bank had moved. The reference stones had disappeared. We had to measure from the road alignment and then connect the new plots to the old parcels."
+
+"Did the parcel numbers change?" Ira asked.
+
+"Some did. The land office used one sequence. The relief section used another. We prepared a cross-reference."
+
+"Is it in the file?"
+
+"It should be."
+
+Arun described the field work. The surveyors had measured the new plots in the presence of municipal clerks and local representatives. Some houses had been empty. Others were occupied by families who did not want to leave. A few owners had disputed the boundary lines. The crew had prepared correction slips and returned to the site more than once.
+
+Ira asked whether a plot could have been measured twice under different numbers.
+
+"Yes. It happened when the road alignment changed. But the correction should be linked to the original parcel."
+
+"Could compensation be paid under the old number while the new plot was recorded under another?"
+
+"That would require a cross-reference."
+
+"Did you prepare one?"
+
+Arun said that he had. He remembered a green file with a set of maps and a list of corrections. He had given it to his section officer. He did not know what happened after the transfer.
+
+Samar showed him the old transfer form. Arun recognised the stamp but not the signature. He said the file should have remained with the survey section until the land office accepted the new parcel numbers. If it had been sent to Engineering Records, the archive might have held only the final map, not the correction schedule.
+
+The explanation offered a legitimate reason for some discrepancies. It did not explain every entry. It also showed why the River Register had been a combined record. Without the survey cross-reference, the compensation figures could not be checked against the land measurements.
+
+Arun offered to look for his old field notebook. His daughter brought a metal trunk from the back room. It contained several notebooks, but not the green file. One notebook held a list of benchmark points and a rough sketch of the relocation blocks. The numbers matched the map references in the register.
+
+Ira photographed the pages with Arun's permission. She did not remove the notebook. She recorded its owner, condition, date range, and the fact that it had been produced voluntarily. Samar asked Arun to sign a statement confirming that the notebook was his and that he had kept it since retirement.
+
+When they left, Arun asked whether the families had received the money.
+
+"Some of them say they did not receive the full amount," Ira said.
+
+He looked at the map again. "We measured the plots. We did not handle the payments."
+
+The sentence was simple, but it marked the division that had allowed the discrepancies to persist. The surveyors could describe the land. The accounts section could describe the payments. The archive could connect the names. Each department had done part of the work. Nobody had been responsible for ensuring that the whole record agreed.
+
+Back in Vardhigarh, Aamir compared the new benchmark list with the register. One of the blue-triangle entries referred to a road correction made after the survey. The parcel number had changed, but the payment amount had not. Another entry referred to a revised area that was not reflected in the compensation schedule.
+
+The new material did not prove a diversion of money. It did establish that the register contained a mixture of valid corrections and unresolved discrepancies. The audit would have to examine each entry separately.
+
+At the archive, Meera Bhasin helped identify the old section officer who had received the green file. He had died, but his personnel file contained a transfer note to the engineering department. It was dated two days after the correction schedule was completed. The receiving officer's signature was not legible.
+
+Samar asked for the original transfer book. The archive could not locate it. The digital catalogue had an image of one page, but the page number did not match the volume index. The physical book might have been moved during the archive's relocation.
+
+Ira added the new references to the document register. She marked Arun's notebook as a corroborating source for the survey process, not as a record of payment. The distinction mattered. A measurement could explain a parcel-number change. It could not prove that a household had received its compensation.
+
+The reconciliation work had become slower and more exact. Aamir no longer asked for a single figure representing the whole dispute. He asked which records supported each entry and which were still missing.
+
+Zubeida said that was better than being told the government had paid everyone.
+
+"At least now they have to show the paper," she said.
+
+The River Register had begun as Dev's attempt to connect separate files. Its recovery had not solved the accounting problem. It had made the missing connections visible.
+
 The next task was to restore the connection.
+
 
 ---
 

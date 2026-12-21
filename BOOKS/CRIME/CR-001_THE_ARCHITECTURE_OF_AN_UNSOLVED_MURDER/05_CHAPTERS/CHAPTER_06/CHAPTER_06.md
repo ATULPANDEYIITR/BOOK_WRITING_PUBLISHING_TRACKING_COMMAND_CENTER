@@ -310,7 +310,60 @@ The photograph had not become less important because it failed to identify Bedi.
 
 The square ring remained a clue.
 
+Harish Vyas's account of the photograph led Ritesh to a small photographic studio that had handled municipal film in the late 2000s. The studio was now a stationery shop. Its owner remembered the previous proprietor, who had kept boxes of negatives in a back room until the premises were renovated.
+
+The current owner allowed them to search the remaining boxes. Most contained wedding photographs and passport prints. One box was marked with municipal department initials. Inside were envelopes with dates written in pencil. The labels were inconsistent. Several envelopes had lost their contents. One carried the words "Kesar House, staff" and a date that might have been August 2008.
+
+The envelope was empty.
+
+Ritesh examined the paper and said it could not establish which film had been inside. The label was a lead, not proof that the missing negative was the source of Nandita's print. Harish looked at the envelope and said it seemed familiar, but he could not be certain.
+
+They asked the current owner whether the old studio had kept a job register. He said there had been a ledger, but it had been discarded when the shop changed hands. The landlord remembered a box of photographs being removed during the renovation, but he did not know where it went.
+
+The search produced no original negative. It did establish that the staff photograph could have been processed at that studio and that the studio had once handled municipal film.
+
+Ritesh added the search history to the laboratory report. He wrote that no original negative had been recovered and that the print remained the only known copy. The report included the exact image transformations used in the earlier analysis and retained the unaltered scan as the reference.
+
+Ira asked whether the photograph might have been taken before the service panel was covered.
+
+Harish said that the cabinet had been in that position for several years. The background did not reveal the state of the wall. The print could have been taken before or after the repair. He could not date it from the furniture.
+
+Samar asked whether the image could be compared with other staff photographs from the same year. The archive found two pictures from a retirement function. Neither showed the eastern wall. One showed Bedi standing beside the commissioner. The ring was visible, but the lighting was too different for a reliable comparison.
+
+The next step was to establish who had been present at the function. The staff roster listed twenty-three people. Some had retired. Three had died. Others could not be located. Nandita recognised several names, but she could not say whether the photograph had been taken on that particular day.
+
+She did remember that Bedi had attended more than one staff function at Kesar House. He was often invited because the engineering department had supervised the renovation. The presence of a ring in a photograph of the corridor did not establish that the image was taken during the murder week.
+
+Ira began to understand why the photograph had become so powerful in the story people told themselves. It offered the shape of an answer without providing the detail needed to support one. The square setting looked familiar. Bedi's hand had a square ring. The reflection seemed to be near the place where the passage had been concealed. The pieces fitted together visually, but the dates and identities remained uncertain.
+
+Samar asked whether they should show the photograph to Bedi again.
+
+"Not as an identification," Leela said. "You can ask whether he recognises the occasion. You cannot put a conclusion into the question."
+
+They arranged a formal supplementary interview. Bedi was accompanied by counsel. He said he did not recognise the photograph and could not identify the reflected figure. He said he had owned several rings over the years, including a square one, but that the design was common. He declined to compare the image further.
+
+The statement was recorded. Bedi's lawyer asked that the photograph not be described as an identification. Samar agreed.
+
+After the interview, Sumer issued a note saying that the family rejected speculation based on an old image. He asked the heritage board to avoid using the photograph in any public display. The board agreed that the image would be held in the investigation file and not included in the visitor exhibition.
+
+Ira thought the decision was fair. A public display might encourage visitors to treat the image as an accusation. The building's route could be shown. The photograph's uncertainty belonged in the case file.
+
+Ritesh prepared the final image note. It stated that the original print was examined, scanned, and preserved. The derivative image was produced using specified contrast adjustments. The reflected hand included a square ring-like feature. The source and date of the photograph were not established. No identity conclusion was reached.
+
+The report was less dramatic than the image.
+
+It was also more useful.
+
+When Ira returned to Kesar House, she saw the cabinet reflection from the same angle. The new glass panel made the room brighter. The reflection was weaker. She could now see how someone standing near the plan-room door might appear behind the chair without entering the frame.
+
+She wrote a final note: "The image may be consistent with a person positioned near the eastern wall. It does not locate the person with sufficient precision to establish access to the service passage."
+
+The photograph remained a lead.
+
+It had not become a witness.
+
 It was no longer a substitute for a witness.
+
 
 ---
 

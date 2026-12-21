@@ -224,7 +224,64 @@ For the first time since 2008, she felt that the record had been corrected in on
 
 It was not the correction she had wanted.
 
+The day after Nandita corrected her statement, she returned to the archive to look at the staff roster. She had not been asked to do this by the police. She wanted to know whether the names of the people who had worked in the records wing were recorded accurately. The old roster had been stored in a cupboard with payroll forms. Several pages were missing. The remaining pages showed shift allocations, leave dates, and signatures.
+
+Nandita found her own name. She had been listed as leaving at 5:30 p.m. on the date in question. She remembered returning to collect her bag after 6:00 p.m. The roster did not record the return. It was a staff attendance record, not a movement log.
+
+She found Dev's name on the same page. His scheduled hours ended at 5:00 p.m. A note said "overtime approved" but the approval signature was missing. The engineering section had no after-hours staff listed. A caretaker entry showed Gopal on duty until 9:00 p.m. The later statement said he had continued to watch the building because of the rain.
+
+The roster could not establish who was present after office hours. It did show that Dev had been authorised to remain late, or that someone had written the note after the fact. The authorisation was not complete.
+
+Nandita asked the archive director to preserve the roster and the payroll note. He said the records were old but not confidential. She asked him to make a copy for the police file. He agreed.
+
+When Samar saw the roster, he asked whether she remembered who had approved Dev's overtime. She said she thought it might have been Meera, but she could not identify the signature. The line was blank. He wrote the answer down without adding a name.
+
+Later that afternoon, Nandita met Ira at the public library. She said the photograph had made her remember the corridor differently. She was no longer certain whether the person had stood in the plan-room doorway or behind the cabinet. The reflection had confused the direction. She remembered the person moving towards the stair, but she could not say whether the movement happened before or after she heard the knock.
+
+Ira asked whether the memory was changing because of the photograph.
+
+"It might be," Nandita said. "Or because I have been thinking about it every day."
+
+Leela explained that repeated recollection could change the way a witness organised a memory. The act of remembering was not like replaying a film. Details could become mixed with later information. A witness might sincerely remember a feature that had been suggested by a photograph or a question.
+
+Nandita said she would rather keep the statement incomplete than fill the gap with a guess.
+
+She asked whether the police would show her the photograph again. Samar said they would not ask her to identify a person from it. The image would remain in the file as a separate source.
+
+Nandita then told Ira about a conversation with Dev two weeks before his death. He had asked whether she still had the old index cards from the river-relocation project. She had said that the cards were in the archive. He asked whether the cards could be copied without the original bundle. She said yes, but it would take time. He asked her to keep the copies separate from the engineering transfer file.
+
+She had not understood why he asked. She thought he was preparing a routine index update.
+
+"Did you make the copies?" Ira asked.
+
+"I copied the names and parcel numbers. I did not copy the amounts."
+
+"Where are they?"
+
+Nandita said she had put them in a folder with her retirement papers. She had never given them to the police because she did not think they were important. She had kept them because Dev had asked her to.
+
+The folder was at her daughter's house. Nandita called and asked her to bring it. The cards were handwritten copies, not originals. They contained thirty-seven household names and parcel numbers, but no compensation figures. They were dated three days before Dev's death.
+
+The cards matched the index entries in the recovered register.
+
+The copy was not proof that Nandita had seen the original register after its transfer. It did establish that Dev had been creating a separate index before he died. It also showed that Nandita had retained the copies without knowing their significance.
+
+Samar recorded the handover. The cards were numbered and photographed. Nandita asked that her daughter's name not be included in the public record. The police agreed to protect personal details in the working file.
+
+When she left the station, Nandita said she felt as if she had been carrying the same small bundle for eighteen years.
+
+Ira asked whether she wanted to return to the old building.
+
+"Not yet," Nandita said. "I have told you what I remember. I do not want to stand in that room until I start seeing things that are not there."
+
+Ira understood.
+
+A witness did not owe the investigation a dramatic memory.
+
+Nandita had given it the one thing she could support: a statement that marked the boundary between what she saw and what she could not know.
+
 It was the one she could support.
+
 
 ---
 

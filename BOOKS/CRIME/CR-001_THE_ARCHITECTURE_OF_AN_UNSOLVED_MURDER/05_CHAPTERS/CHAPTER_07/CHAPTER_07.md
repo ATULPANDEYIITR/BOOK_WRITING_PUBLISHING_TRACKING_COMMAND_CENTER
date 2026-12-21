@@ -184,7 +184,50 @@ He wrote that in the case notebook.
 
 The wall had been opened carefully. The record now showed where the opening had been, how it had been fixed, and what material had been recovered. It did not show who had used it on the night of the death.
 
+The second panel was more difficult to open than the first. It had been painted over several times and secured with a metal strip that ran beneath the stair-side frame. The structural engineer said the panel could be removed, but only after the stair landing had been supported. The old timber had warped. If they pulled it without support, it might split and damage the original frame.
+
+The heritage board asked for an alternative. Ira suggested removing a small section of the later trim rather than the timber panel itself. The conservator could then inspect the hinge and determine whether the opening could be revealed without damage. The board approved the method.
+
+Before work began, the team reviewed the 1964 plan and the 1998 renovation sheet. The old drawing showed the passage continuing to the rear stair. The later drawing showed the panel as closed but did not show masonry infill. The current wall contained a timber frame behind the later plaster. The drawings were consistent with a removable closure, not a permanently filled opening.
+
+The conservator removed the trim in narrow strips. Beneath it, the metal strip was attached to the frame with four screws. Two had been replaced. One was bent. The fourth was hidden beneath a coat of paint. The panel had not been opened recently, but the condition of the fasteners did not allow the team to date the last use.
+
+When the panel came away, the rear stair was visible through the chamber. The opening was narrow and partly obstructed by a pipe. A person could pass only after moving sideways and lifting one leg over the pipe. The route was possible, but not convenient.
+
+The engineer measured the width and height. He said that a person of average build could move through with difficulty. He did not certify the route as safe for regular use. The passage had been designed to transfer records, not to serve as a corridor.
+
+Samar asked whether someone could have passed through while carrying a bundle.
+
+"Not a large one," the engineer said. "A small file or a folded paper bundle, perhaps."
+
+Ira asked for the exact dimensions to be added to the drawing. The passage was shown in section as well as plan. The pipe and the later obstruction were marked. The route to the courtyard was drawn with a dashed line because the side gate's condition in 2008 was not established.
+
+Leela asked the team to photograph the surfaces before any further handling. There was dust on the lower frame and a small area where the paint had flaked. The dust pattern could not be reliably dated. The paint layers could be compared with samples from other parts of the building, but the results would describe the repair history rather than identify a person.
+
+A loose piece of paper was found in the corner of the chamber. It was different from the fragment recovered on the first day. This piece was thicker and had a ruled edge. It might have been part of a file cover. The conservator photographed it and collected it with a separate item number. It was not assumed to belong to the River Register.
+
+The laboratory found that the paper contained a blue line and a printed number. The number was incomplete. The type of paper was used in several municipal forms. It could not be linked to a specific document.
+
+Samar asked whether the passage had been used on the night of the death.
+
+Leela said the current examination could not answer that question. The surfaces had been altered, painted, cleaned, and exposed to the environment over eighteen years. Any trace that might have been present could have been lost or introduced later.
+
+The structural engineer asked whether the building could now be closed again.
+
+Ira said the passage should remain visible behind protective glazing. It was an important part of the building's history and necessary to explain the old circulation system. The board agreed.
+
+The team installed a temporary guard. The opening was photographed one final time. The new plan included both doors, the pipe, and the route to the stair.
+
+Samar looked at the old police sketch. It had labelled the rear door sealed. The current examination showed a removable panel, but it could not establish whether the panel had been open in 2008. The original scene description had treated the room as a single-entry space because the engineering plan had shown a solid wall.
+
+The investigation now had a measured route that could be examined and compared with the witness accounts.
+
+It did not have proof that anyone had used it.
+
+The architecture had been restored to the record. The movement through it remained uncertain.
+
 The difference between those statements was the difference between a survey and a verdict.
+
 
 ---
 
