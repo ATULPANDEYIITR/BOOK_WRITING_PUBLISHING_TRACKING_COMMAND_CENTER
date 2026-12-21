@@ -122,7 +122,147 @@ Perhaps he had not been hiding the River Register.
 
 Perhaps he had been trying to show where it was kept.
 
+The photograph had been kept in a paper envelope that had once contained a salary slip. Nandita had folded the flap twice and placed it in a drawer with old certificates. The print was small, perhaps taken with a compact camera at a staff gathering. The faces were softened by the years. The corridor behind Dev was more distinct than the people in front of it.
+
+Ira did not want the photograph passed from hand to hand. She asked Ritesh to examine it at the university laboratory and prepare a condition record before scanning. He began by looking at the print without magnification. He noted the curled corners, a small abrasion near the lower edge, and a faint pencil mark on the reverse.
+
+"Do you know who took it?" he asked.
+
+"No."
+
+"Do you know the date?"
+
+"Only the period. Nandita says it was a staff function."
+
+"That is a recollection, not a date."
+
+Ritesh wrote the distinction in the intake form. He measured the print and examined the paper surface under controlled light. He said the image was probably a conventional photographic print, but the exact process would require a closer examination. The paper had not been stored in ideal conditions, yet the image remained readable.
+
+He placed the print on a copy stand and made a high-resolution scan. The original file was saved without adjustment. A second copy was created for working. He calculated a checksum and entered it in the laboratory record. Ira asked whether the checksum established that the image was genuine.
+
+"No," Ritesh said. "It establishes that this file has not changed since this value was calculated. It does not tell us when the photograph was taken, who took it, or whether the scene was staged."
+
+He opened a derivative image and adjusted the contrast. The cabinet reflection became more visible. The reflected hand rested on the back of a chair. A square object appeared on one finger. It might have been a ring. The sleeve seemed light in colour, but the original image was too soft to establish the fabric.
+
+Ira examined the enlarged image.
+
+"Can you sharpen it?"
+
+"I can make edges more pronounced. That may help a viewer. It will not restore detail that the camera did not capture."
+
+He showed her the difference between the original scan and a sharpened derivative. The hand became more definite, but the shape around the ring acquired a hard edge that did not exist in the source. He discarded that version and retained only the contrast-adjusted copy.
+
+"Would you identify the person?" she asked.
+
+"No."
+
+"Would you say it resembles Bedi's hand?"
+
+"I would say that the ring-like feature is square. You can compare it with the public photograph. You should not call the two objects identical from this image."
+
+She took that as a correction and not as a refusal.
+
+Samar arrived with a copy of the staff photograph from the municipal award ceremony. Bedi's right hand was visible. The square ring sat above the knuckle. It was a heavy piece of jewellery with a dark stone or setting. The comparison was suggestive, but the photographs differed in angle, scale, and date.
+
+Ritesh prepared a short report describing the original, the scan, the working derivative, and the limitations. He included the software version and the adjustment steps. He wrote that the reflected hand showed a square ring-like feature, but the image did not permit reliable identification of the person wearing it.
+
+Samar read the report.
+
+"Could we use it to ask Bedi whether he was there?"
+
+"Yes," Ritesh said. "You can ask a question. You cannot claim the photograph answers it."
+
+The distinction became the basis of the next interview.
+
+Before meeting Bedi, Ira returned to Nandita. She asked about the staff gathering. Nandita said the photograph might have been taken during a retirement function, but she could not name the date. She remembered a cake on a table, a group of clerks standing beside a cabinet, and Dev laughing because someone had written the wrong department name on a banner. She was not sure whether the image had been taken before or after the renovation.
+
+"Was the eastern wall visible?" Ira asked.
+
+"Not in the way you can see it now. The cabinet was in front."
+
+"Who stood behind it?"
+
+Nandita said she had not noticed at the time. She remembered a man waiting for a document, then stepping away when the camera was raised. She had not thought the gesture mattered.
+
+"Did you see his face?"
+
+"No."
+
+"Did you see the ring?"
+
+"I saw a dark square. I thought it was a ring."
+
+"Could it have been something else?"
+
+"Yes."
+
+Nandita looked at the print again.
+
+"I am telling you what I remember. I do not want you to turn it into something I did not say."
+
+Ira promised not to do that. She recorded the conversation in her notes and asked Nandita to read the summary. Nandita corrected one sentence. She had not said the man was standing behind the cabinet. She had said that she saw his reflection near it. The correction changed the way the room could be read.
+
+Samar arranged a meeting with Bedi at the engineering association office. The retired engineer was accompanied by an assistant, who placed a glass of water before him and then left the room. Bedi recognised Ira.
+
+"You are still measuring walls," he said.
+
+"Only the ones that disagree with the records."
+
+He smiled. "A dangerous profession."
+
+Samar showed him the photograph. Bedi looked at it for several seconds.
+
+"This is old."
+
+"Do you recognise the occasion?" Samar asked.
+
+"No."
+
+"Do you recognise anyone in the reflection?"
+
+Bedi shrugged. "The image is too poor."
+
+"Could this ring be yours?"
+
+Bedi looked down at his hand. "It is a common design."
+
+"Do you remember being in Room Seventeen that day?"
+
+"I was in Kesar House many times."
+
+"On the night Dev Malik died?"
+
+Bedi did not answer immediately.
+
+"I do not remember."
+
+Ira asked about the service passage. Bedi said it had been closed during renovation because it was unsafe and unnecessary. He said Farid Rahman had prepared the final drawing. He repeated that the official plan was correct.
+
+"Did you inspect the closure?" she asked.
+
+"That was a contractor's job."
+
+"Who certified it?"
+
+"The engineering office."
+
+"Which officer?"
+
+Bedi said he could not recall. He asked why she was questioning him about an old building when the commission concerned its present condition. Samar said the new survey had identified a route missing from the scene plan. Bedi replied that any old service void could be misinterpreted if the investigator did not understand construction.
+
+The meeting ended politely.
+
+Outside, Samar said the interview had told him more about Bedi's memory than about the photograph.
+
+"He remembers the passage was closed," Ira said. "He cannot remember who closed it."
+
+"That is the part we need to check."
+
+She looked at the two images on her tablet. The reflection, the square ring, and the old corridor existed. The identity remained open.
+
+The photograph had become useful precisely because they had refused to make it more certain than it was.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
