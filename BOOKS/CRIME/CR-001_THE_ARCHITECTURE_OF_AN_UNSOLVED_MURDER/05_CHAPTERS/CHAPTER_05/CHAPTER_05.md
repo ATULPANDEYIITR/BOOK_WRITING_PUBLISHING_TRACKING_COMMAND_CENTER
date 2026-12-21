@@ -234,6 +234,50 @@ Two systems had failed in the same way. The building's route was missing from th
 
 Dev had spent his final months trying to correct both.
 
+The blue triangles in the register were not explained in the original catalogue. Ira found a reference to them in a working note prepared by Dev. The note said that the mark identified entries requiring a second comparison between the payment schedule and the land record. It did not say why those entries had been selected.
+
+She asked the archive director whether the symbol appeared in other relocation files. He searched the catalogue and found it on two maps from another flood-relief programme. In those files, the triangle appeared beside parcels that had been revised after a road survey. The symbol might therefore have been a technical marker rather than a sign of a disputed payment.
+
+Ira asked for the original map legend. The archive had a photocopy but not the marked original. The photocopy showed a triangle beside the words "verification pending". It was unclear whether the note referred to land measurement, compensation, or both.
+
+She compared the register with the map. The blue triangles appeared beside entries where the parcel number had changed, where the name was repeated, or where a payment figure differed. The symbol did not indicate one single kind of discrepancy. It indicated that Dev wanted the entry checked.
+
+Samar asked whether the register had been used to accuse a particular official.
+
+"Not from what we can see," Ira said. "It is a list of unresolved questions."
+
+"Then the questions need to be answered before anyone claims a motive."
+
+The accounts section agreed to search its older voucher books. The records were stored in a warehouse on the outskirts of the city. The books were arranged by financial year, not by project. A clerk named Ritu volunteered to help because she remembered the relocation scheme from her first posting.
+
+They found one voucher whose number matched a River Register entry. It showed a payment to the municipal relief account. The amount was the same as the public schedule, but the recipient column listed a different household name. The voucher carried an approval signature, but the supporting receipt was missing.
+
+Ritu said the difference might have been caused by an account correction. Samar asked whether such corrections were normally documented. She said they should be, but the practice had varied between departments.
+
+The next voucher showed an amount that was lower than the approved figure. A note in the margin referred to a revised measurement. The revised measurement was not attached.
+
+The third voucher had the correct amount but a date that did not match the payment schedule. It might have been an instalment. The ledger did not say.
+
+Each document added a question and removed one easy explanation. The discrepancies were not all alike. Some appeared administrative. Some had no supporting record. The register did not prove theft, but it showed why Dev had asked for the originals.
+
+Ira prepared a reconciliation matrix. She included only entries that could be matched across at least two sources. The rest were listed as unresolved. She refused to calculate a total amount of missing compensation because the available documents did not support one.
+
+A journalist asked whether the new register proved a public scandal. Ira said it proved that the surviving records contained discrepancies and that the affected households deserved a proper review. The journalist asked whether a senior engineer had benefited. She said the documents did not establish that.
+
+The story appeared in the newspaper under the headline "Old River Files Raise Questions About Compensation". It quoted the archive director and a representative of the residents. It did not name Bedi.
+
+Sumer Bedi called the board and asked that the investigation not be used to damage the redevelopment project. The board said the register was a separate matter and that the project would be considered on its own merits.
+
+At the next meeting, Zubeida brought her receipt and the new catalogue entry. She asked whether the municipality would now explain the difference. The accounts officer said the review was ongoing. She replied that the review had been ongoing for eighteen years.
+
+Ira heard the sentence and wrote it down. The register was no longer only a clue in a murder inquiry. It had become a record that could affect the lives of people who were still waiting for an answer.
+
+Dev had tried to keep the names connected to the land and the money.
+
+The archive had recovered the pages.
+
+The next task was to restore the connection.
+
 ---
 
 **Expansion status:** In progress  
