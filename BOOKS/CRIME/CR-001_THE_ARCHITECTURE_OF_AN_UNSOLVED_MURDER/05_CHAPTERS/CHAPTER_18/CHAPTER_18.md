@@ -94,7 +94,73 @@ The title might have been more dramatic.
 
 The drawing needed to be more accurate.
 
+The walk-through began at the front gate and ended at the courtyard.
+
+Ira asked every participant to move slowly and describe what they could see from each position. The group included Samar, Leela, the structural engineer, and a conservation technician. Salim stood near the entrance. Nobody was asked to act out the murder. The purpose was to record the building's circulation and identify which routes were visible from which points.
+
+At the front door, the public corridor was straight for a short distance, then turned towards the records wing. A person standing at the desk could see the first section of the corridor but not the rear stair. The caretaker's chair faced the gate. If Salim remained at the front desk, he could hear the old metal shutter but could not see the plan-room entrance.
+
+At Room Seventeen, the western door opened towards the corridor. The window faced the side lane. The bars were still in place. The eastern wall had been opened to reveal the former service chamber. The chamber connected to the plan room, where the old records-return mechanism had once operated.
+
+The plan room had another door leading to the rear stair. The stair descended to a small landing and then opened into the courtyard. From there, a side gate led to the lane behind the building. The gate was ordinary, used by maintenance workers and delivery staff. It had been described as locked in the 2008 police note, but no photograph showed the lock or the chain.
+
+The group inspected the gate. It had been repaired twice. The current padlock was new. The hinges were old. The municipal engineer could not say whether the gate had been locked on the night of Dev's death.
+
+Ira marked the sight lines on the plan. A person at the front desk could not see the side gate. A person in Room Seventeen could not see the rear courtyard. The public entrance and the service route were separated by walls and changes in floor level.
+
+Leela asked the engineer to identify the parts of the building that had changed since 2008. He listed the door replacement, the eastern plaster repair, the new paint, the roof work, and the alteration to the rear gate. The current survey could establish the present condition and compare it with surviving photographs. It could not restore every detail of the old building.
+
+Samar asked whether the service route could have been used without making noise.
+
+The engineer said the panel would have made some sound when moved. The timber frame was old and the screws had been covered by filler. Removing it would require time. If the panel had already been loosened, the movement might have been quieter. The old plan showed a hinge on one side, but the hinge was now partly damaged.
+
+"Could a person pass through without anyone seeing?" Samar asked.
+
+"From the public desk, yes. From the plan room, it depends on who was present. From the rear courtyard, the movement would be visible if someone was looking."
+
+The answer did not solve the case. It gave the investigators a set of conditions that could be checked against witness accounts.
+
+They examined the rear stair next. The door carried a simple latch. A later repair had added a metal plate. The 2008 drawing described the door as sealed. The current physical evidence did not establish whether the latch had been engaged on the night in question.
+
+Ira asked Salim where the key had been kept. He said that the caretaker had one and the engineering office had a master key. The front gate key was kept in a small box behind the desk. He did not remember whether the side gate had a separate key.
+
+Samar asked whether the watchman could have opened the side gate without leaving the front desk.
+
+Salim said that another person would have had to cover the front. During a storm, the caretaker sometimes asked the clerk in the registry to watch the entrance. There was no official record of who covered the desk after hours.
+
+The group returned to Room Seventeen. Ira placed the old police sketch beside the measured plan. The sketch did not show the service recess. It did show the rear stair, but its door was marked as sealed. The two omissions had created a route that appeared impossible on paper.
+
+"Is there a way to know whether the service panel was opened that night?" Leela asked.
+
+"Only if we find a trace that can be dated or a witness who saw it," Ira said.
+
+"Or a record of the person who held the key."
+
+Samar said the key register had a missing entry.
+
+They looked at the plan again. Three access routes now appeared on the sheet. The front door, the service passage, and the rear stair. The side gate provided a possible exit from the courtyard. The building did not prove that any route had been used. It showed that the original room description had been incomplete.
+
+After the walk-through, the engineer asked Ira whether she intended to label the service chamber an escape route.
+
+"No," she said. "It was designed to move records. It may have allowed a person to move through the building. That is not the same as saying it was used to escape."
+
+The engineer nodded. He said that the distinction should appear in the drawing notes.
+
+Ira added a boxed note at the bottom of the plan: "Former service passage. Physical connection established by current survey. Use during the incident not established."
+
+Samar said the wording was cautious.
+
+"It is exact," she replied.
+
+That evening, he took the new plan to the prosecutor's office. The legal officer asked whether the police had any direct evidence that a person used the passage on the night of the death. Samar said no. He said the building provided an alternative route that had not been considered in the original investigation. The officer asked for the photographs, the method statement, the current measurements, and the old plans.
+
+He did not say that the case was solved.
+
+He said the old scene description needed to be reconsidered.
+
+It was the first time the official file contained a drawing that showed the whole building as it now existed, including the parts that previous records had ignored.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
