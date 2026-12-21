@@ -475,6 +475,53 @@ The River Register had moved from a hidden cabinet to an active research collect
 That was another form of return.
 
 
+The archive arranged a small consultation day for residents who had been moved from the river settlement. It was held in the reading room rather than the municipal hall because the staff could bring the original map references to the table. Each family was given a numbered folder, and a clerk recorded which document had been shown.
+
+Zubeida arrived with her grandson and a cloth bag containing two receipts, a ration card, and a letter from the relief office. She had kept the papers in the same order for years. The top receipt showed the plot allocation. The second showed a compensation amount. The letter referred to a later adjustment but did not give the reason.
+
+The archive clerk compared the parcel number with the River Register. It matched the original entry. The current land map used a different number. The clerk wrote both references on the consultation sheet and asked Zubeida whether she had received a revised allotment letter.
+
+She said she had not.
+
+Aamir asked whether the missing letter could be requested from the land office. The clerk said it could, but the archive could not issue it. She wrote the office reference and the date of the request.
+
+At the next table, another family had a receipt with a different spelling of the same surname. The clerk found two entries in the register and asked whether the households were related. The family said they were cousins who had lived in adjacent houses. The register had combined their names in one column and separated their parcel numbers in another. The transcription had treated them as one household.
+
+Ira asked the cataloguer to review the entry. The original page showed that the names were written on separate lines, but the fold in the paper made the second line difficult to see. The digital image had preserved the fold shadow. The correction required a new transcription, not a change to the original page.
+
+The archive director asked the cataloguer to record the previous reading in the correction log. The new version would show both households and link each to the appropriate parcel. The family received two separate extracts.
+
+The work reminded Ira that the register was not a simple list. It was a record made by people working under pressure, with crowded columns, changing parcel numbers, and handwriting that had not always been clear. Its value lay in the fact that the original remained available for checking.
+
+Aamir asked whether the families could trust the revised digital catalogue.
+
+The director said they could use it as an index, but any disputed entry could be checked against the original. The archive would not erase the earlier transcription. It would show what had changed and why.
+
+Zubeida looked at her two receipts. She said that she had always believed one of them was wrong because the parcel numbers were different. Now she understood that the number had changed after the road was widened. The payment amount remained the question.
+
+The accounts officer joined the consultation and explained that the summary ledger showed a transfer to the relief account. It did not show the recipient. He could not confirm that the money had reached Zubeida.
+
+She asked whether the city would search for the individual voucher.
+
+He said a request had been made. He could not give a date for the result.
+
+Zubeida folded the receipts and placed them back in the cloth bag. "At least now the question is written down," she said.
+
+Aamir said that writing it down was not enough.
+
+"No," she replied. "But it is where you start."
+
+The consultation team completed the day's records. Each family left with a reference number and a list of documents still required. Some entries were corrected. Some remained unresolved. No one was told that the register proved a crime.
+
+At the end of the day, the archive director asked Ira to review the consultation sheets. She found that one clerk had written "payment not received" where the family had said only that it had no receipt. Ira returned the sheet for correction. The record needed to distinguish between an absence of documentation and a confirmed non-payment.
+
+The clerk changed the wording to "family receipt not available; payment status unverified".
+
+The distinction was small on the page.
+
+It mattered to the person whose name appeared there.
+
+
 
 ---
 
