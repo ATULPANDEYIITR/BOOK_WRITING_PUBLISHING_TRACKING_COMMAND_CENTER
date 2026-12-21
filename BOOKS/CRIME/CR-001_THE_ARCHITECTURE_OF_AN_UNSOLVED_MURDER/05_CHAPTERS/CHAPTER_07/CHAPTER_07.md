@@ -82,7 +82,71 @@ She had come to Vardhigarh to measure a wall.
 
 Now she had to measure the distance between what her father knew and what he had done.
 
+The decision to open the wall was not made in a single meeting. It moved through three offices and returned with three different conditions.
+
+The heritage board was concerned about damage to the building. The municipal engineering department was concerned about liability. The police were concerned about whether the opening could be treated as part of the old scene. Each office used a different definition of preservation. For the board, preservation meant that the building's material fabric should not be damaged. For the engineers, it meant that no structural element should be altered without approval. For the police, it meant that no object or surface relevant to the inquiry should be changed without documentation.
+
+Ira prepared a method statement. It proposed a non-destructive examination first, using a small inspection camera through an existing gap near the skirting. The camera would record the interior without widening the opening. The engineer would review the wall's stability. If a controlled opening became necessary, the panel would be lifted in sections and the sequence documented. No material would be removed without a numbered entry and a named custodian.
+
+The board asked whether the method could be simplified. Ira said that simplification was possible only if the purpose of the examination was changed. If the aim was to paint the wall, a quick repair would be adequate. If the aim was to understand a concealed feature associated with an old death, the work needed a record that another person could review.
+
+The board approved the first stage.
+
+Leela Thomas attended with a forensic technician. She asked that the room be treated as a new examination site, not as a preserved crime scene. The original scene had been altered over eighteen years. The current walls, plaster, and contents could not be assumed to retain the same condition as they had in 2008.
+
+The inspection camera entered through the gap. The first image showed a dark surface and a patch of plaster. A small movement revealed a narrow void beyond. The camera moved slowly. A shelf bracket appeared, then the outline of a timber frame. A thin line of paint ran along one edge.
+
+Ira asked the operator to stop and return to the starting point. She wanted the camera position recorded. The second pass followed the same route. The images were saved as separate files with their time and equipment details.
+
+The engineer studied the footage. He said the opening did not appear to be load-bearing. The wall might contain a service passage, but he could not confirm the full geometry from the video. He recommended an endoscope with a wider field of view and a second inspection from the plan room.
+
+The municipality asked for a written estimate. The heritage board asked for an assurance that the wall would be returned to a stable state. The police asked for the location to be secured until the examination was complete.
+
+Salim watched the activity from the corridor.
+
+"People have been looking at this wall for years," he said to Ira. "Nobody ever asked what was behind it."
+
+"Perhaps they did not want to know."
+
+"Perhaps they had enough work."
+
+The answer was not cynical. Salim had seen enough offices to know that a person could overlook a problem because the next form had arrived on the desk. He had also seen people pretend not to notice something because noticing it would require a decision.
+
+When the wider camera was inserted, it revealed a chamber that extended beyond the first line of plaster. The floor was lower than the room floor by a few centimetres. A broken shelf bracket protruded from the left side. On the far side, a vertical edge suggested an old doorframe. The camera did not show a passage to the rear stair. The route would need to be mapped from both ends.
+
+Samar asked whether a person could pass through.
+
+The engineer said that the chamber was narrow and that he would not describe it as a normal corridor. A person could move through it with difficulty, depending on the width and the condition of the opening. He would not certify it as a route until the full geometry was measured.
+
+Ira asked him not to use the word tunnel. It suggested a purpose the building did not support.
+
+The next day, the municipal commissioner authorised a controlled opening of the timber panel from the plan-room side. The work began with photographs, a measured grid, and a record of the tools used. A conservator lifted the first strip of paint with a small blade. Beneath it, the timber showed an older finish. The panel was secured by screws, not mortar. The screws had been covered with filler and a final coat of paint.
+
+Each screw was removed separately and placed in a labelled tray. The panel was lifted without forcing it. The opening appeared behind the cabinet, exactly where the 1964 plan had placed the records-return recess.
+
+The chamber was empty except for dust, a rusted bracket, and a small fragment of paper at the lower corner. The paper was not touched. Leela photographed it in place, then asked the conservator to wait until the room had been assessed for stability.
+
+Ira measured the opening. The width was less than a normal door. The height had been reduced by a timber lintel that appeared to be part of the original mechanism. A person could pass if they turned sideways and moved carefully. The chamber continued towards the rear stair, but the final opening was blocked by a later panel.
+
+The structure now had a physical form. It was no longer a line on a drawing or a suspicious difference in wall thickness.
+
+Samar stood at the edge of the opening.
+
+"Could someone leave Room Seventeen through here?"
+
+Ira said the route could connect the rooms. The direction of movement was physically possible. Whether a person had used it on the night of Dev's death was a separate question.
+
+Leela agreed. "The architecture gives us opportunity, not identity."
+
+The paper fragment was collected after the photographs and measurements had been completed. It was placed in a protective sleeve with a record of the exact location. No one tried to read it at the site.
+
+When the panel was secured overnight, Ira returned to the courtyard. The rain tree cast a shadow across the stones. The rear stair looked ordinary. Its door was painted the same colour as the corridor walls. The old passage had existed for decades without appearing in the official plan.
+
+She had expected the discovery to feel dramatic.
+
+Instead, she felt the quiet pressure of a new responsibility. The wall had been opened. The record now had to be made accurate enough that nobody could close the question again by simply drawing a thicker line.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
