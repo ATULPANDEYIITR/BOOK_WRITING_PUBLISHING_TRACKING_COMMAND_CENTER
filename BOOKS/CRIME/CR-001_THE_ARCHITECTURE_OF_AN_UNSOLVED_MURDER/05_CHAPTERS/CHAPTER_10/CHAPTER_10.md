@@ -208,6 +208,53 @@ Both were necessary.
 
 The room was beginning to tell a more complicated story, but it was not speaking for the dead.
 
+Leela asked Samar to prepare a separate chronology of the original scene response. She wanted the team to distinguish what had happened before the room was entered, what had happened during the first medical check, and what had happened after the photographer arrived. The old file mixed those stages in a single narrative.
+
+The first entry was Gopal's call. The next was the patrol's arrival. The key was used. The door resisted. The first officer looked inside. The body was approached. The doctor was called. The room was entered. The photographer arrived. The municipal engineer supplied the plan.
+
+The order of some events could be established from the station diary and patrol log. Other events relied on Sethi's memory. The old scene notes did not record the exact time the doctor entered. The photograph's metadata was unavailable because the negatives had not been found.
+
+Leela asked whether the room had been searched before the photographs were taken. Sethi said that he had looked at the body and the window, but he could not remember whether the desk drawers had been opened. The inventory showed that several drawers were examined, but it did not say who had opened them.
+
+The medical officer remembered that the room was wet and that the floor had been cleaned near the doorway. He did not remember whether the cleaning occurred before or after the first photographs. The report did not mention the condition of the chair's feet or the position of the clock.
+
+The chronology could not reconstruct every action. It could show that the scene had been disturbed before it was fully documented.
+
+Leela asked for the room to be photographed again from the original camera positions if those positions could be identified. The old photographs contained a few fixed architectural references: the window edge, the desk, and the electrical conduit. Ira used them to estimate the camera locations. She marked the estimates as approximate.
+
+The new photographs showed how much the room had changed. The desk was gone. The floor had been repaired. The window frame had been replaced. The eastern wall had been opened and protected. The old door remained in place but the lock had changed.
+
+Leela wrote that the new photographs were not substitutes for the missing 2008 images. They were a record of the current scene and a visual reference for the measured survey.
+
+The team then examined the remaining inventory labels. One label had a number that matched a line in the station dispatch book. The dispatch book listed a sealed packet sent to the district laboratory. The laboratory register did not show receipt. The packet itself was not found.
+
+Samar asked whether the packet could have contained the medical annexures.
+
+Leela said that the file did not say. It might have contained a sample, a document, or another object. The dispatch entry could not identify its contents.
+
+The legal officer asked for a list of all items that could not be located. Leela prepared one with the source reference and the last known custodian. She did not guess what the items had contained.
+
+The original case had been treated as a simple locked-room death. The new review showed that several records were missing and that the scene had not been documented in enough detail to reconstruct the sequence with confidence.
+
+Leela explained to Samar that a modern review should not pretend to be a new examination of the original scene. It should state that the original scene was compromised and that the new work was a retrospective review of surviving material.
+
+Samar asked whether that weakened the case beyond recovery.
+
+"It limits what you can prove from the old scene," she said. "It does not prevent you from investigating other evidence."
+
+The recovered register, Farid's letter, and the architectural plans were separate sources. They did not depend on the old scene photographs. They could be examined on their own terms.
+
+Leela asked that the new report be stored with the old file but not substituted for the original notes. The original record should remain intact so that future reviewers could see what was known at the time and what had been learned later.
+
+Ira agreed. She said the same principle applied to the building plans. The 2008 plan should not be erased. The new measured survey should be linked to it as a correction and explanation.
+
+The report was signed and dated. The item schedule was attached. The missing packet remained listed as unavailable.
+
+The investigation had not recovered every trace.
+
+It had recovered a method for describing what remained.
+
+
 
 ---
 
