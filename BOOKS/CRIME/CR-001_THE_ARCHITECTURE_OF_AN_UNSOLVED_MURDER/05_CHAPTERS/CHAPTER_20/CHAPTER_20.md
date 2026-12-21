@@ -457,6 +457,43 @@ The memory was incomplete, but it was hers.
 She did not need to make it more certain to keep it.
 
 
+Nandita returned to the archive to review the old access cards with Ritu. The cards had been kept in a small index box under the heading "late work". Several were blank. Others recorded an employee name, a room, and an expected return time. The box had not been used consistently. Some entries were written in pencil and later overwritten in ink.
+
+Nandita recognised the form. It had been used when staff needed to work after the public office closed. A supervisor could approve access by signing the card or by telephoning the front desk. The watchman was expected to retain the card until the person left.
+
+She found a card with Dev's initials and the words "survey check". It carried a date in August 2008 but no time. The card had a small tear at the upper edge. The employee number was legible, but the name field had been left blank.
+
+Nandita asked Ritu to check the staff roster. The employee number belonged to Dev. The card therefore supported the fact that he had been authorised to remain in the building after hours. It did not identify who else had access or when Dev had left.
+
+Samar asked whether the card could be linked to the night of his death. The date was visible but the month was not fully legible. A second source, the duty roster, suggested the same week. The archive could not establish the exact date without the original daily register.
+
+The card was photographed, condition-checked, and added to the catalogue. Its status was recorded as a late-work access card, date partly legible, employee number matched to Dev Malik, time and co-users not recorded.
+
+Ananya asked why Nandita had not found the card earlier.
+
+Nandita said the box had been kept in a different drawer and was not part of the River Register collection. She had not known it survived. She had also not been asked to search for it during the original inquiry.
+
+Ananya asked whether the card changed anything about the case.
+
+Nandita said it clarified why Dev might have been in the building after hours. It did not say who had entered to meet him. It was another record of permission, not a record of movement.
+
+Ritu asked whether the card should be added to the police file. The prosecutor agreed, provided the original remained with the archive and a certified copy was supplied. The police recorded the transfer and returned the copy after scanning.
+
+The discovery corrected the old report's implication that Dev had stayed in the building without approval. It did not establish the time he died or the identity of the person who might have visited him.
+
+Nandita read the new catalogue note and said it was fair. The card had a small amount of information, but it was clear about what the information could show.
+
+Ananya asked whether she was satisfied.
+
+Nandita replied that an accurate record was not the same as a complete answer. She had spent too many years being asked to choose between those things.
+
+The late-work card was filed with the other access records. A digital image was made available to authorised researchers. The name field remained blank.
+
+Dev had been allowed to work late.
+
+The record did not say who came to see him.
+
+
 
 ---
 
