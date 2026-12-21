@@ -526,6 +526,53 @@ Bedi had now given a formal account.
 The account did not answer every question.
 
 
+The prosecutor's formal review of Bedi's interview was accompanied by a separate assessment of his access to Kesar House. The engineering master-key record showed that the key had been held by the department. The work order showed that Bedi had approved the closure of the service opening. The transfer form showed that he had received the River Relocation Papers for technical review. Farid's letter said that Bedi had been at the building after the police arrived.
+
+The prosecutor asked whether those facts, taken together, were enough to establish presence at the time of death.
+
+Samar said they established access and involvement in the administrative dispute. They did not establish presence in Room Seventeen at the time Dev died. The witness statements could not place Bedi there with certainty. The photograph could not identify him. The clock reading was unreliable. The medical report did not establish a precise time.
+
+The prosecutor asked whether the private conversation with Ira changed the assessment. Samar said Bedi had made statements about losing his temper and Dev falling, but the conversation was not recorded and Bedi denied that it was an admission. Ira had prepared notes immediately afterwards. The notes could be considered, but the context and exact wording could be challenged.
+
+The legal officer said that the conversation could support further inquiry but could not carry the entire case.
+
+Bedi's lawyer submitted a written response. It said that his client had never admitted to causing the death and that the words reported by Ira had been taken out of context. It also said that Farid's letter was not a direct eyewitness account of the killing and that the old scene record did not establish murder.
+
+The prosecutor asked the police to preserve the response with the supplementary file.
+
+Samar reviewed the statements again. He noticed that Bedi's account of leaving the building differed from Farid's letter. Bedi said he had left through the front entrance. Farid said he had seen him leave through the rear stair after the police arrived. Farid's account was written years later and could not be tested by cross-examination. Bedi's account was formal but did not include a precise time.
+
+The contradiction was important, but it was not enough by itself to prove which account was true.
+
+The prosecutor asked whether the police could find another witness who had seen Bedi leave. Nandita's statement was uncertain. Pawan remembered a figure but could not identify the person. Salim remembered that Bedi had visited the building during the renovation but could not place him at the scene. The retired officers did not remember seeing him leave.
+
+The available accounts did not corroborate the precise movement described by Farid.
+
+The prosecutor decided that the file should remain open for any future evidence but that a charge should not be filed on the present material. The decision was written carefully. It said that the new records provided a fuller context and exposed weaknesses in the original scene description. It did not state that the death was natural or that Bedi was innocent. It said that the evidence was insufficient to establish the offence to the required standard.
+
+Ramesh Malik asked for a meeting. He said the family had been told that the room was locked and that no one else was there. The new survey had shown another route. He wanted to know why the police could not now charge the person who had approved the plan.
+
+The prosecutor explained that approving a plan and causing a death were different acts. The new evidence established that the plan had been incomplete and that Bedi had been involved in the relevant administrative decisions. It did not independently establish the physical act that caused Dev's death.
+
+Ramesh said that the distinction protected officials.
+
+The prosecutor said the distinction protected the reliability of the legal process. If a charge was filed without sufficient evidence, the case might fail and the family would be left with an even weaker record.
+
+Ramesh was angry, but he listened.
+
+The family requested a copy of the decision. The prosecutor provided it with the source matrix and the supplementary findings. Ramesh asked that the case not be described as closed again.
+
+The officer said it would remain under review if new evidence emerged.
+
+The old closure report was still in the file. The new decision was placed beside it.
+
+The case had moved from an assumption about a locked room to a documented set of access routes, missing records, conflicting statements, and unresolved questions.
+
+It had not reached a judicial conclusion.
+
+The difference between an open case and a solved case was still the distance between evidence and proof.
+
+
 
 ---
 
