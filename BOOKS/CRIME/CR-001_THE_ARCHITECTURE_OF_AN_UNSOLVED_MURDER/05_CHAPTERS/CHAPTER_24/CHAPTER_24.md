@@ -657,6 +657,59 @@ Sumer agreed.
 For the first time, the company file treated Kesar House as a continuing public place rather than an obstacle to be removed.
 
 
+Sumer brought the revised company plan to the heritage board for its final interface review. The commercial block had been designed to stand clear of Kesar House, but the shared drainage channel required a short connection near the old courtyard. The board asked whether the connection could be moved farther from the protected wall.
+
+The company's engineer said the alternative would increase cost and require a new service corridor. Ira examined the levels and suggested a route that used an existing maintenance strip. The engineer checked the gradient and agreed that the revised route was technically possible.
+
+Bedi attended the meeting but did not speak at first. When the board chair asked whether the old plan had been used to set the original drainage line, Bedi said it had. He said the plan showed a solid eastern wall and that the company's earlier design had followed that information.
+
+The chair asked whether he had known about the service chamber when he advised the company.
+
+Bedi said he remembered the old records-return passage but believed it had been closed after the renovation. He had not expected the current survey to show the panel still existed. He said that the 2008 plan represented the approved arrangement, not necessarily every concealed feature in the building.
+
+Ira asked him whether he had checked the panel before signing the plan.
+
+Bedi said he could not remember a separate inspection. He had relied on the work order and the engineering team's completion process.
+
+The chair asked who had signed the completion certificate.
+
+Bedi said the certificate was not in the file and he could not identify the officer who had prepared it.
+
+The board noted the answer. It did not treat the absence of the certificate as proof that no inspection had taken place.
+
+After the meeting, Bedi asked Ira whether she believed he had deliberately omitted the passage.
+
+She said she could describe the drawing and the building. She could not read his intention from the wall.
+
+He said that answer was difficult to hear.
+
+Ira replied that it was also the only answer she could give. The official plan was incomplete. The work order described a removable panel. The completion certificate was missing. Those facts created a serious question about the way the building had been documented. They did not prove why he had signed the plan or what he had done on the night Dev died.
+
+Bedi said he had spent his life making decisions under pressure. He had believed that the relocation scheme had to be completed before the next flood. He had believed the archive could reconcile its records later. He had believed the panel was closed for ordinary use. He said he could no longer tell which of those beliefs had been reasonable and which had been convenient.
+
+Ira did not answer for him.
+
+He asked whether the city would remember his engineering work only through the Kesar House plan.
+
+She said the public record would include his projects, approvals, and the new survey. It would also include the limits of the evidence. A person's work could not be reduced to one document, but one document could not be excused because the rest of the career had been successful.
+
+Bedi nodded. He said he wished Dev had been more patient.
+
+Ira said Dev had been dead for eighteen years. The question now was what the living could establish.
+
+The revised drainage plan was approved with conditions. The company would maintain the shared channel and notify the archive before carrying out work near the service passage. Bedi signed the meeting attendance sheet but made no further statement about the murder.
+
+The board's decision allowed the commercial project to continue without disturbing the records wing. The company's files were updated. The historic plan remained in the archive as a reproduction, and the measured survey became the current reference for maintenance.
+
+Sumer thanked Ira for finding a workable route. She told him that the route had to be recorded before it was built. He laughed briefly and said he understood.
+
+The new service connection was inspected after installation. The inspection record was signed by the engineer, the contractor, and the municipal officer. A copy was sent to the archive.
+
+The city had learned to keep a receipt.
+
+It had not yet learned what had happened in Room Seventeen.
+
+
 
 ---
 
