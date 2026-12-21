@@ -277,6 +277,27 @@ The register was now safe enough for public use.
 Its annotations still required interpretation.
 
 
+The archive director asked the state archive consultant to review the digital preservation plan for the River Register. The consultant checked the file formats, checksum records, redundant storage, and access permissions. He recommended that the archive maintain at least two preservation copies in separate locations and record every migration. The public access file should be generated from the preservation master, not used to replace it.
+
+Ritu prepared a migration log. It recorded the original scan, the unedited master, the redacted public copy, and each subsequent update. The archive would preserve earlier versions rather than overwrite them. If a name was corrected in the catalogue, the former value would remain in the history.
+
+Aamir asked whether the families could download the entire register. The director said the public copy would remain redacted, but a household could request an extract for its own claim. Researchers could request wider access through a review process.
+
+The policy was explained at a public session. Several residents asked whether the redactions would hide errors in the record. The director said the redactions applied to personal information, not to discrepancies. The status of an entry and the missing supporting documents would remain visible.
+
+A journalist asked why the archive was not publishing the original pages in full. Neha explained that the register contained addresses, payment details, and personal information about families who had not consented to public release. Public accountability did not require exposing every household's private information.
+
+The session ended with a practical demonstration. Ritu showed how a user could search by parcel number, request an extract, and receive a document with its source and folio reference. The public copy included a note where the legend was missing and symbols had not been definitively interpreted.
+
+The archive had learned from the original transfer failure. A document should not disappear because a status field had been changed. Its custody should be traceable. Its digital copy should have a history. Its corrections should remain visible.
+
+The recovered register was now protected by a process that did not depend on one person's memory.
+
+The process could not answer every question about 2008.
+
+It could stop the same kind of uncertainty from becoming ordinary practice again.
+
+
 
 ---
 
