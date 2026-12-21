@@ -288,6 +288,49 @@ The letter made her father more difficult to forgive.
 It also made the official record more complete.
 
 
+Ira began to prepare a family archive of Farid's work. She wanted the drawings, letters, and personal notes to remain together rather than be scattered between the municipal archive and the police file. The originals relevant to the investigation would remain in official custody, but certified copies could be preserved at home. The family collection would include a list of where each document had been found and what had happened to it.
+
+Her aunt helped sort the papers. Some were ordinary household records. Others were plans and letters. A few were documents that Farid had copied from the office. The distinction was not always clear. A paper could be a personal note about a public building or an official drawing kept at home.
+
+Ira labelled each item with a temporary family reference. She recorded the title, date if known, author if known, and source. She did not add a date where none existed. If the document was a copy, she said so. If the original had been handed to the police, she recorded the evidence reference.
+
+Her aunt found a sheet showing a small house renovation that Farid had completed for a neighbour. It contained the same blue ink and the same signature. Ira compared it with the Kesar House working section. The handwriting was consistent.
+
+The family archive did not prove the truth of the letter, but it helped preserve Farid's work as a whole. He had been more than the draftsman who signed the disputed plan. He had worked on schools, clinics, drainage projects, and small houses. He had taught his daughter to measure before drawing. He had also failed to speak when he should have.
+
+Ira asked her aunt whether the family should publish the letter.
+
+Her aunt said no. It was written to Ira and contained details that did not belong to the public. The official file could hold the relevant extracts. The family archive could preserve the full version.
+
+Ira agreed.
+
+She prepared a short note for the public catalogue that described Farid's drawings without reproducing the private letter. It said that one working section showed the service passage and that the document had been recovered from a family collection. It linked to the current measured survey.
+
+Her aunt read the note and said that it was fair.
+
+The family archive also included the bank locker receipt and the inventory of contents. These documents showed how the letter had been preserved. They did not prove when Farid had placed it in the locker.
+
+Ira asked whether her aunt remembered the date he had last visited the bank.
+
+She said she did not. The locker fee had been paid annually. The receipt had been kept with the household papers. Farid had handled the payments himself.
+
+The letter had been waiting in a place that had outlived the person who wrote it.
+
+Ira scanned the family collection and saved the files in two separate locations. She kept the original paper in archival folders. The digital copies were labelled as preservation scans. She did not adjust the images or crop out marks. If a working copy was made, it would be identified as a derivative.
+
+The process was slower than taking photographs on a phone, but it preserved the details that might matter later.
+
+Her aunt asked whether Farid would have wanted the papers kept so carefully.
+
+Ira said that he would have wanted the drawings preserved. She did not know what he would have wanted done with the letter.
+
+The two women agreed that the family would review the collection after the police no longer needed the original documents.
+
+The letter did not absolve Farid.
+
+It gave his family a record of what he had known and what he had failed to do.
+
+
 
 ---
 
