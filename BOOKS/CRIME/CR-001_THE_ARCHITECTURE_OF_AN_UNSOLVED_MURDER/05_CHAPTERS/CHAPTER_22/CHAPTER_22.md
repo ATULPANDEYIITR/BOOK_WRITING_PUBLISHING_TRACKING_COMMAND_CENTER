@@ -211,6 +211,57 @@ The register was a partial map of an administrative system that had changed whil
 Its recovery gave the city a beginning, not a final answer.
 
 
+The laboratory prepared a page-by-page condition map of the River Register. Each sheet received a reference number and a description of its condition. The conservator noted where the ink had faded, where the paper had been folded, and where the pages had stuck together. The register would not be rebound until the audit was complete because the order of the pages might itself be relevant.
+
+The digital copy was created in two formats: a preservation image and a lower-resolution working copy. The preservation images were stored without adjustment. The working copies could be used for comparison, but any enhancement had to be recorded. A checksum was calculated for each file. The archive kept a copy of the checksum list.
+
+Ira asked whether the digital record could be made searchable.
+
+The archive director said optical character recognition could be attempted, but handwritten entries would require human review. The original text would remain authoritative. The digital transcription would be labelled as a finding aid, not a replacement for the page.
+
+A team of two cataloguers began the transcription. They recorded each name exactly as written and added a separate field for later spellings. Where the handwriting was unclear, they used a question mark and a note. They did not guess.
+
+The first version contained several mistakes. A parcel number that looked like 37 was actually 31. A surname had been read with the wrong vowel. A date was missing a digit. The review team corrected the transcription and kept a log of every change.
+
+The archive director wanted the public catalogue to show the current transcription, but Meera Bhasin insisted that the correction history should remain available. She said that a future reader might need to know what the first reader had seen.
+
+The director agreed.
+
+The River Register now had three records: the original bound book, the preservation images, and the reviewed transcription. Each was linked by page number. If a question arose, a researcher could compare them.
+
+Samar asked whether this system could help establish the original order of the pages. The conservator said that the binding and folds provided clues. The register appeared to have been assembled in sections and updated over time. Some pages had been inserted later. The order was not a simple chronological sequence.
+
+The team prepared a structural map of the register. It showed the household index, the maps, the payment schedules, the correction slips, and the list of officials. The map did not interpret the entries. It showed how the document was arranged.
+
+Ira noticed that the final section contained a blank page with a faint impression. Under angled light, the paper showed marks from a note that had once been written on the sheet above it. The writing could not be read fully, but a few letters were visible.
+
+The conservator photographed the impression and prepared a separate note. The team did not try to reconstruct the missing words. The impression might have been made by a document that had been removed before the register was hidden.
+
+Samar asked whether that page could be linked to the missing completion certificate.
+
+Leela said there was no basis to do so. The page had no identifying heading or reference number. It was simply a blank sheet with an impression.
+
+The prosecutor asked for the report to be added to the case file. The report stated that the register had been recovered from the map chest, that its structure had been documented, and that its pages had been preserved and scanned. It did not claim that the document had been hidden by a specific person.
+
+Rupa asked whether the digital copy would be available to the families.
+
+The archive director said that certified extracts would be available and that the public catalogue would show the parts that could be released. Personal information would remain protected where necessary.
+
+Aamir asked whether the register could be used in a legal claim.
+
+The lawyer said it could support a claim if the relevant entry was connected to the family and to the supporting documents. The register itself did not create an automatic entitlement.
+
+The process of preserving the book had become almost as complex as the process of finding it. The archive had to document the original, the copies, the transcription, and the changes to the transcription. The record now showed not only what Dev had written but how the archive had preserved it.
+
+The original book returned to secure storage.
+
+The digital copy went into the catalogue.
+
+The names could now be searched without handling the fragile pages.
+
+The register had been hidden in a drawer that nobody thought to inspect. Its recovery had required the same discipline that should have kept it safe in the first place.
+
+
 
 ---
 
