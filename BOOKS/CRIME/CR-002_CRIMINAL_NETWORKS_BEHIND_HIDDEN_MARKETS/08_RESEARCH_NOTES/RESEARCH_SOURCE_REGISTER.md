@@ -134,9 +134,33 @@ For each source, record the publication date separately from the event date; jur
 **Official record:** https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html  
 **Use and limitation:** Provides the current consolidated international standards as of June 2026. These are international standards implemented through national systems, not a substitute for jurisdiction-specific legislation and professional rules.
 
+### S-022. Gambetta, Diego. 1993. *The Sicilian Mafia: The Business of Private Protection*. Cambridge, MA: Harvard University Press.
+
+**Source type:** Scholarly monograph  
+**Publisher record:** https://www.hup.harvard.edu/books/9780674807426  
+**Use and limitation:** A foundational study of mafia protection and extra-legal governance. Its historical and regional cases must not be generalised to all criminal markets.
+
+### S-023. Gambetta, Diego. 2009. *Codes of the Underworld: How Criminals Communicate*. Princeton, NJ: Princeton University Press.
+
+**Source type:** Scholarly monograph  
+**Publisher record:** https://press.princeton.edu/books/paperback/9780691152479/codes-of-the-underworld  
+**Use and limitation:** Examines trust, signalling, and communication where formal institutions cannot be used in the ordinary way. Use for conceptual analysis only; do not reproduce operational details.
+
+### S-024. Varese, Federico. 2011. *Mafias on the Move: How Organized Crime Conquers New Territories*. Princeton, NJ: Princeton University Press.
+
+**Source type:** Scholarly comparative monograph  
+**Publisher record:** https://doi.org/10.23943/princeton/9780691128559.001.0001  
+**Use and limitation:** Uses comparative cases to examine extra-legal governance, protection, and the conditions under which mafia groups do or do not become established in new territories.
+
+### S-025. Greene, Catherine Alison. 2025. “Trusting the Untrustworthy: How Trust Is Established and Maintained in Illicit Markets and Organised Crime Groups.” *Contemporary Criminology Journal* 5.
+
+**Source type:** Peer-reviewed journal article  
+**Publisher record:** https://doi.org/10.2218/ccj.v5.9198  
+**Use and limitation:** Reviews how social capital, signals, reputation, and sanctions may shape trust and cooperation in illicit markets. Its conclusions should be read within the article's scope and method.
+
 ## Chapter-level research map
 
-Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
+Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
 
 ## Evidence and data priorities
 

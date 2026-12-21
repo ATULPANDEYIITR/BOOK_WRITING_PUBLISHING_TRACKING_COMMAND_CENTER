@@ -74,6 +74,18 @@ Discusses the dual role of legal, corporate, and financial actors as gatekeepers
 **U4 Anti-Corruption Resource Centre. 2023.** “Kleptocrats’ Trusted Helpers: The Professions That Enable Illicit Financial Flows.” 18 May 2023. https://www.u4.no/publications/kleptocrats-trusted-helpers.  
 A specialist synthesis of professional and corporate enablers of illicit financial flows. Use alongside primary records and the underlying literature.
 
+**Gambetta, Diego. 1993.** *The Sicilian Mafia: The Business of Private Protection*. Cambridge, MA: Harvard University Press.  
+A foundational study of mafia protection and extra-legal governance. Its historical case material must be read within its regional and temporal context.
+
+**Gambetta, Diego. 2009.** *Codes of the Underworld: How Criminals Communicate*. Princeton, NJ: Princeton University Press. https://press.princeton.edu/books/paperback/9780691152479/codes-of-the-underworld.  
+Examines trust, reputation, and signalling under conditions where formal institutions cannot be used in ordinary ways. It is cited for conceptual analysis, not for operational methods.
+
+**Greene, Catherine Alison. 2025.** “Trusting the Untrustworthy: How Trust Is Established and Maintained in Illicit Markets and Organised Crime Groups.” *Contemporary Criminology Journal* 5. https://doi.org/10.2218/ccj.v5.9198.  
+A recent study of social capital, signals, reputation, and sanctions in illicit markets. Its conclusions should be interpreted within the study's stated scope and methodology.
+
+**Varese, Federico. 2011.** *Mafias on the Move: How Organized Crime Conquers New Territories*. Princeton, NJ: Princeton University Press. https://doi.org/10.23943/princeton/9780691128559.001.0001.  
+A comparative study of mafia transplantation and extra-legal governance. It challenges simplistic claims that organised criminal groups move successfully across borders without local conditions and demand.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
