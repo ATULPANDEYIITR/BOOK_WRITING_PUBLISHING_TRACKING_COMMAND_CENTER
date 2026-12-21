@@ -100,7 +100,69 @@ In the morning, she wrote a new sentence in her notebook:
 
 A public man can be known by his work and still remain unknown in the room where he made his most important decision.
 
+Nalin Bedi had grown up in a household where public work was treated as a form of personal honour.
+
+His father had been a railway engineer. His mother taught mathematics at a government school. They lived in a small quarter near the river, where the monsoon flooded the lane each year. Bedi had watched his father inspect a culvert after a storm and return home with his trousers stained by silt. The neighbours spoke of the engineer with respect. To Bedi, the respect seemed to arise from the ability to solve problems that affected everyone.
+
+He studied civil engineering, joined the public works department, and learned the habits of an institution that rewarded completion. A project opened on time. A bridge passed inspection. A road was widened. A drainage scheme reduced flooding in one neighbourhood, even if it pushed water into another. He became good at explaining compromises as necessities.
+
+His career rose through a series of assignments. He was appointed to supervise the river-relocation programme after the second major flood. The project involved acquiring land, preparing maps, assigning new plots, and arranging compensation. The paperwork was extensive. The public meetings were difficult. Some residents refused to move. Others accepted a plot and then discovered that the road, water supply, or school was missing.
+
+Bedi believed the programme had been necessary. He also believed that a public project could not wait for every document to become perfect. The department had a budget, a deadline, and a political instruction. The files moved from one section to another. Some entries were corrected. Some payments were delayed. Some measurements were revised after the land had been occupied.
+
+He did not think of himself as a man who stole money. He thought of himself as a man who got things built.
+
+The difference between those two descriptions became less clear when Dev began asking questions. The archivist had found a pattern in the compensation records. Bedi believed the pattern was produced by differences in survey dates and the use of multiple parcel-numbering systems. He told Dev to send his comparison through the formal audit channel. Dev asked for the original register. Bedi refused to release it while the engineering review was pending.
+
+The refusal was procedural. It was also convenient.
+
+After Dev's death, Bedi's name appeared in the internal inquiry as the engineer responsible for the renovation. He provided the approved plan and a copy of the work order. The inquiry asked whether the records-return passage had been closed. He said yes. Nobody asked for the completion photograph. The contractor's payment voucher was accepted as proof that the work had been done.
+
+The case moved on.
+
+Over the years, Bedi became a familiar face at public events. He joined advisory committees, spoke about water management, and helped prepare plans for the city's expansion. The local newspaper called him an engineer who had given Vardhigarh a modern infrastructure. He accepted the description because it contained enough truth to cover the parts he did not discuss.
+
+His son, Sumer, had grown up around project models and land maps. He did not share his father's faith in public institutions. He believed that a project succeeded when it produced a visible result and a return for the people who funded it. He regarded heritage buildings as assets that had to justify their cost. Kesar House was a neglected property near valuable land. The redevelopment proposal was, in his view, rational.
+
+Bedi had not asked Sumer to investigate the old case. He had asked him to keep the project moving.
+
+When Ira began measuring the building, Sumer called his father. He said the heritage architect had found a discrepancy in the eastern wall and was asking for old drawings. Bedi told him to provide the approved plan and not to discuss the past.
+
+"Does she know who signed it?" Sumer asked.
+
+"She knows the name."
+
+"Is that a problem?"
+
+Bedi said that the plan was correct.
+
+Sumer asked whether it had been inspected.
+
+Bedi was silent.
+
+He told his son not to interfere with the survey. Sumer replied that the delay was becoming expensive. The committee meeting was approaching. The land agreement with the developer had been signed. The construction model had already been presented to investors.
+
+Bedi said that the old building was not worth another argument.
+
+Sumer asked whether Dev Malik had really died in the room.
+
+Bedi ended the call.
+
+The question troubled him because it was not the first time someone had asked it. A retired officer had once mentioned that the original scene sketch showed a recess. A clerk had asked whether the missing register had been returned. Farid had asked for an inspection of the service opening. Each question had been small enough to answer separately. Together, they had formed a shape that Bedi had spent years refusing to look at.
+
+At the chamber-of-commerce meeting, he spoke about the future of Vardhigarh. He used the language of planning and public value. He said that the city should not preserve unsafe structures simply because they were old. He said that records were a better way to preserve memory than decaying buildings. The audience applauded.
+
+After the meeting, he returned to his office and removed a small box from the drawer. It contained the old ring he had worn during the river-relocation programme. The setting had been replaced once. The square shape remained. He had worn it for decades.
+
+He placed it back in the box and locked the drawer.
+
+He had not expected the photograph to reappear. He had not expected Farid's daughter to come to the building. He had not expected the old wall to be measured again.
+
+The city had been moving forward. That was the story he had told himself.
+
+Now the past was being measured in centimetres.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
