@@ -50,9 +50,27 @@ For each source, record the publication date separately from the event date; jur
 **Official / publisher record:** https://www.unodc.org/e4j/en/organized-crime/module-8/key-issues/special-investigative-techniques/intro.html  
 **Use and limitation:** Use for high-level explanations of intelligence-led investigation; keep any discussion non-operational and tied to legality and oversight.
 
+### S-008. International Labour Organization. 2015. *Transition from the Informal to the Formal Economy Recommendation, 2015 (No. 204).* Geneva: ILO.
+
+**Source type:** International labour standard  
+**Official record:** https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:0::NO::P12100_INSTRUMENT_ID:3243110  
+**Use and limitation:** Paragraphs 2–5 define the informal economy and explicitly exclude illicit activities. It is central to Chapter 2's distinction between informal work and criminal markets. Its provisions must be read as an ILO Recommendation, alongside applicable national law.
+
+### S-009. International Labour Organization. 2025. *Innovative Approaches to Addressing Informality and Promoting the Transition to Formality for Decent Work.* Report VI, International Labour Conference, 113th Session.
+
+**Source type:** Official labour research and policy report  
+**Official record:** https://www.ilo.org/sites/default/files/2025-04/ILC113-VI-AP-FORMALIZATION-%5B250131-003%5D-Web-EN.pdf  
+**Use and limitation:** Explains developments in the statistical treatment of informality, including the 2023 International Conference of Labour Statisticians resolution. Use the exact definitions and statistical units rather than treating all informal work as one category.
+
+### S-010. United Nations Office on Drugs and Crime. 2020. “Organized Crime and Organized Criminal Groups.” Education for Justice, Firearms Module 7.
+
+**Source type:** Official educational and legal analysis  
+**Official record:** https://www.unodc.org/e4j/en/firearms/module-7/key-issues/organized-crime-and-organized-criminal-groups.html  
+**Use and limitation:** Explains the distinction between the treaty definition of an organised criminal group and broader concepts of organised crime. Use alongside the Convention text itself.
+
 ## Chapter-level research map
 
-Chapters 1–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
+Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapters 3–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
 
 ## Evidence and data priorities
 
