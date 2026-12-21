@@ -363,6 +363,37 @@ He could not say who had opened it.
 That limitation was part of his evidence, not a defect to be hidden.
 
 
+Farzana's contractor had been asked to provide a quotation for the timber repair at Kesar House. She was reluctant to bid because her father had been named in the old investigation. The municipal engineer said the contract was open to all qualified firms and that the work would be assessed technically. Farzana asked for the conflict to be recorded. She did not want anyone to claim that she had altered the panel because of her family connection.
+
+Javed advised her not to take the work. He said that the building had already brought enough trouble to their household. Farzana replied that she was qualified and that the panel was part of a conservation project, not a criminal operation.
+
+She submitted the quotation with a declaration of her relationship to Javed. The board appointed another contractor for the physical work and asked Farzana to provide a technical note about the original construction. She agreed.
+
+The note described the timber section, the fasteners, and the finish layers. She included the measurements from her father's notebook and stated that the notebook was a family record, not an official completion document. She said the panel could be removed and reinstalled, but that the current condition did not establish how often it had been moved.
+
+Javed reviewed the note and asked her to remove one sentence that described the panel as "concealed". He said he had not built it to conceal anything. It had been placed behind a cabinet because the records-return mechanism was not part of the public route.
+
+Farzana changed the sentence to "screened by a records cabinet in the later room arrangement".
+
+The wording was more exact.
+
+The board accepted the note as a construction-history contribution. It did not treat it as forensic evidence. Javed signed a statement confirming the notebook's ownership and the date range he remembered.
+
+Afterwards, Farzana asked Ira whether the panel would remain visible.
+
+Ira said yes. The conservation plan included a small display explaining its original function and later treatment.
+
+Farzana said her father wanted people to see the work as it had been done. He did not want to be remembered as the person who had built an escape route.
+
+Ira told her that the exhibit would not describe it that way.
+
+The family returned to its ordinary work. Javed still visited the construction sites where his advice was requested. Farzana continued running her contracting business. The old case remained a source of anxiety, but it no longer defined every conversation in the household.
+
+The panel's description had been corrected.
+
+The man who built it had not been asked to explain the murder, and he had not claimed to know who used it.
+
+
 
 ---
 
