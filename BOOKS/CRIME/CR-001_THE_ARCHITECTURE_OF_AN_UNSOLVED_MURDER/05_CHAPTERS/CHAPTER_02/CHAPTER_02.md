@@ -430,6 +430,47 @@ It told her where to look.
 
 It was the first rule she had made for herself in Vardhigarh.
 
+Ira's first formal survey report had been written at the beginning of her career. It concerned a public library with a staircase that had been moved during a renovation. The approved plan showed the original stair. The current building showed the new one. The municipality had asked her to certify that the two drawings were equivalent. She had refused because the entrance route had changed and the upper reading room could no longer be accessed by wheelchair users.
+
+The disagreement had taught her that a measured drawing was not merely an image of a building. It was an argument about what existed and what had been altered. The person who signed the drawing accepted responsibility for the dimensions and the source information. The person who approved it accepted responsibility for the decision that followed.
+
+At Kesar House, the 2008 drawing carried her father's signature and Bedi's approval stamp. The distinction between those signatures mattered. Farid had prepared the drawing. Bedi had approved it. The board's current file did not show who had measured the wall or who had certified the closure.
+
+Devika asked Ira to create a responsibility matrix. One column listed the document. Another listed the person who prepared it, the person who checked it, the person who approved it, and the person who held the original. The 1964 plan had a named draftsman. The 1998 renovation sheet had a design office and an engineering stamp. The 2008 plan had Farid's signature and Bedi's approval. The insurance copy had an officer's acceptance stamp but no independent surveyor.
+
+The matrix revealed a missing step. The plans had approval signatures, but the chain did not contain a documented site inspection after the panel work. A drawing could be approved from another drawing. A work could be paid for without the completion report being preserved. The two acts were not the same.
+
+Ira asked the board to appoint an independent surveyor to repeat her measurements. She did not want the police or the heritage authority to rely only on her report, especially because her father was involved. The board initially resisted the added cost. Devika explained that the verification would protect the commission from a conflict-of-interest challenge.
+
+The independent surveyor, Anil Dutta, arrived with a total station and a steel tape. He had no connection to the family or the old case. Ira gave him the room numbers but did not show him her measurements. He completed his own survey and prepared a sealed set of readings.
+
+The results were within the expected tolerance of Ira's measurements. The eastern wall was indeed thicker than the official plan. The chamber behind it aligned with the recess on the 1964 drawing. The second survey did not prove when the panel had been opened or closed. It independently confirmed the physical dimensions.
+
+The board accepted the report.
+
+For Ira, the independent measurement was an important relief. It meant the discovery did not depend on her father's name or her own belief. Another surveyor had measured the same walls and recorded the same discrepancy.
+
+Her aunt asked whether she was now satisfied.
+
+"With the measurement, yes."
+
+"And the rest?"
+
+"The rest is not a measurement."
+
+Her aunt looked at the old plan. "You have always been good at separating things."
+
+Ira said she had learned it from Farid. She did not add that she had also learned how difficult it could be when the person who taught the rule had broken it.
+
+That evening, she revised her field notes. She attached the independent survey and added a statement that her family relationship to Farid had been disclosed to the board. She recommended that all future interpretation of the 2008 drawing be undertaken with the original and the independent measurements available.
+
+The report did not accuse her father. It did not excuse him.
+
+It recorded the wall.
+
+The wall could now speak through two independent measurements, even if the reason for the false drawing remained unknown.
+
+
 
 ---
 
