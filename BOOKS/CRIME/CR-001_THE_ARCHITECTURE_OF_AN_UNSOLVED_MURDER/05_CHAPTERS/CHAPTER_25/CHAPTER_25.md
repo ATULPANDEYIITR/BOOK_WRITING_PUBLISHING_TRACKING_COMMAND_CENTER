@@ -325,6 +325,61 @@ The letter was no longer lost.
 It was also no longer being asked to prove everything.
 
 
+The archive director asked Samina whether she wished to attend the first supervised reading of Farid's redacted letter. The family had already approved the public copy, but Samina wanted to see how the document would be presented to a researcher. Ira accompanied her.
+
+The researcher had requested the letter to study how municipal engineers and draftsmen recorded building alterations. The archive staff provided a reading-room copy with the personal passages masked. The original remained in secure storage. The researcher signed the access register and agreed not to photograph the document.
+
+Samina watched as the researcher read the page slowly. He made notes about the drawing references and asked the archivist whether the working section was available. The archivist supplied a copy with its own source note. The two documents could be compared, but neither could be treated as a complete account of the events.
+
+The researcher asked whether the letter had been written before or after the construction-site accident. The archivist said the exact date had not been established. The bank locker record showed that it had been kept there, and the handwriting was consistent with Farid's known writing, but the paper and ink could not provide an exact date.
+
+The researcher accepted the limitation and changed his notes.
+
+After the session, Samina asked whether the letter had helped anyone understand Farid. Ira said it had given them a better account of his concerns, but it had also shown how much he had chosen not to say. The letter described his fear and his regret. It did not explain every decision.
+
+Samina said she had once wanted the letter to contain a clear apology. Instead, it contained a mixture of explanation and silence.
+
+Ira said that might be the most honest thing about it. Farid had tried to explain without making himself innocent.
+
+The archive director offered to make a family copy of the redacted version. Samina accepted. She wanted to keep it beside the photograph from Ira's graduation, not inside the folder of police records.
+
+They went to the family home together. Samina placed the letter copy in a simple folder and wrote the date of deposit on the cover. She did not add a judgment about its meaning.
+
+Later, Ira asked whether she felt the archive had taken something private from the family.
+
+Samina said the family had chosen to deposit the letter. The archive had protected the personal passages and preserved the document. She was comfortable with that arrangement. What she did not want was for the public to treat Farid's words as a final verdict on Bedi.
+
+Ira said the catalogue made that clear.
+
+Samina said that not everyone read catalogue notes.
+
+The next day, the archive director added a short introductory note to the reading-room copy. It explained that the letter was a personal account, not a sworn statement, and that its factual claims were subject to independent assessment. The note was displayed before the text, not hidden at the end.
+
+The researcher later sent a copy of his article draft to the archive. It described Farid's working practice and the uncertainty surrounding the letter. The archive checked the document references but did not approve his interpretation.
+
+Samina read the draft and said it was respectful.
+
+The letter had become available for study without becoming a public confession.
+
+That was the balance the family had asked the archive to preserve.
+
+A few days later, the researcher returned with a question about the phrase "the panel was not to be issued". He asked whether it referred to a drawing that was not to be circulated or a panel that was not to be installed. Ira checked the handwriting and the surrounding sentences. The phrase appeared in a note about the working section, not in the construction specification. It was a drafting instruction, not an instruction about the timber itself.
+
+The researcher had initially treated the phrase as evidence that Farid had been told to keep the physical panel concealed. That reading was not supported by the document. Ira explained that the office used the word "issue" for releasing drawings to other departments. The note could mean that the drawing was not to be formally circulated until the site check was complete.
+
+The researcher accepted the correction and revised his draft. He added a paragraph explaining that technical vocabulary could carry a narrower administrative meaning than ordinary readers might assume.
+
+Samina was relieved. She said the letter should not be made to say something Farid had not written.
+
+Ira agreed. She had spent months separating the physical panel from the drawing that described it. The same care was required when reading a sentence.
+
+The archive's final catalogue note included a vocabulary explanation prepared by the researcher and checked by the document controller. It did not settle why Farid had kept the sheet. It prevented a technical phrase from becoming a dramatic claim.
+
+Samina kept the redacted copy in the family folder.
+
+The original remained in the archive, where it could be read with its context and its limits intact.
+
+
 
 ---
 
