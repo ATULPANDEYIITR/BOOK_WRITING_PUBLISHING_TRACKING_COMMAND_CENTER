@@ -417,6 +417,57 @@ The building was still standing.
 The record was no longer silent.
 
 
+Five years after the first conservation survey, the archive director invited Ira to review the public exhibition. The city had changed around Kesar House. The commercial block was complete. The river road had been widened. The reading room had become a regular stop for students and local researchers. The old records wing remained in municipal care.
+
+The exhibition had been updated several times. It now showed the 1964 plan, the 1998 renovation drawing, the 2008 reproduction, Farid's working section, and the independent measured survey. The captions identified the source of each document and the limits of its use. The service passage remained visible behind glass.
+
+The River Register had been fully digitised, with the missing folios clearly marked and the uncertain symbols explained. The families could request certified extracts. Several claims had been resolved. Others remained under legal review because the supporting vouchers had never been located.
+
+Nandita still visited the archive once a month. She had stopped reviewing old statements, but she continued to help with the household index. Aamir had taken a job in the municipal records office and helped maintain the new transfer system. Meera's old notebook was preserved with her permission as a record of the archive's earlier working practice.
+
+Kavita Rao had retired from the investigation unit. The case remained open under a new officer. The prosecutor had not authorised a charge. Bedi continued to deny that he had been present during the critical period. No independent evidence had established who used the passage or who caused Dev's death.
+
+Ira had learned to answer questions about the case without making the answer longer than the evidence. When visitors asked who had killed Dev, she said the investigation had not established that. When they asked whether the room had been locked, she explained that the public door had resisted but the bolt condition was undocumented and the building contained a service connection omitted from the old plan.
+
+A young researcher asked whether the new evidence made the original officers look incompetent. Ira said the first officers had worked from the plan they had been given and the scene they could see. The later failure had been the absence of a proper review when the building and its records changed. She did not assign blame to one person for every missing page.
+
+The researcher asked whether Farid had been a whistle-blower.
+
+Ira said he had been a draftsman who had identified a discrepancy and failed to correct the official record. He had kept a working drawing and written a letter. The evidence showed his concern. It did not show that he had made a formal complaint.
+
+The researcher asked whether Bedi had been corrupt.
+
+Ira said the records showed that Bedi had approved the plan and signed the transfer form. They also showed that the return record was incomplete. The available evidence did not establish that he had taken money or committed the murder.
+
+The researcher thanked her and returned to the reading room.
+
+The archive director asked whether Ira wanted to change the title of the exhibition. She said no. The title referred to the case as unresolved. The captions made clear that the book and the legal record were not the same thing.
+
+That evening, Ira walked through the courtyard. A group of students were comparing the old plans. One had noticed that the 1998 drawing described the panel as removable. Another had found that the 2008 plan showed a solid wall. They were arguing about whether the difference came from a drafting error or an instruction.
+
+Ira listened without intervening.
+
+They were asking the right question.
+
+They did not have the answer.
+
+Before leaving, she checked the maintenance log. The latest entry recorded the inspection of the glazing, the roof, and the archive humidity monitor. Aamir had signed it. The transfer procedure had recorded the movement of the exhibition copy to the reading room and its return to secure storage.
+
+The file now described the ordinary work of keeping the building.
+
+Ira closed the register and left through the front gate.
+
+The case was still open to new evidence. The building was still standing. The public archive had become more reliable, and the families had a way to follow their claims.
+
+The murder remained unsolved, but the record no longer asked the reader to accept a room that had never been properly measured.
+
+The architecture had been corrected.
+
+The human history had not been completed.
+
+And the final answer, if it ever came, would have to survive the same discipline as every other document: a source, a date, a chain of custody, and evidence strong enough to support what it claimed.
+
+
 
 ---
 
