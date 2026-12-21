@@ -427,6 +427,47 @@ It was not enough to solve the case.
 It was enough to show that the questions had not begun in 2026.
 
 
+Ramesh returned to Dev's flat two weeks after the funeral. The landlord had asked him to clear the room because the tenancy was in Dev's name and the rent had not been paid for the next month. Ramesh had delayed the visit. He knew the room would contain ordinary things: clothes, a kettle, a stack of newspapers, a few books. He was not prepared for the absence of the green notebook.
+
+Dev had kept his working notes close. He used to place a notebook beside the telephone and another in the desk drawer. He wrote a date on the first page and a short description on the cover. Ramesh had once teased him that he could catalogue his own socks. Dev had replied that a person who could not find his own papers had no right to complain about a missing public file.
+
+The desk was almost empty. The landlord said the police had taken several papers. Ramesh asked whether the green notebook had been among them. The landlord did not remember. He had seen an officer carry a bundle wrapped in brown paper, but he could not say what it contained.
+
+Ramesh checked the drawer. It held two envelopes, a broken ruler, and a small packet of photographs. One photograph showed Dev standing outside Kesar House with Nandita and two other clerks. Another showed the river settlement before the relocation. On the back of the second photograph, Dev had written a date and a parcel number.
+
+Ramesh placed the photographs in his folder. He did not know whether they mattered to the investigation. He kept them because they were his brother's.
+
+The landlord asked whether the family wanted the desk. Ramesh said no. The desk belonged to the landlord. He asked for a receipt for the items he had collected. The landlord looked surprised, then found a sheet of paper and wrote a short list: two photographs, one envelope, a wristwatch, and a small bundle of letters.
+
+Ramesh read the list before signing. He had learned that habit from his brother.
+
+At home, he placed the photographs beside the inquest papers. The river photograph showed a row of houses with a line drawn along the edge of the bank. Dev had marked one parcel with a blue triangle. The same mark appeared in the index copy Nandita had given him.
+
+He telephoned her and asked whether she remembered the photograph. Nandita said Dev had used it during a discussion about the relocation map. She did not know whether the original photograph had been part of the River Register. She said she could check the archive catalogue, but the file was still being reviewed.
+
+Ramesh asked whether the police had returned Dev's notebook.
+
+Nandita said she had not seen it.
+
+He asked whether she knew where the green notebook might be.
+
+She said Dev had kept several notebooks, and the police had taken the one from his desk. She remembered that he sometimes carried a smaller one in his shirt pocket.
+
+Ramesh searched the letters again. One envelope contained a blank sheet folded around a small card. The card had a list of parcel numbers, but no names. It was written in Dev's hand. Ramesh copied the numbers into his diary and put the card back.
+
+He did not send the list to the police. At the time, he did not know what it meant. He would remember it years later when Samar asked the family to produce every paper connected with the relocation scheme.
+
+The room had not given him an answer. It had shown him how much of Dev's work had been removed from the place where he had lived.
+
+Ramesh locked the flat and handed the key to the landlord. On the way down the stairs, he stopped at the landing and looked back at the door. For years he had thought of his brother as a man who left his work at the office. Now he understood that Dev had carried the records into every part of his life.
+
+The small card remained in the family folder.
+
+It would not explain the death.
+
+It would help establish what Dev had been trying to preserve.
+
+
 
 ---
 
