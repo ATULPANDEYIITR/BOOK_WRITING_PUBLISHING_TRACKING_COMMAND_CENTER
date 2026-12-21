@@ -315,6 +315,41 @@ The blank remained.
 It was no longer being filled by a guess.
 
 
+Samar asked the municipal transport office for the patrol vehicle's duty sheet. The office had a copy of the monthly allocation, but not the individual driver's log. The vehicle number matched the one recorded in the station diary. The sheet showed that the car had been assigned to the night patrol, but it did not list every stop.
+
+The duty officer remembered that the patrol had taken a longer route because the road near the river was flooded. The driver had used the main market road and stopped near the corner of the old quarter. The vehicle could not reach the front gate.
+
+The route was compared with the rain and road-maintenance records. The detour was plausible. The times in the station diary remained the official record of the call and arrival. The vehicle sheet did not provide a more precise time.
+
+Samar asked whether any other vehicle had entered Kesar House that night. The garage register showed that a municipal jeep had been issued to Engineering Records earlier in the week. The return date was missing. The vehicle had been used by more than one officer, and no trip sheet identified the driver.
+
+The garage clerk said that after-hours trips were often recorded the following morning. Some officers did not sign the sheet if the vehicle was used for a short visit. The current register could not establish whether the jeep had been at Kesar House on the night of Dev's death.
+
+The note was added to the list of unresolved access records.
+
+Ira asked whether the vehicle could have been parked at the side gate. Salim said the courtyard was large enough for a jeep, but during heavy rain the ground became soft. He remembered tyre marks near the rear wall on some mornings, but he could not connect them to a date.
+
+The building's maintenance staff had sometimes used the side gate to bring in materials. The gate was not reserved for engineers. A vehicle record, even if found, would have to be interpreted with the work schedule and other possible users.
+
+The timeline now included a patrol car, a possible municipal jeep, and the unknown vehicle Pawan remembered. None could be securely linked to Bedi.
+
+Samar created a separate vehicle schedule and marked every entry as confirmed, reported, or unverified. The schedule did not show a complete list of movements. It showed that the original investigation had not collected all the relevant records.
+
+The deputy superintendent asked whether this was becoming an investigation into every vehicle in Vardhigarh.
+
+Samar said the search was limited to the records that could reasonably relate to Kesar House. The team was not trying to reconstruct the entire city's traffic. It was checking whether a vehicle record could confirm or challenge a witness account.
+
+The deputy agreed to keep the request narrow.
+
+The old newspaper had described a mysterious car outside the building. The new file showed that the report might have combined several separate memories: Pawan's recollection of a vehicle, the municipal garage record, and the patrol's detour through the flooded street.
+
+The vehicle remained unidentified.
+
+The timeline was no longer a single route drawn from one witness.
+
+It was a set of possible movements with different levels of support.
+
+
 
 ---
 
