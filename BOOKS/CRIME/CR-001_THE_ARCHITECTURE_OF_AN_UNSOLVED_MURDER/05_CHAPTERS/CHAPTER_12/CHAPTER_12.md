@@ -84,7 +84,77 @@ The archive was not full of paper.
 
 It was full of people who had been written out.
 
+Devendra Malik's desk had been divided into two parts: the documents he was allowed to handle and the documents he had been asked to verify.
+
+The distinction did not appear in any official job description. It had developed over years. Dev was the person supervisors called when a map was missing a reference number or when a property ledger carried an old street name. He was trusted to locate records but not always trusted to decide what they meant. He could identify the source of an entry without being invited to question the person who had approved it.
+
+Nandita remembered how he worked. He spread the relevant pages across the table, placed a ruler along the margins, and made a note of every difference. He did not like people who summarised a document before reading it. He would ask to see the original, then the copy, then the transfer slip that connected them.
+
+When the River Register first came into the archive, he had been assigned to catalogue the maps. The relocation scheme had followed a sequence of floods that had altered the riverbank. Families were moved to a new block. Some received land, some money, and some a combination of both. The records had been prepared by several departments, each with its own form and numbering system.
+
+The register was difficult to maintain because the map and the payment schedule used different parcel numbers. The relief section identified a household by name. The land office identified it by a plot. The engineering department identified it by a survey reference. The same family could appear in three systems without a shared identifier.
+
+Dev proposed a cross-reference index. He believed the archive needed one record that linked the household, the original parcel, the new plot, and the payment. The office agreed to create the index but did not approve extra staff to verify it.
+
+He began the work himself.
+
+At first, the discrepancies were small. A street name had changed. A parcel boundary had been adjusted. A family name had been written with a different vowel. He corrected what he could and made a note where he could not. Then he found entries in which the old parcel was marked as acquired, the new plot was assigned to a different family, and the compensation amount did not match the public schedule.
+
+He did not immediately call it fraud. He asked for the vouchers. He asked for the correction slips. He asked who had certified the survey. The documents arrived one at a time, and each answer created another question.
+
+The thirty-seven entries were not the only ones with discrepancies. They were the entries for which the surviving papers allowed a comparison. There were other records that had been transferred or lost. Dev believed the pattern might be larger, but he would not write that in his report without evidence.
+
+Meera Bhasin had asked him to prepare a note. She wanted a concise summary for the commissioner. Dev wrote a six-page memorandum and attached a table of the thirty-seven entries. He asked that the originals be preserved until the audit was complete.
+
+The memorandum went to Engineering Records. Nalin Bedi returned a one-page response saying that the matter involved historical land measurements and should be handled by the department responsible for the original survey. The reply did not address the payment differences.
+
+Dev asked Meera to send the memorandum to the vigilance office. She said the commissioner had not authorised an external reference.
+
+"Then let us ask him," Dev said.
+
+Meera told him not to bypass the chain of command.
+
+"The chain is where the papers have disappeared."
+
+She warned him that the phrase could be interpreted as an accusation. Dev replied that he had not accused anyone. He had asked for the records.
+
+In the weeks before his death, he began making copies. He copied the index cards, the transfer form, and the map references. He did not copy every payment schedule because some originals were too large to reproduce in the office. He wrote a list of missing items and marked the places where a second copy might be found.
+
+The index was placed in a small folder behind the map chest. The original register remained in the survey room for a time. Dev moved it after he learned that the engineering department had requested access to the cabinet.
+
+He did not tell Nandita where he had put it. He told her only that the archive was no longer a safe place for the papers.
+
+"An archive should be the safest place," she said.
+
+"Only if the people in charge want the papers to be found."
+
+She thought he was being dramatic. Later, she would remember the sentence as a warning.
+
+Ira visited the relocated settlement again with a list of households whose entries had been marked in blue. She spoke to three families. Each had a different account of the compensation process. One remembered receiving the full amount but losing the receipt. Another said the plot number had changed twice. The third said that the new land was smaller than the old one, but the surveyor had measured from the road rather than the boundary of the house.
+
+None of the accounts proved that the payment records had been falsified. They showed that the official schedule did not always describe what the families remembered receiving.
+
+Aamir Begum, Zubeida's grandson, had begun comparing the documents himself. He created a spreadsheet with the name, old parcel, new plot, and amount shown on the receipt. Ira asked him to keep the original files unchanged and to record where each copy came from. He agreed, then asked whether that was what Dev had done.
+
+"Probably," Ira said.
+
+"Then why did he die?"
+
+She did not answer immediately. "We do not know what happened in the room. We know he was trying to preserve the register."
+
+Aamir said his grandmother had told him that the city had moved their house twice: once in the flood, and once in the records. He had thought it was a metaphor. Now he was not sure.
+
+The archive's new director agreed to make a public catalogue entry for the River Relocation Papers. He said the surviving documents would be listed with their current location and transfer history. It was not the same as recovering the missing originals, but it would make future transfers visible.
+
+Ira asked for the index cards to be preserved in their original order. The director agreed.
+
+When she returned to Kesar House, she found the survey room empty except for the cabinet. The old map chest had been removed. Its absence left a rectangle of lighter paint on the wall. She measured the space and found that the cabinet had been deeper than the room plan showed.
+
+Another dimension was wrong.
+
+The River Register had not been the only thing Dev had stored in a place the official inventory did not describe.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
