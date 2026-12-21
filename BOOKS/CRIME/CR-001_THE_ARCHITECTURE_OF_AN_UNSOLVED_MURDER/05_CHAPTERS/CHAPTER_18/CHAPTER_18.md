@@ -314,6 +314,53 @@ The building could be described more accurately than it had been in 2008.
 The people who had moved through it remained a question.
 
 
+Ananya Roy's independent survey produced a second set of measurements for the service route. She used a different instrument and a separate control point. The dimensions matched Ira's survey within the expected tolerance. She also checked the floor level at the rear stair and confirmed that the opening could be traversed, though it was narrow and not suitable for regular public access.
+
+The report included a plan, two sections, and a schedule of the surfaces that had been altered. Roy noted that the current frame showed evidence of more than one repair. She could not date the repairs precisely. She also noted that the door to the rear stair had been replaced since 2008.
+
+Samar asked whether the independent survey could establish that someone had passed through the opening.
+
+Roy said no. It established the physical connection and the dimensions. It did not establish movement on a particular date.
+
+The prosecutor asked whether the service route should be described as an alternative entrance to Room Seventeen.
+
+Roy said that it connected Room Seventeen to the plan room and then to the rear stair. It was not a direct public entrance. The route required passage through the service chamber and a second opening.
+
+The prosecutor asked whether a person could use it without being seen from the front desk.
+
+Roy said the geometry allowed that, depending on the observer's position and the lighting. The visibility study showed that the rear stair was outside the front desk's direct line of sight. The actual conditions on the night of the death were not established.
+
+The prosecutor asked whether the route should be described as an escape route.
+
+Roy said that was an interpretation, not a measurement. The report used the term "service connection".
+
+Ira appreciated the independent surveyor's restraint. The report strengthened the physical finding without overstating its significance.
+
+The heritage board added Roy's drawings to the public catalogue. The drawings were marked as an independent verification of the current measured plan. The original survey and the independent survey were preserved as separate documents.
+
+Sumer Bedi asked whether the independent survey would affect the redevelopment approval. The board said it would form part of the conservation record. The service chamber would remain visible behind glass, while the new public route would be created through the later addition.
+
+The company submitted a revised design. The new plan retained the records wing and courtyard but added a modern access path. The design was accepted subject to conservation conditions.
+
+Samar asked whether the police could use the independent survey as evidence. The prosecutor said it could support the physical description of the route. It could not establish who used it.
+
+The distinction was recorded.
+
+The building had now been measured by two independent teams. Both surveys agreed on the dimensions. The plan history had been documented. The original service function had been identified. The rear route was physically possible, but its historical condition and use on the night remained unknown.
+
+A visitor asked Ira whether the hidden passage had solved the mystery.
+
+She said it had solved one part of the mystery. It showed that the room was not described correctly in the original investigation. It did not identify the person responsible for Dev's death.
+
+The visitor said that was not a satisfying answer.
+
+Ira said that a building could be measured. A murder required evidence about people.
+
+The independent survey was filed.
+
+The route was no longer hidden from the record.
+
+
 
 ---
 
