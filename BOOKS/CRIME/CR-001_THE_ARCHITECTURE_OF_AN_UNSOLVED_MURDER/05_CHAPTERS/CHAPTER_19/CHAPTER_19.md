@@ -245,6 +245,39 @@ The case had moved again, but not towards a courtroom.
 It had moved towards a more exact account of what the police did and did not know.
 
 
+The prosecutor asked Samar to prepare a list of alternative explanations for the major discrepancies. The request was not intended to excuse anyone. It was meant to ensure that the investigation had considered whether the documents could be explained without assuming criminal intent.
+
+For the missing completion certificate, the alternatives included an incomplete file, a certificate stored under another reference, or work that had been paid for before inspection. For the River Register, the alternatives included a transfer that had been closed prematurely, a misfiled return, or continued custody by the engineering office. For the service passage, the alternatives included a removable closure that had been treated as permanent, or a later alteration that was not recorded.
+
+The prosecutor asked that each alternative be linked to a document or witness who could confirm or challenge it.
+
+Samar created a matrix. The rows listed the question. The columns listed the known evidence, possible explanations, missing corroboration, and next action. Ira reviewed the architectural entries. Leela reviewed the forensic entries. Ritu reviewed the archive records.
+
+The matrix revealed that some questions had no remaining investigative route. The original film negatives might never be found. The medical annexure might have been destroyed or misplaced. The clock could no longer be examined. Other questions could still be pursued: the original completion certificate, the engineering diary, the key register, and the location of the green survey file.
+
+The police prioritised the records that could still exist. The district record room was asked to search by the original work-order number and the contractor's name. The engineering office was asked to provide its old diary. The liquidator was asked for any remaining correspondence.
+
+The prosecutor also asked whether Bedi's statements could be compared with the transfer history. His current explanation was that he had received maps and schedules, not the full register. The old transfer form used a broader title. Meera's notebook showed that she expected the materials to be returned. The electronic catalogue had a status marked returned without a receipt.
+
+The evidence showed that Bedi had been involved in the transfer, but it did not conclusively establish what he had physically held or for how long.
+
+Samar included that distinction in the report.
+
+Ira asked whether the matrix would be made public. Samar said it was an internal investigative document. A redacted summary might be released later, but not while the inquiry was active.
+
+The prosecutor returned the matrix with several comments. He asked that an inference not be written in the same column as a fact. He asked that the source of each statement be listed. He asked that "likely" be used only where there was a reason to assign probability, not as a substitute for "possible".
+
+The revisions took another week.
+
+When the matrix was complete, it did not point to a single conclusion. It showed which explanations had support and which still required evidence. It also showed that some leads had reached their limit.
+
+The exercise changed how Samar spoke about the case. He stopped telling colleagues that the old room had been locked. He said the door had been difficult to open, the bolt condition had not been documented, and the building contained a service route omitted from the original plan.
+
+The difference was more than a matter of words.
+
+It changed the question the investigation could ask.
+
+
 
 ---
 
