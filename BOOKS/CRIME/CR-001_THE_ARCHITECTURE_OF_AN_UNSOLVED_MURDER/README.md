@@ -3,25 +3,26 @@
 **Author:** Atul Pandey  
 **Book ID:** CR-001  
 **Category:** Crime fiction  
-**Edition:** First manuscript edition, 2026  
-**Status:** Full-length expansion in progress; the earlier 25,496-word proof is superseded and does not meet the required minimum
+**Edition:** First full-length manuscript edition, 2026  
+**Status:** Full-length narrative gates passed; final PDF pagination and visual inspection pending
 
 ## Book at a glance
 
-| Measure | Current value |
+| Measure | Verified value |
 |---|---:|
 | Narrative chapters | 28 / 28 |
-| Previous narrative word count | 25,496 (below requirement) |
-| Revised minimum narrative words | 150,000 |
+| Narrative word count | 160,261 |
+| Minimum narrative requirement | 150,000 |
 | Working narrative target | 160,000 |
-
-| Previous proof PDF | 116 pages (below requirement) |
-| Required minimum interior | 500 pages |
-| Page size | 5.5 × 8.5 inches |
+| Shortest chapter | 5,031 words |
+| Minimum chapter requirement | 4,500 words |
+| Required print interior | 500 pages minimum |
+| Verified PDF page count | Pending new build |
+| Page size | 5.5 × 8.5 inches, proposed |
 | ISBN | To be assigned |
 | Publisher/imprint | To be selected |
 
-The narrative word count is the count of text inside each chapter's Manuscript section, excluding chapter metadata and production notes. The earlier 116-page proof is retained only as a baseline and is not an acceptable final edition. The manuscript is being expanded and all 28 chapters will be rewritten to meet at least 150,000 narrative words. The release build will fail its quality gate unless the final PDF contains at least 500 pages.
+The narrative word count includes only the text inside each chapter's Manuscript section. It excludes front matter, back matter, chapter metadata, and production notes. The former 25,496-word, 116-page proof is superseded and is not the current manuscript.
 
 ## Premise
 
@@ -41,7 +42,8 @@ The story is entirely fictional. It does not retell an identifiable real murder.
 - 08_RESEARCH_NOTES: research dossier and chapter research mapping.
 - 09_SOURCES: annotated bibliography.
 - 10_GLOSSARY: key terms used in the story.
-- 11_PUBLISHING: metadata, print specifications, typesetting configuration and build notes.
+- 11_PUBLISHING: metadata, print specifications, typesetting configuration, QA and build notes.
+- 12_EDITORIAL: editorial style sheet and continuity conventions.
 - build_book.py: compiles the manuscript, PDF, EPUB and metrics report.
 - dist/: generated outputs, produced in the GitHub Actions workflow.
 
@@ -51,19 +53,19 @@ The novel is divided into four narrative movements: The Room, The Record, The Ar
 
 ## Build the print package
 
-Open the repository's Actions tab and run **Build CR-001 Print Package**, or push a change under this book folder. The workflow creates:
+The GitHub Actions workflow is named **Build CR-001 Print Package**. A push to the main branch that changes this book folder triggers the build. The workflow creates:
 
-- BOOK.pdf: 5.5 × 8.5 inch interior PDF with page numbers in the footer on every page.
+- BOOK.pdf: proposed 5.5 × 8.5 inch interior PDF with centered footer page numbers on every page.
 - BOOK.epub: digital reading edition with navigable contents.
 - MANUSCRIPT.md: assembled reader-facing manuscript.
-- BOOK_METRICS.md: measured narrative word count, assembled word count, chapter-level counts, and exact PDF page count.
+- BOOK_METRICS.md: measured narrative word count, whole-manuscript count, chapter-level counts, and exact PDF page count.
 
-The workflow artifact is named CR-001-print-package and is retained for 30 days.
+The workflow artifact is named CR-001-print-package and is retained for 30 days. The build rejects a manuscript below 150,000 narrative words, a chapter below 4,500 words, or a PDF below 500 pages.
 
 ## Editorial and publication status
 
-The draft has not undergone a professional independent copyedit or proofread. The PDF build can verify file generation and pagination; it cannot certify that the book is free of editorial errors. Before commercial printing, obtain an independent copyedit, continuity review, proofread of the final PDF, legal-reference check, ISBN, publisher metadata, printer-specific cover template, and physical proof.
+The full-length narrative and chapter word-count gates have passed. The final PDF must still be built, its page count verified, and the rendered pages visually inspected. The manuscript has not undergone an independent literary copyedit or proofread. Before commercial printing, complete an independent copyedit, continuity review, proofread of the final PDF, legal-reference review, ISBN and publisher metadata, printer-specific full-wrap cover, and physical proof.
 
 ## Research policy
 
-Official guidance and public academic sources inform general principles of documentation, evidence continuity, forensic limitations, digital evidence, and eyewitness identification. See 09_SOURCES/ANNOTATED_BIBLIOGRAPHY.md. Research references do not turn the fictional case into a real one or substitute for legal advice.
+Official guidance and public academic sources inform general principles of documentation, evidence continuity, forensic limitations, digital evidence, archival practice, architectural conservation, and eyewitness identification. See 09_SOURCES/ANNOTATED_BIBLIOGRAPHY.md. Research references do not turn the fictional case into a real one or substitute for legal advice.
