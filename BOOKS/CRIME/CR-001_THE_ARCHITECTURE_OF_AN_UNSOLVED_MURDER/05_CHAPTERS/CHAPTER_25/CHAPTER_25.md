@@ -290,6 +290,41 @@ The locker had held a letter for years.
 The archive would now hold it in a place where its source and limitations could be found.
 
 
+The archive asked Ira to prepare a public note explaining why Farid's letter was held under restricted access. The note had to balance the family's privacy with the historical value of the document. Ira wrote that the letter contained a personal account of the Kesar House plans and events after Dev's death. It was written by Farid and preserved in a bank locker. The exact date of composition was not established. Its statements about the night of the death could not be independently verified in full.
+
+The archive director asked whether the public note should mention that Farid had described seeing Bedi leave through the rear stair. Ira said it could mention that the letter contained a recollection about a person leaving the building, but the public text should not present the statement as a proven identification or an admission by Bedi.
+
+The family reviewed the draft. Samina asked that the note not quote the sentence about her health or the housing allotment. Those details were personal and did not add to the technical history. Ira agreed.
+
+The redacted copy was prepared. The original remained in restricted custody. The bank documents, handwriting report, and family handover record were linked in the catalogue, but only the relevant metadata was public.
+
+A researcher asked for the full letter, arguing that the restrictions prevented independent review. The archive director referred the request to the legal officer. The officer said that access could be considered under the archive's rules and the family's agreement, but the document should not be released without redactions while the criminal inquiry remained active.
+
+The researcher appealed. The archive prepared a response explaining the restrictions and the process for requesting supervised access.
+
+Ira found the process uncomfortable. The letter had been hidden for years because Farid had not sent it. Now it was preserved but not fully available. She understood why the limits existed, but she wanted the document to be read carefully rather than turned into a public accusation.
+
+Samina said that the family had agreed to deposit the letter so it would not be lost. They had not agreed to make every personal sentence public.
+
+The director accepted the distinction.
+
+The letter received a permanent catalogue reference. The original envelope and each page were described separately. The bank locker provenance was attached. The handwriting examination was linked as a related report. The public record stated that the letter's authorship was supported but its factual claims remained subject to assessment.
+
+Ira visited the archive to check the final entry. The archivist had included the date of deposit and the family's access conditions. The item could be found and requested without exposing private details.
+
+Samina asked whether this was what Farid had wanted.
+
+Ira said she did not know. He had written the letter to her, not to the archive. He had kept it in a locker because he could not send it. The family had decided to preserve it now.
+
+Samina said that perhaps that was enough.
+
+They left the archive together.
+
+The letter was no longer lost.
+
+It was also no longer being asked to prove everything.
+
+
 
 ---
 
