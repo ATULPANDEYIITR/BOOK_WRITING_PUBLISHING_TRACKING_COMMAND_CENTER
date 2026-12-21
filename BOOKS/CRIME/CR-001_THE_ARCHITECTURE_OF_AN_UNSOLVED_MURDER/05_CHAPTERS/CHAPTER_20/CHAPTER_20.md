@@ -325,6 +325,39 @@ Nandita said that she felt finished with one part of the story.
 She had not identified a killer. She had corrected a statement that had misrepresented her memory. That was enough for now.
 
 
+Ananya asked her mother whether she would be willing to speak at the archive's public session about the importance of accurate witness statements. Nandita was reluctant. She did not want to become a symbol or have the case presented as a story about an old woman correcting the police. She agreed only after the archive director said she could review the questions beforehand and leave out anything that concerned her family.
+
+The session began with the archivist explaining the difference between an original statement, a later summary, and a corrected account. Nandita spoke about her work at Kesar House. She said that the archive was full of people who remembered the same event differently. A witness might recall a figure, a sound, or a direction of movement without being able to identify a person. The record should preserve that limitation.
+
+A student asked why she had signed the first statement without reading it. Nandita said she had been tired and had trusted the officer to write what she had told him. She said that trust did not remove her responsibility to read the page, but the institution also had a responsibility to make sure the statement reflected the witness's words.
+
+Ananya listened from the front row. She had heard the story at home, but not in this form. Her mother did not describe the officer as a villain. She described a process that had failed to preserve uncertainty.
+
+A reporter asked whether the old statement had changed the direction of the murder investigation. Nandita said she did not know. She said the statement had made it appear that she could identify a person when she could not. That might have influenced how later investigators understood the case. She did not claim it had caused the original decision to close the file.
+
+The archive director thanked her and asked the audience to keep questions focused on records and witness accuracy. The session ended without a new identification or a new allegation.
+
+Afterwards, Ananya asked her mother whether she regretted speaking.
+
+Nandita said she was glad she had explained the difference between memory and certainty. She did not want the case to become a contest between her word and the officer's word. She wanted the file to show what she had actually said and what she could not remember.
+
+The archive published a transcript of the session with Nandita's approval. It did not name the retired officer. The transcript was linked to a general guide on preserving witness statements.
+
+Ira read the text and suggested one correction. A sentence said that a witness should "remember accurately". She said that was impossible to guarantee. The guide should say that a witness should describe what they recall, identify uncertainty, and avoid guessing.
+
+The director made the change.
+
+Nandita signed the final approval.
+
+The public session did not change the evidence in the murder inquiry. It changed how the archive explained the limits of a witness statement.
+
+Ananya told her mother that she sounded more certain now.
+
+Nandita replied that she was certain about what she did not know.
+
+That was the part she had wanted people to understand.
+
+
 
 ---
 
