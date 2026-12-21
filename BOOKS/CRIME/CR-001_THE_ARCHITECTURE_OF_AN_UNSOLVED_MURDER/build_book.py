@@ -105,12 +105,20 @@ def write_manuscript() -> tuple[Path, int, list[tuple[str, int]]]:
 
     chapter_titles = []
     chapter_metrics = []
+    part_headings = {
+        1: "Part I: The room",
+        8: "Part II: The record",
+        15: "Part III: The architecture of silence",
+        22: "Part IV: The unfinished case",
+    }
     for index, (title, body, count) in enumerate(chapter_data, start=1):
         chapter_titles.append(title)
         chapter_metrics.append((title, count))
         if index > 1:
             parts.append(r"\newpage")
-        parts.append(f"# {title}\n\n{body}")
+        if index in part_headings:
+            parts.append(f"# {part_headings[index]}")
+        parts.append(f"## {title}\n\n{body}")
 
     parts.extend([
         r"\newpage",
@@ -166,7 +174,7 @@ def run_build(manuscript: Path) -> tuple[int | None, str]:
 
     epub_command = common + [
         "--toc",
-        "--toc-depth=1",
+        "--toc-depth=2",
         "--epub-cover-image=dist/cover.png",
         "-o",
         str(epub_path),
