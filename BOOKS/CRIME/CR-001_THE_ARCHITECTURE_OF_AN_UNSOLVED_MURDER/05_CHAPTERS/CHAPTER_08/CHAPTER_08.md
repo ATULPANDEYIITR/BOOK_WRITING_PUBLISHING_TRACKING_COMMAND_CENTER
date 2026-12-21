@@ -327,6 +327,43 @@ Nandita read the text and approved it.
 She had not solved the murder. She had helped correct a false certainty in the file. That was not a small contribution.
 
 
+The archive director invited Nandita to review the new public description of the River Register. She asked for the draft in advance and made corrections in blue ink. She changed one phrase from "missing ledger" to "transferred collection with incomplete return records". She said the register had never been a single ledger and that the phrase missing ledger made the archive sound as if it had lost one book.
+
+She also asked the director to identify the documents that had been copied by staff. The recovered register was original material. The index cards in her folder were copies. The public catalogue should not treat them as the same kind of source.
+
+The director accepted the corrections.
+
+Nandita then asked to see the access log for the old archive room. The current system had a digital record, but the earlier paper register was incomplete. The page covering the relevant week showed entries from the day shift and no entries after 6 p.m. The building had been open after hours for several years without a formal visitor log.
+
+She told Ira that this was one reason she had never been certain who was in the building. The staff sometimes worked late, and engineers entered through the courtyard. The watchman did not have a list of every person who came and went.
+
+Samar asked whether she remembered any particular evening when Bedi had visited after hours.
+
+Nandita remembered one meeting where he had asked for a map. She did not know whether it was the night Dev died. She remembered Dev becoming upset because the map was not returned. She remembered Farid carrying a drawing tube. She could not place the events in a precise order.
+
+The new statement included these recollections with their limits. The police did not ask her to choose a date when she could not.
+
+Her daughter asked whether the family should keep the old photograph. Nandita said she wanted the archive to hold a copy and the original to remain with the family. She had spent years protecting it because she did not know what it showed. Now it had a documented source and a clear limitation.
+
+Ananya said that perhaps they should put it away and stop thinking about it.
+
+Nandita replied that putting it away had not stopped the memory. It had only made the story harder to explain.
+
+They went to the archive together. The director showed them the catalogue entry and the public access copy. The entry explained that the photograph's date and photographer were uncertain, that the reflected hand could not be identified, and that the image was not being used as a witness identification.
+
+Ananya read the note and said it was the first time she had seen the photograph described without being asked to solve the case.
+
+Nandita said that was how it should have been from the start.
+
+The archive director thanked her for reviewing the wording. Nandita said she had spent her career correcting records and was not going to stop simply because the record concerned herself.
+
+Before leaving, she checked the catalogue reference and asked the director to add the date when she had given the photograph to the archive. He did so.
+
+The image now had a place in the record.
+
+The person in the reflection remained unknown.
+
+
 
 ---
 
