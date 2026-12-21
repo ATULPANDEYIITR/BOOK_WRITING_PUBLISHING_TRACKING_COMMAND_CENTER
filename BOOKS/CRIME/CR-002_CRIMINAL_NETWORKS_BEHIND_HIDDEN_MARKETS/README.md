@@ -39,7 +39,7 @@ Main-text counting excludes front matter, preface, introduction, notes, bibliogr
 
 ## Current manuscript
 
-Chapter 1, **A Theory of Hidden Markets**, contains a 50,914-word substantive first draft and chapter references. It requires independent fact-checking, subject review, and editing. Chapters 2–34 remain planned and are not counted as drafted.
+Chapter 1, **A Theory of Hidden Markets**, contains a 71,613-word substantive first draft and chapter references. It requires independent fact-checking, subject review, and editing. Chapters 2–34 remain planned and are not counted as drafted.
 
 ## Research policy
 
