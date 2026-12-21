@@ -14,7 +14,7 @@ The first thing the constable remembered was the smell of wet paper.
 
 It was August 2008, and the rain had been falling over Vardhigarh for three days. The municipal records house stood in the old quarter, between a shuttered dispensary and a row of shops whose painted signs had begun to peel. Its walls were the colour of old turmeric. Water gathered beneath the stone steps. The building had been designed for a city that believed paper could outlast weather, government, and memory.
 
-At eleven twenty on a Thursday night, a watchman named Gopal Mishra telephoned the police station. He said the light in Room Seventeen had been on for hours. He had called through the door. Nobody answered. The key turned, but the door would not move more than a finger's width. Something held it from inside.
+At eleven twenty on a Thursday night, a watchman named Gopal Mishra telephoned the police station. He said the light in Room Seventeen had been on for hours. He had called through the door. Nobody answered. The key turned, but the swollen door resisted and would not move more than a finger's width. Something seemed to hold it from inside.
 
 The station diary recorded the call at 11:23. It recorded the arrival of the first patrol at 11:41. Between those two times, the watchman repeated the same sentence to three different people: the room had one door, and it was locked.
 
@@ -22,7 +22,7 @@ The door was made of teak, swollen by the season. A brass plate marked the numbe
 
 The man was Devendra Malik, known to everyone in the building as Dev. He had worked in the municipal archive for twenty-two years. He catalogued property ledgers, surveyed old maps, and corrected the spelling of dead streets. He was not a public figure. His photograph appeared in no newspaper. People who came to the archive remembered him because he could find a document that had been misfiled by two administrations and a flood.
 
-When the door finally opened, the constable noticed the bolt first. It was thrown across the inside of the frame. The room's single window was narrow and barred. The glass was intact. A high ventilation opening carried a strip of rain-darkened gauze. There was no obvious second exit.
+When the door finally opened, the constable noticed the brass slide bolt on the inner face. The first account would later say it had been thrown; the scene sketch did not record whether it had engaged its keeper, and no close photograph settled the question. The room's single window was narrow and barred. The glass was intact. A high ventilation opening carried a strip of rain-darkened gauze. There was no obvious second exit.
 
 Dev was dead.
 
