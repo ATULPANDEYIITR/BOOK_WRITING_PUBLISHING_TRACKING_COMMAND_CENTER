@@ -36,6 +36,11 @@ jobs:
           test -s BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.epub
           test -s BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK_METRICS.md
 
+      - name: Add measured metrics to the GitHub Actions summary
+        if: success()
+        run: |
+          cat BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK_METRICS.md >> "$GITHUB_STEP_SUMMARY"
+
       - name: Upload print package
         uses: actions/upload-artifact@v4
         with:
