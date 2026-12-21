@@ -340,6 +340,57 @@ The River Register had begun as Dev's attempt to connect separate files. Its rec
 
 The next task was to restore the connection.
 
+The audit officer, Raghav Menon, asked Ira to explain why the River Register should be treated as one collection when it had been maintained by several departments. He had been appointed to review the compensation entries and did not want the archive to confuse a working index with an approved payment schedule.
+
+Ira showed him the transfer record, the household schedule, and the map references. She explained that the register was not a single ledger created by one office. It was a set of records that had been linked by the archive because the relief, land, and engineering departments used different identifiers. The collection's value came from the links between its parts.
+
+Menon asked whether Dev had authority to create those links. Ira said he had been assigned to maintain the index. The surviving office note showed that he had been asked to verify the household entries. It did not authorise him to amend the payment schedule.
+
+"Then his marks are not official corrections," Menon said.
+
+"They are working annotations."
+
+"Can we rely on them?"
+
+"We can use them to identify entries for review. We cannot treat them as final decisions."
+
+Menon appeared satisfied. He asked for the source of each entry in the reconciliation table. Aamir had already prepared a reference column. The table was revised so that every figure linked to a folio, voucher, receipt, or map. Where the source was missing, the table showed a blank field.
+
+The audit officer then asked how the thirty-seven entries had been selected. Dev's notebook showed that he had compared names and parcel numbers, but the method was not fully documented. The blue triangles appeared in several categories. They could indicate an entry requiring review, but the precise rule had not been preserved.
+
+Menon recommended that the audit use all available entries, not only the marked ones. The team expanded the sample to include households without triangles. They found some discrepancies among those entries too. This suggested that Dev's list was a working subset, not a complete statement of every irregularity.
+
+The discovery changed the meaning of the original thirty-seven. It was not a final number of affected households. It was the number of entries Dev had been able to flag before the register disappeared.
+
+Aamir asked whether the audit would now examine every family.
+
+Menon said the review would begin with the records that could be matched and expand as the supporting files were found. The number might increase or decrease. He would not announce a total before the work was complete.
+
+The committee prepared a public notice explaining the difference between a discrepancy and a confirmed loss. Some residents complained that the notice sounded like a defence of the administration. The lawyer said the notice was necessary to avoid promising compensation where the record did not support it.
+
+Zubeida read the notice and asked why the government needed so many words to say that it had lost the papers.
+
+Ira said the notice was not an apology. It was a statement of what the review could establish at that stage.
+
+Zubeida replied that a person who had lost money did not need a statement about stages.
+
+The exchange stayed with Ira. A technically correct process could still feel like another refusal to the people waiting for an answer. She asked the committee to include a date for the next update and a named officer responsible for responding to each household.
+
+The committee agreed. Each family would receive a reference number and a written status. The review would report unresolved documents openly rather than silently closing an entry.
+
+The archive's work had moved beyond recovering the register. It now had to show that the register could be used without creating a new layer of confusion.
+
+Menon prepared a short report for the commissioner. It said the register contained evidence of inconsistent records and incomplete transfer histories. It did not quantify a financial loss or attribute criminal responsibility. It recommended a wider reconciliation and an audit of the file-transfer process.
+
+Samar asked whether the report would help the murder inquiry.
+
+Menon said it might establish why Dev had been looking for the originals. It could not establish why he died.
+
+The separation was accepted.
+
+The register had two lives now: one as a record of households and compensation, another as material relevant to an old investigation. The same page could matter to both, but it had to be read in the correct context.
+
+
 
 ---
 
