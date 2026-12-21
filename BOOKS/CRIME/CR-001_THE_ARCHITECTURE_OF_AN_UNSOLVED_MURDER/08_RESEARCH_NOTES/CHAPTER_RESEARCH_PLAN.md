@@ -32,3 +32,14 @@ This is a fictional crime novel, not a nonfiction investigation textbook. Resear
 - Government of India: Bharatiya Sakshya Adhiniyam, 2023, sections 61–63.
 
 Full bibliographic details and links appear in 09_SOURCES/ANNOTATED_BIBLIOGRAPHY.md.
+
+
+## Additional archival and conservation references
+
+| Story areas | Additional reference | Application |
+|---|---|---|
+| Chapters 5, 17, 21–23 | National Archives of India: records management, transfer guidance, retention schedules | Transfer lists, custody records, missing receipts, retention and later audit |
+| Chapters 6, 10, 22 | Library of Congress: paper care, digitisation planning, condition assessment | Handling fragile folios, preservation masters, access copies and re-scanning |
+| Chapters 7, 13, 16, 18, 26, 28 | ICOMOS Venice Charter (1964) | Documented conservation, maintenance, and compatible adaptation of the fictional historic building |
+
+These references inform technical plausibility only. They do not establish any fictional event or constitute legal advice.
