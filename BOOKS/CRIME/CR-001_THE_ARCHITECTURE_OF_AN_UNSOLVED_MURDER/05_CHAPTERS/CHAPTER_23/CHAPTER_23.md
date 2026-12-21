@@ -331,6 +331,39 @@ The committee scheduled another review.
 The work had moved from recovery to accountability, though the final outcome remained uncertain.
 
 
+The committee's monthly report was challenged by the residents' association because it counted claims rather than households. One family might submit separate requests for a land measurement, a payment voucher, and a correction to a name. The report listed three requests, although they concerned one household. The association asked for a clearer measure of progress.
+
+Neha proposed that the report show three separate counts: households represented, document requests received, and requests resolved. The archive director agreed. The next report included all three numbers and explained how a request was marked resolved. A file could be located without the claim itself being settled. A voucher could be found without proving that the family had received the payment. The wording mattered.
+
+Aamir reviewed the revised table with Zubeida. She asked whether her own request was resolved. The archive had found the River Register entry and her receipt, but the payment voucher was still missing. The status was therefore "supporting record awaited", not "resolved".
+
+Zubeida said that the archive had answered one question and left another open. She accepted the explanation but asked for a written date for the next update.
+
+The committee added a review date to every unresolved household entry. The accounts office agreed to report back even when the voucher had not been found. The archive would record the search conducted and the result, rather than leave the status unchanged.
+
+At the next hearing, Rafiq Ansari's daughter produced a letter from a former relief officer. The letter referred to a revised amount but did not identify the voucher number. Neha asked the committee to include it as a supporting document. The accounts officer said it could help locate the payment, but it could not replace the voucher.
+
+The letter was scanned and certified. Its provenance was recorded. The officer's signature was compared with other letters from the same period, but the department did not make a formal handwriting finding. The document was treated as a lead in the claims process.
+
+The families began to understand that a record could be useful without being conclusive. The process was slower than they had hoped, but it was more transparent than the old practice of telling people that the figures had been settled.
+
+Sumer Bedi attended one meeting and asked whether the committee intended to publish the names of every officer who had signed a payment schedule. The chair said the public report would identify the office responsible for each record, but individual accountability would be addressed through the relevant administrative and legal processes.
+
+Sumer said the distinction was convenient.
+
+Neha replied that the committee would not name someone as responsible for an irregular payment unless the records supported that conclusion.
+
+The chair closed the discussion.
+
+Ira watched the exchange and thought of the old investigation. The city had often used summaries to make difficult records appear complete. The new process was doing the opposite. It was showing how much remained uncertain.
+
+The committee's report was published with an appendix listing each unresolved document. It did not calculate a total loss. It did not identify a person who had taken money. It showed which families had a record, which offices had been asked to respond, and what remained missing.
+
+The report was not a verdict.
+
+It was a record of work still to be done.
+
+
 
 ---
 
