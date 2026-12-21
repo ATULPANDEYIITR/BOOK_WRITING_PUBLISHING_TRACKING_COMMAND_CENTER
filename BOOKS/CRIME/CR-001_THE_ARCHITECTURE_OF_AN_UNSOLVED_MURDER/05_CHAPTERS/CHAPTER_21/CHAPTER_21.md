@@ -235,6 +235,31 @@ The cabinet had yielded an object. It had not yielded the person who put it ther
 That distinction would matter when the story of the discovery reached the newspapers.
 
 
+The archive's furniture register was found in a cupboard at the district record room. It listed the map cabinet as transferred to Kesar House in 1964 and inspected in 1998. The entry described three drawers and a lower storage compartment. A later inventory described only two drawers and marked the cabinet as ordinary furniture.
+
+The difference suggested that the cabinet had been altered or that the later inventory had not included every compartment. It did not establish when the false base had been made. The archive director asked the district record room to preserve the original furniture register and prepare a certified copy.
+
+Samar requested the names of the staff who had inspected the cabinet during the 1998 renovation. The record room had a maintenance note signed by a clerk who had since retired. The clerk remembered that the cabinet had been moved to allow repairs behind it. He said the lower compartment was already present. He did not remember whether it had been used to store papers.
+
+The cabinet's history was now clearer in one respect: its hidden compartment was not necessarily a recent alteration made after Dev's death. It might have existed for decades. The recovered papers could have been placed there during the original renovation, during the 2008 inquiry, or at another time.
+
+Ira asked the conservator whether the dust layer could narrow the date. The conservator said the compartment contained several layers of dust and fibres. The material had been disturbed at some point, but no reliable date could be assigned. The wood showed older tool marks and newer screw holes. The compartment had been opened and closed more than once.
+
+The team compared the recovered key with the old furniture register. The cabinet had originally been supplied with a brass lock. The key found in the compartment did not match the original lock. It might have belonged to a later drawer or to another cabinet. The number 17A on its tag had no corresponding entry in the furniture register.
+
+The archive technician checked the current key cabinet. Several keys had similar tags. Some were no longer linked to a known lock. The key system had been updated in the 1990s, and old tags had been reused when keys were replaced. The tag did not establish that the key opened the map chest.
+
+Samar asked whether the key could have been placed in the compartment to mislead the investigation. Leela said that was possible but there was no evidence to support it. It could also have been stored there by a clerk who needed a spare. The team should not invent a motive for an object simply because its history was incomplete.
+
+The cabinet and key were catalogued separately. The key remained with the police evidence store. The cabinet remained with the archive. The recovered register was held in a secure archival container.
+
+The three objects had once been treated as one discovery. They now had separate histories.
+
+The cabinet had hidden a compartment. The compartment had held papers and a key. The key's purpose remained unknown. The register had been placed in a second storage space whose access history was incomplete.
+
+The building was not a puzzle box with one secret mechanism. It was an office full of ordinary storage decisions, some of which had become important because the records of those decisions had been lost.
+
+
 
 ---
 
