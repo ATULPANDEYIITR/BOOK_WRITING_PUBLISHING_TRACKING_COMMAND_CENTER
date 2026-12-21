@@ -569,6 +569,55 @@ The public works committee had not been part of the old murder inquiry. It was n
 Ira left the meeting with a new responsibility: every later alteration would have to be recorded as carefully as the old ones had been ignored.
 
 
+The measured survey was presented to the municipal technical committee in a room with a large wall map of Vardhigarh. The map showed the river, the old quarter, the new road, and the relocation blocks. Ira's drawing of Kesar House looked small beside it, but the difference between the old and new wall dimensions had become a matter of public interest.
+
+The committee chair asked whether the extra depth could be explained by the building's age. Ira said the thickness varied in a consistent way and corresponded to the former service chamber. The 1964 plan showed the opening. The 1998 sheet showed a timber closure. The 2008 plan treated the wall as continuous. The current survey confirmed that the chamber remained.
+
+The engineering representative said that the wall could have been altered after 2008. Ira said the physical survey could not date the last alteration. The old photographs and work orders provided a history, but the completion certificate was missing.
+
+The chair asked whether the building should be treated as a heritage structure. The conservation officer said the records wing had architectural and civic value because it showed how the municipality had organised its archive. The service opening was a functional feature, not a decorative one. Its importance lay in the way it separated public access from records movement.
+
+The redevelopment consultant said the opening was too small to be useful and that the building could be adapted without retaining it. Ira replied that the opening was part of the building's history and had become relevant to the old investigation. It should be documented before any decision was made.
+
+A committee member asked whether the police had requested the survey. Samar said the board had commissioned it, but the police had requested a copy after learning of the discrepancy. He explained that the measured drawing was a technical record, not a conclusion about the death.
+
+The chair asked whether the passage had been open on the night Dev died.
+
+Ira said she could not establish that from the present survey. The panel was removable, and the connection existed, but the condition of the closure in 2008 was not documented fully.
+
+The committee chair looked at the engineer. "Then what does the old plan prove?"
+
+The engineer said it showed the approved layout.
+
+Ira said it did not prove that the wall had been measured after the renovation.
+
+The chair asked for a revised note that distinguished approval from site verification. The committee agreed that the current plan should be added to the building record and that the old plan should remain with a qualification.
+
+After the meeting, the engineering representative approached Ira. He said the department had not intended to mislead the police. The drawing had been prepared from the approved work order. He said everyone had been busy and the archive had not provided a clear record.
+
+Ira said she was not accusing him of a crime. She needed the source of the drawing and the basis for its dimensions.
+
+The engineer asked whether the report could say that the omission was administrative.
+
+Ira said she could not decide that. The evidence showed the plan had been copied and used without a later measurement. The reason for the omission was not established.
+
+The engineer seemed frustrated. He said that the department had done its best with the records it had.
+
+Ira agreed that this might be true.
+
+"Then the report will say what the records show," she said.
+
+The committee secretary prepared the minutes. The minutes included the measurements, the source plans, and the agreed actions. They did not record the engineer's request to describe the omission as administrative. Ira asked for the request to be noted as a comment, not as an established explanation.
+
+The secretary added the note.
+
+The meeting ended with a clear instruction: preserve the old plan, attach the measured survey, and identify which parts of the building had not been independently verified.
+
+The committee had not solved the murder.
+
+It had made it harder for the city to rely on a drawing that did not match the wall.
+
+
 
 ---
 
