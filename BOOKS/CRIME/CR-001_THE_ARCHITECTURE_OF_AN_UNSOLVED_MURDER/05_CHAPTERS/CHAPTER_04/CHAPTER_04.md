@@ -434,6 +434,59 @@ When he closed the register, the missing page remained visible as a torn edge. T
 
 He had not asked who had checked.
 
+Samar's wife, Farida, asked whether the Dev Malik case would follow him to their daughter's school function. He said he would try to leave the file at the station. She said she had heard him say that before.
+
+Their daughter was preparing for an examination and had begun to avoid the news when the old case appeared on television. She asked why a dead man's room was being shown every evening. Samar said the report had become a public story because the building was due to be demolished. His daughter asked whether the police would solve it now.
+
+He said they were reviewing the evidence.
+
+"That is what you say when you do not know," she replied.
+
+Farida looked at him. "She has learned your language."
+
+Samar did not answer. He was aware that the investigation had begun to occupy the hours when he was supposed to be at home. He had promised not to bring the file to the dining table, but the promise was difficult to keep when every new document raised another question.
+
+He went back to the station after dinner and read the old key register again. The blank return entry was not the only gap. The issue column had been completed in one hand, while the return column had been filled by another. The date had been written over a faint earlier mark. The page might have been corrected after the fact.
+
+He asked the record clerk whether the register had been rebound. The clerk said it had been repaired during a move. The tape covered part of the margin, and the page had been flattened. The earlier mark could have been a number from the previous sheet.
+
+Samar asked the clerk to photograph the page under normal and oblique light. The images showed a faint impression beneath the overwriting. The impression was not legible enough to identify the original entry. It could not be used to prove that a key had been returned or withheld.
+
+He wrote a note and placed the image in the supplementary file.
+
+The next morning, he asked the deputy superintendent for time to search the municipal key logs. The deputy said the investigation had become too broad. Samar said the key register was directly relevant to the access route. The deputy agreed to send one request.
+
+At lunch, Samar called Farida and told her he would attend the school function. She asked whether the case could wait. He said the document would still be there in the afternoon.
+
+He went to the function. Their daughter read a short passage from a book and received a certificate. Samar clapped with the other parents. For an hour, he did not think about the key register.
+
+Afterwards, his daughter asked whether he believed Bedi was guilty.
+
+Samar said that was not something he could tell her. He said Bedi was a person under scrutiny, not a person convicted of a crime. The new evidence showed that the building had another route and that the register had been moved. It did not show who had killed Dev.
+
+His daughter asked whether he thought the case would ever be solved.
+
+He said he did not know.
+
+She looked disappointed. "Then why keep working?"
+
+"Because the record is still incomplete."
+
+She said that sounded like the answer he always gave.
+
+He smiled. It was the same answer, but he hoped it meant something different to her now. A person could keep working without promising an outcome. A case could remain open because the evidence had not reached a conclusion. That did not make the work pointless.
+
+At home, Farida asked whether the school function had been worth missing an hour at the station.
+
+Samar said yes.
+
+She told him to remember that answer when the next file arrived.
+
+He did not promise that he would. He knew another document would come, and another after that.
+
+For once, he left the notebook in his bag and went to bed without opening it.
+
+
 
 ---
 
