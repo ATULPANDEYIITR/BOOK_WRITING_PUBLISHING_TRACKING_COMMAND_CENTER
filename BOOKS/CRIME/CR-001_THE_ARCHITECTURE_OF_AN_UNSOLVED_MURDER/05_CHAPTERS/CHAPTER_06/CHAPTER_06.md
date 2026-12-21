@@ -364,6 +364,41 @@ It had not become a witness.
 
 It was no longer a substitute for a witness.
 
+The search for the original negative moved from the closed studio to the municipal store. Harish Vyas remembered that the engineering office had sometimes asked for duplicate prints to be attached to project files. The office had used a photographer named Ramesh Dutt, whose equipment had been stored in a cupboard when he retired.
+
+The current records officer located a small envelope of contact sheets. Most belonged to road inspections. One showed a corridor with a cabinet and a group of staff. The image was too small to identify the faces, but the room layout resembled Kesar House.
+
+Ritesh examined the contact sheet under magnification. The frame numbers were partly visible. One frame showed the eastern wall behind the cabinet. The next showed a man standing near the plan-room door. The following frame was blurred. The contact sheet might belong to the same staff function as Nandita's print, but the date was not recorded.
+
+The image did not show the reflected hand. It showed the corridor from another angle. The person near the plan-room door wore a pale shirt. His face was turned away. A square object appeared near his right hand, but the contact sheet was too small to identify it.
+
+Ritesh asked the archive not to enlarge the contact sheet beyond its available detail. A digital interpolation could make the image larger, but it could not create new information. The original contact sheet was scanned at high resolution. A working copy was made for viewing. The source file remained unchanged.
+
+Harish looked at the image and said it might be one of his frames, but he could not be certain. The camera angle was familiar. The print style was similar to the studio's work. He could not identify the event.
+
+Samar asked whether the contact sheet could be linked to the night Dev died.
+
+The archive had no date. The staff roster listed several functions over the same two-year period. The image could have been taken at any of them. It was added as a separate lead, not as proof of a meeting.
+
+Ira compared the cabinet position with the 1964 plan. The cabinet stood against the eastern wall, covering the panel. The person in the image was near the plan-room door, not at the service opening. The angle did not show whether the panel was fixed or removable.
+
+The contact sheet raised a second question: why had the original police file contained only seven prints when the photographer's notebook recorded twenty-four frames? The contact sheet could represent a different roll, but the frame numbers overlapped with a note in Harish's notebook. The two records might have been related.
+
+The laboratory did not attempt to process any surviving film without first examining its condition. The envelope was brittle, and the film had been stored in a hot room. A test strip might damage the emulsion. The conservation officer recommended digitising the contact sheet as it existed and preserving the film until a safe method was available.
+
+Samar asked the prosecutor whether the contact sheet should be shown to Nandita. The prosecutor advised against repeated exposure. Her statement had already been corrected, and further viewing could influence her memory. She would not be asked to identify the person from an image that could not support identification.
+
+The decision disappointed Ira. She thought Nandita might remember the event if she saw the group. Leela explained that recognition after repeated exposure could make a witness more confident without making the memory more accurate.
+
+Ira understood. The case had already demonstrated how a summary could change a statement. She did not want a new photograph to change the witness.
+
+The contact sheet was catalogued with its uncertain date and source. The image showed that the eastern wall and cabinet had remained in the same relationship during at least one staff function. It did not show when the photograph had been taken or who stood near the panel.
+
+The archive had found another image.
+
+It had not found the negative that would connect the image to the first night.
+
+
 
 ---
 
