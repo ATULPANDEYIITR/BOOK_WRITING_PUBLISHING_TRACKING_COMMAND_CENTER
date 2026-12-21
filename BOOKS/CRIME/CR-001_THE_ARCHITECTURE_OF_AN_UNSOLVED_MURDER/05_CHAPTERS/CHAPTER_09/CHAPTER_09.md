@@ -256,6 +256,64 @@ For the first time, Ira stopped asking which one was her father's true work. The
 
 It was the trace of a decision that her father had never explained.
 
+The drawing office had kept a revision register in a narrow cupboard beside the plotting machine. Ira asked the current supervisor to search for the entry associated with Kesar House. The register was old but legible. It showed that Farid had prepared the 2008 plan from a request sent by the engineering section. The revision description read "records wing closure". The next column listed the drawing number. The final column, which should have recorded the inspection reference, was blank.
+
+The supervisor said that the office had sometimes accepted plans prepared from contractor information. The drafter could be asked to prepare the sheet, while the engineer approved the content. A separate site note should have been attached if the drawing represented a completed alteration.
+
+"Could the blank field mean that the plan was not checked?" Ira asked.
+
+"It could mean the reference was never entered. It could also mean the site note was filed separately."
+
+"Can you find it?"
+
+"Not yet."
+
+The supervisor searched the digital archive and found a scanned request from Bedi's office. The request asked for a final plan showing the records-return opening as closed. It did not attach a photograph or a completion certificate. The drafter's instruction did not ask Farid to inspect the panel. It asked him to prepare the drawing.
+
+Ira asked whether that was normal.
+
+The supervisor said that it was not unusual for an engineer to supply a marked-up drawing and ask a drafter to prepare a clean copy. The drafter was responsible for the drawing's accuracy as a technical document, but the engineer remained responsible for the underlying instruction and certification.
+
+The process had created a division of responsibility. Farid had drawn the wall. Bedi had requested the drawing. The completion certificate should have established whether the work matched the plan. The certificate was missing.
+
+The supervisor gave Ira a certified extract of the revision register. She asked him to include the blank inspection field rather than leave it out of the copy. He agreed.
+
+At home, Ira sorted the old drawing papers into three groups: official plans, working sketches, and private correspondence. She found a letter from Farid to a colleague asking whether the service panel could be measured from the plan-room side. The colleague had replied that the panel was "not a fixed wall" and should be shown as removable if it remained in the building. The reply was dated before the official plan.
+
+The letter did not establish that the passage was accessible on the night of the death. It showed that Farid had been told to distinguish a removable panel from a permanent wall.
+
+She added the correspondence to the document register.
+
+Devika asked whether the new material made Farid look like an accomplice.
+
+Ira said that it made him look like a person who had participated in preparing an inaccurate drawing and later tried to preserve a different version. Whether he had helped someone use the passage was not established.
+
+Devika said that a person could be pressured and still make a choice. Ira agreed. She also said that the pressure did not make the choice disappear.
+
+The document examiner reviewed the new correspondence and confirmed that the handwriting was consistent with Farid's known hand. The paper was from the same supplier used by the municipal office in 2008. The examiner could not date the letter more precisely or establish whether it had been prepared before or after the final plan.
+
+The report added another source to the sequence. Farid had known that the panel was removable before he signed the official plan. He had later drawn it as accessible. The missing completion certificate remained the point at which the physical work should have been verified.
+
+Ira prepared a short note for the prosecutor that separated the findings:
+- Farid prepared the official plan.
+- The engineering office requested a drawing showing the closure.
+- The revision register had no site-inspection reference.
+- Farid's later working section showed the passage as accessible.
+- The date and purpose of the working section were not fully established.
+
+Samar said the note was balanced. He asked whether she could state that Farid had knowingly drawn a false wall.
+
+She said that was a legal and evidential conclusion. She could state that the approved plan did not match the measured building and that Farid had prepared both the approved plan and a later working section showing the passage.
+
+The prosecutor accepted the note.
+
+The blue signature now appeared on more than one kind of paper: an official plan, a working section, a personal letter, and the note in the drawing tube. Each document showed a different part of Farid's relationship with the building.
+
+Ira no longer expected a single sheet to explain him.
+
+The drawings had become a record of his choices, not just his measurements.
+
+
 
 ---
 
