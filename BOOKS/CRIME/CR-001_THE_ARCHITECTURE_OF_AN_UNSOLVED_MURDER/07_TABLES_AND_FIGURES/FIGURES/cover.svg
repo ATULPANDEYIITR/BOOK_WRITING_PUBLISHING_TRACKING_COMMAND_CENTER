@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="2550" viewBox="0 0 1650 2550">
+<rect width="1650" height="2550" fill="#101316"/>
+<rect x="95" y="95" width="1460" height="2360" fill="none" stroke="#bda77e" stroke-width="5"/>
+<g fill="none" stroke="#9a8765" stroke-width="5" opacity=".75">
+<path d="M240 420 H1410 V990 H1120 V1330 H1410 V2010 H240 Z"/>
+<path d="M240 720 H780 V990 H1120"/>
+<path d="M780 420 V720 M780 990 V1330 M780 1330 H1120"/>
+<path d="M1120 1330 V1620 H1410 M1120 1620 H780 V2010"/>
+<path d="M240 990 H470 V1330 H240"/>
+<path d="M470 990 V1330 M470 1330 H780"/>
+<path d="M1410 990 V1150 M1410 1620 V1800"/>
+</g>
+<g fill="none" stroke="#d1b88a" stroke-width="12">
+<path d="M780 720 V870"/>
+<path d="M1120 1330 V1475"/>
+<path d="M470 990 H600"/>
+</g>
+<path d="M785 870 L785 945" stroke="#b64035" stroke-width="8" stroke-dasharray="18 18"/>
+<g fill="#e9e1d2" font-family="Georgia,serif" text-anchor="middle">
+<text x="825" y="1720" font-size="105" letter-spacing="4">THE ARCHITECTURE</text>
+<text x="825" y="1850" font-size="105" letter-spacing="4">OF AN UNSOLVED</text>
+<text x="825" y="1980" font-size="105" letter-spacing="4">MURDER</text>
+<text x="825" y="2190" font-size="55" letter-spacing="12">ATUL PANDEY</text>
+</g>
+<g fill="#bda77e" font-family="Georgia,serif" font-size="26" letter-spacing="4">
+<text x="180" y="300">A NOVEL OF MEMORY, EVIDENCE AND SILENCE</text>
+<text x="180" y="2320">ROOM 17 / ACCESS / THE MISSING RECORD</text>
+</g>
+</svg>
