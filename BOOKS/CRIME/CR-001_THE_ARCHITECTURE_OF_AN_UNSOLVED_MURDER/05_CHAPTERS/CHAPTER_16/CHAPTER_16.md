@@ -342,6 +342,51 @@ The wall had not moved.
 The records had.
 
 
+The municipal records department asked Ira to explain how the corrected plan should be filed. The existing system had no category for an approved drawing that had later been shown to be incomplete. The records officer suggested that the 2008 plan be marked superseded. Ira said that would be misleading because the plan remained part of the historical record and had been used by several departments.
+
+She recommended that the plan remain unchanged but carry a cross-reference to the measured survey. The catalogue should state that the drawing was an approved plan prepared for the insurance file, that its dimensions did not match the current measured building, and that the service passage had not been shown.
+
+The records officer asked whether the plan should be withdrawn from the public catalogue.
+
+Ira said no. It should remain available with the qualification. A person studying the history of the building would need to see how the official description had changed.
+
+The archive director agreed. The new catalogue entry would include a short chronology and a link to the original sources. It would not alter the drawing itself.
+
+The decision was discussed at a technical committee meeting. The municipal engineer said that a corrected plan could create confusion if users did not understand which version was current. Ira said that was why the source and date had to be visible. The current measured survey would be the reference for present work. The 2008 plan would remain a historical record.
+
+The committee adopted the recommendation.
+
+A month later, a contractor submitted a proposal to adapt the former records wing. The proposal used the old 2008 dimensions. Ira returned it and requested that the contractor use the new measured survey. The contractor said the old plan had been approved by the municipality. She replied that the municipality had now issued a measured correction.
+
+The contractor revised the proposal.
+
+The new process prevented the wrong dimension from being copied into another project. It also showed that the error had not been confined to the police investigation. The same plan had been used for insurance, demolition, and adaptation work. The correction had practical consequences.
+
+The archive director asked Ira to prepare a note explaining why the old plan should remain visible. She wrote that the plan had been part of the administrative record and that later users needed to know how it had been relied upon. Removing it would hide the history of the error. The correct approach was to preserve the source and attach a clear explanation.
+
+The note was added to the catalogue.
+
+Devika said that this was the first time she had seen a municipality preserve a wrong drawing because the mistake itself mattered.
+
+Ira said the drawing was not necessarily wrong when it was prepared. It had been accepted as a record without a verified site measurement. Its later use had extended beyond its original purpose.
+
+The wording was reviewed by the legal officer. He asked that the catalogue not state that any individual had intentionally falsified the plan. The final note described the discrepancy and the document history without assigning motive.
+
+The public catalogue now showed four versions of the wall. A user could open the original plan, the renovation sheet, the approved plan, and the current survey. The differences were not hidden.
+
+The change also helped the police inquiry. The prosecutor could now refer to a stable public record showing the plan history. The official copy did not need to be replaced or altered. The supplementary report could cite the measured survey and the catalogue note.
+
+Samar asked whether the new plan could be treated as an independent source.
+
+Ira said it was a current measurement of the building. It was independent of the old plan in the sense that it had been measured again. It did not independently establish the condition of the wall in 2008. That historical question still depended on the drawings, photographs, and witness accounts.
+
+The distinction was added to the report.
+
+The old plan had been corrected without being erased.
+
+The record now preserved the error and the method used to identify it.
+
+
 
 ---
 
