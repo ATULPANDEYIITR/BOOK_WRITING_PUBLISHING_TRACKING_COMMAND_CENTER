@@ -88,7 +88,87 @@ It was not a solution.
 
 It was the first account that did not pretend to be one.
 
+Leela Thomas began her review with a list of what she did not have.
+
+There were no original scene negatives. There was no reliable record of the exact position of the chair before the first responders entered. The clock had been photographed after the room was opened, but its prior working condition was unknown. The floor stain described in the inventory had no preserved sample. The medical report lacked its annexures. The chain-of-custody register contained an uninitialled correction. The room had been exposed to rainwater and several people before the scene was fully documented.
+
+She wrote the list on one page and put it at the front of the file.
+
+Samar read it and asked whether the omissions meant that the old investigation had been invalid.
+
+"No," Leela said. "They mean the record has limits. A court or investigator has to assess the case on what can be supported, not on what we wish had been preserved."
+
+She asked to see the room in its current condition. Ira walked her through the corridor and showed her the place where the chair had stood in the old photograph. The floor had been repaired. The table was gone. The wall paint had changed. A small screw hole remained near the skirting.
+
+Leela looked at the scene images again. She asked which of them were originals and which were copies. Samar could not tell her with confidence. The station archive contained printed photographs, while the district record room held scanned versions. Some had been copied more than once.
+
+Leela did not attempt to identify dust patterns from those images. The resolution was too poor, and the camera angles were not recorded. She did note that the chair's feet looked cleaner than the surrounding floor in one photograph. It could mean the chair had been moved recently. It could also be the effect of light, shadow, or the cleaning that took place after the room was opened.
+
+"Is that a clue?" Ira asked.
+
+"It is an observation. A clue is what you do with it after checking the alternatives."
+
+She asked the police to locate the officer who had photographed the room. He was retired and living in another district. Samar arranged an interview. The officer remembered taking photographs but said the film had been processed at a local studio. He could not recall who collected the negatives. The studio had closed years earlier.
+
+Leela asked whether the camera had been loaded with one roll or two. The officer did not know. He had been assigned a camera and told to record the room. He had not kept a separate log.
+
+"Did you photograph the eastern wall?" Samar asked.
+
+"I think so."
+
+"Why does the file not contain that photograph?"
+
+The officer shrugged. "Maybe the photograph did not come out."
+
+The answer did not satisfy anyone, but it was not evidence of a cover-up. The officer could not remember every frame taken eighteen years earlier. Leela recorded the answer as a recollection, not a verified explanation.
+
+They then examined the preserved key ring. It had been returned to the station archive in a cardboard box. The tag carried a number, but the key itself had no unique mark. The lock had since been replaced. No comparison could establish whether the key had opened the door in 2008.
+
+Leela explained that an item could remain physically present and still lose much of its evidential value if its history was incomplete. A key without a reliable transfer record was not useless. It simply could not answer every question asked of it.
+
+The report would have to distinguish between material that was examined directly and material known only through old descriptions. She created four sections: original items available, copies available, documents describing missing items, and recollections about material that could not be located.
+
+Ira asked whether the paper fragment recovered from the service chamber might have been moved by the rain.
+
+"That is possible," Leela said. "We should not assume it was placed there by the person who used the passage. It could have entered through the service opening, been stored in the wall, or been moved during a later repair."
+
+"Can its age be established?"
+
+"Not precisely from appearance. We can examine the fibres and printing, but that may identify a type of paper or document. It will not tell us who put it there."
+
+The fragment was examined under magnification. It contained part of a printed heading and a faint line of blue ink. The visible letters could have belonged to an administrative form. The paper had been folded before it became trapped in the recess. There was not enough text to identify the document.
+
+Leela photographed both sides and asked the laboratory to preserve the fragment between protective sheets. She did not permit the team to unfold it further because the fibres were fragile.
+
+The forensic report was careful. It said that the paper fragment was consistent with a printed administrative document and that its condition suggested prolonged exposure to a dry and dusty space. It did not assign a date, an author, or a connection to the River Register.
+
+Samar looked disappointed.
+
+"You wanted it to be a page from the missing ledger," Ira said.
+
+"I wanted one thing to connect the passage to Dev."
+
+"That is not what it says."
+
+"I know."
+
+Leela closed the file. "You have a physical feature that changes the scene description. You have documents that establish a missing register. You have records showing that Dev was searching for it. That is not nothing. It simply is not a complete account of the death."
+
+She gave them a copy of the report and asked them not to quote the fragment without the qualifications.
+
+That evening, Ira returned to Room Seventeen and looked at the floor. The old stain was no longer visible. The plaster had been repaired, and the boards had been replaced. The chair's position could not be reconstructed from the surviving photograph. The dust had been swept away many times.
+
+She realised that the building could preserve a route and lose the marks left by a person. It could show how movement was possible without revealing who had moved. A measured drawing was not a time machine. It was a description of the structure at the moment of survey, linked to older documents whose reliability had to be assessed.
+
+Leela's report contained a sentence Ira copied into her notebook: "Absence of a recoverable trace should not be converted into evidence that the event did not occur."
+
+It was a warning in both directions.
+
+The missing photograph did not prove there had been no second entrance. The hidden passage did not prove it had been used.
+
+The room was beginning to tell a more complicated story, but it was not speaking for the dead.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
