@@ -181,7 +181,72 @@ She thought of the phrase that appeared in the newspaper report: "The clock stop
 
 It was a memorable sentence. It was also unsupported.
 
+Pawan Singh had been a junior clerk at Kesar House in 2008. He was twenty-three at the time and had left the municipal service two years later to work in a private accounts office. Samar located him through the personnel register. Pawan remembered Dev, but he did not remember the death in the way the police file described it.
+
+He said he had stayed late to complete a list of old property references. The rain had disrupted the office telephone. He had left through the front gate just after eight. He remembered seeing a vehicle in the courtyard, but he could not identify the driver. He remembered a man near the plan room, but he believed it might have been an engineer.
+
+"Did you see Bedi?" Samar asked.
+
+"I saw many senior officers."
+
+"On that night?"
+
+"I think so. I cannot be certain."
+
+Pawan said the front corridor light had gone out briefly. The generator started, but the eastern wing remained dark. He had used a torch to collect his papers. The clock in Room Seventeen had often stopped, and Dev kept a small wristwatch in his desk drawer.
+
+"Did you see the clock that night?"
+
+"No."
+
+"Did you hear a knock?"
+
+"I heard a sound near the rear stair. It might have been the metal shutter."
+
+"How many knocks?"
+
+"Three, perhaps. I cannot be sure."
+
+Samar asked whether he had told the police in 2008. Pawan said he had been asked whether he had seen anyone in the building after office hours. He said he had seen an engineer and a vehicle. He did not know whether that detail had been entered in the statement.
+
+The file contained no record of the vehicle.
+
+Pawan said that the office had a visitor book, but it was often filled in at the end of the day. Senior officers did not always sign it. The book was kept at the front desk and sometimes moved to the registry counter when the caretaker was busy.
+
+"Who had access to it?" Samar asked.
+
+"Anyone who asked."
+
+"Was there a record of the master key?"
+
+"I don't know."
+
+The interview did not establish that Bedi had been present at a particular time. It did add a possible sighting of a vehicle and an unidentified engineer. Samar asked Pawan to review the written statement. Pawan corrected the time he had left and marked the rest as uncertain.
+
+They then requested the old visitor book. The archive found a partial volume. Several pages had been removed. One page listed a vehicle number but no name. The date was difficult to read. A second entry referred to an engineering meeting, but the meeting number did not match the schedule.
+
+The transport department could not locate a vehicle record from the number. The municipal garage had a maintenance list with a similar number, but it could not be matched confidently.
+
+The chronology now included several possible movements, none of which could be placed with certainty. The station diary gave exact times for the call and patrol arrival. Pawan's recollection gave an approximate departure. The visitor book was incomplete. The clock could not be trusted. The power interruption was recorded, but its duration was unknown.
+
+Samar prepared a timeline with ranges rather than a single sequence. He marked what was established and what remained conjectural. The prosecutor asked that the timeline not be used to state a precise time of death.
+
+Ira studied the document and noticed that the official story had depended on a clock reading that had never been checked. The room had been treated as locked at 10:52 because the hands appeared to show that time. The watchman had called at 11:23. The patrol arrived at 11:41. Everything between those points had been compressed into a single account.
+
+Pawan's statement did not solve the missing time. It made the gap visible.
+
+He asked Samar whether the police would protect him if he had to give evidence. Samar said that any protection request would be considered under the applicable process. He said the statement would be recorded accurately and that Pawan would have an opportunity to review it.
+
+Pawan agreed to sign.
+
+Before leaving, he said that Dev had once told him not to trust a time written on a wall clock unless the person writing it had checked the battery. Pawan had laughed at the remark. He had not remembered it until Samar asked about the clock.
+
+The detail made Ira smile. It also reminded her that ordinary conversations could be remembered long after their original context had disappeared.
+
+The missing minute was not a mystery that could be solved by choosing the most convenient time. It was a gap that had to remain a gap until the evidence could narrow it.
+
 The missing minute was not a mystery that could be solved by looking harder at the clock. It was a gap in the record that had been filled by a story people found convenient.
+
 
 ---
 

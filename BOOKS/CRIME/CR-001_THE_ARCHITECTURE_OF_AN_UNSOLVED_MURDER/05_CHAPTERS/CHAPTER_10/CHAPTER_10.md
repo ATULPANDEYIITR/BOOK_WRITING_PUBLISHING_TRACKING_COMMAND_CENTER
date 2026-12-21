@@ -166,7 +166,48 @@ It was a warning in both directions.
 
 The missing photograph did not prove there had been no second entrance. The hidden passage did not prove it had been used.
 
+Leela asked the police to bring every surviving item from the original inventory into one room. The exercise was not an attempt to recreate the crime scene. It was an attempt to reconcile the item numbers and identify what had survived.
+
+The first box contained the key ring, a broken pencil, and a paper label. The second contained a copy of the medical report and a folded sheet with handwritten dimensions. The third contained a small envelope that had no seal record. The label on the envelope carried a number that appeared in the dispatch register but not in the laboratory register.
+
+Leela set out the items on separate clean sheets. She photographed each before opening its protective packaging. The key ring was examined for corrosion and markings. The pencil was checked for a name or a distinctive break. The paper label was studied under magnification. None of the items yielded a reliable link to a particular person.
+
+The broken pencil had a small strip of blue paint on one side. Ira asked whether it could have come from the service panel. Leela said the paint could be compared with samples from the building, but a match would not establish when the transfer occurred. The pencil might have been on the desk for years. The room had been cleaned and repainted since the death.
+
+The paper label had two partially legible letters. It might have been attached to a document bundle, but the record did not show which one. The number on the envelope might have been a dispatch reference or an evidence number. The original register that could explain it was missing.
+
+Samar asked whether the items could be used to reconstruct the room.
+
+"Only in a limited way," Leela said. "We can identify what the inventory says was collected. We cannot assume every item was in the same position before the room was entered."
+
+She compared the old scene photographs with the inventory list. One photograph showed the desk after the chair had been moved. Another showed the window. No photograph showed the key ring where it had first been found. The item register did not state whether the key had been picked up before it was photographed.
+
+The chain-of-custody records contained one transfer entry signed by a constable and another signed by a clerk. The times were written in the same ink. The handwriting differed. The file did not explain who had prepared the labels.
+
+Leela made a table showing the source of each item and the limits of the surviving record. She advised that the current examination should not be described as a re-analysis of the original scene. It was a review of surviving materials under present conditions.
+
+Samar asked whether the absence of a reliable forensic result weakened the case against Bedi.
+
+"It weakens any claim that depends on a physical trace we do not have," Leela said. "It does not prove the opposite. It tells you which arguments cannot be made."
+
+The distinction was difficult for the family. Ramesh Malik asked why the police could not simply use the recovered register and the new plans to charge someone. Samar explained that the documents showed that Dev had been examining discrepancies and that the room had another route. They did not independently prove who caused the death.
+
+Ramesh said that the city had spent eighteen years protecting the wrong person.
+
+Samar did not challenge his anger. He said the new material would be submitted to the prosecutor. The decision to charge would depend on whether the evidence could support the allegation in court.
+
+Leela's final review included a paragraph about the limits of retrospective reconstruction. The old scene had been disturbed by water, movement, and incomplete documentation. Modern testing could not restore missing photographs or create a reliable time of death. The report did not accuse the first officers of misconduct. It described the evidence they had preserved and the gaps that now remained.
+
+Ira read the report and noticed that it did not use the phrase "no evidence". It used "no recoverable material sufficient to support that conclusion". She appreciated the difference.
+
+The room had been full of objects. The file contained few that could speak with certainty.
+
+The recovered plans and register had made the inquiry larger. The forensic review had made the claims narrower.
+
+Both were necessary.
+
 The room was beginning to tell a more complicated story, but it was not speaking for the dead.
+
 
 ---
 

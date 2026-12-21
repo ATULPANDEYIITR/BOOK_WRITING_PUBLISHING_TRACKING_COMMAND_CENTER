@@ -152,7 +152,64 @@ When she returned to Kesar House, she found the survey room empty except for the
 
 Another dimension was wrong.
 
+The thirty-seven blue-triangle entries became the focus of a working group. The group included the archive director, a land-records officer, an accounts representative, and two members of the residents' association. Ira attended to explain the cross-reference table. Samar attended because some documents were part of the old murder inquiry.
+
+The group agreed that each household should be checked against four sources: the original parcel map, the relocation schedule, the payment voucher, and the receipt or acknowledgement held by the family. A fifth source would be added where a parcel had been revised after the road survey.
+
+The first three cases were straightforward. The parcel number had changed, but the correction slip survived. The payment amount matched the receipt. The public schedule had not been updated, which explained the apparent discrepancy.
+
+The next set was more difficult. Two households had the same surname and similar first names. The payment voucher showed one amount, while the receipts showed two different amounts. The land map identified the plots but not the occupants. The accounts officer said the entries might have been combined during a transfer.
+
+The residents' representative objected. She said the families had never been told that their records had been combined. The officer replied that the paperwork did not show whether the payment had been split.
+
+Aamir asked why the government had a record of paying money that the family did not remember receiving.
+
+The officer said a receipt should exist.
+
+Zubeida produced her folded slip. It was not the original receipt but a copy supplied after the relocation. The amount was lower than the approved figure. The officer said the difference might reflect a deduction. The deduction code was not explained in the register.
+
+The lawyer asked for the rule under which the deduction had been applied. The officer said the rule could be found in the relief department's circulars. The archive director asked for the circular number.
+
+Nobody had it.
+
+The working group did not accept the entry as resolved. It marked it "supporting authority missing".
+
+The process was slow because the records had not been designed for a later reconciliation. The maps used one numbering system, the payment schedules another, and the family receipts a third. The register had linked them through a handwritten cross-reference. Without it, the connection had to be reconstructed.
+
+Ira created a digital table, but she preserved the original paper references. She did not replace a blank field with an assumption. If the voucher was missing, the cell remained blank. If the name differed, both spellings were retained. If a correction was suspected but not documented, it was flagged for review.
+
+The table became a public record of uncertainty. It showed which entries were resolved, which required further documents, and which could not be assessed because the supporting material had been lost.
+
+A local councillor asked whether the register would lead to compensation for every household.
+
+Ira said that the register was a source document, not an automatic award. Each family would need to pursue the relevant claim. The municipal authority would have to assess the individual records and apply the current legal process.
+
+The councillor said that sounded like another delay.
+
+Zubeida replied that it was better than being told all the money had been paid when nobody could show the voucher.
+
+The working group agreed to publish the names of the households only with the affected families' consent. Some families wanted their entries public. Others did not. The archive prepared redacted extracts where necessary.
+
+The River Register had been hidden because Dev believed it needed protection. Its recovery now required a different kind of protection: preventing a public record from exposing families to unwanted attention.
+
+Ira asked the archive director whether the original should remain sealed indefinitely.
+
+He said the original would remain in secure storage, but a certified copy could be consulted. A catalogue note would explain the condition of the document and the limits of the reconciliation. The archive would not alter the entries to make them match later paperwork.
+
+The decision was important to Nandita. She had spent her career correcting names. She wanted the original spellings to remain visible even when a later record used a different version.
+
+"Do not erase the first entry to make the last one look clean," she said.
+
+Ira placed the sentence in the meeting minutes.
+
+The names in the River Register had not been restored to the land they lost. The records could not do that. But the families were no longer being asked to rely on a summary that contradicted their receipts.
+
+The ledger had returned to public view.
+
+The questions it contained were now attached to the people who had the right to ask them.
+
 The River Register had not been the only thing Dev had stored in a place the official inventory did not describe.
+
 
 ---
 

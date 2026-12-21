@@ -210,7 +210,52 @@ For the first time, she began to consider that the false plan might not have bee
 
 The blue signature was not simply a name at the bottom of a page.
 
+Farid's signature was compared with a set of original drawings from the municipal archive. The document examiner asked for samples that were close in date and made under similar conditions. A signature from a passport application would have been useful for identity, but less useful for comparing the pressure and rhythm of a working drawing. Ira supplied three sheets from 2007 and two from 2009. The originals were photographed and returned to the archive under a receipt.
+
+The examiner described the characteristic features: the short entry stroke of the F, the open upper loop of the R, and the slight hook at the end of the surname. The working section and the official plan were consistent with the same writer. The examiner could not say why the two drawings differed. Authorship was one question. Intention was another.
+
+Ira asked whether the paper could be dated. The examiner said the watermark and sheet type were consistent with the period, but the paper could have been stored for years before use. The blue ink could be compared with samples, but no laboratory method would assign a precise day to the signature.
+
+The report was careful and short. It supported the view that Farid had drawn both plans. It did not explain why he had signed an official drawing that omitted a route shown in his working section.
+
+Samar asked whether the two sheets could have been prepared for different purposes. The examiner said that was possible. One might be a working record; the other a formal plan prepared from instructions. The differences were not necessarily evidence of forgery. The documents could be genuine records of two different decisions.
+
+Ira found this more difficult than a simple accusation. Her father had not been replaced by a stranger's signature. He had signed the plan himself.
+
+The municipal engineering office supplied a second set of drawings from a later insurance file. The file contained the official plan but not the working section. It also contained a note that the records wing had been inspected after the renovation. The note had no attached photograph or measurement. The officer who signed it had retired and could not be located.
+
+The insurance file had therefore repeated the official description without showing how it had been verified. The line on the plan had acquired authority through use.
+
+Ira prepared a document comparison sheet. Each version was listed by date, source, purpose, and feature. The sheet did not label any drawing false. It described the disagreement: the 1964 plan showed a service recess; the 1998 renovation plan showed a removable panel; the 2008 official plan showed a continuous wall; Farid's working section showed the route as accessible.
+
+Samar asked her to add the police sketch.
+
+The first sketch showed one entrance. The second showed the recess crossed out. The red correction had not been attributed to a named person.
+
+Six documents now described five versions of the same wall.
+
+The investigation did not need another opinion about what Farid had intended. It needed the records that had caused the official plan to be accepted. The completion certificate and the inspection photographs remained missing.
+
+Ira visited her aunt and showed her the comparison sheet. Her aunt read the dates and stopped at the 2008 plan.
+
+"Your father came home angry that week," she said. "He said they wanted him to sign something he had not measured."
+
+"Did he say who?"
+
+"He said the engineering office."
+
+"Did he refuse?"
+
+"He said no at first. Then he went back."
+
+The recollection did not establish the order of events. It did suggest that Farid's decision had involved more than a routine drawing. Ira recorded the conversation as a family recollection, with the date it was given and the limits of the aunt's memory.
+
+The blue signature remained the same. The two drawings remained different.
+
+For the first time, Ira stopped asking which one was her father's true work. They were both his work. The question was why he had allowed one to stand in the official record while keeping the other outside it.
+
 It was the trace of a decision that her father had never explained.
+
 
 ---
 
