@@ -340,6 +340,45 @@ The wall was not the only thing that had been measured incorrectly.
 The authority of the drawing had been measured by how many offices accepted it, not by whether anyone checked it.
 
 
+The insurance company's regional archive agreed to review the original property file. A records officer named Nisha Varma brought the box to a meeting room and checked the seal in front of Ira and Samar. The box contained the 2011 risk report, a copy of the 2008 approved plan, a maintenance schedule, and several photographs of the building's exterior.
+
+The plan was not the original sheet. It was a large-format reproduction with a faint photocopy shadow along one edge. The signature and approval stamp appeared to have been reproduced with the drawing. The insurance file did not include a covering letter identifying who had supplied it.
+
+Nisha searched the index. The file had been received from the municipal engineering office. The receipt listed "building plan and condition report". It did not list the drawing's date or author. The insurer had assigned its own document number and stored the plan under the property reference.
+
+Ira asked whether the company had inspected the internal rooms.
+
+Nisha said the inspection report focused on roof condition, fire risk, electrical systems, and external access. The surveyor had not been asked to verify every internal wall. The plan was used to identify the property and estimate its usable area.
+
+The report had later been supplied to the demolition department because it was the most recent plan held by the insurer. The demolition department had copied the plan into its project file. It had not sent a surveyor to remeasure the records wing.
+
+The chain showed how a drawing could acquire authority through repeated use. The insurance office had relied on the municipal plan. The demolition office had relied on the insurance file. The heritage board had received the demolition plan as the current record. None of those offices had independently verified the eastern wall.
+
+Nisha asked whether the insurer should correct its record. Ira said the company should not overwrite the old plan. It should add a note that the plan was a supplied reproduction and that the internal layout had not been independently surveyed.
+
+Nisha agreed. The new note was placed in the file with the current measured survey as a separate document. The earlier plan remained unchanged so that future readers could see what the insurer had received.
+
+Samar asked whether the company had retained correspondence with Bedi's office. Nisha found an email printout from 2011 requesting the latest approved plan. The sender was a municipal clerk. The reply stated that the approved plan was attached. No site-inspection report was included.
+
+The email did not show who had prepared the attachment. It did show that the insurer had not requested an independent internal measurement.
+
+Ira asked whether the attachment could have been the same reproduction used by the police. The file did not contain a checksum or a document identifier linking the two copies. The images were similar, but that was not enough to establish that they came from the same original.
+
+The company agreed to preserve the email and the attachment as part of the insurance record. The archive supplied a certified copy to Samar.
+
+The document chain now contained a further link: the municipality had supplied an approved plan to the insurer, and the insurer had used it as a base. The original source remained unknown.
+
+Nisha asked whether the insurance company was being accused of anything.
+
+Ira said no. The file showed the scope of the survey and the source of the plan. The problem was that later users had treated the copy as a measured record of the whole building.
+
+Nisha said that the distinction should be written clearly in the report.
+
+It was.
+
+The plan was retained as evidence of what the insurer had been given, not as proof of what the building contained.
+
+
 
 ---
 
