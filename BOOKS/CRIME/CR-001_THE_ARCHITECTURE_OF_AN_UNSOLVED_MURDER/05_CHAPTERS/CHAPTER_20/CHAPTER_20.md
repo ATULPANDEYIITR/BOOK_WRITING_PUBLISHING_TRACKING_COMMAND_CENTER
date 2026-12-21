@@ -260,6 +260,85 @@ She had not identified a killer. She had corrected a statement that had misrepre
 
 The window remained open a little that night. The courtyard was quiet. Nandita looked at the glass and saw only her own reflection. She did not confuse it with a person outside.
 
+Nandita's daughter, Rupa, came to the city for the archive exhibition with a small notebook of her own. She had written down the dates her mother had mentioned and the names of people who had appeared in the old case file. She wanted to understand why the family had carried the photograph for so long and why Nandita had not spoken more clearly before.
+
+They met Ira at the public library. Nandita brought the original photograph envelope, now empty, and the certified copy of her latest statement. She said she wanted Rupa to read the statement before seeing the building.
+
+Rupa read it carefully. She asked why her mother had said that the figure might have been Bedi if she could not see the face.
+
+Nandita said she remembered the ring and the way the man held his hand. She had seen Bedi in the building before. She had also seen the public photograph. She could not be certain which memory had influenced the other.
+
+Rupa asked whether she had told the police that at the time.
+
+"I told them I could not identify him. The statement said something else."
+
+"Why did you sign it?"
+
+"I trusted the officer to record what I said."
+
+Rupa looked at the copy. She said the statement was the sort of document that could follow a person for years. Nandita replied that it had.
+
+They visited Kesar House after lunch. Nandita showed Rupa the upper landing and the window. From there, the courtyard could be seen, but the rear stair was partly hidden. Rupa stood where her mother had stood and looked down. The light was different. The glass had been replaced. The courtyard had been repaired.
+
+"Could you identify someone from here?" Rupa asked.
+
+"Not in the rain. Not from that distance."
+
+"Then why did you remember Bedi?"
+
+"Because I had seen him there before. Because I wanted the memory to make sense. Because everyone kept asking me the same question."
+
+Rupa asked whether the photograph had influenced her.
+
+Nandita said it might have. She had looked at the picture many times. She could no longer separate the original memory from the later image with complete confidence.
+
+Ira listened and asked whether Nandita wanted to add anything to the statement.
+
+Nandita said no. The statement already recorded her uncertainty. She did not want to add more speculation.
+
+Rupa asked whether the police would consider her mother unreliable because she had changed her account.
+
+Samar said that the old statement and the new one would both be retained. The difference between them was itself part of the record. The fact that a memory had changed did not prove that the witness was dishonest. It meant that the investigator had to assess the conditions under which the memory had been formed and recorded.
+
+Rupa thanked him. She said that her mother had spent eighteen years worrying that the police would treat her as a liar.
+
+Samar replied that he would not ask her to claim a certainty she did not have.
+
+Later, Nandita walked through the old registry room. She remembered the desk where she had typed catalogue cards and the shelf where Dev kept the transfer book. She said that people often asked why she had not searched the building for the register after the death. She had searched the shelves that she knew. She had not thought to examine the false base of the map chest. The cabinet had never been included in the archive's inventory as a place for documents.
+
+Rupa asked whether Dev had told her where he hid the register.
+
+"No. He told me he had made an index. He said the original was safer somewhere else."
+
+"Did you ask where?"
+
+"I did. He said I should not know."
+
+Nandita remembered being offended by the answer. She had felt that Dev did not trust her. Now she understood that he might have been trying to protect her from being asked questions about a location.
+
+The two women stood near the old cabinet space. Rupa said that she wished her mother had known more.
+
+Nandita said she had known enough to be afraid and not enough to be useful.
+
+The archive guide approached and asked whether they wanted to see the new display. The display included the old plans, the measured survey, and the transfer record. It did not include the photograph. Nandita approved.
+
+Rupa asked whether the exhibition should include her mother's corrected statement.
+
+Nandita said no. The statement belonged in the investigation file. The exhibition should explain the building and the archive, not make her mother part of the public spectacle.
+
+The guide showed them the display note explaining that the service passage had been a records-return feature and that its use on the night of the death was not established. Rupa read it and said the wording was careful.
+
+Nandita said that was the point. The building had been misdescribed once. The display should not do it again.
+
+On the way out, Rupa told her mother that she was glad the statement had been corrected. She said she did not know whether the case would be solved, but she no longer wanted the old wording to stand unchallenged.
+
+Nandita took her hand.
+
+She had not become certain.
+
+She had become able to say what she remembered without apologising for what she did not.
+
+
 
 ---
 
