@@ -4,21 +4,24 @@
 **Book ID:** CR-001  
 **Category:** Crime fiction  
 **Edition:** First manuscript edition, 2026  
-**Status:** Complete 28-chapter draft; editorial and print preflight still required
+**Status:** Full-length expansion in progress; the earlier 25,496-word proof is superseded and does not meet the required minimum
 
 ## Book at a glance
 
 | Measure | Current value |
 |---|---:|
 | Narrative chapters | 28 / 28 |
-| Narrative word count | 25,496 |
-| Working narrative target | 30,000 words |
-| Verified interior PDF | 116 pages |
+| Previous narrative word count | 25,496 (below requirement) |
+| Revised minimum narrative words | 150,000 |
+| Working narrative target | 160,000 |
+
+| Previous proof PDF | 116 pages (below requirement) |
+| Required minimum interior | 500 pages |
 | Page size | 5.5 × 8.5 inches |
 | ISBN | To be assigned |
 | Publisher/imprint | To be selected |
 
-The narrative word count is the count of text inside each chapter's Manuscript section, excluding chapter metadata and production notes. The latest successful GitHub Actions build contains 116 interior pages. The count is measured from the rendered PDF and may change after copyediting or printer-specific typesetting.
+The narrative word count is the count of text inside each chapter's Manuscript section, excluding chapter metadata and production notes. The earlier 116-page proof is retained only as a baseline and is not an acceptable final edition. The manuscript is being expanded and all 28 chapters will be rewritten to meet at least 150,000 narrative words. The release build will fail its quality gate unless the final PDF contains at least 500 pages.
 
 ## Premise
 
