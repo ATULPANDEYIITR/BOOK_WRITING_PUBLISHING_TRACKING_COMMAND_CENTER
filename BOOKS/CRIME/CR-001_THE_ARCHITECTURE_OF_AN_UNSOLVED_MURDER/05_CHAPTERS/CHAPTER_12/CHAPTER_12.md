@@ -261,6 +261,61 @@ The families were now doing the same work.
 The public register had become a starting point, not a conclusion.
 
 
+The land-records officer, Shalini Verma, agreed to review the River Register entries that involved parcel changes. She brought the original survey map book from the land office and explained how the parcel numbers had been assigned after the flood relocation.
+
+The old settlement had been divided into blocks. Each family received a new plot number, and the number was linked to the old parcel through a cross-reference table. When the road alignment changed, some plots were remeasured. The new number replaced the earlier one in the current map, but the old number should have remained in the historical record.
+
+Shalini said that the land office had not always received the correction slips. Some were sent to the archive. Others went directly to the engineering office. The map book was updated when the revised survey was approved. The compensation schedule was updated by a different department.
+
+Ira asked how a family could know which parcel number to use.
+
+Shalini said that the family should receive a new allotment letter showing the old and new numbers. In practice, some letters were delayed. A family might hold a receipt with the old number while the current land record showed the new one.
+
+The River Register contained several such cases. The corrections were not necessarily evidence of wrongdoing. They were evidence that the records had not always been kept together.
+
+Shalini compared the register with the old map book. In two cases, the parcel number had changed because the road was widened. In one case, the new plot was smaller than the original area. The map showed a strip taken for public access. The compensation schedule did not show whether the household had received an additional amount.
+
+The family had a receipt for the original plot but no revised allotment letter.
+
+Shalini said the land office would need to search the old allotment file. It might be in the district record room.
+
+Aamir asked whether the search would take months.
+
+She said it might. The record room had moved twice, and some files had been boxed under the names of the officers who transferred them.
+
+The family was frustrated. They had brought the same papers to different offices for years. Each office asked for another document.
+
+Ira suggested that the working group issue a consolidated list of the missing records, so that the family would not have to start again with every department. Shalini agreed. The list would include the allotment letter, the revised survey, the payment voucher, and any correction slip.
+
+The archive director asked whether the River Register could serve as the master list.
+
+Shalini said it could serve as a guide, but not as a replacement for the official land record. The register was a working document. The land office still had to verify each plot and each legal status.
+
+The group created a document request for each household. Aamir helped his grandmother fill the form. Zubeida asked whether she could authorise him to collect copies on her behalf. The legal-aid officer explained the process and prepared a consent form.
+
+The next week, the land office located a revised survey for one family. The map showed that a portion of the plot had been reserved for a drainage channel. The compensation file included an adjustment for the reduced area, but the family had never received a copy of the calculation.
+
+The discrepancy could now be explained, though the family still had to verify whether the adjustment had been paid.
+
+Another family had no revised survey. The register showed an altered parcel number, but the land office could not locate the supporting document. The entry remained unresolved.
+
+The working group published a progress note. It listed how many cases had been reconciled, how many required payment records, and how many required land maps. It did not identify families who had not consented to public disclosure.
+
+A local councillor criticised the report for making the problem appear smaller than it was. The archive director said the report counted only records that could be checked. It did not estimate the number of families whose documents might have been lost.
+
+Zubeida read the report and said that at least it did not promise that every case had been settled.
+
+Aamir said that was a low standard.
+
+She replied that the city had failed to meet even that standard before.
+
+The River Register was helping the families find their old parcel numbers. It was also showing how many other records had to be found before the claims could be answered.
+
+The book had not only been hidden.
+
+It had been separated from the rest of the system that gave its numbers meaning.
+
+
 
 ---
 
