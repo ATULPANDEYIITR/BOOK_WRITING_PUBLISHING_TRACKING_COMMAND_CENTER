@@ -398,6 +398,71 @@ The last survey had become a survey of a man's memory. It was no more reliable s
 
 It was not yet proof.
 
+Bedi's second interview was conducted at the police office rather than at his home. His lawyer was present. Samar explained that the interview concerned the River Register transfer, the service passage, and Farid Rahman's letter. Bedi was told that he could decline to answer questions that might expose him to legal consequences.
+
+He began by repeating that he had never taken money from the relocation scheme. He said the payment schedules were prepared by the relief section and that engineering had no authority over the accounts. Samar asked whether he had received the River Register. Bedi said he had received maps for technical verification, not the full register.
+
+The transfer form carried his signature.
+
+Bedi said that he had signed for a bundle, but he could not remember whether it contained the original register or working copies. He said the files had been moved between offices during the archive renovation. He asked whether the police could prove that the register had remained with him.
+
+Samar said they were not asking him to prove a negative. They were asking him to explain the transfer and the absence of a return record.
+
+Bedi said the archive should have maintained the record. He denied that he had instructed anyone to keep the register. He said the engineering office had no secure storage for original archive material.
+
+Samar asked why he had signed the form as technical custodian.
+
+Bedi said that the form had been used for several kinds of transfer and that the signature did not mean he personally held every page. The lawyer asked that the statement reflect this explanation.
+
+The interview moved to the service passage. Bedi said the panel had been closed after the renovation. Samar asked whether he had inspected it. Bedi said he had visited the building and believed the work was complete. He could not recall the exact date of the inspection. He could not identify the officer who had prepared the completion report.
+
+Samar showed him the photograph of the panel taken during the renovation. Bedi said he did not recognise the person in the image. He said the panel looked like a routine service closure.
+
+Samar then showed him Farid's working section. Bedi said the drawing might have been made before the final closure. He said Farid was responsible for preparing the approved plan. Samar asked why the approved plan omitted the passage if the physical panel remained removable.
+
+Bedi said a removable panel could still be considered closed for ordinary use. He said the drawing showed the intended arrangement, not every possible method of access.
+
+Ira was not present during this interview. Samar asked whether Bedi remembered Farid raising concerns about the plan. Bedi said Farid had complained about the drawing but had not formally objected. He said the draftsman had been anxious about responsibility and that he had told him to follow the approved instructions.
+
+Samar asked whether he had mentioned Farid's family.
+
+Bedi said he might have told him to consider his responsibilities. He denied threatening him.
+
+The interview then turned to the night of Dev's death. Bedi said he had visited Kesar House during the week but did not remember the precise date. Samar asked whether he had met Dev in Room Seventeen. Bedi said he may have spoken to him in the building, but he did not remember the room.
+
+Samar asked whether he had used the rear stair.
+
+Bedi said he had used the rear stair on many occasions. It was a normal route for engineers entering through the courtyard.
+
+"Did you use it on the night Dev died?"
+
+"I do not remember."
+
+"Did you leave through it after the police arrived?"
+
+"No."
+
+Samar showed him Farid's letter. Bedi said the letter was written many years after the event and that Farid had no reason to be truthful. He said the draftsman had been under pressure and might have misunderstood what he saw.
+
+The lawyer objected to questions about the letter's truth before the handwriting report was complete. Samar said the questions were intended to establish Bedi's response, not to assert that the letter was true.
+
+Bedi denied that he had killed Dev. He said that Dev had been an argumentative clerk and that the old case had been closed after the police investigation. He said the new inquiry was damaging people who had spent their lives serving the city.
+
+At the end of the interview, the lawyer read the statement back. Bedi corrected a date and changed the phrase "received the River Register" to "received documents relating to the River Register". Samar accepted the correction because it reflected Bedi's actual answer.
+
+The interview did not produce a confession. It did establish that Bedi accepted signing the transfer form, had visited Kesar House, knew about the panel closure, and could not identify the person who completed the work. He denied being present on the night of the death and denied leaving through the rear stair.
+
+The statement was signed and placed in the supplementary file.
+
+Afterwards, Samar told the deputy superintendent that the interview had clarified the questions but not resolved them. The deputy asked whether the police would seek another interview. Samar said they would wait for the prosecutor's direction and any new corroborating records.
+
+Ira read the interview summary later. She noticed how many times Bedi had used the phrase "I do not remember". It was not proof that he was lying. A person could genuinely forget an ordinary visit after eighteen years. But the repeated gaps were relevant because his office had been responsible for the plan and the transfer.
+
+The case was no longer a question of whether Bedi knew the building. He did.
+
+The question was what he had done in it, and what could be established beyond his own account.
+
+
 
 ---
 

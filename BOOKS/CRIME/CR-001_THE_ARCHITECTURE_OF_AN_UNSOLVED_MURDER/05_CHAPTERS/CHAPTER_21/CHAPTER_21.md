@@ -198,6 +198,43 @@ The names had brought the families back to the building.
 
 And the map chest was not what its measurements said it was.
 
+The cabinet was moved to the conservation room under a temporary custody record. Ira asked that the movement be recorded from the moment the first drawer was lifted until the cabinet was placed on its supports. The municipal officer thought the request excessive. He said the furniture was not part of the criminal evidence. Ira replied that the discovery had come from a feature of the furniture that the inventory had not described. If the cabinet was moved without a record, the next person might not know which drawer had contained the compartment.
+
+The conservator placed numbered cards beside each drawer. The team photographed the front, side, back, and underside. A small crack near the lower rail was marked on a condition sheet. The false base was not opened again. The screws were left in their original positions until the archive director had authorised the examination.
+
+A question arose over who should hold the key. The municipal property officer said the cabinet belonged to the redevelopment department. The archive director said it had an old accession number and should be treated as archive furniture. Samar said the contents might form part of the supplementary investigation. The three offices had different reasons to claim responsibility.
+
+They agreed that the archive would hold the cabinet, the police would hold the recovered contents under a recorded transfer, and the heritage board would supervise any further opening of the structure. It took two days to write the direction. During that time, the cabinet remained in a locked room with a seal across the door.
+
+Sumer Bedi challenged the arrangement. He said the developer had a right to remove loose furniture under the site handover agreement. The heritage board replied that the discovery had occurred before the handover was complete and that the items might be protected under the preservation direction. The lawyers exchanged letters. The workers waited.
+
+When the seal was finally broken, the conservator and two witnesses were present. The cabinet was placed on a padded table. The false base was lifted under camera. The envelope, index sheet, and key were removed separately. The cotton wrapping around the key had almost disintegrated. The metal was dark with age, but the teeth were intact.
+
+The index sheet contained a small handwritten note on the reverse: "Not in main file. Keep with survey." The handwriting resembled Dev's, but no examiner had yet compared it. The note might have referred to the map chest, the plan room, or a separate survey file. The team did not decide.
+
+Ira returned to the room later that afternoon. She noticed that the cabinet's shadow left a lighter rectangle on the wall. The outline showed how long the furniture had remained in place. It also showed a narrow gap at the bottom, wide enough for a folded sheet to slip behind the rear rail.
+
+She asked the conservator to photograph the gap. A small paper fibre was visible, but no document could be removed without moving the cabinet. The team decided to wait until the cabinet had been examined in the laboratory.
+
+The discovery was already changing the way the building was being read. The cabinet had been listed as furniture. The compartment had been treated as empty space. The index sheet had been absent from the catalogue. None of these things was necessarily deliberate. Together they showed why a survey had to include the objects as well as the walls.
+
+Samar asked Ira whether she thought Dev had hidden the register there.
+
+"I think he knew the cabinet had a compartment," she said. "I don't know whether he placed the register or whether someone else did."
+
+"Could it have been placed there after his death?"
+
+"Yes. We need the paper, the handwriting, and the history of access before deciding."
+
+He nodded. The answer was less satisfying than a theory, but it was the answer the evidence allowed.
+
+At the end of the day, the archive director asked whether the building should remain closed. Ira said the conservation work could continue in other rooms, but the cabinet and survey room should remain protected. The director agreed.
+
+The cabinet had yielded an object. It had not yielded the person who put it there.
+
+That distinction would matter when the story of the discovery reached the newspapers.
+
+
 
 ---
 

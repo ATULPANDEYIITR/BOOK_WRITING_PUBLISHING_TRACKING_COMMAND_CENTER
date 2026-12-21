@@ -210,6 +210,61 @@ The city had to answer them one by one.
 
 Now the figures had to be checked against the lives they were supposed to represent.
 
+The reconciliation committee began to receive requests from people who had not been included in Dev's original list. A retired schoolteacher brought a receipt with a parcel number that did not appear in the register. A shopkeeper said that his father's relocation payment had been made under the name of a relative. A widow produced a letter from the relief office stating that her husband had accepted a new plot, though the family had never moved there.
+
+The committee could not treat every complaint as a result of the River Register discrepancies. It created a separate intake process. Each claimant received a reference number. The staff recorded the documents supplied, the date of the claim, and the office that would review it. The process was slow, but it prevented unrelated matters from being added to the murder inquiry simply because they involved old municipal records.
+
+Aamir volunteered to help digitise the claims. He asked Ira to explain how to preserve a copy without changing the original. She showed him how to scan a document at an appropriate resolution, save an unedited master, create a working copy, and record the source and date. She told him not to improve faded writing in a way that changed the original. If contrast was adjusted, the original scan should remain available.
+
+The families began to compare their records. Some had retained receipts in metal trunks. Others had kept only the number of the plot or the name of the officer who had visited. One man brought a photograph of a relocation camp. A woman brought a school admission form showing that her children had moved to the new settlement in the same month. These documents did not establish compensation. They helped place the family in time and location.
+
+The legal-aid lawyer explained that a claim would need to be supported by the applicable land and payment records. The committee could identify a discrepancy and recommend review. It could not itself order a payment unless it had authority under the relevant scheme. The families were asked to keep their originals safe and submit certified copies where possible.
+
+At one meeting, Sumer Bedi argued that the committee was exceeding its purpose. He said the redevelopment project had no responsibility for historical compensation claims. The residents' representative replied that the developer had asked for the old records building to be demolished and that the discovery had occurred during the demolition preparation. The committee chair told both sides that the claims process was separate from the redevelopment decision.
+
+Sumer asked whether the police had any evidence against his father.
+
+Samar said he would not discuss the investigation in a public meeting.
+
+The chair reminded the participants that the committee was reviewing the public records, not determining criminal responsibility.
+
+After the meeting, Sumer approached Ira. He said that the building's history had become a spectacle. She replied that the families had lived with the consequences long before the story appeared in the newspaper.
+
+"You cannot reverse twenty years," he said.
+
+"No. But the archive can stop pretending the figures are settled."
+
+He said that his father's reputation was being damaged by people who did not understand the project.
+
+Ira told him that the register did not name his father as a thief. It showed discrepancies and an incomplete transfer history. The investigation would assess the rest.
+
+Sumer said that the distinction did not matter to the press.
+
+"It matters to the record," she replied.
+
+The committee issued an interim report. It listed the entries that had been reconciled, the entries awaiting vouchers, and the entries that required a new land measurement. It did not calculate a total loss. The report explained that the surviving documents were incomplete and that the families should receive individual reasons for each decision.
+
+The report also recommended that the archive retain a public index of all documents transferred out of the River Relocation collection. The index would record the date, receiving office, responsible officer, expected return date, and actual return. If a file was missing, the catalogue would say so.
+
+Meera Bhasin reviewed the recommendation and said it was the sort of control she wished had existed in 2008. She did not claim that it would have prevented the disappearance. It would have made the absence easier to identify.
+
+The residents' association asked for the old relocation maps to be displayed in the new community centre. The archive agreed to provide facsimiles. Ira prepared a simple map showing the riverbank before the flood, the relocation blocks, and the later road changes. She included a note that the boundaries were reconstructed from surviving records and should not be treated as a modern cadastral survey.
+
+At the unveiling, Zubeida stood beside the map and found the location of her old house. She did not touch the paper. She asked whether the road widening had taken part of the original plot.
+
+Ira said the old map suggested that it had, but the exact boundary would need to be checked against the survey records.
+
+Zubeida nodded. "At least now somebody is saying what they know and what they do not."
+
+That evening, the archive director told Ira that the committee's work would continue after the murder inquiry had ended. The register had exposed a public records problem that had no reason to disappear with the criminal case.
+
+Ira agreed. The recovery of a document could not be measured only by whether it solved the mystery. It could also be measured by whether people whose names had been left in the margins could finally ask for the original entry and receive an answer.
+
+The city had not returned every payment.
+
+It had begun to return the names to the record.
+
+
 
 ---
 

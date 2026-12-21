@@ -170,6 +170,47 @@ The dead man had been trying to keep the record complete.
 
 It had been protected by the fact that nobody had been looking closely enough at the drawers.
 
+The register was not read from the first page to the last. The conservator began with the condition assessment. The binding had loosened near the spine. Several sheets had folded corners. The blue ink on some entries had bled where water had touched the paper. A small number of pages carried pencil marks that could have been made later. The document needed to be stabilised before a full examination.
+
+A conservation plan was prepared. Each section was assigned a number. The pages were photographed in sequence, and the images were linked to the physical folio numbers. Where a page could not be turned safely, the conservator recorded the reason. No missing page was silently renumbered. A gap remained visible in the digital copy.
+
+The first readable section listed households by original parcel number. The names were written in two scripts. Some had been corrected. The second section contained relocation plots, with reference lines connecting the old and new surveys. The third section contained payment figures, receipts, and remarks. The last section was a list of disputed entries.
+
+The thirty-seven blue triangles were not the only marks. There were red circles, short vertical lines, and small initials. Dev had used the symbols consistently within some sections but not others. The legend page was missing. The archive had a copy of an earlier legend, but its date predated the register.
+
+Ira asked the conservator to photograph the marks at high resolution. A research assistant created a symbol index, recording each mark without assigning it a meaning. The assistant later compared the index with Dev's working notes. Some triangles appeared beside entries where the household name differed across documents. Some appeared where the parcel measurement had changed. Others were beside entries where a payment receipt was absent.
+
+The marks appeared to mean "review this entry", but the exact criteria remained uncertain.
+
+Samar requested that the register be compared with the treasury vouchers. The accounts office supplied a digital export of the payment ledger, but the file contained only summary entries. The original vouchers were in a separate archive. The export used a different set of household identifiers. A matching exercise would have to be done carefully.
+
+Aamir offered to help because he had already built a spreadsheet from his grandmother's papers. The archive director agreed, provided that Aamir worked from certified copies and did not alter the source data. He created a matching table with separate fields for the name as written, the parcel number, the payment reference, and the receipt held by the family.
+
+The first comparison produced a result that surprised him. One household appeared to have received two payments. The register showed one payment. The treasury ledger showed two. The family receipt showed one. The second payment might have been a correction, a duplicate, or a payment to a different person with a similar name.
+
+Aamir did not mark it as fraud. He added a note: "Recipient to be verified."
+
+The next case showed the reverse. The register listed a payment, but the treasury ledger had no matching entry. The family receipt showed a smaller amount. It was possible that the payment had been made through a different code, but the supporting record was missing.
+
+The reconciliation was becoming more complex, not less. The recovered register had been a bridge between systems. It had not been designed as an audit report. It contained corrections made at different times and by different clerks. The figures had to be interpreted in the context of the rules that applied when the scheme was administered.
+
+The legal-aid lawyer advised the families not to assume that every discrepancy would produce a compensation award. Some claims might be time-barred. Some might require additional evidence. Some differences might be explained by the way the plot had been measured. The families were angry, but they appreciated being told the limits before making a claim.
+
+The archive director asked Ira to prepare a short public guide explaining how the register could be consulted. She wrote that readers should use the original folio reference, preserve the spelling shown in the register, and compare the entry with the corresponding map and payment schedule. She warned that the register was a historical record, not a final determination of legal entitlement.
+
+The guide was published with the archive catalogue. The first request came from a family whose name did not appear in the public schedule at all. They had been moved after the flood but were not listed in the recovered register. Their receipt carried a different programme code. The archive asked them to provide a copy so the record could be searched under the correct scheme.
+
+The register had solved one problem by making another visible: the relocation records had never been held in one complete place.
+
+Dev had known that.
+
+His notes showed that he was not only looking for missing money. He was trying to understand how a household could be assigned to one parcel in the land office, another in the relief section, and a third in the archive.
+
+The register was a partial map of an administrative system that had changed while people were still living through it.
+
+Its recovery gave the city a beginning, not a final answer.
+
+
 
 ---
 
