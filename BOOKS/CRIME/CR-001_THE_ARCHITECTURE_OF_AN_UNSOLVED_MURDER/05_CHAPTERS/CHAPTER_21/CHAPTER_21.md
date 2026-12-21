@@ -297,6 +297,35 @@ The mystery was not how the cabinet had been built.
 It was who had used it and when.
 
 
+The archive curator asked Ira to review the cabinet display after the first month of public access. The glass panel had accumulated fingerprints on its outer surface, and one of the labels had begun to curl. The cabinet itself remained stable. The false base was not visible to visitors, but a small diagram explained its construction and the location where the register had been recovered.
+
+A visitor had written in the comment book that the cabinet proved Dev had hidden the register before he died. Ira asked the curator to add a note to the display explaining that the date and person responsible for placing the register in the compartment had not been established.
+
+The curator said the text was already clear, but visitors often wanted a single explanation.
+
+Ira suggested a short "What the cabinet does not prove" section. It stated that the compartment predated the 2008 incident, that the register was found inside it, and that the evidence did not establish who placed it there or when.
+
+The board accepted the change.
+
+The archive director asked whether the recovered key should be displayed with the cabinet. The key's tag was marked 17A, but it did not match the old cabinet lock. Its purpose remained unknown. The curator said displaying it beside the cabinet might suggest that it opened the compartment.
+
+Ira agreed that the two objects should not be combined in the exhibition. The key would remain in secure storage with its own catalogue record.
+
+Samar reviewed the display before it was reopened. He said the cabinet text was accurate and the key should not be used as a visual clue. The exhibition was not a detective game. It was a public account of the surviving record.
+
+A school teacher asked whether the archive could provide a worksheet for students. Ira prepared one with questions about source documents, transfer records, and the difference between an object and an inference. Students were asked to compare the 1964 and 2008 plans and identify what each could establish.
+
+One student wrote that the cabinet showed how a missing document could be found in a place that had not been described in the catalogue. Another wrote that the cabinet did not show who put the document there.
+
+Ira liked the second answer.
+
+The cabinet display was updated. Visitors could see the furniture, the false-base diagram, and the recovery record. The key remained separate. The text stated what was known and what remained unknown.
+
+The object had become part of the public archive without becoming proof of a theory.
+
+That was the point of preserving it.
+
+
 
 ---
 
