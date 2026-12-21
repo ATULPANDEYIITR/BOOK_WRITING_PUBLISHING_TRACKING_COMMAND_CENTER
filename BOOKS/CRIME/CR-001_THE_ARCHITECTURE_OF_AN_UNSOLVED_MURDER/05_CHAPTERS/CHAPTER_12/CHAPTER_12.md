@@ -210,6 +210,47 @@ The questions it contained were now attached to the people who had the right to 
 
 The River Register had not been the only thing Dev had stored in a place the official inventory did not describe.
 
+A legal-aid lawyer named Neha Kulkarni asked the archive to explain how a family could challenge an entry in the River Register. She had begun representing several displaced households and was concerned that the public table might be treated as a final determination. Some residents had already circulated screenshots of the figures and were being told that the amounts shown were what they were entitled to receive.
+
+Ira met Neha at the community centre. She brought the register's catalogue note, the reconciliation table, and three examples of household entries. Neha said the documents were useful but the families needed to understand the difference between an archival record and a legal claim.
+
+The register could show the amount entered in a historical schedule. A receipt could show what the family had acknowledged. A treasury voucher could show that money had been released. A land record could show the plot assigned. None of those records alone necessarily established what the household had legally been entitled to receive.
+
+Neha wanted a simple guide that explained how the records should be read. Ira drafted one with the archive director. The guide listed the source and status of each document. It warned that a blank field did not mean that no payment had occurred, and a recorded amount did not prove the recipient had received it.
+
+Aamir helped translate the guide into the language used in the settlement. He asked whether the word "discrepancy" would be understood. Neha suggested that the guide include examples: two records showing different amounts, one payment entry without a receipt, and one household name written in two forms.
+
+The examples were anonymised. They did not identify the families whose records were still under review.
+
+At the community meeting, several residents asked whether the recovered register would lead to a new compensation payment. Neha said that the register could support an application, but each claim would depend on the applicable scheme, the available records, and the legal process. She advised the families not to surrender original receipts or sign a settlement without understanding it.
+
+Zubeida asked whether the government could use the missing vouchers as a reason to reject her claim.
+
+Neha said the missing records were not automatically the family's responsibility, but the legal position would depend on the facts and applicable law. She would examine each document before advising.
+
+The discussion became tense when a resident said the archive was protecting the administration by refusing to say how much money was missing. Neha replied that she would not invent a number. A false number could weaken the families' claims.
+
+Ira understood the frustration. The city had spent years describing the relocation scheme as completed. The register showed that the records were incomplete. The families wanted a clear admission, not another explanation of the process.
+
+The committee agreed to publish a monthly status report. It would list the number of entries reviewed, the number resolved, the number awaiting supporting documents, and the number referred for legal assessment. It would not publish a total loss unless the audit could support one.
+
+The first report showed that several entries had been reconciled through correction slips. Others required original vouchers. A smaller group needed a fresh land survey. Some records could not be matched because the source register had been lost.
+
+The report was not a final answer, but it gave the families a way to see whether the work was progressing.
+
+Neha asked Ira whether Dev had understood how important the cross-reference was.
+
+Ira said his notes suggested that he had. He had tried to connect names, parcels, payments, and transfers before the originals were moved.
+
+Neha said that his work might become more useful to the families than the murder inquiry itself.
+
+Ira did not agree or disagree. Dev had been investigating the records, and the records had become part of the circumstances surrounding his death. The two things could not be separated in the story, but they needed to remain distinct in the law.
+
+The River Register had returned to public view.
+
+The claims it supported would have to be decided one family at a time.
+
+
 
 ---
 
