@@ -315,6 +315,39 @@ The case was not solved.
 It was also no longer being described as if every question had been answered.
 
 
+The prosecutor asked Samar to prepare a schedule of the witnesses who could speak to the final days of Dev's life. The old file had treated the witness statements as a simple list. The new schedule separated direct observation, later recollection, information supplied by another person, and statements derived from documents.
+
+Gopal had seen the room and struggled with the door. He had not inspected the bolt. Nandita had seen a figure but could not identify the face. Pawan remembered an engineer and a vehicle but could not place the date with certainty. Javed knew how the panel was fitted but had not witnessed anyone use it. Farid's letter described Bedi leaving through the rear stair, but the author was deceased and the exact date of the letter was unknown.
+
+The schedule made it clear that the witnesses did not form a single continuous account. Their statements overlapped in places, but there were gaps between them. Samar asked the prosecutor whether the accounts could be arranged into one sequence.
+
+The prosecutor said that would be premature. The sequence should show where the accounts aligned and where they did not. Any gap should remain visible.
+
+Kavita Rao, the officer who had taken over part of the supplementary inquiry, suggested a second column showing what corroboration each witness had. Gopal's call was in the station diary. Nandita's staff roster was in the archive. Javed's work notebook was a family record. Pawan's vehicle recollection had no independent confirmation. Farid's letter had bank provenance and a handwriting report, but no independent witness to the event it described.
+
+The prosecutor approved the revised schedule.
+
+A meeting was held with the deputy superintendent. He asked whether the file could now be closed as unresolved. Kavita said the missing completion certificate and engineering diary remained reasonable lines of inquiry. The deputy asked how long those searches should continue. The prosecutor said the police should set a review date and record the results, not leave the file active without a plan.
+
+The department agreed to a three-month document search. At the end of that period, the investigators would report what had been found and whether any new evidence justified further steps.
+
+Ira asked whether the review date meant that the case would close automatically.
+
+Kavita said no. It meant the investigation would be reviewed. If there were no new leads, the prosecutor would decide whether further inquiry was proportionate. If new records appeared, the case could continue.
+
+The schedule was added to the file. It did not accuse anyone. It showed the strength and limits of each account.
+
+Samar read it before his transfer and wrote a note to the next officer: "Do not combine witness statements into a continuous sequence unless independent evidence supports the connection."
+
+The note reflected the lesson he had learned from the old file. A summary could make uncertainty disappear. The new schedule was designed to preserve it.
+
+The prosecutor placed a copy in the review folder.
+
+The case had a timetable now.
+
+It still did not have a verdict.
+
+
 
 ---
 
