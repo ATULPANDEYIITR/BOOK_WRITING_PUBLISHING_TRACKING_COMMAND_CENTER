@@ -392,7 +392,46 @@ Under it she listed the 1998 panel, the missing inspection report, the 2008 plan
 
 The drawings had not simply been made wrong.
 
+The archive's drawing room had a long table with a glass top. Ira placed the three plans beneath the light and compared their scales. The 1964 drawing was at one-eighth inch to one foot. The 1998 renovation sheet used a metric scale. The 2008 plan was a reduced copy, and the title block did not state whether it had been plotted at its original size.
+
+A reduced copy could preserve the general layout while changing the apparent dimensions. The problem at Kesar House was not only the missing recess. The distances between the walls had also been simplified. The 2008 drawing could have been a diagram for administration rather than a measured plan for construction. The file did not say.
+
+Ira asked the archive technician whether the plan had been scanned from the original sheet or from a photocopy. The metadata showed that it had been scanned in 2011. The paper source was not recorded. The technician said that the drawing had been included in a bundle of insurance records. Some of the sheets in the bundle were originals. Others were office copies.
+
+The file therefore contained a plan that looked authoritative but had no documented chain back to the drawing from which it had been copied.
+
+She requested that the 2008 sheet be examined physically. The archive produced a large-format print with a faint grid. The sheet was not drafting film. It was a reproduction. The signature and stamp appeared to have been copied onto the same page rather than applied after printing. The paper could not establish whether the approval had been made on an original plan or on the copy.
+
+The document examiner explained that an examination could identify the reproduction method and the order of some markings, but it could not reconstruct the missing original. The stamp might have been scanned from another sheet. The signature could have been reproduced with the drawing. The fact that the marks appeared together did not make them false. It meant the copy did not preserve the physical history of the original signatures.
+
+Ira asked whether the 2008 plan should remain in the police file.
+
+Samar said yes. It was the plan the officers had used. Its source limitations should be stated, not hidden.
+
+The archive created a new catalogue note. It identified the sheet as a reproduction and marked the original source as unlocated. A high-resolution scan was made. The sheet was returned to its folder with a condition report.
+
+Devika asked whether the reproduction itself might have been made after the death.
+
+The date of scanning was 2011. The plan was likely produced earlier, but the paper did not establish when. The police file referred to a plan supplied by the engineering office shortly after the death. The original receipt for that submission was missing.
+
+The question became whether the police had seen the same sheet Ira was now examining. The officers remembered receiving a drawing. The file contained a reproduction. Nobody could prove that the drawing had not been replaced or reprinted during later administrative handling.
+
+Samar did not assume that substitution had occurred. He requested the station's incoming-document register. The register showed an entry for a plan from the engineering office. It did not list the number of sheets or the drawing date. The entry was signed by a clerk who had retired.
+
+The retired clerk said the engineering office had delivered a roll of drawings. He remembered a plan of the records wing and a note about the sealed passage. He could not say whether the roll contained the 2008 approved plan or the 1998 renovation sheet.
+
+The archive search had revealed another layer of uncertainty: the plan used by the police might not be the same physical document that survived in the archive.
+
+Ira added the issue to the document comparison. She labelled it "source copy not established". It did not overturn the measured survey. It meant that the official plan's chain of custody was incomplete.
+
+The wall was now independently measured. The drawing was now identified as a reproduction. The original remained missing.
+
+A plan could be accurate in scale and still be incomplete in source history.
+
+The difference was not visible on the page.
+
 They had been used as if they were right.
+
 
 ---
 
