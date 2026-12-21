@@ -269,6 +269,51 @@ The building could show where someone might have been seen.
 It could not show who had been there.
 
 
+The prosecutor asked for the visibility study to be reviewed by an independent surveyor. The surveyor, Ananya Roy, had not worked on Kesar House and had no involvement in the old investigation. She was given the measured plan, the photographs, and the witness positions without being told what conclusion the police were considering.
+
+Roy visited the building and repeated the measurements. She confirmed the dimensions of the public corridor, the plan room, the service chamber, and the rear stair. She checked the height of the window and the angle of the courtyard. Her measurements differed from Ira's by a few millimetres, well within the expected tolerance for the instruments used.
+
+She then reviewed the visibility diagrams. She agreed that a person at the front desk could not see the rear stair. She said that a person standing at the upper landing could see the courtyard only through a narrow angle. The view would be affected by rain, lighting, and the observer's position.
+
+Roy asked whether the diagrams were being used to determine whether Nandita could identify the person she remembered.
+
+Samar said they were being used to understand the physical view, not to test her memory.
+
+Roy agreed that the current building could show the line of sight but could not reproduce the old lighting or weather. She recommended that the report state this limitation clearly.
+
+She also examined the side gate. The new lock and latch differed from the 2008 arrangement. The old photographs showed the gate but not the lock. The municipal work order for the replacement was dated years later. The current gate could not establish whether the old gate had been open or locked on the night in question.
+
+Roy asked whether any witness had seen someone leave through the gate.
+
+Nandita had remembered a figure crossing the courtyard but had not seen the gate open. Gopal had heard a sound near the rear stair but could not identify it. Salim remembered that the side gate was usually closed, but he could not say whether it had been locked on the night of the death.
+
+Roy wrote that the gate's historical condition was unknown.
+
+The independent report supported the measured geometry and the limits of the visibility study. It did not identify a route used by any person.
+
+Sumer Bedi asked the heritage board whether the independent report would be made public. The board said that the building dimensions and circulation diagram would be available, but witness-specific material would remain in the investigative file.
+
+He asked whether the surveyor had found any defect in Ira's measurements.
+
+The board said no material difference had been found.
+
+Sumer said that the company had concerns about the use of the building as a public exhibition.
+
+The chair said the conservation decision was separate from the criminal inquiry. The records wing would be preserved because of its historical circulation system and archival significance, not because the board had reached a conclusion about the death.
+
+The board approved the display.
+
+Ira read Roy's report and appreciated that the independent surveyor had not been asked to endorse her interpretation. Roy had confirmed the dimensions and challenged the limits of the line-of-sight analysis. The report was more useful because it did not simply agree with the original survey.
+
+Samar added it to the case file.
+
+The service route was now documented by two independent measurements. The rear stair and courtyard gate were also recorded. The historical state of the gate remained unknown. The witness memory remained qualified.
+
+The building could be described more accurately than it had been in 2008.
+
+The people who had moved through it remained a question.
+
+
 
 ---
 
