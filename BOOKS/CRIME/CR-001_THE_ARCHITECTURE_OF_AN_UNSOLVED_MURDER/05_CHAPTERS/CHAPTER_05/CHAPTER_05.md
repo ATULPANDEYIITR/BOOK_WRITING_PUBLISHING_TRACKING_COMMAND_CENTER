@@ -450,6 +450,31 @@ The archive had recovered the book.
 The departments still had to answer the entries.
 
 
+The archive received a request from a university research group that wanted to study the River Relocation scheme. The group asked for access to all thirty-seven household entries and the related maps. The archive director asked the legal officer to review the request because some entries contained personal information and property details.
+
+The research group said it would publish only aggregate findings. It wanted to compare the original parcel numbers with later land records and examine how the relocation process had been documented. The legal officer said the archive could provide redacted copies and that the families should be informed where individual records were involved.
+
+Aamir asked whether the research would delay the families' own claims. The director said the group would not be allowed to remove the original register or interfere with the audit process. Its work would use copies and would be supervised.
+
+The research group began with a small sample of entries. It compared the maps, receipts, and payment summaries. The first findings showed that the record system had used inconsistent parcel references and that several families had been recorded under different spellings. The group did not claim that every inconsistency reflected misconduct.
+
+The archive director asked the researchers to submit their coding rules before expanding the analysis. He wanted to know how they would classify an entry as reconciled, disputed, or unresolved.
+
+The group provided its method. Each entry would be coded according to the supporting documents, not according to the researchers' interpretation of intent. If the payment voucher was missing, the entry would remain unresolved. If a correction slip explained the parcel change, the entry would be reconciled.
+
+Ira reviewed the method and said it was appropriate. It matched the archive's own classification.
+
+The research group asked whether Dev Malik's original index could be quoted. The archive director said the index could be cited as a source but that the author should distinguish the original handwritten entry from the later transcription.
+
+The group agreed.
+
+The work would not decide the criminal case. It could provide an independent analysis of the relocation records and help the families understand how their entries related to the broader scheme.
+
+The River Register had moved from a hidden cabinet to an active research collection.
+
+That was another form of return.
+
+
 
 ---
 
