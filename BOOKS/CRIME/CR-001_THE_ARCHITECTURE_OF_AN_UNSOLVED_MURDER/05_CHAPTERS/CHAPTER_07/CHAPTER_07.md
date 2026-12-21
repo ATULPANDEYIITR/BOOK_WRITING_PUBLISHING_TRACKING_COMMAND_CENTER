@@ -283,6 +283,41 @@ The wall had become visible.
 The next question belonged to the records and the people who had moved through the building.
 
 
+The conservator asked Ira to prepare a schedule of the materials that would remain visible after the protective glazing was installed. The schedule included the timber frame, the hinge recess, the old plaster edge, and the shelf bracket. Each item had to be photographed before the barrier was fixed. The display would allow visitors to see the passage without touching the fragile surfaces.
+
+The installation team brought a transparent panel and a low metal frame. Ira asked that the frame be fixed into the later floor finish rather than the original stone. The contractor suggested drilling into the old skirting because it would be easier. Ira refused. The conservation note specified that new fixings should be reversible wherever possible.
+
+The contractor asked whether the panel needed to be completely transparent. Ira said it should be clear enough to show the frame, but the label should explain that the passage had not been used as a normal corridor. The panel was an exhibit, not an invitation to enter.
+
+During the installation, Salim watched from the doorway. He said the old panel had looked ordinary when it was covered. He had passed it every day without thinking about it. Now that it was visible, he could see the outline of the former opening.
+
+"Did Dev ever show you the passage?" Ira asked.
+
+Salim said that Dev had once asked him to move a cabinet a few inches away from the wall. He had not understood why. Dev had looked behind the cabinet and then returned it to its place. He had not explained what he had found.
+
+The recollection was added to Salim's statement. He did not know when the event had occurred. It could have been before the death. It could have been during an earlier maintenance visit. The memory suggested that Dev knew the cabinet concealed a feature, but it did not establish that he had used the passage.
+
+The exhibition label was completed. It explained the original records-return function, the later timber closure, and the current measured dimensions. A separate sentence said that the passage's use during the death was not established.
+
+The board's communications officer asked whether the label could say that the passage "might have provided a way out". Ira said the wording would be speculative and could encourage visitors to treat a possibility as a fact. She suggested: "The passage created an additional physical connection between Room Seventeen and the plan room. Its use during the incident is unknown."
+
+The officer accepted the revision.
+
+The glazing was installed without damaging the frame. The conservator photographed the finished display and recorded the materials used. The panel could be removed later without cutting into the original wall.
+
+Kunal inspected the installation and signed the completion note. The old service chamber had been protected. It was no longer hidden by a cabinet or a layer of plaster.
+
+Samar asked whether the police could use the conservation photographs to compare the old condition with the scene images. Leela said the photographs would help establish the present structure. They could not reconstruct the 2008 surfaces or the condition of the panel at the time of the death.
+
+The distinction was added to the report.
+
+Ira looked through the glass. The passage was narrow and unremarkable. It contained no dramatic object. Its significance came from the fact that it had been left out of the drawings used by the investigation.
+
+The wall was no longer a blank surface.
+
+It was a documented feature with a history and a limit.
+
+
 
 ---
 
