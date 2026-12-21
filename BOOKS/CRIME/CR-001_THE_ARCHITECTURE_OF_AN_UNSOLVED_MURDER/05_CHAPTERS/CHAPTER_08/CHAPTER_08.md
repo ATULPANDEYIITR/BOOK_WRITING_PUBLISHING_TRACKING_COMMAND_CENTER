@@ -282,6 +282,75 @@ Nandita had given it the one thing she could support: a statement that marked th
 
 It was the one she could support.
 
+Rupa asked Nandita to write down the story of her years at Kesar House before the archive exhibition opened. She said the public display would show the building and the register, but it would not explain what it had been like to work there. Nandita resisted. She said that memories were not records and that she did not want to create a second version that could be mistaken for a formal statement.
+
+Rupa said the story could be kept within the family.
+
+Nandita began with her first day at the archive. The building had smelled of paper and floor polish. The senior clerks had shown her the catalogue cards and explained that every document needed a location. Dev had taught her to write a return date beside every transfer. He had been difficult, but he had also been patient when she made a mistake.
+
+She wrote about the River Register. She remembered the first time she saw the blue triangles. Dev had explained that they marked entries that required verification. He had asked her to copy the household names and parcel numbers so that the index could be checked if the original bundle moved. She had made the copies and put them in a folder.
+
+She wrote about the night of the death. She remembered the rain, the phone call, and the police in the corridor. She remembered seeing Farid with a drawing tube. She remembered a pale figure near the plan room. She did not remember a clear face. She wrote that she had thought it might be Bedi, but that she could not be sure.
+
+When she finished, Rupa asked whether she wanted to give the notes to Samar.
+
+Nandita said the notes were a personal recollection, not a statement. She would provide them only if the police asked. Rupa said that was reasonable.
+
+The next day, Samar requested a supplementary interview about the staff roster and the index cards. Nandita agreed. She brought the notes but asked that they not be treated as a replacement for the formal statement. Samar recorded that the notes had been prepared for family use and that they contained recollections not yet checked against the other records.
+
+During the interview, Nandita described the way Dev had handled transfer slips. He wrote the expected return date in the corner and kept a small copy of the number. If a file did not return, he wrote the name of the receiving officer beside the reference. The habit was not official policy, but it made the archive easier to trace.
+
+"Did he do that with the River Register?" Samar asked.
+
+"Yes. He had a separate index."
+
+"Did you see it?"
+
+"I copied some names from it. I did not see the whole register after the transfer."
+
+"Did he tell you where it was?"
+
+"No."
+
+Nandita then described the office's routine after the archive moved to a new building. Some files were transferred in boxes. Others were moved by clerks who knew where the shelves were. The receiving forms were not always completed on the same day. A temporary transfer could become permanent if the receiving section did not return the papers.
+
+Samar asked whether that had happened with the River Register.
+
+Nandita said she believed so, but she could not prove it. She had seen the transfer entry and the later absence. She had not seen the bundle after it left the archive.
+
+The statement was read back to her. She corrected a date and marked one memory as uncertain. Samar asked whether she wished to keep the old statement and the new one together. She said yes. She wanted the file to show how the first account had been changed.
+
+At the end, Rupa asked whether the police would call her mother to testify.
+
+Samar said he could not predict the prosecutor's decision. If she were called, she would be asked to describe what she remembered and what she did not. He would not ask her to identify a person from the photograph.
+
+Nandita thanked him.
+
+After the interview, she and Ira walked through the archive. Nandita showed her where the old catalogue cabinet had stood. She pointed to a place near the wall where the shelves had once been. She remembered that Dev kept the transfer book on the top shelf and the current index on the desk.
+
+"Was the River Register kept here?" Ira asked.
+
+"At first, yes."
+
+"When did it move?"
+
+"I cannot say. The transfer note was written after the engineering review began."
+
+Nandita stood quietly for a moment. She said that when she had first joined the archive, she had believed the building itself kept the papers safe. Later she learned that a document could be in the correct room and still be out of reach because no one knew which shelf to search.
+
+The public exhibition would include a copy of the transfer process. She asked the curator to show both the old and the new forms. She wanted visitors to see how a missing return date could turn a temporary transfer into a long-term disappearance.
+
+The curator agreed.
+
+Nandita said she would not attend the opening. She had already told her story enough times. Rupa said she would go and take photographs.
+
+The two women left the archive together. Nandita no longer carried the photograph in her handbag. It remained in secure custody. She had decided that the archive could preserve the image while she preserved the distinction between memory and identification.
+
+She had spent eighteen years afraid of being certain about the wrong thing.
+
+Now she was content to be precise about what she did not know.
+
+
 
 ---
 
