@@ -513,6 +513,43 @@ The old drawings remained beside it.
 The public record could finally show the disagreement rather than repeat it.
 
 
+The old plan archive also held a maintenance ledger for Kesar House. It listed roof repairs, electrical work, window replacements, and several changes to the records wing. The ledger had been kept by the estate section, not the engineering department. The entries were short and often referred to work orders that were no longer available.
+
+One entry from 1998 said "records return panel repaired". Another from 2008 said "records wing closure inspected". The second entry had no officer's name. The ledger did not say whether the inspection had been completed or merely scheduled.
+
+Ira asked the estate officer to explain the difference. He said the ledger had been used to track requests, not certify completion. The entry could have been made when the work was ordered. A separate completion report should have followed.
+
+The missing report was becoming important. The work order showed what was requested. The contractor's receipt showed what material had been purchased. Javed's notebook showed what work he remembered doing. The maintenance ledger showed that an inspection had been entered. None of the documents confirmed the final condition of the passage.
+
+The estate officer searched the old correspondence boxes. He found a letter from the engineering section asking for the records wing to be closed before the insurance inspection. The letter did not say that the service chamber had been filled. It asked that the panel be secured and the room made safe.
+
+Ira asked whether "secured" meant locked or sealed.
+
+The officer said it depended on the context. In the building ledger, it usually meant that the door or panel had been fixed in place. It did not necessarily mean that the space behind it had been filled.
+
+The letter was added to the source list. It helped explain why the 2008 plan might have been prepared as a closed-wall drawing. It did not show whether the panel could still be removed.
+
+The estate officer asked whether the police had requested the letter.
+
+Samar said the original investigation had not known it existed. The new inquiry would receive a copy.
+
+The letter was scanned and returned to the archive box. Ira asked that the original remain with the estate records rather than be moved to the police file. The police would receive a certified copy and a source note.
+
+The work had become a chain of small records. A plan, a work order, a receipt, a ledger entry, a letter, a maintenance note. Each described a different part of the same alteration. The building had to be understood through all of them.
+
+Devika said that the records were beginning to show a plausible explanation for the drawing mismatch. The panel had been treated as a closure. The final plan had then been prepared as a continuous wall. The later departments had copied the plan without measuring the chamber.
+
+Ira said that this might explain the error, but not why Farid later drew the passage as accessible.
+
+Devika agreed.
+
+The two questions remained separate: how the official plan became incomplete, and why Farid had preserved a different version.
+
+The archive had begun to answer the first.
+
+The second still belonged to Farid's choices.
+
+
 
 ---
 
