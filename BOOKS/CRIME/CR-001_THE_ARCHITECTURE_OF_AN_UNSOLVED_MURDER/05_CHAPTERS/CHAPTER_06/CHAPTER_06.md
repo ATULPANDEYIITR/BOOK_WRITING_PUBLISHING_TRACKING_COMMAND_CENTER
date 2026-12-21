@@ -262,6 +262,56 @@ She looked at the two images on her tablet. The reflection, the square ring, and
 
 The photograph had become useful precisely because they had refused to make it more certain than it was.
 
+The original photographer was located through a retired municipal clerk who remembered that he had taken staff photographs during annual functions. His name was Harish Vyas. He had left the city in 2012 and now lived near the railway station in a small flat filled with camera equipment and family albums.
+
+Samar arranged to meet him with Ira and Ritesh. Harish was cautious. He asked whether the police intended to question him about the death. Samar said they wanted to understand the photograph and the old photography process. Harish agreed, provided he could see the image before answering.
+
+He recognised the corridor. He said he had taken several photographs at Kesar House, but he could not identify the exact event from the print. The camera had been a film model with a fixed lens. He remembered using it for the staff function because the archive's own camera had been sent for repair.
+
+"Did you keep the negatives?" Ritesh asked.
+
+"I kept everything for years."
+
+"Where are they now?"
+
+Harish said he had given some albums to his daughter and sold the remaining equipment. He had not kept a proper register of the negatives. The film from the Kesar House function might have been in a box that was damaged when he moved house.
+
+He examined the photograph under a magnifying glass. He recognised Dev's posture and the cabinet, but not the reflected figure.
+
+"Could the ring have belonged to Bedi?" Samar asked.
+
+"It could. I remember Bedi wore a large ring. But I cannot say this is his hand."
+
+"Do you remember him at the function?"
+
+"I remember a man standing near the plan room. There were engineers there. I cannot identify him."
+
+Ritesh asked whether the reflection could have been produced by another object in the corridor. Harish said the cabinet had a polished surface and could reflect someone standing behind the photographer. The camera angle was low. A hand near the chair could appear larger than it was. He said the image might have been taken while someone was moving.
+
+The interview was recorded. Harish signed the statement and asked for a copy. He said he was sorry that he could not help more.
+
+After the interview, Ritesh compared the image with the two photographs from the municipal award ceremony. He noted that the ring's square setting was consistent with the design worn by Bedi, but the reflection did not show enough detail to establish an exact match. The laboratory report was amended to include Harish's account of the camera and the likely setting of the photograph.
+
+Ira asked whether the photograph could be used to identify the position of the person in the room.
+
+"Only approximately," Ritesh said. "The reflection distorts distance and angle. We can say the hand was close to the cabinet surface. We cannot calculate the exact location of the person."
+
+They returned to Kesar House with a camera of the same general type and took test photographs of the cabinet. The new images showed how a reflection could capture a person standing behind the photographer. They did not recreate the old photograph because the original lighting was unknown. They simply demonstrated that the reflected figure could be positioned outside the frame.
+
+Samar asked whether anyone had stood in that location during the staff function.
+
+Nandita could not remember. Salim said he had seen people waiting near the plan room. Harish could not identify the person. The photograph had reached the limit of what it could tell them.
+
+That evening, Ira wrote in her notes: "An image can establish the presence of a reflected form without establishing the identity of the person reflected."
+
+She added the laboratory report reference.
+
+The photograph had not become less important because it failed to identify Bedi. It had become more precise. The team could now say what the image showed, how it had been examined, and what it could not establish.
+
+The square ring remained a clue.
+
+It was no longer a substitute for a witness.
+
 ---
 
 **Expansion status:** In progress  
