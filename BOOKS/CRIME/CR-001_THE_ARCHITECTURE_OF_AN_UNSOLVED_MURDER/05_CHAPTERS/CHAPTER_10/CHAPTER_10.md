@@ -253,6 +253,35 @@ The evidence did not become stronger because the gaps were described.
 It became more honest.
 
 
+The hospital's former record clerk, Shalini Rao, agreed to explain how the medical file had been assembled. She had retired several years earlier and remembered the hospital's old paper system. The examination report was written by the medical officer, then typed by a clerk, and later summarised for the police. The annexure could have been filed in a separate volume.
+
+Shalini said that when a report involved an internal examination, the annexure was sometimes stored with the hospital's post-mortem register rather than attached to the police copy. The police received a certified extract. If a page was missing, the hospital could still have retained a second copy.
+
+Leela asked for the post-mortem register from August 2008. The hospital found the volume, but the page number referenced in the original report was not attached. A loose leaf had been placed inside the cover. It carried a date but no case number. The handwriting was similar to the medical officer's, but the hospital could not confirm that it belonged to Dev's examination.
+
+The paper was photographed and examined. The content described general observations, not a specific patient. It could not be added to Dev's file.
+
+Shalini said that during the hospital's move, records had been stored in temporary cartons. Some pages were separated from their case files. The hospital had tried to reconcile the records before digitisation, but several entries were marked incomplete.
+
+Leela asked whether the missing annexure could still be found.
+
+Shalini said it might be in another archive or have been lost. She could not promise either.
+
+The conversation helped explain how the medical report had become incomplete without proving that anyone had removed a page deliberately. The same pattern appeared in other institutions: documents were moved, copied, summarised, and stored under different identifiers. When a page went missing, the later user might see only a summary.
+
+Ramesh Malik asked why the police had accepted the summary without asking for the annexure. Leela said the original investigation had used the material available at the time. The new review showed that the surviving record did not permit a complete reassessment.
+
+Ramesh said the family deserved to know whether Dev had suffered.
+
+Leela told him what the surviving report recorded and what it did not. She did not add details that the file could not support. Ramesh listened without interrupting. At the end, he asked for a copy.
+
+The copy was provided with the hospital's certification and a note explaining the missing annexure.
+
+The medical record had not produced a new conclusion.
+
+It had shown how the old conclusion had been summarised and where the underlying material was missing.
+
+
 
 ---
 
