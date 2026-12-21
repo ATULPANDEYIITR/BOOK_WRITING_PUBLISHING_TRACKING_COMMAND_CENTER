@@ -315,6 +315,31 @@ The missing page remained missing.
 The medical record was now more complete about what it lacked.
 
 
+A former medical intern named Dr. Saira Khanna contacted the hospital after hearing that the Dev Malik file had been reviewed. She had been on duty during the relevant period and remembered assisting with a preliminary examination. She said she could not recall the details of the body, but she remembered that the final report had taken longer than usual because the medical officer wanted to review an additional observation.
+
+Leela asked her to provide a statement. Saira said she had no personal notes and did not know whether the missing annexure contained the observation. She remembered that the medical officer had asked her to check the time recorded on the hospital register. The entry was not in her handwriting.
+
+The hospital checked the duty roster and confirmed that Saira had been assigned to the relevant shift. Her statement was recorded as a recollection made many years later. It did not supply a new medical finding.
+
+The prosecutor asked whether it should be included in the supplementary file. Leela said it could be included as context, but it should not be used to change the medical conclusion. The surviving report remained the best medical source available.
+
+Ramesh Malik thanked Saira for coming forward. He asked whether she believed the original report had been incomplete. She said she could not say. She remembered a second review, but not its purpose.
+
+The interview was added with a note that no original clinical notes had been produced.
+
+Leela said the value of the statement was limited but it explained why the report might have been revised. The missing annexure remained the decisive gap.
+
+The family received a copy of the supplementary note.
+
+Ramesh said the new record was not enough, but at least it did not pretend that the hospital file was complete.
+
+Leela agreed.
+
+The medical review had identified another recollection.
+
+It had not recovered the missing examination.
+
+
 
 ---
 
