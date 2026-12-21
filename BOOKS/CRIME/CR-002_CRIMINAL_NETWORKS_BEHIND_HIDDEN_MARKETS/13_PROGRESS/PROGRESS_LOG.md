@@ -1,28 +1,63 @@
 # Progress Log
 
 **Book ID:** CR-002  
-**Author:** Atul Pandey
+**Author:** Atul Pandey  
+**Last reconciled:** 21 December 2026
 
-| Date | Deliverable | Verified state | Notes |
-|---|---|---|---|
-| 2026-12-21 | Crime-series editorial standard | Added | Shared production rules apply. |
-| 2026-12-21 | Subject-specific chapter plan | Added | 34 chapters; 165,000-word working allocation. |
-| 2026-12-21 | Research-source register | Added | Further chapter research required. |
-| 2026-12-21 | Chapter 1 | First substantive draft | 56,122 measured main-text words; review pending. |
-| 2026-12-21 | Front matter, preface, introduction, contents | Working drafts | Editorial review pending. |
-| 2026-12-21 | Original figure and glossary | Added | Additional images require rights checks. |
+## Chapter-level manuscript audit
+
+Word counts below are measured from the main-text manuscript section in each chapter file. They exclude chapter purpose, central question, chapter argument, references, and production notes.
+
+| Chapter | Title | Main-text words | Draft status |
+|---:|---|---:|---|
+| 1 | A Theory of Hidden Markets | 5,894 | First substantive draft |
+| 2 | Defining Illicit and Informal Exchange | 5,515 | First substantive draft |
+| 3 | Why Legal and Criminal Markets Intersect | 4,920 | First substantive draft |
+| 4 | Network Forms and Organisational Structure | 4,777 | First substantive draft |
+| 5 | Brokers, Facilitators, and Professional Enablers | 5,613 | First substantive draft |
+| 6 | Trust, Reputation, and Informal Governance | 5,107 | First substantive draft |
+| 7 | Market Access, Exclusion, and Coercion | 4,807 | First substantive draft |
+| 8 | Violence, Protection, and Control | 4,393 | First substantive draft |
+| 9 | Corruption and Institutional Capture | 4,930 | First substantive draft |
+| 10 | Drug Markets and Public Health | 4,694 | First substantive draft |
+| 11 | Trafficking in Persons and Exploitation | 5,208 | First substantive draft |
+| 12 | Counterfeit Goods and Intellectual Property | 5,196 | First substantive draft |
+| 13 | Environmental and Wildlife Crime | 5,094 | First substantive draft |
+| 14 | Cultural Property and Antiquities | 5,201 | First substantive draft |
+| 15 | Illicit Arms Markets: Social and Regulatory Dimensions | 4,351 | First substantive draft |
+| 16 | Cyber-Enabled Illicit Markets | 4,795 | First substantive draft |
+| 17 | Online Brokerage and Platform Governance | 4,209 | First substantive draft |
+| 18 | Logistics, Borders, and Commodity Flows | 4,843 | First substantive draft |
+| 19 | Labour, Migration, and Vulnerability | 7,065 | First substantive draft |
+| **Total** | **Chapters 1–19** | **96,612** | **19 first drafts** |
 
 ## Current verified metrics
 
-- Main-text draft words: 5,894
-- Minimum main-text words: 150,000
-- Working main-text target: 165,000
-- Measured print pages: 0; complete print interior not built
-- Minimum print pages: 500
+- Main-text words: **96,612**
+- Minimum main-text requirement: 150,000 words
+- Working main-text target: 165,000 words
+- Progress against minimum word requirement: 64.41%
+- Progress against working word target: 58.55%
 - Planned chapters: 34
-- Substantive first-draft chapters: 11
-- Fully reviewed and completed chapters: 0
+- Substantive first-draft chapters: 19
+- Chapters fully reviewed and completed: 0
+- Minimum print-interior pages: 500
+- Measured print-interior pages: 0; complete print interior not built
+
+## Other production records
+
+- Approved 34-chapter contents file: present
+- Front matter, preface, and introduction: working drafts; review pending
+- Original figure and glossary: present; final rights and consistency review pending
+- Research-source register and annotated bibliography: updated by chapter as drafting proceeds
+
+## Editorial and production status
+
+The 19 chapter files are substantive first drafts, not reviewed chapters. No chapter should be labelled publication-ready until fact-checking, source reconciliation, developmental editing, subject review, copy-editing, and proofing are complete. The 500-page requirement must be measured from the final rendered interior PDF; it is not estimated from word count.
 
 ## Next steps
 
-Draft Chapter 12 against its approved brief. Continue chapter-specific research and source verification. Do not mark the book complete until all editorial and print gates have passed.
+1. Draft Chapter 20, **Gender and Unequal Exposure to Harm**, against the approved contents.
+2. Continue chapter-specific research and add verified references to the source register and bibliography.
+3. Reconcile the full manuscript, conduct independent review, and correct any factual or legal changes before typesetting.
+4. Build and measure the print interior only after all chapters and back matter have passed review.
