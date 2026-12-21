@@ -98,7 +98,105 @@ The witness had not become certain.
 
 The investigation had become more honest.
 
+Nandita's apartment had two windows: one facing the street and one facing a narrow courtyard. She preferred the courtyard because it was quieter. In the morning, a neighbour watered a row of plants. In the afternoon, the shadow moved across the wall. At night, the window reflected the room so clearly that it was difficult to tell whether someone was standing outside or looking back from the glass.
+
+She had spent years avoiding that reflection.
+
+After the new statement was recorded, she began to think more carefully about the night at Kesar House. She did not try to reconstruct every detail at once. She wrote down what she remembered without looking at the old statement. Then she placed the two accounts side by side and marked the differences.
+
+She remembered the rain and the upper landing. She remembered that Dev had asked her to remain until the last bundle was moved. She remembered Farid arriving with a drawing tube. She remembered a pale figure near the plan-room door. She did not remember seeing the person's face. She had believed it was Bedi because she had seen him in the building before, and because she remembered the square ring. But she could not say the identification had been clear at the time.
+
+The old statement had transformed that belief into a fact.
+
+She asked her daughter to read the two accounts. Her daughter said that the new statement was confusing because it contained so many qualifications.
+
+"That is how I remember it," Nandita said.
+
+"But people will think you are changing your story."
+
+"I am correcting the words."
+
+Her daughter asked whether it was worth the trouble. Nandita said she had thought the same thing for eighteen years. The trouble had not gone away. It had only become part of her life.
+
+A week later, she returned to Kesar House with Ira. The building was quiet. The caretaker had unlocked the corridor for the conservation team. Nandita walked towards the upper landing and stopped near the window. The glass was old and had a faint distortion near the frame. From there, the rear courtyard could be seen at an angle. A person crossing below would appear briefly, then disappear behind the stair wall.
+
+Nandita pointed to the place.
+
+"I saw someone there."
+
+"Could you see the face?"
+
+"No."
+
+"Could you see the clothes?"
+
+"A pale shirt."
+
+"How long?"
+
+"Only a moment."
+
+Ira asked whether the rain had been falling heavily. Nandita said that water was running down the glass. The courtyard light had been on, but the bulb was weak. She had not been wearing her spectacles because they were in her handbag. She had been tired and worried about Dev.
+
+"Do you think the person was Bedi?"
+
+"I think it may have been him."
+
+"Could it have been someone else?"
+
+"Yes."
+
+Nandita did not like saying this. She had wanted the figure to be Bedi because that would make the photograph and the memory fit. But the possibility of another person remained.
+
+Samar asked her to describe the movement. She said the person had crossed from the stair towards the side gate. She did not know whether the gate opened. She did not see the person leave the courtyard. She heard a sound a few seconds later, but she could not identify it.
+
+The old statement said that she had seen Bedi leave the building. The new account did not.
+
+Ira wrote the position on the measured plan. She used a dashed line to show the possible path and added a note that the route was based on a witness recollection, not a verified sighting.
+
+Nandita looked at the drawing.
+
+"You have made my memory look like a measurement."
+
+"I have marked it as a recollection."
+
+"Then keep the words beside the line."
+
+Ira added a note in the margin.
+
+Afterwards, Nandita asked to see Room Seventeen. She entered through the western door and stood near the desk. The room seemed smaller than she remembered. The old cabinet had been removed. The clock was gone. The eastern wall had been opened and protected. The passage looked narrow and ordinary.
+
+"Dev used to keep a pencil behind the frame," she said. "He would write the number of the file on the wall when he was carrying too many bundles."
+
+Ira asked whether the pencil might still be there. Nandita said it would not matter. The room had been painted several times. The habit was more important than the object.
+
+She told Ira that Dev had once asked her whether a person could be made to disappear from a register without leaving the building. She had thought he was joking. He said that an archive could lose a person through a spelling error, a transfer slip, or a correction made in the wrong column. He said a missing entry could be harder to find than a missing body.
+
+Nandita had told him not to speak like that. It frightened her.
+
+Now she wondered whether he had been trying to explain why the River Register mattered.
+
+Before leaving, she asked Samar for a copy of her new statement. He had already provided one. She checked the page numbers and put it in her bag. She asked whether the police would use the old statement as well.
+
+"Yes," Samar said. "We need both versions to understand what changed."
+
+"Then make sure they stay together."
+
+He said he would.
+
+At home, Nandita placed the new statement beside the old one. She did not destroy the first. It was part of the history of the case, even if it did not accurately represent what she had said. She wrote a note across the folder: "Original statement as filed; later correction dated 2026; read together."
+
+For the first time, she felt that the two documents no longer contradicted each other without explanation.
+
+The old statement showed what the institution had recorded.
+
+The new one showed what she remembered.
+
+Neither could replace the other.
+
+The window remained open a little that night. The courtyard was quiet. Nandita looked at the glass and saw only her own reflection. She did not confuse it with a person outside.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
