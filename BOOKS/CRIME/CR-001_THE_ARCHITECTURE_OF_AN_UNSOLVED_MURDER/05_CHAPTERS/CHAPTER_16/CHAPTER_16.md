@@ -98,7 +98,115 @@ She only knew that he had left her a measurement.
 
 And that she could no longer pretend not to read it.
 
+The second drawing was not kept with the official plans. It was folded into a packet of invoices and repair receipts that Farid's aunt had placed in the spare room. The paper had been folded too many times. A narrow tear ran through the lower margin. The date was written in blue ink: 2 September 2008.
+
+Ira spread the sheet on the table and held the corners flat with small weights. The plan showed the records wing from above and a section through the eastern wall. The service passage remained open. The rear stair was marked with a small circle. The timber panel was identified as removable. Beside it, Farid had written: "Access retained. No masonry infill."
+
+The line was clear.
+
+She placed the official drawing beside it. The official plan showed a continuous wall. Both sheets carried Farid's signature. The dates were only weeks apart.
+
+She called Devika and asked her to examine the dimensions independently. Devika checked the room width, the wall thickness, and the relation between the plan room and the rear stair. The working section matched the current measured survey. The official plan did not.
+
+"One of these is wrong," Devika said.
+
+"Both are signed by my father."
+
+"Then you need to know what each signature was meant to certify."
+
+Ira asked her aunt whether the family had any letter from the engineering office. Her aunt remembered a notice about an inspection, but she did not know where it had gone. They searched the old cupboard and found a carbon copy. It directed Farid to prepare the final record plan for the closure of the records-return passage. The notice did not state that the work had been completed. It said the drawing was required for the insurance and building file.
+
+Farid had signed the drawing.
+
+The carbon copy carried a stamp from the engineering section. The signature line below the instruction had Bedi's name.
+
+Ira read the notice, then returned to the section. It was possible that Farid had prepared the official plan from an instruction without independently inspecting the building. It was also possible that he had later prepared a working drawing showing the true condition. The documents did not explain why he had not submitted the correction.
+
+She visited the municipal records office and asked for the file history. The officer said the final plan had been accepted by the engineering section and then copied into the police annexure. The working section did not appear in the official record. There was no receipt showing that it had ever been submitted.
+
+"Could it have been attached to the completion file?" Ira asked.
+
+"That file is not available."
+
+"Could it have been rejected?"
+
+"That is not recorded."
+
+"Who was responsible for the drawing?"
+
+"Farid Rahman."
+
+"Who approved it?"
+
+"Nalin Bedi."
+
+The officer said the plan had been accepted because it matched the work order. Ira asked whether the wall had been inspected before approval. He said he could not find a record of the inspection.
+
+The meeting was over.
+
+On the way out, Ira noticed an old display board in the corridor. It contained photographs of municipal projects and a list of engineers who had been recognised for their work. Bedi's name appeared twice. Farid's did not appear at all. The absence was ordinary. Draftsmen were rarely included in public lists. Yet the official plan that had shaped the police inquiry had been drawn by him.
+
+She called her aunt again.
+
+"Did Farid ever say he had been asked to sign the plan?"
+
+Her aunt said he had been asked to prepare it.
+
+"Did he say he was forced?"
+
+"No. He said it was wrong."
+
+"Did he say why he signed?"
+
+"He said the office had already approved the work."
+
+That evening, Ira sat with the letter Farid had written to her during university. The letter referred to Kesar House but did not mention the passage. He had written that she should visit the building one day and learn how a city stored its memory. He had not told her what he knew.
+
+She thought of the hospital corridor after his death. The department representative had handed her aunt a compensation form. The contractor had promised to provide the inquiry report. The family had accepted the official account because it had been presented as complete. Nobody had asked Ira what she wanted to know.
+
+She had not asked either.
+
+Samar arrived later with a copy of the old case file. He had found the second sketch in the engineering annexure. It showed the recess before it was crossed out. The correction was in red pencil. There was no signature beside it.
+
+"Could the correction have been made by the police?" Ira asked.
+
+"Possibly. The file does not say."
+
+"Could it have come from Bedi's office?"
+
+"Possibly."
+
+"Could it have been your father's?"
+
+Samar looked at the two drawings. "We cannot identify the hand from the copy."
+
+Ira asked whether the red line might have been a simple correction to remove a feature believed to be closed. Samar said that was possible. They could not treat the altered sketch as proof of a deliberate concealment without establishing who had made the change and why.
+
+The second drawing had made her father more difficult to understand. It proved that he had recorded the passage as open after the official plan had described it as closed. It did not prove that he had known who used it. It did not prove that he had helped anyone enter or leave. It did show that he had been aware of the contradiction.
+
+Samar put the drawings into separate sleeves. The official plan would remain in the engineering file. The working section would be recorded as a family document and sent for examination.
+
+"Your father knew the plan was wrong," he said.
+
+"Yes."
+
+"Why didn't he correct it?"
+
+"I think he was afraid."
+
+"Of Bedi?"
+
+"Of losing everything that mattered to him."
+
+Samar did not argue.
+
+Ira looked at the blue line that marked the passage. The line was precise. Her father had drawn it carefully, then hidden the sheet where it could not correct the official record.
+
+The false measurement was not a technical failure.
+
+It was a human one.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
