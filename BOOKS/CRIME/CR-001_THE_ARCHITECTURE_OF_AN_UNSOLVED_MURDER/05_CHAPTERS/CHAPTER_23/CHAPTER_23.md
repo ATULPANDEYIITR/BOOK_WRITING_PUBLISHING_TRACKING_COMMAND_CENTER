@@ -364,6 +364,39 @@ The report was not a verdict.
 It was a record of work still to be done.
 
 
+The committee invited an independent auditor, Dr. Leela Narang, to review the reconciliation process. She had not worked on the original relocation scheme and had no connection to the municipal departments involved. Her task was to review the method used to classify the thirty-seven marked entries and the additional household claims.
+
+Narang asked for the source table, the original register, the receipts, and the land maps. She did not accept the committee's summary until she had checked a sample of entries against the source documents. She found that some entries had been marked resolved because a correction slip existed, even though the family had not received a written explanation. She recommended that "document located" and "claim resolved" be separate status fields.
+
+The committee accepted the recommendation. It updated the table so that a file could be physically complete while the household's claim remained open. This reduced the number of entries described as resolved.
+
+Some residents objected that the revised count made the process look worse. Narang said the purpose was not to improve the appearance of the report. It was to describe the status accurately.
+
+The auditor also found that the original sample had overrepresented households whose names appeared in the recovered register. Families whose records were stored under a different scheme code had been less likely to be included. She recommended a separate outreach effort to identify those households.
+
+Aamir asked whether this meant the number of affected families would increase.
+
+Narang said it might. The current register was not a complete census of all relocation claims. It was a source collection that had survived. Other collections might contain additional records.
+
+The committee expanded its search to include the relief office and the land office. It did not combine those files with the River Register until their provenance was documented. Each collection received its own source reference.
+
+At the public meeting, a resident asked whether the audit would ever produce a final total. Narang said a total could be produced only after the relevant records had been reviewed and the categories defined. A total that mixed confirmed discrepancies, missing receipts, and unresolved claims would be misleading.
+
+Neha agreed. She said the families needed decisions on their individual claims, not a headline number.
+
+The committee decided to publish both the number of documents reviewed and the number of households with unresolved claims. It also stated the date of the next update.
+
+Zubeida asked when her own claim would be decided.
+
+The accounts officer said the voucher search was still open. Neha asked him to provide a written status rather than a verbal assurance. He agreed.
+
+The audit report was published with a method note. It explained how the entries had been classified, which sources had been checked, and what remained unresolved.
+
+The report did not identify a culprit.
+
+It made the public claims process more accountable, and it reduced the chance that a missing record would be mistaken for a resolved case.
+
+
 
 ---
 
