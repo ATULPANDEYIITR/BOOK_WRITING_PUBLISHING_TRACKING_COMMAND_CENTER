@@ -86,6 +86,18 @@ A recent study of social capital, signals, reputation, and sanctions in illicit 
 **Varese, Federico. 2011.** *Mafias on the Move: How Organized Crime Conquers New Territories*. Princeton, NJ: Princeton University Press. https://doi.org/10.23943/princeton/9780691128559.001.0001.  
 A comparative study of mafia transplantation and extra-legal governance. It challenges simplistic claims that organised criminal groups move successfully across borders without local conditions and demand.
 
+**International Labour Organization. 2022.** *Global Estimates of Modern Slavery: Forced Labour and Forced Marriage*. Geneva: ILO, Walk Free, and International Organization for Migration. https://www.ilo.org/publications/major-publications/global-estimates-modern-slavery-forced-labour-and-forced-marriage.  
+Provides estimates for the 2021 reference period, including an estimated 27.6 million people in forced labour on any given day. This is a modelled estimate and should not be described as a direct count or a current 2026 prevalence measure.
+
+**International Labour Organization. 2024.** *Profits and Poverty: The Economics of Forced Labour*. Geneva: ILO. https://www.ilo.org/publications/major-publications/profits-and-poverty-economics-forced-labour.  
+Estimates annual illegal profits from forced labour in the private economy at approximately US$236 billion. The figure is model-dependent and should be presented with its scope and limitations.
+
+**International Organization for Migration. 2024.** *Migration Governance Insights on Regular Pathways: Delivering on the Promise of Migration*. Geneva: IOM. https://publications.iom.int/books/migration-governance-insights-regular-pathways-delivering-promise-migration.  
+Examines regular migration pathways using national and local Migration Governance Indicators assessments. It provides a policy framework for examining access to authorised movement and stay.
+
+**United Nations Office on Drugs and Crime. 2023.** *Toolkit on Gender and Human Rights Mainstreaming in the Work of UNODC*. Vienna: United Nations. https://sherloc.unodc.org/cld/uploads/pdf/Tools_and_Publications/Toolkit-gender-_and-human-rights-mainstreaming-ebook-EN.pdf.  
+Provides a framework for understanding structural and individual determinants of vulnerability to organised crime. Its analysis should be used without turning vulnerability indicators into assumptions about criminal propensity.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.

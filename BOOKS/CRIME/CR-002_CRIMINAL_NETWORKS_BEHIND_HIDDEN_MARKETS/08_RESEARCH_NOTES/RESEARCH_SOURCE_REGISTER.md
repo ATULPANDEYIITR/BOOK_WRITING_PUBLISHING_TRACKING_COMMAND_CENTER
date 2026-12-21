@@ -158,9 +158,33 @@ For each source, record the publication date separately from the event date; jur
 **Publisher record:** https://doi.org/10.2218/ccj.v5.9198  
 **Use and limitation:** Reviews how social capital, signals, reputation, and sanctions may shape trust and cooperation in illicit markets. Its conclusions should be read within the article's scope and method.
 
+### S-026. International Labour Organization. 2022. *Global Estimates of Modern Slavery: Forced Labour and Forced Marriage*. Geneva: ILO, Walk Free, and International Organization for Migration.
+
+**Source type:** Official statistical estimate  
+**Official record:** https://www.ilo.org/publications/major-publications/global-estimates-modern-slavery-forced-labour-and-forced-marriage  
+**Use and limitation:** Provides global estimates for the 2021 reference period, including an estimate of 27.6 million people in forced labour on any given day. This is not a direct count or a 2026 prevalence estimate; report the reference period and methodology.
+
+### S-027. International Labour Organization. 2024. *Profits and Poverty: The Economics of Forced Labour*. Geneva: ILO.
+
+**Source type:** Official economic research report  
+**Official record:** https://www.ilo.org/publications/major-publications/profits-and-poverty-economics-forced-labour  
+**Use and limitation:** Estimates the annual illegal profits from forced labour in the private economy at approximately US$236 billion. This is a modelled estimate with assumptions, not a direct accounting total.
+
+### S-028. International Organization for Migration. 2024. *Migration Governance Insights on Regular Pathways: Delivering on the Promise of Migration*. Geneva: IOM.
+
+**Source type:** Official migration governance research  
+**Official record:** https://publications.iom.int/books/migration-governance-insights-regular-pathways-delivering-promise-migration  
+**Use and limitation:** Examines legal pathways for authorised migration using national and local Migration Governance Indicators assessments. It supports discussion of access to lawful pathways, not claims that migration itself causes criminality.
+
+### S-029. United Nations Office on Drugs and Crime. 2023. *Toolkit on Gender and Human Rights Mainstreaming in the Work of UNODC*. Vienna: United Nations.
+
+**Source type:** Official human-rights and policy toolkit  
+**Official record:** https://sherloc.unodc.org/cld/uploads/pdf/Tools_and_Publications/Toolkit-gender-_and-human-rights-mainstreaming-ebook-EN.pdf  
+**Use and limitation:** Includes a framework for structural and individual determinants of vulnerability to organised crime. Use to distinguish structural exposure from individual culpability and avoid stereotypes.
+
 ## Chapter-level research map
 
-Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
+Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapter 7: ILO (2015; 2022; 2024), IOM (2024), UNODC (2018; 2021; 2023), with reference periods and estimation limits stated clearly. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
 
 ## Evidence and data priorities
 
