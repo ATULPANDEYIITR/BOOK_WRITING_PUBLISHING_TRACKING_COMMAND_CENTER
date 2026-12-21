@@ -264,6 +264,124 @@ The room had not changed in the way he remembered it.
 
 Or perhaps he had never looked closely enough.
 
+The first time Samar asked to reopen the Dev Malik file, the deputy superintendent asked whether the old case had become fashionable.
+
+Samar said it had not. The heritage board had requested the file because a conservation survey had identified a service passage that did not appear on the scene plan. The deputy asked whether that was enough to reopen an investigation.
+
+"It is enough to review the original scene description," Samar said.
+
+"Who is the architect?"
+
+"Ira Rahman."
+
+"Related to Farid?"
+
+"His daughter."
+
+The deputy looked at him. "That will create a problem."
+
+"It may create a conflict to be managed. It does not remove the discrepancy."
+
+The deputy said the case was old and the people involved had retired. He asked whether Samar had enough staff to investigate it properly. Samar said he would not ask for a full investigation until the prosecutor had reviewed the new material. He wanted permission to inspect the original file and preserve the remaining records.
+
+The deputy signed the request.
+
+Samar's own history with the case was less simple than he had admitted. When Dev died, he had been assigned to the corridor because he was considered reliable and quiet. He remembered carrying the room key to the senior officer. He remembered the watchman standing near the entrance. He remembered a municipal engineer who spoke with certainty. He had not challenged the engineer because the plan was not his responsibility.
+
+He had later become an investigator and learned to ask questions about the source of a document. The lesson had come from another case in which a property map had been copied from a file that had already been corrected. The wrong map had led officers to search the wrong house. The incident had embarrassed the station and changed Samar's habits.
+
+He began to keep a list of source documents. He made junior officers record whether they had seen an original or only a copy. He asked for the date of every photograph and the person who had taken it. Some colleagues found him tedious. He called it necessary.
+
+Now the Dev Malik file had returned with the same problem.
+
+He interviewed the retired sub-inspector, Raghav Sethi, who had led the first patrol. Sethi remembered the rain and the difficult door. He remembered seeing the body. He did not remember examining the rear staircase. He said the engineering plan showed a single entrance, and he had accepted it.
+
+"Did you ask Farid whether the passage had been inspected?" Samar asked.
+
+"I asked whether it was closed."
+
+"What did he say?"
+
+"He said it should be."
+
+"Did you ask him whether he had inspected it?"
+
+"I cannot remember."
+
+Sethi looked at the two scene sketches. The second one showed the recess crossed out in red pencil. He said the change had been made after he had submitted his report. He did not know who had made it.
+
+"Why was the first sketch replaced?"
+
+"It was probably a correction."
+
+"Who authorised it?"
+
+Sethi could not say.
+
+The interview was recorded in a supplementary statement. Samar asked him to identify which details he remembered directly and which he knew only from the file. Sethi marked the door condition as direct memory, the clock time as a later record, and the service passage as something he had learned from the new inquiry.
+
+When the statement was complete, Sethi asked whether Samar believed the case had been mishandled.
+
+"I believe the record is incomplete," Samar said.
+
+"That is not the same thing."
+
+"No."
+
+Sethi gave a small nod. He seemed relieved that Samar had not accused him.
+
+The next interview was with the retired duty officer who had logged Gopal's call. He confirmed that the station diary entry had been written at 11:23. He did not remember whether the watchman had said the door was bolted or merely difficult to open. The written entry used the phrase "could not be opened". The later summary used "locked from within".
+
+Samar asked where the later phrase had come from. The officer said it might have been written by the investigating sub-inspector or taken from the engineering report. He could not remember.
+
+The evidence register showed that a key ring had been collected from the caretaker. The return entry was blank. The station clerk who maintained the register had died. The old master-key log was not in the police file. The municipal department had not provided a complete list of key holders.
+
+Samar prepared a schedule of missing records. It included the original photographic negatives, the complete key register, the engineering completion certificate, the first version of Nandita's statement, and the medical annexures.
+
+He sent the list to the record-room superintendent.
+
+The superintendent replied that some records might have been weeded under a retention schedule. Samar asked for the destruction certificates. None could be found.
+
+The deputy superintendent read the reply and said that the old file was becoming a collection of missing papers.
+
+Samar said that missing papers were not evidence of guilt. They were evidence of the limits of the investigation.
+
+The deputy asked why he was spending so much time on it.
+
+Samar looked at the file. "Because we have spent eighteen years treating an assumption as a fact."
+
+He did not say that he remembered the smell of wet paper or the chair with clean feet. He did not need to. The file now contained enough unanswered questions without his private memory.
+
+At the end of the week, Samar took a copy of the first scene sketch to Kesar House. He showed it to Ira. The drawing showed one door and a window. The second sketch showed a recess that had been crossed out. The official plan showed the wall as continuous.
+
+"Who drew the red line?" Ira asked.
+
+"I don't know."
+
+"Can we identify the pencil?"
+
+"Not from this copy."
+
+"Can we trace the second sketch?"
+
+"Only to the file where it was inserted."
+
+Ira asked whether the police could reopen the old scene. Samar said they could examine the surviving structure and reassess the records. They could not recreate the room as it had been in 2008.
+
+"Then what can we establish?"
+
+"That the first scene description did not include every route."
+
+He placed the sketch on the table.
+
+For the first time, the officer who had kept the corridor clear could see the difference between the room he remembered and the room the file had described. It was not a question of blame. It was a question of whether the investigation had ever asked the building to confirm its own drawing.
+
+Samar looked at the eastern wall.
+
+He had been told there was no other entrance.
+
+He had not asked who had checked.
+
 ---
 
 **Expansion status:** In progress  
