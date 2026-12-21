@@ -550,6 +550,25 @@ The archive had begun to answer the first.
 The second still belonged to Farid's choices.
 
 
+The public works committee asked Ira to explain why the service passage had not appeared in the redevelopment survey. The redevelopment consultant said the earlier drawings had been supplied by the municipality and that his team had relied on them. Ira said that was why the measured survey was necessary. A demolition drawing could not simply be copied from an insurance plan when the building was due to be altered.
+
+The consultant said that the company had not been asked to conduct a historical survey. Ira replied that the board's terms required a condition assessment and that the hidden passage affected both the building's layout and the old records wing. The company could challenge the scope, but it could not assume that an unmeasured wall was accurate.
+
+The committee chair asked whether the company had removed any original fixtures before the survey. The consultant said that the team had moved furniture but had not altered the walls. Ira said the map cabinet had been moved during the first inspection, and the false base had only been found because the cabinet was documented before further work.
+
+The chair asked the company to provide a list of every item moved. The consultant objected that the request was unnecessary. The chair said the building was under heritage review and that a record of movement was required.
+
+The meeting produced a new inventory. It showed that the contractor had moved two cabinets, several shelves, and a set of map drawers. The inventory did not show that any item had been destroyed. It did show that the first demolition survey had not recorded the false base or the old service frame.
+
+Ira added the inventory to the project file.
+
+The consultant asked whether this meant the redevelopment would be delayed indefinitely. The chair said the board would decide after the conservation report was complete. The company would be given an opportunity to submit a revised proposal.
+
+The public works committee had not been part of the old murder inquiry. It was now responsible for ensuring that the building's future did not erase the evidence that the survey had found.
+
+Ira left the meeting with a new responsibility: every later alteration would have to be recorded as carefully as the old ones had been ignored.
+
+
 
 ---
 
