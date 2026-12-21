@@ -8,7 +8,7 @@ The diagram shows the public corridor and entrance, Room Seventeen, the former r
 
 ![Simplified fictional circulation diagram of Kesar House](FIGURES/kesar-house-plan.png)
 
-\\newpage
+\newpage
 
 ## Figure 2. Cover artwork
 
@@ -16,7 +16,7 @@ The diagram shows the public corridor and entrance, Room Seventeen, the former r
 
 The cover image is original vector artwork created for this manuscript. It uses a fictional floor plan, a broken line, and an open doorway as visual motifs. It is a front-cover concept, not a printer-approved full-wrap cover. Final spine width, bleed, barcode, and safe areas must be set by the selected printer after the final page count and paper stock are known.
 
-\\newpage
+\newpage
 
 ## Table A1. Fictional case chronology
 
