@@ -63,3 +63,14 @@ Vardhigarh, Kesar House, Room Seventeen, Devendra Malik, the River Register, the
 - Ensure no new passage accidentally converts a lead into proof.
 - Confirm figure captions and all references against the final typeset PDF.
 - Have the final manuscript reviewed independently for continuity, grammar, style, and factual accuracy.
+
+
+## Archival and conservation research
+
+The National Archives of India describes records management as a lifecycle extending from record creation to final disposition. Its transfer guidance uses formal transfer lists and provides for a receipt after the receiving archive checks the records. Its retention-schedule guidance explains why records should neither be destroyed too early nor retained without a defined purpose. These sources informed the fictional transfer trail, the missing receipt, and the later archive audit.
+
+The Library of Congress guidance on paper handling and digitisation emphasises safe handling, condition assessment, the effect of digitisation on originals, and the distinction between preservation and access copies. The novel applies these principles to the fragile River Register, the separate preservation master, and the corrected public scan.
+
+The 1964 Venice Charter provides a historical framework for the conservation and continued maintenance of historic buildings. It informed the choice to retain the service passage as visible fabric while protecting it from routine visitor access. The charter is a general conservation reference; Kesar House is fictional and is not presented as a formally designated monument.
+
+Full bibliographic details and source links are listed in the annotated bibliography. These sources inform general practice, not the fictional facts or the outcome of the murder inquiry.
