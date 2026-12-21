@@ -351,6 +351,49 @@ She had spent eighteen years afraid of being certain about the wrong thing.
 Now she was content to be precise about what she did not know.
 
 
+Rupa asked Nandita whether she regretted giving the photograph to the police. Nandita said that she regretted not having asked for a receipt when she first handed it over. The print had been moved from her family album to the police file and then to the laboratory. She had not known who had custody of it at different stages.
+
+Samar had provided a formal receipt and a certified copy. The original would remain in secure storage while the investigation continued. Nandita had agreed, but she wanted to know what would happen if the inquiry remained open for years.
+
+The archive director explained that the police would retain the original as an exhibit. If the case was eventually closed and no further examination was required, the prosecutor could decide whether it should be returned to the family or preserved in the public archive. Nandita asked that the family be consulted before any public display.
+
+The director agreed.
+
+Rupa said that the photograph had become too important. It was a small print of an ordinary staff day. It had never been intended to identify a person or prove a murder. The fact that it showed a reflection had made it interesting to the police and the newspaper. The family had not expected that.
+
+Nandita said she had kept it because Dev stood in the background. She had liked the photograph because it reminded her of the office before the death. She had not looked at the reflected hand until Ira asked her about it.
+
+The conversation made Nandita think about how memory had been altered by the investigation. She remembered a pale shirt and a movement in the courtyard. Later she had seen the photograph and the ring. The two sources had become connected in her mind. She could no longer say which detail had come first.
+
+Leela explained that this did not make Nandita dishonest. It showed why a witness should not be shown an image repeatedly and then asked to identify someone from it. The safest record was the statement given before the photograph was discussed, followed by the later statement that explained the influence of the image.
+
+Samar kept both statements in the file.
+
+Rupa asked whether the police could use the earlier statement if it contained the clearer identification.
+
+The legal officer said the earlier statement would remain part of the record, but its circumstances would have to be examined. The later correction would be considered alongside it. A court would assess the reliability of the identification and the way it had been obtained.
+
+Nandita said she did not want to be called a witness who had changed her story. She had changed the wording because the first account had not reflected what she had said.
+
+Samar agreed to note that distinction.
+
+At home, Rupa helped her mother make a list of the documents she had kept from Kesar House. There were two staff rosters, a copy of the index card, a photograph album, and several letters. The family wanted to know which items were part of the police file and which could be kept privately.
+
+The archive director offered to scan the family material with consent and return the originals. The copies would be assigned source references. The family could decide whether each item was made public.
+
+Nandita agreed to scan the roster and index card but not the personal letters. She said the letters belonged to the people who had written them.
+
+Rupa asked whether she wanted to keep the family album or give it to the archive.
+
+Nandita said she would keep it. She did not want every memory to become part of an investigation.
+
+The photograph was placed back in its sleeve, and the sleeve was labelled with the evidence number. The family retained a certified copy. Nandita no longer carried it in her handbag.
+
+She had given the investigation what she could.
+
+She wanted to keep the rest of her memories for herself.
+
+
 
 ---
 
