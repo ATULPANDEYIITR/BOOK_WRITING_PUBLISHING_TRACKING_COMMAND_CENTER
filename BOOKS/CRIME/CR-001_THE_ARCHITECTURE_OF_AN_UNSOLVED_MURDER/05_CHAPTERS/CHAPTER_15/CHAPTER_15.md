@@ -1,105 +1,106 @@
-# Chapter 15: [Chapter Title]
+# Chapter 15: A Public Man
 
 **Book:** The Architecture of an Unsolved Murder  
 **Book ID:** CR-001  
-**Category:** Crime  
+**Category:** Crime fiction  
 **Chapter:** 15 of 28  
-**Target Chapter Length:** approximately 5,357 words  
-**Writing Status:** Not Started  
-**Editing Status:** Not Started  
+**Writing status:** Draft complete  
 
 ---
-
-## Chapter Purpose
-
-Define the main purpose of this chapter and explain how it contributes to the overall argument, narrative, or subject of the book.
-
-## Learning or Reading Objectives
-
-- Objective 1
-- Objective 2
-- Objective 3
-- Objective 4
-
-## Introduction
-
-Introduce the central subject of the chapter and establish the context required for the reader.
-
-## Main Section 1
-
-Develop the first major idea of the chapter.
-
-### Supporting Topic
-
-Explain the supporting concept with sufficient depth, evidence, examples, and context.
-
-## Main Section 2
-
-Develop the second major idea of the chapter.
-
-### Supporting Topic
-
-Add detailed explanation, examples, comparisons, data, or historical context where appropriate.
-
-## Main Section 3
-
-Develop the third major idea of the chapter.
-
-### Supporting Topic
-
-Expand the discussion and connect it with the broader subject of the book.
-
-## Evidence and Analysis
-
-Add relevant evidence, research findings, historical records, statistics, primary sources, secondary sources, or analytical discussion.
-
-## Examples and Case Studies
-
-Include appropriate examples or case studies that help the reader understand the chapter.
-
-## Tables and Figures
-
-Add tables, charts, diagrams, or figures when they improve understanding.
-
-## Critical Discussion
-
-Examine important interpretations, limitations, disagreements, competing explanations, or unresolved questions.
-
-## Practical or Applied Perspective
-
-Explain how the ideas in this chapter can be applied or understood in real-world situations where relevant.
-
-## Chapter Summary
-
-Summarize the major ideas developed throughout the chapter.
-
-## Key Terms
-
-- Term 1
-- Term 2
-- Term 3
-- Term 4
-
-## Review Questions
-
-1. Question 1
-2. Question 2
-3. Question 3
-4. Question 4
-5. Question 5
-
-## References
-
-Add chapter-specific references here.
-
-## Research Notes
-
-Record important research observations, source notes, quotations, data, and ideas for future revisions.
 
 ## Manuscript
 
-<!-- Write the completed chapter manuscript here. -->
+Nalin Bedi gave interviews only when he had something to say.
+
+The redevelopment proposal had placed him in the local news again. He was invited to speak at a chamber-of-commerce meeting about the future of Vardhigarh's old quarter. The organiser described him as an engineer who had helped shape the city's modern infrastructure. A photograph showed him standing beside a scale model, one hand resting on the edge of a miniature road.
+
+Ira watched the recording at the heritage board office. Bedi spoke of congestion, public safety, and the cost of maintaining buildings that no longer served their original purpose. He did not mention Dev Malik. He did not mention Kesar House's missing records. He spoke of the city as a problem that could be solved by replacing old structures with new ones.
+
+The next morning, a newspaper carried a short profile. The headline called him "the engineer who drew Vardhigarh's future". The article described his career, his awards, and his contribution to flood-relief infrastructure. A paragraph quoted him saying that civic memory should be preserved in archives, not in unsafe buildings.
+
+Ira read the sentence twice.
+
+Samar called Bedi and requested a second interview. This time, Bedi refused. His assistant said the questions had become repetitive and that the old matter had been examined years ago.
+
+"He's using the public story as a shield," Ira said.
+
+"That's his right," Samar replied. "It is also our job to avoid mistaking public reputation for evidence."
+
+They prepared a written request for the original engineering master-key register. The municipal department returned a list of keys issued in 2008. It contained a master key assigned to the chief engineer's office, another to the archive supervisor, and a third to the caretaker. The register did not record daily use. It did not identify who carried the keys after office hours.
+
+A fourth key appeared in a repair requisition, described as a temporary duplicate. The name of the person who had received it was illegible.
+
+Ira looked at the four entries. The room had not been secure because it had only one door. It had been secure because the official record had not included the people who could open the other one.
+
+The redevelopment company held a public consultation at a hotel near the river. Sumer Bedi presented a digital model of the proposed complex. The model showed a glass atrium, a retail arcade, and a basement parking level. Kesar House appeared as a pale outline that would be removed.
+
+Ira asked why the model omitted the old service stair.
+
+Sumer said the stair had no structural value.
+
+"That is not the question."
+
+"It is not part of the approved plan."
+
+"Approved by whom?"
+
+"The municipal corporation."
+
+"On which drawing?"
+
+Sumer looked at the audience. "We are here to discuss the future, not an obsolete records dispute."
+
+A man near the back called out that the riverbank families still had not received all their compensation. Another asked why the old land schedule could not be released. Sumer moved to the next slide.
+
+The questions were no longer confined to the archive.
+
+After the meeting, Bedi approached Ira in the lobby. He held a glass of water and spoke as if they had met by accident.
+
+"You are making a mistake," he said.
+
+"Which one?"
+
+"Assuming that every discrepancy is a crime."
+
+"I have not assumed that."
+
+"You have brought a police officer into a building survey."
+
+"The police officer came because a man died there."
+
+"That death was investigated."
+
+"Not the hidden passage."
+
+Bedi looked at her for a moment. "Your father understood the difference between a drawing and a building."
+
+"He also understood the difference between a correct drawing and an approved one."
+
+The engineer's face tightened. "You do not know what your father understood."
+
+"Then tell me."
+
+Bedi set down his glass. "Your father was a decent man. He made one poor decision. Do not build a story around it."
+
+"Which decision?"
+
+He walked away without answering.
+
+The exchange had been brief, but Ira wrote it down immediately. She recorded the location, time, people within earshot, and the exact words she could remember. She did not call it a confession or a threat. It was a conversation with a man who had introduced the subject of her father's decision without being asked.
+
+That night, the newspaper published a photograph of Bedi at the consultation. The image showed his right hand resting on the model. The square ring was visible.
+
+Ira placed it beside the old corridor photograph.
+
+It was the same design.
+
+That did not prove that the reflected figure was Bedi. It made the question more precise. The photograph, the work order, the sealed passage, and Bedi's knowledge now belonged to the same line of inquiry.
+
+In the morning, she wrote a new sentence in her notebook:
+
+A public man can be known by his work and still remain unknown in the room where he made his most important decision.
 
 ---
 
-**Chapter completion:** 0%  
+**Chapter completion:** 100%  
+**Editorial status:** Awaiting independent line edit and proofread  
