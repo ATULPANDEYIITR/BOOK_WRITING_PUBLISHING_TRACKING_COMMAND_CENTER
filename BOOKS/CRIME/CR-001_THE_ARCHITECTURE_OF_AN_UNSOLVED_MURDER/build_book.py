@@ -77,8 +77,10 @@ def write_manuscript() -> tuple[Path, int, list[tuple[str, int]]]:
     cover_svg = ROOT / "07_TABLES_AND_FIGURES" / "FIGURES" / "cover.svg"
     plan_svg = ROOT / "07_TABLES_AND_FIGURES" / "FIGURES" / "kesar-house-plan.svg"
     cover_png = DIST / "cover.png"
+    cover_figure_png = ROOT / "07_TABLES_AND_FIGURES" / "FIGURES" / "cover.png"
     plan_png = ROOT / "07_TABLES_AND_FIGURES" / "FIGURES" / "kesar-house-plan.png"
     render_svg(cover_svg, cover_png, 1650)
+    shutil.copyfile(cover_png, cover_figure_png)
     render_svg(plan_svg, plan_png, 1800)
 
     front = read_text(ROOT / "01_FRONT_MATTER" / "FRONT_MATTER.md")
