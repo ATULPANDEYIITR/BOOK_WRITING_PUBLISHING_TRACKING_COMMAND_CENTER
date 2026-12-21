@@ -386,6 +386,37 @@ The plans were no longer a stack of papers with competing lines.
 They were a sequence with known and unknown links.
 
 
+The records officer found a photocopy of the drawing submission slip in a box of routine correspondence. It carried the date of the insurance file and a short note: "Clean copy to follow after site confirmation." The note was unsigned. It did not identify the person who had requested the clean copy or the person who was expected to confirm the site.
+
+Ira compared the slip with Farid's working section. The phrase "site confirmation" matched the concern in the drawing's margin, but the handwriting was not clearly Farid's. The slip could have been prepared by a clerk who had heard the instruction. It might also refer to a different drawing in the same file.
+
+Samar asked the records officer whether the original slip could be located. The officer said the box contained only photocopies. The original correspondence had been transferred to a central record room, but the transfer list did not identify individual pages.
+
+The officer explained that the engineering office had used a copying system in which a file was sent to the record room after the current work was completed. Routine notes were sometimes copied for working use and the originals stored in the annual correspondence bundle. The system had been efficient when the same staff handled the files. It became difficult to trace a particular note after the department reorganised.
+
+Ira asked whether the copy could be treated as a reliable record.
+
+The document examiner said it could establish that a copy of the note existed in the file. It could not establish the writer or the exact time the note was made. The copy should be preserved with its source information.
+
+The records officer prepared a statement about the box, the transfer list, and the photocopy. The slip was assigned a reference and added to the document comparison schedule. The team did not treat it as proof that Bedi had instructed Farid to conceal the passage.
+
+For Ira, the note made the history more personal. Her father might have been waiting for a site confirmation that never came. He might have refused to issue the drawing until the wall was checked. He might later have signed the official plan under pressure. The documents supported more than one sequence.
+
+Devika suggested that they prepare a timeline of Farid's drawing work. It included the 2008 approved plan, the working section, the note about site confirmation, the later family-held drawing, and the letter. The timeline showed that Farid had continued to revisit the discrepancy, but it did not establish the exact order of every sheet.
+
+Ira asked whether the work could be considered complete if the sequence remained uncertain.
+
+Devika said the document review could be complete while the historical question remained open. The report should identify the sources and the gaps. It should not invent a missing page to make the timeline smooth.
+
+The new slip was filed as a supporting record.
+
+The drawing chain now showed an instruction to confirm the site, but no confirmation had been located.
+
+The absence was still an absence.
+
+It was no longer invisible.
+
+
 
 ---
 
