@@ -47,6 +47,30 @@
 12. Government of India. *The Bharatiya Sakshya Adhiniyam, 2023* (Act No. 47 of 2023), sections 61–63. India Code. https://www.indiacode.nic.in/bitstream/123456789/20063/1/aa202347.pdf  
     Provides the framework for electronic and digital records, including conditions concerning computer outputs. The Act came into force on 1 July 2024. It informs the broad distinction between possessing a digital copy and establishing its admissibility and evidential foundation.
 
+
+## Archival practice, paper preservation, and architectural conservation
+
+13. National Archives of India. *Records Management (RM)*. Government of India. https://www.nationalarchives.nic.in/en/record-management/records-management-rm  
+    Explains the records-management lifecycle from creation through final disposition. It informed the fictional archive's focus on accountable custody, accessibility, and systematic management of public records.
+
+14. National Archives of India. *Guidelines for Transfer of Records of Permanent Nature to the National Archives of India*. Government of India. https://www.nationalarchives.nic.in/index.php/en/record-management/records-appraisal-ra/guidelines-transfer-records-permanent-nature-national  
+    Describes transfer lists, record identification, chronological arrangement, and return of a receipt after the receiving archive checks the records. It informed the novel's transfer-register and missing-receipt plotline.
+
+15. National Archives of India. *Records Retention Schedule (RRS)*. Government of India. https://nationalarchives.nic.in/en/record-management/records-retention-schedule-rrs  
+    Discusses the need for retention schedules so that records are neither destroyed prematurely nor retained without purpose. It informed the story's treatment of old administrative records and their later review.
+
+16. Library of Congress. *Care, Handling, and Storage of Works on Paper*. Collections Care. https://wwws.loc.gov/preservation/care/paper.html  
+    Practical guidance for safe handling and storage of documents, maps, drawings, and other paper collections. It informed the scenes in which the River Register and old plans are handled and stabilised.
+
+17. Library of Congress. *Preservation Guidelines for Digitizing Library Materials*. Collections Care. https://www.loc.gov/preservation/care/scan.html  
+    Describes planning considerations for digitisation, including the effect on the original, access, and storage. It informed the story's distinction between preservation masters and public access copies.
+
+18. Library of Congress. *Assessment of Item Condition Before Digitization*. Research Guides: Preservation Actions for Collection Digitization. https://guides.loc.gov/digitization-preparation/assessment-of-item  
+    Describes condition review before digitisation and when fragile items require stabilisation or should be excluded from routine workflows. It informed the novel's treatment of folded, fragile, and bound archival records.
+
+19. ICOMOS. *International Charter for the Conservation and Restoration of Monuments and Sites (The Venice Charter)*. Adopted 31 May 1964. https://landscapes.icomos.org/wp-content/uploads/1964-Venice-Charter-Resolution.pdf  
+    Sets out principles for conserving historic monuments, including the value of historical evidence, continued maintenance, and careful adaptation to use. It informed the conservation decisions surrounding Kesar House. The fictional building is not a real heritage site.
+
 ## Research-use statement
 
 The story's Vardhigarh, Kesar House, River Register, characters, dates, and criminal events are fictional. No real unsolved murder has been used as the plot template. These references informed general background and the author's treatment of evidence limitations. Legal rules and operational procedures change and vary by jurisdiction. Readers should consult the current official law and qualified professionals for real cases.
