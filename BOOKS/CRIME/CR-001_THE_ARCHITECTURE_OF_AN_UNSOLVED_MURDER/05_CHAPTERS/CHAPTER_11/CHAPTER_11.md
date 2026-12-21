@@ -350,6 +350,27 @@ The timeline was no longer a single route drawn from one witness.
 It was a set of possible movements with different levels of support.
 
 
+The municipal security office found a staff movement sheet from the week of Dev's death. The sheet recorded the names of employees who had been issued temporary gate passes for the records house. The entries were not complete, and several signatures were illegible, but the page showed that after-hours access had been authorised for maintenance workers and engineering staff.
+
+One entry listed a gate pass number without a name. The corresponding stub was missing. The security clerk said that gate passes were sometimes issued at the front desk when a supervisor telephoned ahead. The person's name might have been recorded on the stub, not the main sheet.
+
+Samar asked whether Bedi had been issued a gate pass. The clerk said he did not need one because senior engineers had standing access. The standing-access list had been revised several times, and the 2008 copy was not available.
+
+The movement sheet did not establish who entered the building on the night of the death. It showed that the building had more authorised after-hours visitors than the old police file had considered.
+
+The security office prepared a note explaining the system. The prosecutor asked that the note be included in the chronology as evidence of general access arrangements, not as proof that any specific person had entered.
+
+Gopal read the note and said it matched his memory. Engineers had come to the building after hours, sometimes with a key and sometimes after the caretaker opened the gate. He had not always written their names down.
+
+The old investigation had treated the watchman's statement as a complete list of visitors. The new record showed that the building's access system was more complicated.
+
+Samar added the security movement sheet to the file.
+
+The list of possible visitors had grown.
+
+The list of confirmed movements had not.
+
+
 
 ---
 
