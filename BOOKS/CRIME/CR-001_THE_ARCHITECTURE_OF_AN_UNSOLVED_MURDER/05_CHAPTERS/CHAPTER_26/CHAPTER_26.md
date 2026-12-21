@@ -70,7 +70,83 @@ For that day, the wall remained standing.
 
 The city had not solved its old crime. It had only agreed not to erase the place where the questions had begun.
 
+The demolition order was scheduled for review on a Monday morning. The contractor's equipment had been parked near the gate for several weeks. A temporary barrier kept the public away from the records wing. The preservation direction had prevented the removal of fixed fittings, but the municipality continued to argue that the building was unsafe and that the project could not be delayed indefinitely.
+
+The heritage board asked Ira to submit a final measured survey before the hearing. She prepared a set of drawings showing the current condition, the documented alterations, and the former service route. Each sheet included a source note. The 1964 plan was identified as an archival drawing. The 1998 plan was identified as a renovation record. The 2008 official plan was shown with the eastern wall as continuous. Farid's working section showed the passage. The current survey showed the opening as it had been found.
+
+She did not combine the drawings into one idealised plan. She presented them as different records of the building at different times.
+
+The demolition company sent a structural engineer to the site. He agreed that parts of the roof required urgent repair. He also said that the records wing could be stabilised without removing the service chamber. The company asked whether the chamber had any architectural value. Ira said it was a rare surviving example of the building's original records-return system and that its relationship to the old investigation made it historically significant.
+
+Sumer Bedi argued that the case was being used to preserve an obsolete building. He said that the redevelopment would provide new commercial space and improve access to the riverfront. He asked the board to distinguish between the building's architectural value and the police inquiry.
+
+Ira agreed that they were separate questions. She said the investigation did not require the whole building to remain untouched. It required the relevant rooms, drawings, and records to be documented before alteration. The heritage review required a separate assessment of the structure's historical value.
+
+At the hearing, the chair asked whether the hidden passage proved that someone had escaped through it.
+
+"No," Ira said. "It establishes a physical connection that the official plan omitted. It does not establish who used it or when."
+
+The chair asked whether the building should be demolished.
+
+"I recommend retaining the records wing and courtyard circulation system. Some later additions can be adapted or removed after documentation. The service passage should remain visible as a historical feature."
+
+The municipal engineer said the building could be stabilised. The contractor said the cost would be higher than demolition. The families from the relocation settlement asked that the recovered register remain accessible. The archive director said a public catalogue entry could be prepared.
+
+Samar spoke only when the chair asked about the police inquiry. He said the old scene description had been incomplete and that the new material was being reviewed. He did not name a suspect. He did not claim that a charge was imminent.
+
+The board postponed its decision for two weeks and directed that the records wing remain protected.
+
+Outside, a small crowd had gathered. Some residents supported preservation. Others wanted the new project to proceed because they believed it would bring jobs. A man asked why the city should spend money repairing an old records building when the street outside flooded every monsoon.
+
+Ira understood the question. She had spent her career answering versions of it. Preservation was not a demand to keep every building untouched. It was a decision about which parts of a place carried information that could not be replaced. The service passage, the plan room, and the old records system were not valuable because they were old. They were valuable because they explained how the city had worked and how the records had been moved.
+
+Sumer approached her near the gate.
+
+"You have made a simple project into a public controversy," he said.
+
+"The project was never simple."
+
+"The building is unsafe."
+
+"Parts are unsafe. The engineer's report says the records wing can be stabilised."
+
+"That will cost money."
+
+"Then the board should decide whether it is worth the cost."
+
+He looked towards Samar. "And what about the police? Are they going to keep the site closed for another year?"
+
+Samar said he could not discuss the investigation.
+
+Sumer turned back to Ira. "You should stop."
+
+"I have submitted the survey."
+
+"Your father stopped."
+
+The sentence was meant to hurt. It did.
+
+Ira did not answer. She returned to the board office and completed the final drawing notes. She included the exact location of the service opening, the route to the rear stair, and the limitations of the evidence. She did not refer to Bedi as the killer. She did not write that the passage had been used during the death. She wrote that the building's official plans had been inconsistent with its measured condition.
+
+The preservation order was extended. The demolition equipment was removed from the gate. The board decided to retain the records wing, courtyard, and service passage, subject to a detailed conservation plan. Later office additions could be adapted for public use.
+
+The decision did not restore the old building to its original condition. It kept the material evidence from being destroyed before it could be understood.
+
+Salim walked through the corridor after the work crews left. He said the building felt different when people were no longer preparing to take it apart.
+
+Ira asked whether he was pleased.
+
+"I am glad they have stopped rushing," he said. "Whether they do the repair properly is another matter."
+
+She smiled.
+
+The building had been granted another period of life. The case remained open. The people whose names appeared in the River Register still had to pursue their claims. Nothing had been solved by a committee vote.
+
+But the wall would remain.
+
+For the first time in eighteen years, the city had agreed that the room should be measured before it was changed again.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
