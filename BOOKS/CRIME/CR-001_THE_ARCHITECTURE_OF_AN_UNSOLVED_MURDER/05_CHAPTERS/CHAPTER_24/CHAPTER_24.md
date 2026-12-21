@@ -514,6 +514,57 @@ The new material did not prove Bedi's guilt. It increased the number of records 
 The case was no longer dependent on the archive alone. It had entered the files of the people who had planned to remove the building.
 
 
+Bedi's lawyer requested a copy of the measured survey and the document comparison before the next interview. Samar provided the material through the proper channel. The lawyer asked for the original field measurements, the source of the 1964 plan, and the basis for saying that the service chamber connected to the rear stair.
+
+Ira prepared a technical response. The current survey was based on two independent measurements. The 1964 plan was an archival drawing with a known source. The 1998 renovation record showed a removable panel. The service connection had been physically observed during the controlled opening. The date of its closure remained uncertain.
+
+The lawyer asked whether the passage had been open in 2008.
+
+Ira said the current evidence did not establish that. The panel had been removable, and the construction records suggested it had not been filled with masonry. The physical condition on the night of Dev's death could not be reconstructed with certainty.
+
+The lawyer asked whether a person could have passed through the route.
+
+Ira said the route could be traversed with difficulty when both panels were open. She did not know whether the panels were open at the relevant time.
+
+The exchange was filed with the survey. It showed that the defence had an opportunity to question the technical basis of the new findings. Ira welcomed the scrutiny. The measured survey should withstand questions from someone who did not share the investigation's suspicion.
+
+At the next police interview, Bedi was asked about the 1998 panel work. He said he approved the work order but did not supervise the contractor's installation. He said the panel had been intended to close the old records-return route for routine use. He did not remember whether the panel was inspected after the work.
+
+Samar asked whether Bedi had given Farid instructions to draw the wall as solid.
+
+Bedi said the final plan was prepared from the engineering office's direction. He said the drawing was intended to show the approved arrangement, not every service cavity behind the wall.
+
+The lawyer asked whether Bedi was saying that the panel had remained accessible.
+
+Bedi said he was saying that the panel was removable for maintenance, but the route was not intended for staff circulation.
+
+Samar asked who had the authority to open it.
+
+Bedi said the engineering staff and maintenance contractors could access it when required. There was no formal after-hours access list for the panel.
+
+The answer added to the access history but did not establish use on the night of the death.
+
+Bedi was asked about the River Register. He said the engineering office had received maps for review and that he had signed the transfer form. He could not recall whether the original register was included. He believed the archive had later received its material back.
+
+Samar asked whether he had checked the return.
+
+Bedi said he had not personally checked every item. He had relied on the archive's transfer system.
+
+The statement was recorded and read back. Bedi corrected the phrase "original register received" to "documents relating to the relocation survey received". The correction was accepted.
+
+After the interview, Samar asked Ira whether she thought Bedi was telling the truth.
+
+Ira said she did not know. The new interview had clarified what he accepted and what he denied. It did not establish whether he had been present in Room Seventeen.
+
+Samar said that was why the statement mattered. The next step was to compare it with the records, not with their expectations.
+
+Bedi left the station without being charged.
+
+The investigation had another statement.
+
+It still did not have the missing moment.
+
+
 
 ---
 
