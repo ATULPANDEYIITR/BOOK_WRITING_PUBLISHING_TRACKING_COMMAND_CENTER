@@ -267,6 +267,49 @@ The route study had made the mystery less theatrical and more precise. Someone c
 That was the limit of the architectural reconstruction.
 
 
+A former municipal carpenter named Suresh Pal was found through the contractor's old payment papers. He had worked with Javed during the 1998 renovation and later repaired doors at Kesar House. He remembered the timber panel because the frame had been made from a heavier section than the other service fittings.
+
+Suresh said the panel had been designed to be removable. The screws were countersunk and covered with a thin layer of filler. The panel could be removed with a screwdriver, but it would take time to clear the filler and loosen the fasteners. If the panel had been opened repeatedly, the screw holes would eventually widen.
+
+Ira asked whether he had returned to the building after 1998.
+
+He said he had been called twice for repairs. Once, he had replaced a hinge on the plan-room cabinet. Another time, he had repaired a drawer in the survey room. He did not remember working on the service panel after the original installation.
+
+Samar asked whether Bedi had ever asked him to open it.
+
+Suresh said he had seen an engineer inspect the panel, but he could not identify him. The engineer had asked whether the panel could be removed without damaging the frame. Suresh said yes. He had not been told why the question mattered.
+
+The police showed him the old work order. Suresh recognised the contractor's stamp but not the signature. He said the job had been treated as a routine repair. No one had asked him to seal the passage with masonry.
+
+The statement supported the view that the work order had involved a removable closure. It did not establish that the panel had been left open on the night of Dev's death.
+
+The building's maintenance records contained a later entry for a cabinet repair. The work was dated 2003. It stated that the cabinet had been moved and returned to its original position. The entry did not say whether the service panel had been inspected while the cabinet was away.
+
+Suresh said the cabinet was heavy and would have required two people to move. The team that repaired the drawer might have seen the panel. He could not remember whether they had.
+
+Ira asked whether the cabinet could have been moved without recording the movement.
+
+"Of course," Suresh said. "It was furniture. Nobody wrote a report every time we moved a cupboard."
+
+The answer was ordinary. It reminded Ira that an undocumented movement did not automatically indicate a secret. The building had been repaired many times. Each repair had left some trace and lost others.
+
+The heritage board asked Suresh to prepare a short note describing the original panel construction. He agreed. The note was signed and dated. A copy was added to the conservation file.
+
+The note did not describe the panel as an escape route. It described a removable timber closure used to separate a service recess from the plan room.
+
+Suresh asked whether the board would display the panel.
+
+Ira said it would be protected behind glass.
+
+He said that was good. A visitor should be able to see the workmanship, not just hear the story.
+
+The old carpenter had never thought of the panel as a secret. It was a practical piece of work. It had become significant because the official record later described it as a wall.
+
+The material had not changed.
+
+The description had.
+
+
 
 ---
 
