@@ -416,6 +416,33 @@ The timeline had gained another event.
 Its purpose remained unknown.
 
 
+Samina attended the archive's family-history session after Ira asked whether she wanted to see the new catalogue entry for Farid. She hesitated, then agreed. The entry described him as a municipal draftsman who prepared the Kesar House plan. It also listed the working section and the letter held in restricted custody.
+
+Samina read the description and asked whether the public would be able to see the letter. Ira said a redacted copy might be available for research, but the personal details would remain restricted.
+
+Samina said she did not want Farid's private words turned into a public spectacle. She wanted the technical content preserved and the family references protected.
+
+The archive director agreed to record those preferences in the access conditions. Samina signed the deposit agreement as the family representative.
+
+On the way home, she told Ira that she had been angry with Farid for years because he had not explained what had happened at Kesar House. She had assumed he had kept the drawings because he did not want to be questioned. The letter showed that he had been trying to preserve something, but it did not tell her why he had failed to act.
+
+Ira said that the letter did not make him innocent or guilty. It showed what he had chosen to write.
+
+Samina asked whether Ira was still angry with him.
+
+Ira said she was angry about the plan and the silence, but she was also glad the letter had survived. Both feelings could exist at once.
+
+Samina nodded. She said that people were more complicated than the records they left.
+
+They reached the family home. Samina placed the archive receipt in the drawer with the old family papers. The letter had entered the public record, but the family still had a place in its history.
+
+Farid's plan had been corrected.
+
+His private account remained incomplete.
+
+Samina was able to live with the difference.
+
+
 
 ---
 
