@@ -222,6 +222,164 @@ In the morning, Ira placed the photograph in her bag.
 
 The city had not become a question because she had returned. It had been a question all along. She was only beginning to admit that the answer might implicate the people she had trusted and the person she had refused to remember carefully.
 
+The board's office occupied two floors above a municipal bank. The lift stopped between levels, and visitors had to walk the final flight of stairs. Ira arrived early because she wanted to read the survey brief before meeting the administrator. The document was six pages long. It described Kesar House as a "vacant municipal property with limited architectural significance". It asked for a measured plan, a structural condition note, and recommendations for reuse or demolition.
+
+The brief did not ask for a historical investigation. It did not mention Dev Malik. It did not mention the River Register or the old service passage. The commission appeared routine.
+
+At the bottom of the last page was a clause requiring the architect to rely on approved municipal drawings unless a material discrepancy was found. Ira read the sentence twice. It was the kind of clause that could be used either to protect a surveyor from an endless search or to discourage the surveyor from asking an awkward question.
+
+She asked the administrator, Mr Arvind Rao, whether the board had any original plans.
+
+"We have the approved plan," he said.
+
+"Is it the original?"
+
+"It is the plan on record."
+
+"That is not the same thing."
+
+Rao smiled politely. He said the building was old, and the records had been moved several times. The commission was not funded to investigate every historical change. The board needed a report before the next planning meeting.
+
+Ira asked whether the survey could include archival research if discrepancies appeared. Rao said she could note them and request more time. He warned that any change to the scope would require a written approval.
+
+"Then I will request it if I need it," she said.
+
+He gave her the visitor badge and a folder.
+
+In the lift, she opened the folder and looked at the signature again. Farid Rahman. The date was clear enough to read. The drawing had been prepared after Dev's death. The approved plan had the same title as the 1998 renovation sheet, but the eastern wall was shown differently. She wondered whether the 2008 plan had been prepared from a new survey or copied from the earlier drawing.
+
+At the building, Salim had opened the gate. He recognised her surname and asked whether she had come from Delhi.
+
+"Yes."
+
+"Your father used to work here."
+
+"I know."
+
+"He was careful."
+
+"People keep saying that."
+
+Salim looked towards the records wing. "It is better than saying the opposite."
+
+Ira asked him to show her the caretaker's office. It was a small room near the front entrance. A wooden cabinet stood against the wall. The key hooks were empty. The cabinet had been painted recently, but the hinges were old. Salim said the main keys were now kept in a sealed envelope at the municipal office. The archive supervisor had taken the duplicates when the building closed.
+
+"Do you know where the master key is?"
+
+"No."
+
+"Who was allowed to enter after hours?"
+
+"Engineers. Caretakers. Sometimes the clerks if there was urgent work."
+
+"Was there a register?"
+
+"There used to be."
+
+"Where is it now?"
+
+Salim shrugged. He had learned not to promise that a document existed simply because it ought to exist.
+
+Ira began her survey at the front gate. She measured the gate opening, the wall thickness, the courtyard, and the veranda. She used a laser measure for the larger dimensions and a steel tape for the frames and recesses. She recorded each reading in a field book, with the instrument and date. She photographed the position of the tape at several points, not because photographs replaced measurements, but because they helped another person understand how the measurement had been taken.
+
+The building had a clear rhythm. Public rooms faced the street. The registry and accounts offices opened onto the main corridor. The plan room and records wing lay deeper inside. A rear stair connected the old service spaces to the courtyard. The arrangement allowed clerks to move documents without carrying them through the public waiting area.
+
+She remembered Farid's rule: measure the route, not just the room.
+
+At midday, Rao called to ask how the survey was progressing. Ira said she had found discrepancies between the plan and the physical building. He asked whether they were significant.
+
+"One wall is fourteen centimetres thicker than the drawing."
+
+"That may be plaster."
+
+"It is consistent across two adjoining rooms."
+
+"Then it may be a service cavity."
+
+"It may be."
+
+"Can you complete the report on schedule?"
+
+"Not until I understand the discrepancy."
+
+Rao said the board could not delay the demolition decision because of an unverified theory. Ira said she was not presenting a theory. She was recording a measurement. The reason for the measurement could be determined later.
+
+After the call, Salim brought tea. He asked whether the wall had been built wrong.
+
+"No," Ira said. "The drawing may be wrong."
+
+Salim looked at her. "Your father said the same thing."
+
+She asked him when.
+
+"After the clerk died. He came with a tube and a ruler. He stood in the corridor and measured the wall. He did not tell me what he had found."
+
+"Did he open the wall?"
+
+"No."
+
+"Did he ask about a key?"
+
+Salim thought. "He asked whether the panel behind the cabinet could still be opened."
+
+"Could it?"
+
+"I did not know."
+
+Ira wrote the answer down.
+
+The board's structural engineer arrived in the afternoon. He was a young man named Kunal who had not worked at Kesar House before. He examined the plaster and said the wall might contain a service duct. He recommended a non-destructive inspection. Ira agreed. She showed him the 1964 plan and the 1998 drawing. He said the older plan clearly showed a recess, but the later sheet marked it as closed.
+
+"Was the work certified?" she asked.
+
+Kunal said the file should contain a completion certificate. He would ask the municipal office to locate it.
+
+At five, the board administrator sent an email reminding her that the final report was due in ten days. The developer had asked for a planning decision. The email asked her to avoid speculative language and to use the approved drawings as the basis of her report.
+
+Ira replied that she would report all measured conditions and clearly distinguish observations from interpretations. She attached the discrepancy schedule.
+
+She did not mention her father.
+
+That evening, she returned to the family home and found her aunt had placed a plate of food on the table. They spoke about ordinary matters until Ira asked whether Farid had kept a separate drawing of Kesar House.
+
+Her aunt said he had a tube in the caretaker's office and another set of papers in the house. She did not know what had been in them.
+
+"Why didn't you look?"
+
+"Because he said they were office papers."
+
+"Did he say not to touch them?"
+
+"No. He said he would collect them."
+
+Ira looked at the photograph on the shelf. Her father was standing beside a scale model, the same expression she had seen in the old staff photograph: absorbed, serious, slightly impatient.
+
+She asked whether he had ever spoken about Dev Malik.
+
+Her aunt said he had mentioned the clerk's death, but not the details. He had said the investigation had accepted a plan without inspecting the building.
+
+"What did he mean?"
+
+"He said the drawing had been signed before the wall was checked."
+
+"Did he say who asked him to sign?"
+
+Her aunt looked at the table.
+
+"He said the engineer wanted it done."
+
+"Which engineer?"
+
+"I don't know."
+
+The answer did not identify Bedi. It did not clear him either.
+
+Ira went to bed with the field book beside her. The first day had produced a measured discrepancy, a missing completion certificate, and a recollection that her father had returned to the building after the death. The survey had become personal, but the measurements remained independent of that fact.
+
+She wrote in the notebook: "Do not let family memory determine a dimension. Do not let a dimension erase family memory."
+
+It was the first rule she had made for herself in Vardhigarh.
+
 ---
 
 **Expansion status:** In progress  
