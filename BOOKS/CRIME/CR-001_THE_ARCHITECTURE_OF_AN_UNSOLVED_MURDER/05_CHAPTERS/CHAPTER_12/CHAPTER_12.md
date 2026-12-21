@@ -315,6 +315,27 @@ The city was not able to return every lost document.
 It could stop making people prove that their names had once existed.
 
 
+The residents' association asked the archive to hold a second document clinic at the community centre. The first session had been crowded, and some families had not brought the original receipts. Neha arranged for a clerk from the land office and a representative from the accounts section to attend.
+
+The clinic did not decide claims. It helped families identify the correct reference numbers and request missing documents. Each household received a checklist showing the records that might support its case: the original parcel number, relocation plot, receipt, payment voucher, survey correction, and any correspondence from the relief office.
+
+A family brought a receipt whose ink had faded. The archive used a high-resolution scan and retained an unedited master. A working copy was adjusted for readability, but the original remained unchanged. The family received a certified copy with a note describing the image processing.
+
+Another family brought a map that had been folded into quarters and partly torn. The conservator recommended that it not be unfolded further until it could be supported. The archive photographed the visible portions and arranged a proper conservation examination.
+
+The clinic revealed that some families had never received copies of their relocation agreements. The office promised to search the old contract files. Neha asked that each request receive a number and a target date.
+
+The committee's monthly report listed the requests received and the documents found. It did not claim that all claims would be successful. The archive director said that the process would continue until every request had a reasoned response.
+
+Zubeida said that the families had spent years being told to come back later. She wanted a written date, even if the answer was still uncertain.
+
+The director agreed.
+
+The public process was becoming more useful because it gave the families a way to follow the work.
+
+The register had been recovered, but the claims still needed evidence.
+
+
 
 ---
 
