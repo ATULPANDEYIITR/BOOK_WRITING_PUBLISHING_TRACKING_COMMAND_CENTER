@@ -161,6 +161,33 @@ Primary international legal source for the act-means-purpose definition of traff
 **United Nations Office on Drugs and Crime. 2026.** *Global Report on Trafficking in Persons 2026*. Vienna: United Nations. Released 4 December 2026. https://myanmar.un.org/en/327092-global-report-trafficking-persons-2026.  
 The report draws on data from 152 countries for 2021–2024, with 70 countries also providing 2025 data. Its reported detected-victim and conviction totals reflect cases recorded in the reporting system, not a direct count of all trafficking or a global prevalence estimate. Use detailed tables and methodology for exact breakdowns.
 
+**Government of India. 1958.** *The Ancient Monuments and Archaeological Sites and Remains Act, 1958*. India Code. https://www.indiacode.nic.in/indiacode/handle/123456789/1660.  
+Primary legal source for protection of specified ancient monuments and archaeological sites and remains in India.
+
+**Government of India. 1972.** *The Antiquities and Art Treasures Act, 1972*. India Code. https://www.indiacode.nic.in/indiacode/handle/123456789/1743.  
+Primary legal source for specified antiquities and art treasures, including relevant licensing, registration, and export controls. Apply the statutory definition and relevant rules at the date of the event.
+
+**International Institute for the Unification of Private Law. 1995.** *Convention on Stolen or Illegally Exported Cultural Objects*. https://www.unidroit.org/instruments/cultural-property/1995-convention/.  
+Provides rules concerning restitution of stolen cultural objects and return of illegally exported objects under defined conditions. State participation and domestic procedure determine its application.
+
+**INTERPOL.** “Stolen Works of Art Database.” https://www.interpol.int/en/Crimes/Cultural-heritage-crime/Stolen-Works-of-Art-Database.  
+An information resource for identifying objects reported stolen. It is not a complete inventory of all stolen or unlawfully exported cultural property.
+
+**UNESCO. 1954.** *Convention for the Protection of Cultural Property in the Event of Armed Conflict*. https://www.unesco.org/en/legal-affairs/convention-protection-cultural-property-event-armed-conflict.  
+Primary treaty framework for protecting cultural property during armed conflict.
+
+**UNESCO. 1970.** *Convention on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property*. https://www.unesco.org/en/legal-affairs/convention-means-prohibiting-and-preventing-illicit-import-export-and-transfer-ownership-cultural.  
+Primary treaty source for measures and cooperation against illicit import, export, and transfer of cultural property.
+
+**UNESCO. 1999.** *Second Protocol to the Hague Convention of 1954 for the Protection of Cultural Property in the Event of Armed Conflict*. https://www.unesco.org/en/legal-affairs/second-protocol-hague-convention-1954-protection-cultural-property-event-armed-conflict.  
+Adds detailed protections and mechanisms for cultural property during armed conflict.
+
+**UNESCO. 2003.** *Convention for the Safeguarding of the Intangible Cultural Heritage*. https://ich.unesco.org/en/convention.  
+A framework for safeguarding living cultural heritage and community practices. It is distinct from rules governing legal title to physical cultural objects.
+
+**United Nations Security Council. 2017.** *Resolution 2347 (2017)*. S/RES/2347. https://undocs.org/S/RES/2347(2017).  
+Addresses cultural-heritage protection and illicit trafficking in contexts of international peace and security. Do not infer a terrorism nexus from cultural-property trafficking alone.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
