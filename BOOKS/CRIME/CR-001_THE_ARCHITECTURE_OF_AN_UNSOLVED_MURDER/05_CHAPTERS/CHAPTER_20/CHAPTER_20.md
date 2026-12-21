@@ -391,6 +391,43 @@ She had spent eighteen years carrying a photograph that could not identify a per
 The difference mattered to her.
 
 
+Ananya helped Nandita prepare a small family archive at home. They placed the staff photograph, the old and corrected statements, and a copy of the River Register index in separate folders. Nandita wanted to keep the originals that belonged to her and make sure the archive had certified copies of the documents it needed.
+
+Ananya asked why her mother had kept the photograph for so long. Nandita said that she had not known what it meant. She had kept it because Dev had been in it and because she thought the reflection might someday help explain something. She had not wanted to hand it to the police while she was uncertain.
+
+Ananya said that the uncertainty had frightened her.
+
+Nandita replied that certainty could frighten people too, especially when it was written down as a fact that they had not actually stated.
+
+They sorted the photographs by event. The staff function was likely from 2007 or 2008, but the date remained uncertain. The contact sheet was probably from the same municipal archive but might have been a different film roll. The two images were not linked conclusively.
+
+Ananya asked whether the archive should display both images.
+
+Nandita said the archive could preserve them, but the public display should not place them side by side as if they proved the same event. A viewer might assume that the contact sheet identified the reflected person. The captions had to explain the source limitations.
+
+They wrote a note for the family folder: "Image date uncertain. Photographer and sequence unconfirmed. Reflected person not identified."
+
+Ananya read it and asked whether it sounded too cold.
+
+Nandita said that the note was not meant to describe the person. It was meant to describe the evidence.
+
+The archive director invited Nandita to review the final catalogue entry. She agreed and corrected the staff roster reference. The entry now included the source of the photograph, the date it was received, and the fact that its relation to the contact sheet had not been established.
+
+Nandita signed the review form.
+
+Later, she asked Ananya whether she would keep the family copy after her death. Ananya said she would. Nandita told her that she should not feel obliged to explain the photograph to anyone. The record spoke for itself as far as it could.
+
+Ananya said that she would remember Dev as a colleague her mother had respected, not only as the man in the locked room.
+
+Nandita was pleased.
+
+The two women placed the folders in a small cabinet. The cabinet had no false base, no hidden compartment, and no key that needed to be accounted for. It was ordinary furniture, used to hold papers whose source and status were clear.
+
+Nandita closed the drawer.
+
+For the first time in years, she no longer felt that the photograph required her to solve the case.
+
+
 
 ---
 
