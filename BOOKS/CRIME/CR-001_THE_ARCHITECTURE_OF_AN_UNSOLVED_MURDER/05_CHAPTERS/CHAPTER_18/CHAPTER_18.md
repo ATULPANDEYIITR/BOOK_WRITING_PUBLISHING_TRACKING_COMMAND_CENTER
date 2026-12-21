@@ -218,6 +218,57 @@ They told a more accurate one.
 
 It was the first time the official file contained a drawing that showed the whole building as it now existed, including the parts that previous records had ignored.
 
+The visibility study was presented to the prosecutor as a separate technical appendix. It showed the positions from which a witness could see the public door, the plan-room entrance, the rear stair, and the side gate. The diagrams used three line styles: direct sight, partial sight, and no sight. They did not show movement or identify a person.
+
+Leela asked that the appendix include the conditions under which the test had been performed. The survey took place in daylight, with the current doors and glazing. The 2008 lighting and weather conditions were not reproduced. The appendix therefore described the building's present geometry and the limits of comparison.
+
+Samar asked whether the old watchman's chair position could be identified from the photographs. Ira said it could be estimated but not measured precisely. The chair had been moved. The front desk had been replaced. The photograph showed a section of skirting and a door frame, but not enough to establish the exact chair position.
+
+The team set up a temporary marker at the most likely location and took photographs from the corridor. From that point, the plan-room door was visible only when the corridor light was on. The rear stair remained hidden by the wall. The side gate could not be seen.
+
+They then moved the marker to the caretaker's office. The front gate was visible. The corridor beyond the first turn was not. A person could move from the plan room to the courtyard without appearing in the caretaker's line of sight, provided the front desk was unattended or the observer was looking elsewhere.
+
+Samar asked whether the watchman could have left the desk to check the light.
+
+The old statement said he had called through the door. It did not record how long he had been away from the desk. Gopal remembered walking to the records wing and returning to the front office, but he could not give an exact sequence.
+
+The visibility study could not establish what he had seen. It could identify what was physically visible from the recorded positions.
+
+The prosecutor asked for the diagrams to include a note that the study was not a reconstruction of the movements on the night of the death. Ira added it.
+
+The team then examined the rear courtyard gate. The current gate had a new lock and a later chain. The old photograph showed only the upper hinge. The municipal work order for the gate was dated several years after the death. No record showed whether it had been locked on the night in question.
+
+The gate could be opened from inside without a key under the current arrangement. The old latch had been removed. The engineering office could not locate the original gate specification.
+
+Samar asked Salim whether he remembered the old latch.
+
+Salim said it was a sliding bolt, not a padlock. The watchman could close it from the courtyard. He did not remember whether there was a separate key. He had been told that the gate should remain closed after the last delivery.
+
+The recollection was recorded with a note that it had been given eighteen years after the event and could not be checked against the original fitting.
+
+Ira added the gate to the architectural chronology. It had been part of the circulation system, but its 2008 condition was not established.
+
+The prosecutor asked whether the building should be described as having three exits. Ira said it had three potential access routes in the current survey: the public door, the service passage to the rear stair, and the courtyard gate. The side gate was a continuation of the rear route, not a separate entrance to Room Seventeen.
+
+The wording was revised.
+
+A journalist later asked Samar whether the new map showed how the killer had escaped. Samar said it showed how a person could move through the building. It did not show who had done so.
+
+The journalist asked whether the police had a suspect.
+
+Samar said the file contained persons of interest and new lines of inquiry, but no charge had been approved.
+
+The newspaper published the answer under a headline saying that police had found a possible second route. It did not say the case was solved.
+
+Ira kept a copy of the article in the project file. It showed how quickly a careful technical statement could become a more dramatic public story. The archive would preserve the drawing. The newspaper would preserve the headline.
+
+The visibility study had been made for a specific purpose. It should not be asked to tell a story that it had not measured.
+
+The building could show where someone might have been seen.
+
+It could not show who had been there.
+
+
 
 ---
 
