@@ -1,0 +1,46 @@
+# Annotated Bibliography
+
+**Book ID:** CR-002  
+**Author:** Atul Pandey  
+**Citation style:** Chicago author-date for scholarship; formal citations for legal instruments  
+**Status:** Initial bibliography; chapter-specific additions and a final citation audit remain required.
+
+## Academic foundations
+
+**Andreas, Peter. 2025.** *The Illicit Global Economy: What Everyone Needs to Know*. Oxford: Oxford University Press. https://doi.org/10.1093/wentk/9780197543672.001.0001.  
+A contemporary synthesis of illicit globalisation, cross-border flows, state power, and policing. It supports the book's treatment of the relationship between illicit and lawful economic activity.
+
+**Granovetter, Mark. 1985.** “Economic Action and Social Structure: The Problem of Embeddedness.” *American Journal of Sociology* 91 (3): 481–510. https://doi.org/10.1086/228311.  
+A foundational account of how economic action is embedded in social relations. It informs the relational model but is not a direct empirical study of every criminal market.
+
+**North, Douglass C. 1990.** *Institutions, Institutional Change and Economic Performance*. Cambridge: Cambridge University Press. https://doi.org/10.1017/CBO9780511808678.  
+An institutional framework for understanding rules, incentives, uncertainty, and organisational change.
+
+**Polanyi, Karl. 1944.** *The Great Transformation: The Political and Economic Origins of Our Time*. New York: Farrar & Rinehart.  
+A historical and theoretical account of the relationship between markets and society.
+
+## International law and official policy
+
+**United Nations. 2000.** *United Nations Convention against Transnational Organized Crime*. Adopted by General Assembly resolution 55/25, 15 November 2000. https://mandates.un.org/mandate/A/RES/55/25.  
+Primary legal source for the Convention's definitions and cooperation framework. Article 2 must not be mistaken for a complete social-scientific theory of organised markets.
+
+**United Nations Office on Drugs and Crime. 2018.** “Structural Factors and Organized Crime.” Education for Justice, Organized Crime Module 6. https://www.unodc.org/e4j/en/organized-crime/module-6/key-issues/structural-factors.html.  
+Explains how social, economic, political, and legal conditions may facilitate organised crime. Trace its claims to the original studies where they are material.
+
+**United Nations Office on Drugs and Crime. 2021.** *Organized Crime Strategy Toolkit for Developing High-Impact Strategies*. Vienna: United Nations. https://www.unodc.org/cld/uploads/pdf/Strategies/OC_Strategy_Toolkit_Ebook.pdf.  
+Connects structural drivers, markets and enablers, criminal groups, prevention, human rights, and unintended consequences. It is guidance, not proof that one intervention works in every setting.
+
+**United Nations Office on Drugs and Crime. n.d.** “Transnational Organized Crime: The Globalized Illegal Economy.” Accessed 21 December 2026. https://www.unodc.org/toc/en/crimes/organized-crime.html.  
+An overview of transnational organised crime. Monetary estimates quoted on the page relate to 2009 and must not be presented as contemporary global values.
+
+## Measurement and comparative tools
+
+**Global Initiative Against Transnational Organized Crime. 2025.** *Global Organized Crime Index 2025*. https://ocindex.net/about.  
+A comparative assessment of criminality and resilience across 193 countries, based on quantitative and qualitative sources and expert assessments. Its scores are composite assessments, not direct counts of all hidden activity.
+
+**Global Initiative Against Transnational Organized Crime. 2025.** *Global Organized Crime Index 2025: Methodology*. https://new.ocindex.net/assets/downloads/english/ocindex_methodology.pdf.  
+Explains the Index model, scoring, and methodological choices. Consult it before interpreting scores or comparing countries.
+
+## Citation and verification policy
+
+Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.

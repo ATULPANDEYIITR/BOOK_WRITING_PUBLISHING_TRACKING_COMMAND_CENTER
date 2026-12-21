@@ -1,1744 +1,304 @@
-# Chapter Research Plan
+# Chapter-Specific Research Plan
 
-**Book ID:** CR-002
-**Book Title:** Criminal Networks Behind Hidden Markets
-**Category:** Crime
-**Planned Chapters:** 34
+**Book ID:** CR-002  
+**Title:** Criminal Networks Behind Hidden Markets  
+**Author:** Atul Pandey  
+**Planned chapters:** 34  
+**Working main-text target:** 165,000 words  
+**Status:** Research in progress; Chapter 1 first draft completed  
+**Last reviewed:** 21 December 2026
 
-This research plan connects every chapter directly to the subject of the book. Each chapter should be researched independently while maintaining continuity with the complete manuscript.
+This plan replaces the former generic template whose chapter topics did not match the book's subject-specific architecture. Every chapter must have its own evidence map and must distinguish primary facts, allegations, official assessments, scholarly interpretations, and the author's analysis.
 
----
+## Research protocol
 
-## Chapter 1: Foundations of Criminal Investigation
+Prioritise primary law and treaty texts, official datasets and methods, court and regulator records, peer-reviewed studies, university-press research, and reports from recognised international bodies. Use reputable journalism as contextual or corroborating material and trace important claims to original records wherever possible.
 
-### Research objective
+For each claim, record source authority, date, jurisdiction, geographical and temporal scope, method, limitations, and chapter relevance. For statistics, record definitions, denominators, collection period, missingness, and revisions. For cases, distinguish investigation, allegation, charge, adjudication, appeal, and unresolved status. Do not infer total prevalence from detected cases or composite index scores.
 
-Identify reliable evidence and analysis directly related to **Foundations of Criminal Investigation** within the broader subject of **Criminal Networks Behind Hidden Markets**.
+## Chapter 1: A Theory of Hidden Markets
 
-### Questions to investigate
+**Research question:** What analytical framework connects demand, exchange, networks, infrastructure, institutions, and harm?
 
-- What does foundations of criminal investigation mean in this context?
-- What historical or intellectual background shaped foundations of criminal investigation?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Sources to locate
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
+## Chapter 2: Defining Illicit and Informal Exchange
 
-### Evidence to collect
+**Research question:** How do criminal conduct, informality, regulatory breach, and unrecorded transactions differ?
 
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research notes
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Add verified research material here.
+## Chapter 3: Why Legal and Criminal Markets Intersect
 
-### Source evaluation
+**Research question:** How do lawful and unlawful activities intersect in specific sectors and jurisdictions?
 
-Record why each important source is reliable, relevant, and appropriate for this chapter.
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research status
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-**Status:** Not Started
+## Chapter 4: Network Forms and Organisational Structure
 
----
+**Research question:** What network structures can be identified without assuming a single hierarchy?
 
-## Chapter 2: Crime Patterns
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research objective
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Identify reliable evidence and analysis directly related to **Crime Patterns** within the broader subject of **Criminal Networks Behind Hidden Markets**.
+## Chapter 5: Brokers, Facilitators, and Professional Enablers
 
-### Questions to investigate
+**Research question:** How should intermediary roles, professional duties, knowledge, and culpability be distinguished?
 
-- What does crime patterns mean in this context?
-- What historical or intellectual background shaped crime patterns?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Sources to locate
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
+## Chapter 6: Trust, Reputation, and Informal Governance
 
-### Evidence to collect
+**Research question:** How do reputation and repeated relations shape governance, and when is apparent trust coercive?
 
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research notes
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Add verified research material here.
+## Chapter 7: Market Access, Exclusion, and Coercion
 
-### Source evaluation
+**Research question:** How do access, exclusion, dependency, and lawful alternatives shape vulnerability?
 
-Record why each important source is reliable, relevant, and appropriate for this chapter.
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research status
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-**Status:** Not Started
+## Chapter 8: Violence, Protection, and Control
 
----
+**Research question:** What forms of coercion and social control are documented, and what are their consequences?
 
-## Chapter 3: Criminal Networks
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research objective
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Identify reliable evidence and analysis directly related to **Criminal Networks** within the broader subject of **Criminal Networks Behind Hidden Markets**.
+## Chapter 9: Corruption and Institutional Capture
 
-### Questions to investigate
+**Research question:** How do corruption and institutional capture affect markets, public trust, and accountability?
 
-- What does criminal networks mean in this context?
-- What historical or intellectual background shaped criminal networks?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Sources to locate
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
+## Chapter 10: Drug Markets and Public Health
 
-### Evidence to collect
+**Research question:** What do public-health and market studies show about drug markets, and what remains uncertain?
 
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research notes
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Add verified research material here.
+## Chapter 11: Trafficking in Persons and Exploitation
 
-### Source evaluation
+**Research question:** How can trafficking be studied as exploitation while protecting victims and legal accuracy?
 
-Record why each important source is reliable, relevant, and appropriate for this chapter.
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research status
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-**Status:** Not Started
+## Chapter 12: Counterfeit Goods and Intellectual Property
 
----
+**Research question:** What are the market, consumer, and regulatory dimensions of counterfeit goods?
 
-## Chapter 4: Organized Crime
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research objective
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Identify reliable evidence and analysis directly related to **Organized Crime** within the broader subject of **Criminal Networks Behind Hidden Markets**.
+## Chapter 13: Environmental and Wildlife Crime
 
-### Questions to investigate
+**Research question:** How do ecological harm, governance, and local livelihoods interact in environmental crime?
 
-- What does organized crime mean in this context?
-- What historical or intellectual background shaped organized crime?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Sources to locate
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
+## Chapter 14: Cultural Property and Antiquities
 
-### Evidence to collect
+**Research question:** What evidence informs provenance, ownership, illicit antiquities, and restitution?
 
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research notes
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Add verified research material here.
+## Chapter 15: Illicit Arms Markets: Social and Regulatory Dimensions
 
-### Source evaluation
+**Research question:** How do international instruments and domestic controls address illicit arms markets?
 
-Record why each important source is reliable, relevant, and appropriate for this chapter.
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research status
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-**Status:** Not Started
+## Chapter 16: Cyber-Enabled Illicit Markets
 
----
+**Research question:** How do digital systems alter market access, exposure, harms, and defensive governance?
 
-## Chapter 5: Criminal Markets
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research objective
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Identify reliable evidence and analysis directly related to **Criminal Markets** within the broader subject of **Criminal Networks Behind Hidden Markets**.
+## Chapter 17: Online Brokerage and Platform Governance
 
-### Questions to investigate
+**Research question:** What responsibilities do platforms and intermediaries have under relevant legal frameworks?
 
-- What does criminal markets mean in this context?
-- What historical or intellectual background shaped criminal markets?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Sources to locate
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
+## Chapter 18: Logistics, Borders, and Commodity Flows
 
-### Evidence to collect
+**Research question:** How do logistics and border institutions shape risk, oversight, and cross-border coordination?
 
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research notes
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Add verified research material here.
+## Chapter 19: Labour, Migration, and Vulnerability
 
-### Source evaluation
+**Research question:** How do migration status and labour dependency affect exposure to exploitation?
 
-Record why each important source is reliable, relevant, and appropriate for this chapter.
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research status
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-**Status:** Not Started
+## Chapter 20: Gender and Unequal Exposure to Harm
 
----
+**Research question:** How does gender affect vulnerability and harm, without relying on stereotypes?
 
-## Chapter 6: Criminal Intelligence
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research objective
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Identify reliable evidence and analysis directly related to **Criminal Intelligence** within the broader subject of **Criminal Networks Behind Hidden Markets**.
+## Chapter 21: Communities Living with Illicit Markets
 
-### Questions to investigate
+**Research question:** How do communities experience, resist, and recover from illicit market influence?
 
-- What does criminal intelligence mean in this context?
-- What historical or intellectual background shaped criminal intelligence?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Sources to locate
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
+## Chapter 22: State Capacity and Local Political Economies
 
-### Evidence to collect
+**Research question:** How do local political economies and state capacities affect market conditions?
 
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research notes
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Add verified research material here.
+## Chapter 23: Measuring Hidden Markets and Estimating Harm
 
-### Source evaluation
+**Research question:** What methods can estimate activity when direct observation is incomplete?
 
-Record why each important source is reliable, relevant, and appropriate for this chapter.
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research status
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-**Status:** Not Started
+## Chapter 24: Data Quality, Bias, and Missingness
 
----
+**Research question:** How do bias, missingness, reporting incentives, and unstable categories affect evidence?
 
-## Chapter 7: Investigation
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research objective
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Identify reliable evidence and analysis directly related to **Investigation** within the broader subject of **Criminal Networks Behind Hidden Markets**.
+## Chapter 25: Comparative Regional Case Studies
 
-### Questions to investigate
+**Research question:** Which cases permit comparison using transparent selection and verification rules?
 
-- What does investigation mean in this context?
-- What historical or intellectual background shaped investigation?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Sources to locate
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
+## Chapter 26: South Asia in Comparative Perspective
 
-### Evidence to collect
+**Research question:** What can South Asian evidence establish when countries and laws are not treated as uniform?
 
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research notes
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Add verified research material here.
+## Chapter 27: Global Value Chains and Cross-Border Enforcement
 
-### Source evaluation
+**Research question:** How do global supply chains and regulatory systems intersect with illicit trade?
 
-Record why each important source is reliable, relevant, and appropriate for this chapter.
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research status
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-**Status:** Not Started
+## Chapter 28: International Legal Cooperation
 
----
+**Research question:** What legal instruments structure mutual assistance, cooperation, and safeguards?
 
-## Chapter 8: Evidence
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research objective
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Identify reliable evidence and analysis directly related to **Evidence** within the broader subject of **Criminal Networks Behind Hidden Markets**.
+## Chapter 29: Disruption, Prevention, and Market Resilience
 
-### Questions to investigate
+**Research question:** Which interventions reduce harm and what risks of displacement or backlash must be considered?
 
-- What does evidence mean in this context?
-- What historical or intellectual background shaped evidence?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Sources to locate
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
+## Chapter 30: Victim-Centred Responses and Safeguards
 
-### Evidence to collect
+**Research question:** How can victim-centred systems protect agency, safety, privacy, and access to remedies?
 
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research notes
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Add verified research material here.
+## Chapter 31: Evaluating Policy Outcomes
 
-### Source evaluation
+**Research question:** How should policy be evaluated beyond arrests, seizures, and prosecution totals?
 
-Record why each important source is reliable, relevant, and appropriate for this chapter.
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research status
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-**Status:** Not Started
+## Chapter 32: Technology and the Changing Market Environment
 
----
+**Research question:** What is established about technology-related change, and what remains speculative?
 
-## Chapter 9: Crime Scenes
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research objective
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Identify reliable evidence and analysis directly related to **Crime Scenes** within the broader subject of **Criminal Networks Behind Hidden Markets**.
+## Chapter 33: Methods for Studying Hidden Economies
 
-### Questions to investigate
+**Research question:** Which ethical and reproducible methods are appropriate for studying hidden economies?
 
-- What does crime scenes mean in this context?
-- What historical or intellectual background shaped crime scenes?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Sources to locate
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
+## Chapter 34: Synthesis and Research Agenda
 
-### Evidence to collect
+**Research question:** What conclusions follow from the evidence, and what research agenda remains?
 
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
+**Required work:** Define the chapter's key terms; identify the relevant jurisdictions and period; collect primary and scholarly evidence; include competing explanations; state what the evidence does not establish; consider effects on victims and communities; and create a chapter-specific reference list. Use a case study only when reliable records support the intended analysis.
 
-### Research notes
+**Deliverable:** A sourced argument, a limitations statement, and a clear link to the book's central thesis. The chapter must remain analytical and prevention-oriented, not an operational guide to crime or evasion.
 
-Add verified research material here.
 
-### Source evaluation
+## Cross-chapter controls
 
-Record why each important source is reliable, relevant, and appropriate for this chapter.
+- Keep informal activity distinct from unlawful conduct.
+- Do not treat legal definitions as a complete social-scientific theory.
+- Do not infer membership or culpability from association alone.
+- Avoid victim-blaming, sensationalism, unsupported psychological diagnosis, and stereotypes.
+- Keep sensitive criminal methods at a non-operational level.
+- State when data do not support a precise estimate or causal conclusion.
+- Recheck current law, treaty status, standards, and statistics immediately before publication.
 
-### Research status
+## Current chapter status
 
-**Status:** Not Started
-
----
-
-## Chapter 10: Forensic Science
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Forensic Science** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does forensic science mean in this context?
-- What historical or intellectual background shaped forensic science?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 11: Digital Evidence
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Digital Evidence** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does digital evidence mean in this context?
-- What historical or intellectual background shaped digital evidence?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 12: Financial Investigation
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Financial Investigation** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does financial investigation mean in this context?
-- What historical or intellectual background shaped financial investigation?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 13: Money Trails
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Money Trails** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does money trails mean in this context?
-- What historical or intellectual background shaped money trails?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 14: Cybercrime
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Cybercrime** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does cybercrime mean in this context?
-- What historical or intellectual background shaped cybercrime?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 15: Criminal Psychology
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Criminal Psychology** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does criminal psychology mean in this context?
-- What historical or intellectual background shaped criminal psychology?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 16: Serial Offending
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Serial Offending** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does serial offending mean in this context?
-- What historical or intellectual background shaped serial offending?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 17: Violent Crime
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Violent Crime** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does violent crime mean in this context?
-- What historical or intellectual background shaped violent crime?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 18: Property Crime
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Property Crime** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does property crime mean in this context?
-- What historical or intellectual background shaped property crime?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 19: Drug Markets
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Drug Markets** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does drug markets mean in this context?
-- What historical or intellectual background shaped drug markets?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 20: Human Trafficking
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Human Trafficking** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does human trafficking mean in this context?
-- What historical or intellectual background shaped human trafficking?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 21: Corruption
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Corruption** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does corruption mean in this context?
-- What historical or intellectual background shaped corruption?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 22: Criminal Organizations
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Criminal Organizations** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does criminal organizations mean in this context?
-- What historical or intellectual background shaped criminal organizations?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 23: Investigative Technology
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Investigative Technology** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does investigative technology mean in this context?
-- What historical or intellectual background shaped investigative technology?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 24: Surveillance and Evidence
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Surveillance and Evidence** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does surveillance and evidence mean in this context?
-- What historical or intellectual background shaped surveillance and evidence?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 25: Intelligence Analysis
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Intelligence Analysis** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does intelligence analysis mean in this context?
-- What historical or intellectual background shaped intelligence analysis?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 26: Interagency Cooperation
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Interagency Cooperation** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does interagency cooperation mean in this context?
-- What historical or intellectual background shaped interagency cooperation?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 27: International Crime
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **International Crime** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does international crime mean in this context?
-- What historical or intellectual background shaped international crime?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 28: Criminal Justice
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Criminal Justice** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does criminal justice mean in this context?
-- What historical or intellectual background shaped criminal justice?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 29: Prosecution
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Prosecution** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does prosecution mean in this context?
-- What historical or intellectual background shaped prosecution?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 30: Courts and Evidence
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Courts and Evidence** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does courts and evidence mean in this context?
-- What historical or intellectual background shaped courts and evidence?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 31: Victimology
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Victimology** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does victimology mean in this context?
-- What historical or intellectual background shaped victimology?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 32: Crime Prevention
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Crime Prevention** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does crime prevention mean in this context?
-- What historical or intellectual background shaped crime prevention?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 33: Policing Responses
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Policing Responses** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does policing responses mean in this context?
-- What historical or intellectual background shaped policing responses?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
-
-## Chapter 34: Emerging Criminal Threats
-
-### Research objective
-
-Identify reliable evidence and analysis directly related to **Emerging Criminal Threats** within the broader subject of **Criminal Networks Behind Hidden Markets**.
-
-### Questions to investigate
-
-- What does emerging criminal threats mean in this context?
-- What historical or intellectual background shaped emerging criminal threats?
-- Which people, institutions, events, or systems are important?
-- What evidence supports the major claims?
-- What competing interpretations exist?
-- What examples or case studies clarify the subject?
-- How does this chapter connect with the rest of the book?
-
-### Sources to locate
-
-- Primary sources
-- Academic books
-- Peer-reviewed research
-- Government or institutional publications
-- Official datasets
-- Reliable historical records
-- Expert analysis
-
-### Evidence to collect
-
-- Important facts
-- Dates and chronology
-- Names and institutions
-- Quantitative evidence
-- Definitions
-- Significant quotations
-- Case studies
-- Contrasting interpretations
-
-### Research notes
-
-Add verified research material here.
-
-### Source evaluation
-
-Record why each important source is reliable, relevant, and appropriate for this chapter.
-
-### Research status
-
-**Status:** Not Started
-
----
+Chapter 1 has a 5,894-word first substantive draft and chapter references. It is not yet independently fact-checked, subject-reviewed, or edited. Chapters 2–34 remain planned.

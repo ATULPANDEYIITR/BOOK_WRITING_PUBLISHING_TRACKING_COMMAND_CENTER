@@ -1,76 +1,54 @@
 # Criminal Networks Behind Hidden Markets
 
+**Subtitle:** How illicit exchanges are organised, sustained, measured, and challenged  
 **Book ID:** CR-002  
-**Category:** Crime  
-**Status:** Planned  
+**Author:** Atul Pandey  
+**Category:** Crime / research-led nonfiction  
+**Status:** Drafting
 
----
+## Publication gates
 
-## Book profile
+| Measure | Minimum | Working target | Verified current |
+|---|---:|---:|---:|
+| Main-text words | 150,000 | 165,000 | 5,894 |
+| Print-interior pages | 500 | 525+ | 0 / not built |
+| Planned chapters | 34 | 34 | 1 substantive draft |
+| Fully reviewed chapters | All 34 | All 34 | 0 |
 
-| Field | Target |
-|---|---:|
-| Minimum pages | 500 |
-| Target words | 150,000 |
-| Planned chapters | 34 |
-| Current pages | 0 |
-| Current words | 0 |
-| Chapters completed | 0 |
-| Completion | 0% |
+Main-text counting excludes front matter, preface, introduction, notes, bibliography, glossary, appendices, captions, and index. The 500-page requirement is measured from the final rendered interior PDF, not estimated. Every interior page must display a page number.
 
-## Purpose
+## Book proposition
 
-This workspace contains the complete development environment for **Criminal Networks Behind Hidden Markets**.
+**Central thesis:** Hidden markets are adaptive social and economic systems embedded in legitimate markets, institutions, communities, and cross-border flows. Their analysis must combine political economy, network research, victim-centred evidence, and accountable prevention.
 
-The book will be developed through research, planning, writing, revision, editing, formatting, publication preparation, and progress tracking.
+## Workspace structure
 
-## Book structure
+- `01_FRONT_MATTER` - Title page, copyright, disclaimer, dedication, and terminology note.
+- `02_TABLE_OF_CONTENTS` - Approved 34-chapter architecture.
+- `03_PREFACE` - Author's purpose and editorial boundaries.
+- `04_INTRODUCTION` - Thesis, scope, method, evidence, and limitations.
+- `05_CHAPTERS` - Individual chapter manuscripts.
+- `06_CASE_STUDIES` - Case selection, verification, and ethics protocol.
+- `07_TABLES_AND_FIGURES` - Original analytical tables and figures.
+- `08_RESEARCH_NOTES` - Research dossier, chapter research plan, and source registers.
+- `09_SOURCES` - Annotated bibliography.
+- `10_GLOSSARY` - Key terms.
+- `11_PUBLISHING` - Metadata, print specification, prepress QA, and production notes.
+- `12_INDEX` - Index plan; final page references added after typesetting.
+- `13_PROGRESS` - Evidence-based progress log.
 
-- `01_FRONT_MATTER` - Title page, copyright, dedication, acknowledgements and related material.
-- `02_TABLE_OF_CONTENTS` - Automatically maintained table of contents.
-- `03_PREFACE` - Author's preface.
-- `04_INTRODUCTION` - Introduction to the book.
-- `05_CHAPTERS` - Individual chapter workspaces.
-- `06_CASE_STUDIES` - Case studies and detailed examples.
-- `07_TABLES_AND_FIGURES` - Tables, charts, diagrams and figures.
-- `08_RESEARCH_NOTES` - Research material and working notes.
-- `09_SOURCES` - Source material.
-- `10_REFERENCES` - References and bibliography.
-- `11_GLOSSARY` - Important terms and definitions.
-- `12_INDEX` - Index preparation.
-- `13_PUBLISHING` - Publishing and distribution material.
-- `14_PROGRESS` - Writing, editing and publication progress.
+## Current manuscript
 
-## Chapter system
+Chapter 1, **A Theory of Hidden Markets**, contains a 5,894-word substantive first draft and chapter references. It requires independent fact-checking, subject review, and editing. Chapters 2–34 remain planned and are not counted as drafted.
 
-This book contains **34 planned chapters**.
+## Research policy
 
-Each chapter has its own folder and Markdown file so that chapters can be written, edited, reviewed and tracked independently.
+The book uses primary legal materials, official statistics and methodologies, peer-reviewed scholarship, university-press publications, recognised international organisations, and corroborated reporting. Legal status, publication date, event date, geography, and methodology must be verified. Allegations are not described as convictions. Composite indices and detected-case statistics are not presented as direct counts of all hidden activity.
 
-## Writing target
+## Safety and ethics
 
-The overall target is approximately **150,000 words** and at least **500 pages**.
-
-The final page count will be calculated during manuscript compilation rather than manually entered.
-
-## Workflow
-
-Research ? Planning ? Writing ? Review ? Editing ? Formatting ? Publication
+The manuscript is educational and prevention-oriented. It does not provide operational instructions for committing offences, concealing proceeds, exploiting systems, evading authorities, or defeating forensic methods. Victim privacy, due process, proportionality, and false-attribution risk are central concerns.
 
 ## Progress tracking
 
-Progress for this book will be synchronized with:
-
-`BOOK_TRACKER/BOOK_MASTER_TRACKER.csv`
-
-## Manuscript
-
-The final manuscript will be assembled automatically from the individual chapter files.
-
-## Publication
-
-Publication preparation will include manuscript formatting, metadata, references, front matter, back matter, final quality checks and publication records.
-
----
-
-**Repository:** BOOK_WRITING_PUBLISHING_TRACKING_COMMAND_CENTER
+The master tracker is `BOOK_TRACKER/BOOK_MASTER_TRACKER.csv`. Metrics must be updated from verified manuscript text and measured PDF output.

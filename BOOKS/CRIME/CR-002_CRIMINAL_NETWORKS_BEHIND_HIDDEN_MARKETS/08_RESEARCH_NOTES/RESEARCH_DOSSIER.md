@@ -1,108 +1,47 @@
 # Research Dossier
 
-**Book ID:** CR-002
-**Book Title:** Criminal Networks Behind Hidden Markets
-**Category:** Crime
+**Book ID:** CR-002  
+**Title:** Criminal Networks Behind Hidden Markets  
+**Author:** Atul Pandey  
+**Research cut-off:** 21 December 2026  
+**Status:** Active research
 
-## Research Purpose
+## Purpose and thesis
 
-This research dossier supports the development of **Criminal Networks Behind Hidden Markets**. Research should remain directly connected to the book's title, subject, chapter structure, and intended analytical scope.
+This book develops an original framework for understanding hidden markets as systems of exchange and power embedded in legitimate markets, public institutions, social relations, and affected communities. Its central thesis is that hidden markets are adaptive social and economic systems, not isolated criminal acts. Their analysis must connect political economy, network research, victim-centred evidence, and accountable prevention.
 
-Research should prioritize reliable primary and secondary sources. Important claims should be traceable to evidence. Conflicting interpretations should be recorded rather than silently removed.
+## Questions
 
-## Research Questions
+1. How do hidden markets differ from informal economies, regulated markets, and discrete criminal organisations?
+2. How do demand, exchange, networks, intermediaries, infrastructure, institutions, and harm interact?
+3. What do official statistics and composite indices reveal, and what do they fail to observe?
+4. How do law, public capacity, corruption, economic exclusion, and local institutions shape different settings?
+5. Which interventions reduce harm while protecting rights, due process, and public legitimacy?
 
-Research material will be added during the research stage.
+## Conceptual foundations
 
-## Historical and Background Context
+Granovetter's theory of embeddedness explains why economic action is situated in ongoing social relations. North's institutional analysis explains how rules and organisations shape incentives and uncertainty. Andreas's 2025 study of the illicit global economy provides a contemporary synthesis of cross-border illicit flows and their connection to lawful economic activity. These works inform the book's framework but do not replace market-specific evidence.
 
-Research material will be added during the research stage.
+## Source hierarchy
 
-## Key Concepts
+1. Primary legislation, treaty texts, judgments, regulations, and standards.
+2. Official datasets and their methodological documentation.
+3. Peer-reviewed research and university-press scholarship.
+4. Reports from recognised international organisations and standards bodies.
+5. Reputable journalism as contextual or corroborating evidence.
 
-Research material will be added during the research stage.
+## Measurement cautions
 
-## Major Scholars and Thinkers
+Detected incidents are not total incidents. Seizures, arrests, prosecutions, victim identifications, and financial reports measure different processes. Composite index scores are constructed assessments, not direct counts. Global estimates may combine incompatible definitions, periods, and assumptions. Missing data may be systematic. Changes in detection and reporting can alter observed numbers without a corresponding change in underlying activity.
 
-Research material will be added during the research stage.
+## Case-study policy
 
-## Primary Sources
+Every case must have a traceable public record, a defined jurisdiction and period, and a clear analytical purpose. Separate allegations from adjudicated findings. State procedural status as of the date checked. Protect private individuals and avoid exposing sensitive victim details.
 
-Research material will be added during the research stage.
+## Ethics and safety
 
-## Secondary Sources
+Do not publish instructions for offending, exploitation, concealment, evasion, or defeating investigative methods. Keep technical and investigative discussion at a prevention-oriented level. Address legality, necessity, proportionality, oversight, privacy, due process, and the risk of error.
 
-Research material will be added during the research stage.
+## Outstanding work
 
-## Important Events and Developments
-
-Research material will be added during the research stage.
-
-## Organizations and Institutions
-
-Research material will be added during the research stage.
-
-## Important People
-
-Research material will be added during the research stage.
-
-## Data and Statistics
-
-Research material will be added during the research stage.
-
-## Case Studies
-
-Research material will be added during the research stage.
-
-## Competing Interpretations
-
-Research material will be added during the research stage.
-
-## Critical Issues
-
-Research material will be added during the research stage.
-
-## Examples
-
-Research material will be added during the research stage.
-
-## Useful Quotations
-
-Research material will be added during the research stage.
-
-## Tables and Figures
-
-Research material will be added during the research stage.
-
-## Source Evaluation
-
-Research material will be added during the research stage.
-
-## Research Gaps
-
-Research material will be added during the research stage.
-
-## Chapter Connections
-
-Research material will be added during the research stage.
-
-## Reference List
-
-Research material will be added during the research stage.
-
-## Research Quality Checklist
-
-- Sources identified
-- Sources evaluated
-- Important claims supported
-- Conflicting interpretations recorded
-- Research gaps identified
-- Chapter relevance checked
-- References recorded
-- Publication details captured
-
-## Research Status
-
-**Status:** Not Started
-
-**Last Updated:**
+Chapter-specific research for Chapters 2–34, complete claim verification, India and South Asia primary-law research where relevant, current legal-status checks, permissions records, and an independent citation audit remain outstanding.

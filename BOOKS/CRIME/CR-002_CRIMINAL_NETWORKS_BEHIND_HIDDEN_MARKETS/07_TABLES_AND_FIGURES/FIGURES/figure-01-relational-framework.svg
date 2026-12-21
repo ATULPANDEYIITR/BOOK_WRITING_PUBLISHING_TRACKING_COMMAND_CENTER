@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+<title id="title">A relational framework for analysing hidden markets</title>
+<desc id="desc">A central hidden-market system links six mutually influential analytical dimensions: demand and context, exchange and value, relationships and networks, infrastructure and enablers, institutions and governance, and harm and response.</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#39465e"/></marker><style>
+.h{font:700 34px Georgia,serif;fill:#172238}.s{font:22px Arial,sans-serif;fill:#42516a}.n{fill:#f7f9fc;stroke:#536780;stroke-width:3}.c{fill:#172e4a;stroke:#172e4a;stroke-width:4}.nt{font:700 25px Arial,sans-serif;fill:#192940}.ns{font:18px Arial,sans-serif;fill:#394b62}.ct{font:700 32px Georgia,serif;fill:#fff}.cs{font:20px Arial,sans-serif;fill:#e9eef5}.l{stroke:#536780;stroke-width:4;fill:none;marker-end:url(#arrow)}.f{font:18px Arial,sans-serif;fill:#536176}
+</style></defs>
+<rect width="1600" height="1050" fill="#fff"/>
+<text x="800" y="65" text-anchor="middle" class="h">A relational framework for analysing hidden markets</text>
+<text x="800" y="103" text-anchor="middle" class="s">Six connected dimensions; no fixed sequence is assumed</text>
+<path class="l" d="M800 260 L800 365 M1110 365 L1260 280 M1110 620 L1260 725 M800 710 L800 820 M490 620 L340 725 M490 365 L340 280"/>
+<rect x="560" y="135" rx="26" width="480" height="150" class="n"/><text x="800" y="190" text-anchor="middle" class="nt">Demand and social context</text><text x="800" y="230" text-anchor="middle" class="ns">Needs, preferences, constraints, vulnerability</text>
+<rect x="1110" y="215" rx="26" width="420" height="150" class="n"/><text x="1320" y="270" text-anchor="middle" class="nt">Exchange and value</text><text x="1320" y="310" text-anchor="middle" class="ns">What moves, who benefits, who bears cost</text>
+<rect x="1110" y="650" rx="26" width="420" height="150" class="n"/><text x="1320" y="705" text-anchor="middle" class="nt">Relationships and networks</text><text x="1320" y="745" text-anchor="middle" class="ns">Roles, ties, knowledge, power, coercion</text>
+<rect x="560" y="815" rx="26" width="480" height="150" class="n"/><text x="800" y="870" text-anchor="middle" class="nt">Infrastructure and enablers</text><text x="800" y="910" text-anchor="middle" class="ns">Lawful systems exposed to misuse and oversight gaps</text>
+<rect x="70" y="650" rx="26" width="420" height="150" class="n"/><text x="280" y="705" text-anchor="middle" class="nt">Institutions and governance</text><text x="280" y="745" text-anchor="middle" class="ns">Rules, capacity, legitimacy, accountability</text>
+<rect x="70" y="215" rx="26" width="420" height="150" class="n"/><text x="280" y="270" text-anchor="middle" class="nt">Harm and response</text><text x="280" y="310" text-anchor="middle" class="ns">Victims, communities, prevention, remedies</text>
+<rect x="490" y="365" rx="34" width="620" height="345" class="c"/><text x="800" y="475" text-anchor="middle" class="ct">HIDDEN-MARKET SYSTEM</text><text x="800" y="535" text-anchor="middle" class="cs">Exchange and power embedded in society</text><text x="800" y="585" text-anchor="middle" class="cs">Evidence, inference, and legal status remain distinct</text><text x="800" y="635" text-anchor="middle" class="cs">Relationships and effects are context-specific</text>
+<text x="800" y="1010" text-anchor="middle" class="f">Original analytical synthesis by Atul Pandey. Dimensions are mutually influential, not sequential stages.</text>
+</svg>
