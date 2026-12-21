@@ -371,6 +371,39 @@ The list of possible visitors had grown.
 The list of confirmed movements had not.
 
 
+Kavita Rao asked Samar to compare the station diary with the duty roster and the patrol notes. She wanted to know whether the original time entries had been copied correctly into the closure report. The station diary recorded Gopal's call at 11:23 and the patrol's arrival at 11:41. The closure summary described the discovery as occurring "shortly before midnight".
+
+The phrase was not wrong, but it compressed the sequence. It did not show the time required to reach the building, open the door, enter the room, and call the doctor.
+
+The duty roster showed that the second patrol officer had been called in from another section. His arrival time was not recorded. He remembered reaching the station after the first vehicle had returned, but could not state the time. The closure report did not include him in the initial response.
+
+Kavita asked the retired officer to review the diary. He said he remembered being asked to help secure the archive after the room had been opened. He had not been present when the door was first forced. His statement had been filed under a general building-security note, not the murder inquiry.
+
+The distinction changed the chronology. The old file had treated every officer who entered the building as part of one response. In fact, the first patrol, the photographer, the medical officer, and the later security team had arrived at different stages.
+
+The new chronology listed the sequence of recorded events but left the exact time of death blank. It also identified when the room had been entered and when the first photographs had been taken, where those times could be established.
+
+Samar asked whether the public report should include the detailed sequence.
+
+Kavita said the public report should summarise the key limitations. The full chronology could remain in the investigative file.
+
+The prosecutor reviewed the revised chronology and agreed. It made clear that the clock time of 10:52 had not been independently verified and that the first scene description had been prepared after responders had moved through the room.
+
+Raghav Sethi, the retired sub-inspector, was shown the new chronology. He agreed that it matched his present memory, but asked that the record say his recollection was made eighteen years later. Kavita added the qualification.
+
+Sethi said he was sorry that the case had been reduced to a phrase about a locked room. He said the officers had acted under pressure, but the file should not claim more than they had seen.
+
+Samar told him that the supplementary report was not intended to blame him. It was intended to correct the record.
+
+Sethi nodded. He said he was glad that the correction had been made while he was still alive to read it.
+
+The new chronology was signed by the investigating team and placed in the file. The old summary remained, but a note referred readers to the supplementary account.
+
+The hours around Dev's death were no longer described as a single moment.
+
+They were a series of events, each with a different source and a different level of certainty.
+
+
 
 ---
 
