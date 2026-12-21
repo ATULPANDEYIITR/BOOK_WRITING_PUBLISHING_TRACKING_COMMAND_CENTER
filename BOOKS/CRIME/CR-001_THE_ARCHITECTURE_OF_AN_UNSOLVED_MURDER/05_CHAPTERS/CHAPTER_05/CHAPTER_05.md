@@ -399,6 +399,57 @@ Rupa smiled.
 They did.
 
 
+The archive director asked for a meeting with the municipal accounts officer after the first reconciliation report showed several entries with missing vouchers. The accounts officer brought a set of old summary ledgers and explained that the relocation programme had used a central relief account. Payments were released in batches. The individual household receipts were meant to be retained by the relief section, while the engineering office maintained the land and parcel references.
+
+The arrangement had been designed to speed the work. It had also separated the record of payment from the record of land allocation.
+
+Ira asked how a family could challenge a payment if the two records did not match.
+
+The officer said that the household could submit its receipt and request a reconciliation. The relief section would check the voucher and the land office would verify the parcel number. The archive would supply the original register or map if required.
+
+The archive director asked why the River Register had been transferred to Engineering Records.
+
+The officer said the maps had required technical review. He did not know why the payment schedules had been included in the same bundle.
+
+The meeting produced a list of the offices that should have held each record. The relief section should have held the payment vouchers. The land office should have held the parcel corrections. The archive should have held the original register and maps. The engineering section should have held the technical review notes.
+
+The River Register had been moved because the maps needed checking. The payment schedules had followed them because they were attached to the same bundle.
+
+The archive director said that the transfer should have been recorded by page and section, not only by box number.
+
+The accounts officer agreed that the old procedure did not require a separate inventory for every page. He said it had been considered sufficient to list the bundle as "River Relocation Papers".
+
+The group asked whether the bundle had been divided after it arrived in Engineering Records. The department could not say. The receiving receipt was missing. The return slip was missing. The later archive catalogue did not show a new location.
+
+A new request was sent to the engineering store for the original file. The storekeeper searched the shelves and found a folder with the same project title. It contained a map index and two correction schedules, but not the River Register. The folder had a transfer label from 2012. The staff member who had prepared the transfer had retired.
+
+The new discovery showed that some parts of the River Relocation Papers had survived in the engineering store. The pages did not include the household compensation amounts. They did include the original parcel references and road-correction notes.
+
+The archive director added the material to the reconciliation process. The land office could now compare some of the blue-triangle entries with the old measurements.
+
+Aamir asked whether the recovered correction schedules would settle his grandmother's claim.
+
+The legal-aid representative said they might help. The schedule showed that the parcel boundary had changed, but the payment record remained incomplete. The family would still need to establish what amount had been approved and what had been received.
+
+Zubeida asked whether the city could simply pay the difference.
+
+The officer said he could not make that decision. The matter would be reviewed under the current procedure.
+
+She replied that the current procedure had been designed by the same city that had lost the original register.
+
+The archive director accepted the criticism. He said the new process would be recorded and that the families would receive written reasons for every decision.
+
+The meeting ended with a list of follow-up actions. The accounts office would search for the missing vouchers. The land office would review the parcel corrections. The archive would preserve the recovered schedules. The families would submit their receipts and requests.
+
+The work had become a public audit, but it remained separate from the criminal case.
+
+Ira wrote the distinction at the top of her notebook. The register had two roles. It was evidence that Dev had been working on a dispute before his death. It was also a public record that could support individual compensation claims. The two roles were connected but not identical.
+
+The archive had recovered the book.
+
+The departments still had to answer the entries.
+
+
 
 ---
 
