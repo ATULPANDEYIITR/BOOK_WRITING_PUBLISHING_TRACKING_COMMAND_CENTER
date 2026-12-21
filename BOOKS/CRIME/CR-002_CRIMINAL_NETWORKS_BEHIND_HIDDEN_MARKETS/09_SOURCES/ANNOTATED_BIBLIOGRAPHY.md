@@ -107,6 +107,12 @@ Discusses systematic extortion and protection rackets. The module notes that the
 **United Nations Office on Drugs and Crime. 2023.** *Global Study on Homicide 2023*. Vienna: United Nations. https://digitallibrary.un.org/record/4091903?ln=en.  
 Provides an international analysis of intentional homicide and differentiates crime-related, interpersonal, and socio-politically motivated homicide. Categories should not be conflated.
 
+**Organisation for Economic Co-operation and Development. 2026.** *Anti-Corruption and Integrity Outlook 2026: Harnessing the Integrity Advantage*. Paris: OECD Publishing. https://doi.org/10.1787/16708b78-en.  
+Chapter 11 analyses organised crime and corruption, including the use of corruption to influence public services, public procurement, and the legal economy. Statistics in the report must be cited with their original source populations and definitions; sectoral exposure is not proof of individual or institutional guilt.
+
+**United Nations. 2003.** *United Nations Convention against Corruption*. Adopted by General Assembly resolution 58/4, 31 October 2003. https://www.unodc.org/unodc/en/corruption/uncac.html.  
+Primary treaty source for prevention, criminalisation, international cooperation, and asset recovery. Relevant articles should be cited precisely, with national implementation and reservations checked for each jurisdiction.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
