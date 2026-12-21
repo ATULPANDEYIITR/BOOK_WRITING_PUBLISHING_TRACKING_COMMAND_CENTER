@@ -358,6 +358,39 @@ Nandita replied that she was certain about what she did not know.
 That was the part she had wanted people to understand.
 
 
+Ananya asked her mother whether she would keep working with the archive after the public session. Nandita said she might volunteer to help with the catalogue, but she did not want to become part of the investigation. Her work had always been about names and documents. She could help with those.
+
+The archive director offered her a limited volunteer role to review old household name variants. Nandita agreed. She would work only from the public catalogue and would not handle evidence held by the police.
+
+The first task involved a set of names from the relocation records. Several families had been entered under the father's name in one file and under the household head's name in another. Nandita created a cross-reference that preserved both versions. She did not delete the earlier spelling.
+
+Aamir used the cross-reference to find a receipt that had been filed under a relative's name. The family had thought the receipt was missing. It had been in the archive all along, but the catalogue had not linked the two entries.
+
+The discovery pleased Nandita. It was a small correction, but it showed the value of a careful index.
+
+She asked the director whether Dev's original index cards could be scanned for the public catalogue. He said they could, subject to a review of personal information. Nandita offered to help identify the handwriting and the original order. The archive accepted her offer.
+
+During the work, she found a card that Dev had marked with a small note: "Ask N.B. to check spelling." The initials could refer to her. She remembered checking the name of a household in the same period. The note showed that Dev had expected her to review the card, but it did not say what he had thought about the case.
+
+Nandita placed the card beside the new index. She did not add a narrative comment. She wanted the original wording preserved.
+
+Ananya asked whether seeing Dev's handwriting made her sad.
+
+Nandita said it made her remember how much work he had done. He had been difficult, but he cared about the records. He wanted every name to be linked to the right parcel. He had not known that some of the documents would become part of a murder investigation.
+
+The archive added the card to the digital collection with a note describing its source and date range. Nandita signed the review record.
+
+She told Ananya that this was the work she wanted to continue. It did not require her to identify anyone or repeat the old statement. It required her to preserve the information she could verify.
+
+The daughter said that sounded like a good way to remember Dev.
+
+Nandita agreed.
+
+She had spent eighteen years carrying a photograph that could not identify a person. Now she was helping the archive preserve names that could be identified.
+
+The difference mattered to her.
+
+
 
 ---
 
