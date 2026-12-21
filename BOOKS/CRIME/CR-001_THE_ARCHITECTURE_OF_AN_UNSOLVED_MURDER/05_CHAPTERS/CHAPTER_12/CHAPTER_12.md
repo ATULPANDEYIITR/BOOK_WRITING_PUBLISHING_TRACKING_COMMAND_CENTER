@@ -210,6 +210,57 @@ The questions it contained were now attached to the people who had the right to 
 
 The River Register had not been the only thing Dev had stored in a place the official inventory did not describe.
 
+The residents' association asked for a meeting in the old settlement because several families did not want to travel to the archive. Ira and Aamir arranged a small session in the community hall. The room had a low ceiling and a fan that made a clicking sound. A table was placed near the doorway for receipts and copies. The archive staff brought a laptop with the public catalogue.
+
+The first family had moved twice since the flood. Their original receipt carried a parcel number that no longer existed in the current land record. The grandson said that his father had been told the number had changed because the road was widened. The archive index showed a correction, but the supporting map was missing.
+
+The second family had received a plot but no compensation payment. The register showed an approved amount and a later transfer reference. The accounts office could not find the voucher. The family had a signed acknowledgement for the plot, but not for the money.
+
+The third family had a receipt in a different spelling of the household name. The public schedule listed both versions. The family said the second name belonged to a cousin who had never lived in the settlement. The accounts officer said the entry might have been a duplicate.
+
+The meeting was not a courtroom. Ira explained how the register could help the families ask for a review. She did not tell them that every discrepancy meant a payment was missing. She asked them to bring whatever records they had, including letters, receipts, and old identity documents.
+
+Some families were reluctant. They had spent years being told that the matter was closed. Others feared that questioning the records would affect their current land status. A woman said she did not want her children's names put into a public register.
+
+The archive director said the public catalogue would not publish private details without consent. The family could request a certified extract of its own entry. The full register would remain in secure storage.
+
+Aamir asked why the city could not simply publish the whole book.
+
+Ira said that the register contained personal information and that public access had to be balanced with privacy. The objective was to make the evidence available to the people affected, not to expose every family to unwanted attention.
+
+The legal-aid representative explained the process for a compensation review. Each family would need a reference number and a copy of the documents it relied on. If a voucher was missing, the municipality would have to search its accounts and transfer records. If the land measurement was disputed, the land office would need to examine the original map or prepare a new survey.
+
+The process sounded long. The families had already waited.
+
+One man asked whether the police investigation could help with the compensation claim. The lawyer said the two matters were separate. The death of Dev Malik had led to the recovery of the register, but the family's claim would be assessed under the applicable land and compensation process.
+
+The man said that the city had separated the same problem into different offices for years.
+
+Nobody argued.
+
+After the session, Zubeida sat with Aamir and looked at her certified extract. The parcel number matched her receipt. The approved amount did not match the amount she said she had received. The support for the difference was missing.
+
+She asked whether the archive could put the discrepancy in writing.
+
+The director said the catalogue note already did so. He offered to issue a certified copy of the entry and the source references. Zubeida said she wanted the paper to be stamped.
+
+The archive issued the copy.
+
+A week later, the accounts office located a summary ledger showing that a transfer had been made to a municipal relief account. The individual recipient was not named. The payment voucher was still missing. The summary could not establish that Zubeida had received the money. It could not establish that she had not.
+
+The family filed a request for a more detailed review.
+
+Ira added the new ledger to the reconciliation matrix. She did not change the status to resolved. She added a note: "Summary transfer located; individual receipt not located."
+
+The case-by-case process made the register more useful and less dramatic. It replaced a single accusation with dozens of small questions that could be checked. Some entries would be resolved. Others might remain uncertain because the supporting documents had been lost.
+
+Dev had not written the register to produce a newspaper headline. He had tried to connect records that belonged together.
+
+The families were now doing the same work.
+
+The public register had become a starting point, not a conclusion.
+
+
 
 ---
 
