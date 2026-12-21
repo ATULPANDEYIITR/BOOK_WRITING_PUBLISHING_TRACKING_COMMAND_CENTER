@@ -146,6 +146,46 @@ She had expected the discovery to feel dramatic.
 
 Instead, she felt the quiet pressure of a new responsibility. The wall had been opened. The record now had to be made accurate enough that nobody could close the question again by simply drawing a thicker line.
 
+The controlled opening took place over two mornings. On the first day, the team prepared the room. The furniture was moved out under supervision. The wall was photographed in normal light and under a low-angle lamp. The plaster patch was divided into a grid, and every visible crack was measured. The conservator marked the places where a tool could be inserted without damaging the timber behind the plaster.
+
+The structural engineer explained the order of work. The panel could not be pulled away because the upper frame might have been weakened by damp. The screws would be removed one at a time. The panel would be supported before the final fastener was released. If the timber moved unexpectedly, the team would stop.
+
+Leela asked that the paper fragment be left in place until the chamber had been documented. She did not want the discovery of one object to interrupt the recording of the opening itself.
+
+The first screw came out with resistance. A small amount of plaster fell onto the protective sheet. The conservator stopped and photographed the exposed edge. The second screw was easier. The third had been replaced with a newer one. The difference suggested that the panel had been repaired more than once.
+
+When the frame became visible, Ira measured the opening. The timber was older than the outer plaster and carried a layer of blue paint beneath a later finish. The hinge plate had been removed from one side. The screw holes remained.
+
+The panel lifted away. A narrow chamber extended behind the wall. It was not a finished corridor. The floor was rough, and a shelf bracket protruded from the left side. The opening towards the plan room was low. The route would have required a person to turn sideways.
+
+The camera was inserted again. This time it showed the continuation of the chamber towards a second panel near the rear stair. The second panel was also timber, but it had been painted over and fixed from the stair side.
+
+The structural engineer said the passage could be traversed if both panels were open. He did not recommend anyone entering until the floor had been checked for loose material and hidden services.
+
+Samar asked whether the police could examine the route as part of the reopened inquiry.
+
+Leela said the current examination could document the physical condition. It could not establish the condition eighteen years earlier. Any residue or object found now would need to be interpreted in the context of later repairs and access.
+
+The team made a separate plan showing the service chamber, the plan room, and the rear stair. It included the dimensions of the openings and the location of the shelf bracket. The earlier plans did not show the full chamber.
+
+On the second morning, the conservator removed the loose paper fragment. It was wrapped in a small protective sleeve and assigned a new evidence number. The fragment was too fragile to unfold. A photograph showed a printed heading and part of a blue line. The paper might have been from a municipal form, but no complete text could be read.
+
+The team also found a small timber wedge behind the panel. It was not collected as evidence of the murder. It was recorded as part of the building fabric and retained for conservation. The wedge appeared to have been used to hold the panel in place during an earlier repair.
+
+When the opening was complete, the conservator secured a temporary frame and protective barrier. The passage remained visible but could not be entered without authorisation.
+
+Ira stood beside the newly exposed hinge. The wall was not a secret tunnel. It was a work space that had been closed in a way that made it look permanent. Its existence changed the geometry of Room Seventeen, but not the identity of the person who had died there.
+
+Samar asked whether the room was still a locked room.
+
+Ira said that it had a locked public door and a concealed service connection. The original phrase was no longer accurate as a complete description.
+
+He wrote that in the case notebook.
+
+The wall had been opened carefully. The record now showed where the opening had been, how it had been fixed, and what material had been recovered. It did not show who had used it on the night of the death.
+
+The difference between those statements was the difference between a survey and a verdict.
+
 ---
 
 **Expansion status:** In progress  
