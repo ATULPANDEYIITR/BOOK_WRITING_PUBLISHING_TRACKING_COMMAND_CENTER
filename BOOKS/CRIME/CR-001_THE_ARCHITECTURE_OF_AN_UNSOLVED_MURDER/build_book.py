@@ -73,6 +73,14 @@ def write_manuscript() -> tuple[Path, int, list[tuple[str, int]]]:
     front = front[copyright_start:]
     front = re.sub(r"^## Copyright", "# Copyright", front, count=1, flags=re.MULTILINE)
 
+    # Keep standard front-matter elements on distinct, deliberately numbered pages.
+    for heading in ("Dedication", "Epigraph", "Reading note"):
+        front = front.replace(
+            f"## {heading}",
+            f"\\\\newpage\\n\\n## {heading}",
+            1,
+        )
+
     preface = read_text(ROOT / "03_PREFACE" / "PREFACE.md")
     introduction = read_text(ROOT / "04_INTRODUCTION" / "INTRODUCTION.md")
     figure_notes = read_text(ROOT / "07_TABLES_AND_FIGURES" / "FIGURE_NOTES.md")
@@ -84,6 +92,7 @@ def write_manuscript() -> tuple[Path, int, list[tuple[str, int]]]:
     glossary = read_text(ROOT / "10_GLOSSARY" / "GLOSSARY.md")
 
     parts = [
+        r"\newpage",
         front,
         r"\newpage",
         preface,
