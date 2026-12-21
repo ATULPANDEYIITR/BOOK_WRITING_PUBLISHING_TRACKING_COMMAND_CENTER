@@ -379,6 +379,43 @@ Farid's silence had protected him from a confrontation he did not know how to su
 It had also left Dev's death without the testimony that might have changed the investigation.
 
 
+Samina's cupboard contained a small bundle of household papers that had not been included in the bank locker. It included Farid's appointment letter, a medical certificate, and two notes from the engineering office. One note asked him to return a drawing tube. The other asked him to attend a meeting about the Kesar House completion file.
+
+The meeting note was dated after Dev's death. It carried no agenda. Samina remembered Farid leaving the house with the drawing tube and returning without it. He had said the office wanted the working section. She did not know whether he had handed over the sheet or another copy.
+
+Ira asked why the note had not been included in the earlier family inventory.
+
+Samina said she had kept it with personal papers. She did not know it related to the case. The note had seemed like an ordinary office request.
+
+The engineering office was asked for its copy of the meeting record. The file did not contain one. The diary showed that a meeting had been scheduled but did not list the participants. A handwritten tick beside Farid's name indicated attendance. The meeting subject was "drawing clarification".
+
+Samar asked whether Bedi had attended. The diary did not show his name. The current office staff could not identify the handwriting.
+
+The note provided a new point in Farid's timeline. He had been asked to return a drawing after Dev's death. It did not prove what he handed over or what was discussed. The missing meeting minutes meant the subject remained uncertain.
+
+Ira read the note again. The request to return a drawing could have been routine. It could have related to the official plan or the working section. It might have been part of the effort to complete the insurance file.
+
+She asked her aunt whether Farid had mentioned the meeting.
+
+Her aunt remembered that he had said the office wanted the "clean copy". He had refused at first, then gone in the afternoon. He had returned upset and said that the drawing was no longer his responsibility.
+
+The recollection was recorded as a family account, with its limits. It supported the existence of the meeting but not what had occurred inside it.
+
+Samina asked whether the police would question the family again.
+
+Samar said they might, if a specific question required clarification. He would not ask them to repeat the entire story without a reason.
+
+Samina said she was tired of explaining the same uncertainty.
+
+Ira told her that she did not have to decide what the meeting meant. She had supplied the paper and her memory. The investigators would assess the rest.
+
+The note was placed in the family-document file. Its source was recorded. The office meeting entry was attached. The two records did not fully corroborate one another, but together they established that Farid had been called to discuss the drawing after Dev's death.
+
+The timeline had gained another event.
+
+Its purpose remained unknown.
+
+
 
 ---
 
