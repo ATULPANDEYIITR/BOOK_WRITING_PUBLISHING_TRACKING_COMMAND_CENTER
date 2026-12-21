@@ -392,6 +392,36 @@ For each source, record the publication date separately from the event date; jur
 **Official record:** https://www.indiacode.nic.in/indiacode/handle/123456789/1584  
 **Use and limitation:** Primary Indian statute for the regulation of arms and ammunition within its scope. The consolidated text, amendments, Arms Rules 2016, notifications, and relevant judgments should be checked at the event date.
 
+### S-091. European Union. 2022. *Regulation (EU) 2022/1925 on Contestable and Fair Markets in the Digital Sector (Digital Markets Act)*.
+
+**Source type:** Regional legislation / primary legal source  
+**Official record:** https://eur-lex.europa.eu/eli/reg/2022/1925/oj  
+**Use and limitation:** Applies to designated gatekeepers and specified core platform services. It is distinct from the Digital Services Act and does not impose identical obligations on every platform.
+
+### S-092. Organisation for Economic Co-operation and Development. 2016. *Recommendation of the Council on Consumer Protection in E-Commerce*. OECD/LEGAL/0422.
+
+**Source type:** International policy recommendation  
+**Official record:** https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0422  
+**Use and limitation:** Provides principles for consumer protection in online trade, including information, payment protection, dispute resolution, and fair commercial practices. It is a recommendation, not a domestic statute.
+
+### S-093. Government of India. 2020. *Consumer Protection (E-Commerce) Rules, 2020*.
+
+**Source type:** National rules / primary legal source  
+**Official record:** https://consumeraffairs.nic.in/  
+**Use and limitation:** Provides requirements for e-commerce entities under India's consumer-protection framework. The current amended text, notifications, and judicial interpretation should be checked before making a compliance claim.
+
+### S-094. Government of India. 2021. *Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021*.
+
+**Source type:** National rules / primary legal source  
+**Official record:** https://www.meity.gov.in/  
+**Use and limitation:** Provides intermediary due-diligence and grievance-related requirements within its scope. Check current amendments, court decisions, and the relevant category of intermediary.
+
+### S-095. European Union. 2022. *Digital Services Act: Regulation (EU) 2022/2065*, including Articles 16, 20, 30, 34, and 35.
+
+**Source type:** Regional legislation / primary legal source  
+**Official record:** https://eur-lex.europa.eu/eli/reg/2022/2065/oj  
+**Use and limitation:** Article-specific duties depend on the service category and scope of the Regulation. Do not generalise the obligations of very large online platforms to all intermediaries.
+
 ## Chapter-level research map
 
 Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapter 7: ILO (2015; 2022; 2024), IOM (2024), UNODC (2018; 2021; 2023), with reference periods and estimation limits stated clearly. Chapter 8: UNODC (2018a; 2018b; 2021; 2023) and Varese (2011), with a focus on extortion, coercive protection, victim impacts, homicide classifications, and rights safeguards. Chapter 9: UNCAC (2003), OECD (2026), and UNODC (2021), distinguishing individual corruption, institutional vulnerability, regulatory capture, and broader state capture. Chapter 10: UNODC World Drug Report 2026; WHO treatment, harm-reduction, and overdose guidance; the 1961, 1971, and 1988 drug-control treaties; India's NDPS Act and NCB Annual Report 2025, with enforcement measures distinguished from health and prevalence estimates. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
@@ -449,3 +479,8 @@ Chapter 14: UNESCO 1970 Convention, UNIDROIT 1995 Convention, Hague Convention 1
 ### Chapter 15 research map
 
 Chapter 15: UN Firearms Protocol (2001), Arms Trade Treaty (2013), UN Programme of Action (2001), International Tracing Instrument (2005), UNODC Global Study on Firearms Trafficking (2020), UNODC Global Study on Homicide (2023), SIPRI 2026 transfer statistics, and India's Arms Act 1959 / Arms Rules 2016. Keep lawful international transfer data separate from detected illicit trafficking, domestic possession, and violence outcomes.
+
+
+### Chapter 17 research map
+
+Chapter 17: EU Digital Services Act 2022, Digital Markets Act 2022, OECD E-Commerce Consumer Protection Recommendation OECD/LEGAL/0422, India's Consumer Protection (E-Commerce) Rules 2020 and IT Intermediary Guidelines 2021. Study platform role, trader traceability, notices, appeals, transparency, ranking, privacy, consumer remedies, and market concentration. Distinguish regulatory duties from criminal guilt.
