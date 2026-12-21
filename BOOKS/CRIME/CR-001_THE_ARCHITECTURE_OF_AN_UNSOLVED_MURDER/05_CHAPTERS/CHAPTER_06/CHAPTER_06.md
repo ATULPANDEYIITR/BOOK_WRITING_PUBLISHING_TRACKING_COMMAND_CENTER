@@ -458,6 +458,35 @@ The public had wanted a face.
 The file now contained a careful description of a reflection.
 
 
+The prosecutor asked whether Harish Vyas could be interviewed again about the staff album. He agreed to attend with his daughter. They brought the remaining envelope and a list of the photographs that had survived the family move.
+
+Harish said he had taken the photographs over several years. He had not kept a date for every frame. Some had been printed for staff members. Others had been included in the archive's internal album. He had not intended them to become evidence.
+
+The daughter said that the family had kept the negatives in a tin box. When they moved house, the box had been exposed to damp. Some film had stuck together. They had discarded a few damaged strips but did not know which images had been affected.
+
+Samar asked whether they could identify the strip that contained the corridor photograph.
+
+Harish said he could not. The negative had not survived.
+
+The prosecutor asked whether the family had given copies to anyone else.
+
+Harish said he had printed several photographs for colleagues. He remembered giving a copy to Nandita but did not remember the date. He said the staff album had also been available in the archive for some time.
+
+The account explained how the photograph could have circulated without a formal transfer record. It did not establish whether the print had been copied or altered before Nandita received it.
+
+The daughter asked whether the newspaper had used the family's copy.
+
+Samar said he did not know. The newspaper had obtained an image through a public display. The police had not provided it.
+
+Harish said he did not want the family's name associated with a public accusation. The prosecutor assured him that the report would describe the photograph's provenance and limitations without treating it as an identification.
+
+The interview was recorded. The envelope and list of surviving images were photographed. The original family materials remained with Harish.
+
+The photograph's history was now better documented.
+
+Its identity remained unknown.
+
+
 
 ---
 
