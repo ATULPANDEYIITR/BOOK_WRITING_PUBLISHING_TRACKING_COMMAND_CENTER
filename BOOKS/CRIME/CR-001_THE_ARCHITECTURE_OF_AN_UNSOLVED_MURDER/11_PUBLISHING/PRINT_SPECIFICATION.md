@@ -25,7 +25,7 @@
 
 ## Pagination
 
-The current repository tracker carries a planning estimate of approximately 126 interior pages. This is not a final page count. The committed build workflow runs the typesetter and reads the resulting PDF metadata to record the exact page count. Page count can change after copyediting, font substitution, printer requirements, or a change in trim size.
+The latest successful build contains **116 interior pages** at the proposed 5.5 × 8.5 inch trim size. The count was read from the generated PDF and verified by rendering all pages. It is a current build count, not an immutable final count: copyediting, font substitution, printer requirements, or a change in trim size can change pagination.
 
 The final cover's spine width must be calculated by the chosen printer from the approved interior PDF and paper stock. Do not use the current SVG as a print-ready full-wrap cover without adding bleed, spine, barcode, and printer-specific safe areas.
 
