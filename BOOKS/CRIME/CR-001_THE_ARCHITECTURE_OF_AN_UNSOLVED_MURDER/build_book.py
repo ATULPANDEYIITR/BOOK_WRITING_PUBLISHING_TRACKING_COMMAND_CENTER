@@ -11,7 +11,10 @@ DIST = ROOT / "dist"
 CHAPTERS = ROOT / "05_CHAPTERS"
 WORD_RE = re.compile(r"\b[\w'-]+\b", re.UNICODE)
 EXPECTED_CHAPTERS = 28
-TARGET_WORDS = 30000
+TARGET_WORDS = 165000
+MIN_NARRATIVE_WORDS = 150000
+MIN_PRINT_PAGES = 500
+MIN_CHAPTER_WORDS = 4500
 
 
 def word_count(text: str) -> int:
@@ -34,8 +37,10 @@ def extract_chapter(path: Path) -> tuple[str, str, int]:
     body = text.split("## Manuscript", 1)[1]
     body = re.split(r"^---\s*$", body, maxsplit=1, flags=re.MULTILINE)[0].strip()
     count = word_count(body)
-    if count < 500:
-        raise ValueError(f"Chapter appears incomplete ({count} words): {path}")
+    if count < MIN_CHAPTER_WORDS:
+        raise ValueError(
+            f"Chapter is below the full-length minimum ({count} words; requires at least {MIN_CHAPTER_WORDS}): {path}"
+        )
     return title_match.group(1).strip(), body, count
 
 
@@ -58,6 +63,10 @@ def write_manuscript() -> tuple[Path, int, list[tuple[str, int]]]:
 
     chapter_data = [extract_chapter(path) for path in chapter_paths]
     narrative_words = sum(row[2] for row in chapter_data)
+    if narrative_words < MIN_NARRATIVE_WORDS:
+        raise ValueError(
+            f"Narrative word gate failed: {narrative_words:,} words; requires at least {MIN_NARRATIVE_WORDS:,}."
+        )
 
     cover_svg = ROOT / "07_TABLES_AND_FIGURES" / "FIGURES" / "cover.svg"
     plan_svg = ROOT / "07_TABLES_AND_FIGURES" / "FIGURES" / "kesar-house-plan.svg"
@@ -200,6 +209,12 @@ def main() -> None:
     DIST.mkdir(parents=True, exist_ok=True)
     manuscript, narrative_words, chapter_metrics = write_manuscript()
     pages, pdf_path = run_build(manuscript)
+    if pages is None:
+        raise RuntimeError("PDF page count could not be verified; release gate failed.")
+    if pages < MIN_PRINT_PAGES:
+        raise ValueError(
+            f"Print page gate failed: {pages} pages; requires at least {MIN_PRINT_PAGES}."
+        )
 
     whole_book_words = word_count(manuscript.read_text(encoding="utf-8"))
     estimated_pages = math.ceil(whole_book_words / 250) + math.ceil(EXPECTED_CHAPTERS * 0.4) + 12
@@ -214,12 +229,13 @@ def main() -> None:
         "",
         "## Measured manuscript",
         "",
-        f"- Narrative word count: **{narrative_words:,}**",
+        f"- Narrative word count: **{narrative_words:,}** (minimum required: {MIN_NARRATIVE_WORDS:,})",
         f"- Whole assembled manuscript word count (including front and back matter): **{whole_book_words:,}**",
         f"- Chapters: **{len(chapter_metrics)} of {EXPECTED_CHAPTERS}**",
-        f"- Print PDF pages: **{page_value}**",
+        f"- Print PDF pages: **{page_value}** (minimum required: {MIN_PRINT_PAGES})",
         f"- PDF: {pdf_path}",
         "- Page numbers: centered footer; title and chapter-opening pages included.",
+        "- Full-length release gates: each chapter at least 4,500 words; narrative at least 150,000 words; print PDF at least 500 pages.",
         "",
         "## Chapter word counts",
         "",
