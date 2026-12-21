@@ -340,6 +340,45 @@ The medical review had identified another recollection.
 It had not recovered the missing examination.
 
 
+Leela asked the hospital laboratory to search its old accession register for the case number. The register listed one sample received from the post-mortem department, but the sample description was abbreviated. There was no result attached and no disposal entry. The laboratory's current database did not contain the case.
+
+The old technician, who had retired, remembered that the laboratory had received material from several district hospitals during that period. The samples had been stored under a paper numbering system. The case number might have been recorded on the outer label rather than in the accession register.
+
+The technician said that the laboratory had later moved and consolidated its old records. Some retained materials had been transferred to a central store. Others had been disposed of under the retention schedule. He could not say which category applied to Dev's sample.
+
+Leela asked for the disposal register. The archive found the volume but not the page for the month in question. A separate note showed that some samples had been destroyed after a review, but the list of case numbers was incomplete.
+
+The absence of a sample did not establish that no test had been conducted. The surviving report described a preliminary examination, but the laboratory record could not confirm whether any additional test had been completed.
+
+Samar asked whether the sample could still be recovered.
+
+The technician said it was unlikely, but the central store would be searched once more. He agreed to provide a written statement explaining the old accession system.
+
+The laboratory's reply arrived two weeks later. No sample linked conclusively to Dev's case had been found. The search had included the old accession register, the central store list, and the disposal record. The result was recorded as "not located".
+
+The prosecutor asked Leela to clarify the difference between "not found" and "never existed". Leela wrote that the current search did not establish whether the sample had been retained, tested, or disposed of. The original laboratory chain was incomplete.
+
+Ramesh Malik asked whether the missing sample could have proved what happened in the room.
+
+Leela said she could not know. The sample might have supported an additional medical examination, but without the item and its documentation, no conclusion could be drawn.
+
+The family accepted the explanation, though it was unsatisfying. They had hoped that modern testing might recover something the first investigation had missed. Instead, the search had documented another loss in the old record.
+
+The laboratory added the search result to the medical file. No new forensic conclusion was made.
+
+Leela told Samar that the case had reached a point where preserving the remaining evidence was as important as searching for new material. The surviving items needed to be protected because they might be the only sources available for future review.
+
+Samar arranged a new storage audit for the physical evidence. Each item was checked against the register. The key ring, paper fragment, and old label were present. The broken pencil was present. The envelope remained without a complete original seal record. The photographs were copies. The medical annexure was still missing.
+
+The audit was signed by two officers.
+
+The case file now had a new chain-of-custody check, even though the old chain could not be repaired.
+
+The missing sample remained missing.
+
+The surviving items were now more carefully accounted for.
+
+
 
 ---
 
