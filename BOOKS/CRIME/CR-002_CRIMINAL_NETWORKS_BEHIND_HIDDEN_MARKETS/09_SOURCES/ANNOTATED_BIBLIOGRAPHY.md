@@ -41,6 +41,9 @@ A comparative assessment of criminality and resilience across 193 countries, bas
 **Global Initiative Against Transnational Organized Crime. 2025.** *Global Organized Crime Index 2025: Methodology*. https://new.ocindex.net/assets/downloads/english/ocindex_methodology.pdf.  
 Explains the Index model, scoring, and methodological choices. Consult it before interpreting scores or comparing countries.
 
+**Organisation for Economic Co-operation and Development and European Union Intellectual Property Office. 2025.** *Mapping Global Trade in Fakes 2025: Global Trends and Enforcement Challenges*. Paris: OECD Publishing. https://doi.org/10.1787/94d3b29f-en.  
+Analyses counterfeit and pirated goods trade using international trade statistics and customs seizure data, including data for 2021. The report estimates up to 2.3 per cent of global trade and up to 4.7 per cent of EU imports for that reference period. These are method-dependent estimates, not direct observations of all illicit trade or a measure of 2025 prevalence. Consult the report's scope, definitions, and limitations before using its figures.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.

@@ -68,9 +68,15 @@ For each source, record the publication date separately from the event date; jur
 **Official record:** https://www.unodc.org/e4j/en/firearms/module-7/key-issues/organized-crime-and-organized-criminal-groups.html  
 **Use and limitation:** Explains the distinction between the treaty definition of an organised criminal group and broader concepts of organised crime. Use alongside the Convention text itself.
 
+### S-011. Organisation for Economic Co-operation and Development and European Union Intellectual Property Office. 2025. *Mapping Global Trade in Fakes 2025: Global Trends and Enforcement Challenges*. Paris: OECD Publishing.
+
+**Source type:** Official international trade and enforcement research  
+**Official record:** https://doi.org/10.1787/94d3b29f-en  
+**Use and limitation:** Analyses global counterfeit and pirated goods trade using trade statistics and customs seizure data, with the underlying data period including 2021. The report estimates up to 2.3% of global trade and up to 4.7% of EU imports for that period. These are method-dependent estimates, not current 2025 observations or direct counts of all counterfeit activity. Consult the report's full methodology and limitations.
+
 ## Chapter-level research map
 
-Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapters 3–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
+Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapters 3–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
 
 ## Evidence and data priorities
 
