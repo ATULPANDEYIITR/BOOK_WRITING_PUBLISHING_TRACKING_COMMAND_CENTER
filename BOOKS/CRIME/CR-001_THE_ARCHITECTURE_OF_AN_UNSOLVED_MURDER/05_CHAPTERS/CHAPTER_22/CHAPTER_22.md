@@ -238,6 +238,45 @@ The new controls could not recover what had already been lost. They could make a
 The register was no longer only a recovered object. It was becoming a managed public record.
 
 
+The conservation laboratory prepared a separate report on the register's materials. The paper was compared with examples from the municipal stationery store. Several folios used a paper stock that had been supplied during the late 1990s and early 2000s. Other pages used a slightly different stock. The register had been added to over time.
+
+The blue ink varied in tone and flow. Some entries were written with a fountain pen, others with a ballpoint. The laboratory could not use those differences to identify a specific writer or exact date. It could say that the pages had not all been written in one session.
+
+Ira asked whether the ink could be matched to Farid's drawing notes. The examiner said the available samples were not sufficient to identify a common source. Even if the ink formulation appeared similar, that would not establish that the same person had used it.
+
+The archive director asked the conservator to include these limitations in the catalogue. The public version would show the register's condition and its broad date range. It would not assign every annotation to Dev.
+
+The register's missing legend page remained a problem. Ritu compared the marks with the old index cards and found that some symbols appeared in both collections. The triangles and circles were likely working marks used to flag entries for review, but the exact meaning of each symbol could not be guaranteed.
+
+A second researcher reviewed the comparison independently. The two researchers agreed on the pattern but differed on two marks. The archive recorded the disagreement rather than choosing one interpretation.
+
+The public access copy was prepared with a note explaining that the symbols had not been fully decoded. A reader could see the marks and the source notes. No modern annotation was inserted into the original image.
+
+The families were invited to view the digital copy before release. Zubeida found her name and asked why the entry had been marked with a triangle. The archivist explained that the symbol likely indicated that Dev wanted the entry checked, but the missing legend meant the precise meaning was uncertain.
+
+Zubeida asked whether that meant her compensation was wrong.
+
+"It means the entry was flagged for review," the archivist said. "It does not tell us why."
+
+She nodded slowly. The answer was not the one she wanted, but it did not pretend to know more than the file.
+
+Aamir asked whether the family could receive a copy of the page. The archive supplied a certified extract, including the folio reference and the catalogue note. The original remained in secure storage.
+
+The register was also copied to a preservation repository with checksums and access logs. The archive's digital officer created two copies in separate storage locations. The recovery plan included periodic integrity checks and a record of any future migration.
+
+The measure was not intended to make the archive look modern. It was meant to prevent the same kind of loss from happening again. A digital copy could be altered or corrupted if no one recorded its origin and integrity. The archive would keep the unedited master and every access copy traceable.
+
+Ira asked whether this work could help the murder inquiry.
+
+Samar said it established the register's condition and the range of dates represented. It could help explain why Dev had been concerned, but it would not identify the killer.
+
+The distinction remained.
+
+The register was now safe enough for public use.
+
+Its annotations still required interpretation.
+
+
 
 ---
 
