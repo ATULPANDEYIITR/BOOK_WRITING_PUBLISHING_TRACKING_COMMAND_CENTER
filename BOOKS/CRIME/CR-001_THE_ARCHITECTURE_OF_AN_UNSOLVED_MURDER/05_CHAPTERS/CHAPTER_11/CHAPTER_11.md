@@ -1,105 +1,94 @@
-# Chapter 11: [Chapter Title]
+# Chapter 11: The Missing Minute
 
 **Book:** The Architecture of an Unsolved Murder  
 **Book ID:** CR-001  
-**Category:** Crime  
+**Category:** Crime fiction  
 **Chapter:** 11 of 28  
-**Target Chapter Length:** approximately 5,357 words  
-**Writing Status:** Not Started  
-**Editing Status:** Not Started  
+**Writing status:** Draft complete  
 
 ---
-
-## Chapter Purpose
-
-Define the main purpose of this chapter and explain how it contributes to the overall argument, narrative, or subject of the book.
-
-## Learning or Reading Objectives
-
-- Objective 1
-- Objective 2
-- Objective 3
-- Objective 4
-
-## Introduction
-
-Introduce the central subject of the chapter and establish the context required for the reader.
-
-## Main Section 1
-
-Develop the first major idea of the chapter.
-
-### Supporting Topic
-
-Explain the supporting concept with sufficient depth, evidence, examples, and context.
-
-## Main Section 2
-
-Develop the second major idea of the chapter.
-
-### Supporting Topic
-
-Add detailed explanation, examples, comparisons, data, or historical context where appropriate.
-
-## Main Section 3
-
-Develop the third major idea of the chapter.
-
-### Supporting Topic
-
-Expand the discussion and connect it with the broader subject of the book.
-
-## Evidence and Analysis
-
-Add relevant evidence, research findings, historical records, statistics, primary sources, secondary sources, or analytical discussion.
-
-## Examples and Case Studies
-
-Include appropriate examples or case studies that help the reader understand the chapter.
-
-## Tables and Figures
-
-Add tables, charts, diagrams, or figures when they improve understanding.
-
-## Critical Discussion
-
-Examine important interpretations, limitations, disagreements, competing explanations, or unresolved questions.
-
-## Practical or Applied Perspective
-
-Explain how the ideas in this chapter can be applied or understood in real-world situations where relevant.
-
-## Chapter Summary
-
-Summarize the major ideas developed throughout the chapter.
-
-## Key Terms
-
-- Term 1
-- Term 2
-- Term 3
-- Term 4
-
-## Review Questions
-
-1. Question 1
-2. Question 2
-3. Question 3
-4. Question 4
-5. Question 5
-
-## References
-
-Add chapter-specific references here.
-
-## Research Notes
-
-Record important research observations, source notes, quotations, data, and ideas for future revisions.
 
 ## Manuscript
 
-<!-- Write the completed chapter manuscript here. -->
+The clock in Room Seventeen had stopped at 10:52.
+
+For eighteen years, the time had appeared in newspaper accounts as a detail with a purpose. One report said the clock had stopped when Dev died. Another said it had stopped because the room had lost power. The police summary mentioned the time without explaining its source. It was repeated in a later documentary, then in a newspaper anniversary piece, until it became part of the accepted story.
+
+Samar found the clock in the evidence inventory. It was described as a round wall clock with a cracked plastic rim. The battery had been removed and entered into a separate line. The clock itself had no chain-of-custody number. There was no note recording whether it had been working when the first officer entered.
+
+"How do we know it stopped at 10:52?" Ira asked.
+
+"We don't," Samar said. "We know someone read the hands that way."
+
+They located the retired watchman, Gopal Mishra, at his daughter's home. He was in his late seventies, thin and easily tired. He remembered the rain, the light beneath the door, and the sound of the lock. He remembered calling the station. He did not remember the exact time.
+
+"The clock was always slow," he said. "Dev used to complain about it."
+
+"How slow?" Samar asked.
+
+"Five minutes. Ten. It depended."
+
+"Did you see it that night?"
+
+Gopal shook his head. "I saw the light. I did not go in."
+
+The original statement said he had seen the clock at 10:52. He read the line twice and pushed the paper away.
+
+"I never said this."
+
+"Did you sign the statement?" Samar asked.
+
+"I signed a page. They said it was what I told them."
+
+The visit lasted less than half an hour. Gopal became upset when Samar asked about the key. He said he had given it to the first officer, who had given it to someone else. He remembered a second key in the caretaker's cabinet, but not who had taken it.
+
+On the drive back, Samar said the case had been constructed around a clock that no one had verified and a door that no one had measured.
+
+"Does that mean the time is useless?" Ira asked.
+
+"It means it is not a fact until we know how it was recorded."
+
+She returned to the building with a technician and inspected the old clock mount. The clock had been removed years earlier, but the wall retained two screw holes and a pale rectangle beneath the paint. Its position was visible in the 2008 photograph. It had hung slightly crooked, with the minute hand appearing to rest at the 10:52 mark.
+
+The image could establish the hand position at the time the photograph was taken. It could not establish when the clock had stopped. The clock might have been inaccurate. Its battery might have failed before the night in question. Someone might have moved the hands. The clock might have been reset during the first response.
+
+Ira entered each possibility in the reconstruction notes.
+
+Samar requested the station telephone log and the call records that still existed. Most of the 2008 records had been archived under a different system. The station diary showed the watchman's call at 11:23. The patrol log showed arrival at 11:41. Those times were more reliable than the clock, but they said nothing about the time of death.
+
+There was a second call, made from the municipal office telephone earlier that evening. The number had been recorded, but the destination field was blank. It was listed as an administrative call. The officer who had written the entry was dead.
+
+"Could it have been Dev?" Ira asked.
+
+"Could have been anyone with access to the telephone."
+
+"Could it have been Bedi?"
+
+"Could have been."
+
+Samar did not enjoy the answer, but he wrote it down.
+
+The missing minute became a missing hour, then a missing part of the night. The case had no reliable time of death, no complete record of access to the building, and no authenticated sequence of the key's transfers. The apparent precision of 10:52 had concealed the weakness of everything around it.
+
+That evening, Ira received a message from Sumer Bedi. It contained a photograph of the demolition notice and a short sentence: The committee's decision is final.
+
+She forwarded it to Samar.
+
+He replied: Keep it. Do not answer.
+
+At midnight, Ira opened her father's letter again. The date was 21 August 2008. Seven days after Dev's death. Farid had written that the passage should not be closed until the register was found. If the clock had stopped at 10:52, it had not stopped the question.
+
+She looked at the wall where it had hung.
+
+A clock could measure a moment.
+
+It could not tell her what had happened in the minutes before it stopped, who had moved through the corridor, or why an official investigation had treated the position of its hands as a witness.
+
+The missing minute was not a time.
+
+It was an assumption.
 
 ---
 
-**Chapter completion:** 0%  
+**Chapter completion:** 100%  
+**Editorial status:** Awaiting independent line edit and proofread  

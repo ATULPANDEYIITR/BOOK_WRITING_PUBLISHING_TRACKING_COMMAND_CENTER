@@ -1,105 +1,114 @@
-# Chapter 9: [Chapter Title]
+# Chapter 9: A Signature in Blue
 
 **Book:** The Architecture of an Unsolved Murder  
 **Book ID:** CR-001  
-**Category:** Crime  
+**Category:** Crime fiction  
 **Chapter:** 9 of 28  
-**Target Chapter Length:** approximately 5,357 words  
-**Writing Status:** Not Started  
-**Editing Status:** Not Started  
+**Writing status:** Draft complete  
 
 ---
-
-## Chapter Purpose
-
-Define the main purpose of this chapter and explain how it contributes to the overall argument, narrative, or subject of the book.
-
-## Learning or Reading Objectives
-
-- Objective 1
-- Objective 2
-- Objective 3
-- Objective 4
-
-## Introduction
-
-Introduce the central subject of the chapter and establish the context required for the reader.
-
-## Main Section 1
-
-Develop the first major idea of the chapter.
-
-### Supporting Topic
-
-Explain the supporting concept with sufficient depth, evidence, examples, and context.
-
-## Main Section 2
-
-Develop the second major idea of the chapter.
-
-### Supporting Topic
-
-Add detailed explanation, examples, comparisons, data, or historical context where appropriate.
-
-## Main Section 3
-
-Develop the third major idea of the chapter.
-
-### Supporting Topic
-
-Expand the discussion and connect it with the broader subject of the book.
-
-## Evidence and Analysis
-
-Add relevant evidence, research findings, historical records, statistics, primary sources, secondary sources, or analytical discussion.
-
-## Examples and Case Studies
-
-Include appropriate examples or case studies that help the reader understand the chapter.
-
-## Tables and Figures
-
-Add tables, charts, diagrams, or figures when they improve understanding.
-
-## Critical Discussion
-
-Examine important interpretations, limitations, disagreements, competing explanations, or unresolved questions.
-
-## Practical or Applied Perspective
-
-Explain how the ideas in this chapter can be applied or understood in real-world situations where relevant.
-
-## Chapter Summary
-
-Summarize the major ideas developed throughout the chapter.
-
-## Key Terms
-
-- Term 1
-- Term 2
-- Term 3
-- Term 4
-
-## Review Questions
-
-1. Question 1
-2. Question 2
-3. Question 3
-4. Question 4
-5. Question 5
-
-## References
-
-Add chapter-specific references here.
-
-## Research Notes
-
-Record important research observations, source notes, quotations, data, and ideas for future revisions.
 
 ## Manuscript
 
-<!-- Write the completed chapter manuscript here. -->
+Farid Rahman signed his drawings in blue ink.
+
+Ira found the habit in a box of old work samples at her aunt's house. There were survey sheets, building elevations, and invoices from a printer who had closed his shop years earlier. Her father had used a fountain pen with a broad nib. The line widened at the end of each letter, especially the R. On formal drawings, he added a small date beneath the signature. On private sketches, he sometimes wrote a word in the margin and underlined it once.
+
+The note in the drawing tube had the same hand.
+
+She asked her aunt whether Farid had kept a separate record of work at Kesar House. Her aunt remembered a cupboard full of plans, most of which had been removed after his death. She had kept a few sheets because they were rolled around a brass ruler. The remaining papers had gone to a municipal office.
+
+"Why didn't you tell me?" Ira asked.
+
+"Because you did not ask."
+
+The answer was not unkind. It was worse than unkind because it was true.
+
+Among the papers was a carbon copy of an instruction from the engineering department, dated three weeks before Dev's death. It directed that the records-return recess be sealed after a safety inspection. The order bore Nalin Bedi's signature and a blue stamp. A second page listed the contractor responsible for the work. The contractor's name had been cut from the copy, leaving only the last letters of a word.
+
+Ira scanned both pages and called Samar.
+
+"Do you have a record of the work order?" she asked.
+
+"Not in the case file."
+
+"It is in my father's papers."
+
+"Can you establish where it came from?"
+
+"Not yet."
+
+"Then keep it separate from the original plan. We need to know whether it is a carbon copy, a photocopy, or a later reconstruction."
+
+She understood. A document could be genuine and still fail to prove what a reader thought it proved. The order showed that Bedi had authorised the sealing of the recess. It did not show that he had entered the room on the night of the death. It did not show that the sealing had actually been completed. It did not even show that the order was executed by the named contractor.
+
+Ira arranged a meeting with the records officer who had maintained engineering files in 2008. He lived in a small apartment above a hardware shop and had trouble hearing. He remembered the order. He said the work had been delayed because the contractor objected to the description of the job. The order used the word "infill". The contractor had quoted for a removable panel.
+
+"Why?" Ira asked.
+
+"Because the passage carried pipes. You couldn't fill it with masonry without moving them."
+
+"Was the work done?"
+
+The former officer shrugged. "I signed the completion sheet."
+
+"Did you inspect it?"
+
+"No. I signed because the engineer signed."
+
+"Which engineer?"
+
+He looked at the page she had brought. "Bedi."
+
+The former officer remembered Farid too. He said the draftsman had complained that the final plan was being approved before the work had been inspected. He had asked for a revised survey. The request was refused. The officer said he had not wanted trouble. He was close to retirement and had two children in school.
+
+"Was there a photograph of the completed work?" Ira asked.
+
+"There should have been."
+
+"Where?"
+
+"In the completion file."
+
+The completion file was missing.
+
+Samar requested a search from the municipal records department. The response came three days later: the file had been weeded under a retention schedule. There was no record of the destruction date or the officer who authorised it.
+
+Ira read the letter twice. It did not prove deliberate destruction. It did show that the record expected to establish the fate of the passage no longer existed.
+
+At Kesar House, the wall panel had begun to loosen. The conservation engineer warned that the plaster could detach if the temperature changed. A controlled opening was approved, provided it was carried out in the presence of the municipal engineer and documented from start to finish.
+
+Before the opening, Ira photographed the wall from every accessible angle. She measured the panel, the frame, and the distance to the floor. A conservator lifted the timber in sections. Behind it, the old doorframe remained. One hinge plate was missing. The other carried a faint line of blue paint beneath the later finish.
+
+The service chamber beyond was empty.
+
+There was no body, no weapon, no hidden suitcase of stolen documents. There was only a narrow route from the plan room to the rear stair and a shelf bracket that had rusted into the plaster.
+
+Samar stood at the threshold.
+
+"The room was never locked," he said.
+
+"The door was locked."
+
+"Then the room was not."
+
+Ira looked at the old hinge. "A lock can describe the condition of a door. It cannot describe every way into a room."
+
+They photographed the interior, collected the loose paper fragment under controlled conditions, and logged each item. The fragment was too degraded to read. It was transferred to a conservation laboratory.
+
+The opening changed the case, but it did not solve it. The secret was now visible. The question was no longer whether a second route existed. It was who had known about it, who had used it, and who had allowed the official plan to erase it.
+
+In the evening, Ira placed the blue-ink work order beside her father's letter. The signatures were not identical in pressure, but the handwriting matched. Farid had copied the order, then drawn the passage after the work was supposedly complete.
+
+He had known that the official drawing was false.
+
+He had not corrected it.
+
+The thought hurt more than she expected.
+
+A signature could be proof of approval. It could also be a record of the moment someone chose silence.
 
 ---
 
-**Chapter completion:** 0%  
+**Chapter completion:** 100%  
+**Editorial status:** Awaiting independent line edit and proofread  
