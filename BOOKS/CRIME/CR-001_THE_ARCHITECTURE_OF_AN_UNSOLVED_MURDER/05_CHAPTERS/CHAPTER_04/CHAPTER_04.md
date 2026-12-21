@@ -527,6 +527,33 @@ It showed that the original statement about access had not been supported by a c
 The distinction would remain in the supplementary report.
 
 
+Samar's briefing note was circulated to the police legal cell. The cell asked whether the old closure report should be formally amended or whether the new findings should be attached as a supplementary report. The senior legal officer said the original record should not be overwritten. The supplement should identify the assumptions that were no longer supported and explain why the scene description had changed.
+
+The police prepared a short notice for the case file. It said that the original plan had not accounted for a service passage identified through later measured survey and archival records. It did not say that the original officers had acted dishonestly. It said that the current inquiry had established additional physical access that had not been considered in 2008.
+
+Samar reviewed the wording and asked that the phrase "secret passage" be removed. The passage had been part of the building's original design. It was not secret in the architectural sense. It had been hidden by later work and omitted from the official plan.
+
+The legal officer agreed.
+
+The notice was signed and placed behind the original closure report. The case file now showed both the first description and the corrected one. A reader could see why the old conclusion had been reached and why it required review.
+
+The deputy superintendent asked Samar whether he considered the investigation a failure.
+
+Samar said the first investigation had not documented the full building. It had accepted an approved plan without a physical check. That was a significant limitation. He did not know whether a more complete survey would have produced a different result.
+
+The deputy said that was not an answer.
+
+Samar replied that the file should not pretend to know what would have happened if the officers had asked different questions. It could record what they had done and what had been missed.
+
+The deputy accepted the wording.
+
+Samar returned to the case room and placed the new notice beside the old scene sketch. The two documents had the same room number but different descriptions. The record would now preserve the difference.
+
+He did not feel relief.
+
+He felt that the file had finally begun to tell the truth about its own limitations.
+
+
 
 ---
 
