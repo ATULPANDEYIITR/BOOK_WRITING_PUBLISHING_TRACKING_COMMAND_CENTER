@@ -391,6 +391,47 @@ The register had been recovered.
 The archive was changing because it had been lost.
 
 
+The state archive consultant asked Ritu whether the River Register transfer map could be tested against another collection. She chose a set of bridge inspection files that had been transferred during the same archive move. The files had also been marked returned in the catalogue, but one folder was missing.
+
+The comparison revealed that the River Register was not the only collection with an incomplete transfer trail. Several boxes had been received by the engineering office and later marked returned without a signed receipt. In some cases, the files were found in a different department. In others, the catalogue had been updated after a verbal confirmation.
+
+The finding did not show that every missing document had been deliberately retained. It showed that the archive's transfer process had depended on trust and informal messages. The River Register had become a high-profile example of a wider records problem.
+
+Ritu prepared an internal report. It recommended that the archive audit high-value transfers from the same period and identify any records where the physical location did not match the catalogue. The director approved a small pilot.
+
+Meera Bhasin reviewed the report. She said that during the archive move, staff had been under pressure to clear rooms before the building repairs began. Boxes had been moved quickly, sometimes by temporary workers. She remembered asking for a full transfer list, but the department had not provided enough staff to complete it.
+
+The consultant asked whether the archive had documented the temporary workers.
+
+Meera said their names were in the contractor's attendance sheet, but she did not know whether the sheet survived.
+
+Ritu requested the old contractor file. The procurement office found a partial copy with the worker roster and payment summary. The roster showed that several workers had been assigned to move archive boxes. It did not specify which collections each person handled.
+
+The information added another possible layer to the transfer history. The register might have been moved by an archive employee, an engineering officer, or a temporary worker acting under instruction. The surviving paperwork did not identify who placed it in the cabinet.
+
+Samar asked whether the police should interview the workers who could be located.
+
+The prosecutor said the inquiry could do so if there was a specific question or a plausible connection. A general search of every person who had moved boxes years earlier would not be proportionate.
+
+Ritu agreed. The archive audit would proceed independently of the murder investigation. It would identify records with incomplete custody histories, not attempt to assign criminal responsibility.
+
+The pilot review found twelve collections with incomplete returns. Three were located in another office. Four had been returned but lacked a signed receipt. Two had been re-catalogued under new accession numbers. Three remained missing.
+
+The River Register was the only one that had been recovered from a concealed compartment in a building linked to a death. That fact made it important, but it did not prove that the same person had moved all twelve collections.
+
+The director announced a wider records audit. The archive would publish a report on the transfer system and its corrective measures.
+
+Meera read the announcement and said that it was the first time the office had acknowledged the weakness in its old procedures. She did not want the report to blame individual clerks who had worked under impossible conditions. She wanted it to show where the process had failed.
+
+Ritu included that point.
+
+The archive's history was becoming more complicated than the original case file. The murder inquiry remained focused on Dev. The records audit concerned a wider institutional problem.
+
+Both would continue.
+
+Neither would be allowed to borrow conclusions from the other.
+
+
 
 ---
 
