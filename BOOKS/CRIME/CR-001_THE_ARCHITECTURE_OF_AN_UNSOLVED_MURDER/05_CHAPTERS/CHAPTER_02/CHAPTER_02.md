@@ -430,6 +430,55 @@ It told her where to look.
 
 It was the first rule she had made for herself in Vardhigarh.
 
+Devika asked Ira to describe the commission before she gave her opinion on the measurements. She wanted to know whether the board had asked for a conservation assessment, a demolition survey, or a historical investigation. Ira said it had asked for all three in different words, but the fee and deadline suggested that the board expected a routine condition report.
+
+Devika said that a mixed brief could create a conflict. If the architect found a historic feature, the board might ask for a heritage report. If the architect found evidence relevant to a criminal inquiry, the police might request information. The client might then argue that the survey had gone beyond the scope.
+
+Ira said she would keep the roles separate. The measured survey would describe the building. The heritage note would assess its significance. Any information that appeared relevant to the police would be referred through the proper channel.
+
+Devika asked whether Ira had disclosed her father's work at Kesar House.
+
+"Yes."
+
+"Did the board acknowledge it?"
+
+"Yes. They said it was not a conflict because I had not worked on the original project."
+
+Devika said that was reasonable, but Ira should document her process carefully. An independent check of the measurements would help. It would also help to keep a record of the instruments and the source drawings.
+
+Ira agreed.
+
+They reviewed the 1964 plan together. Devika pointed out that the drawing had a note in the lower margin about the service shelf. The note was faint and could be read in two ways. It might say "records return" or "record reserve". The original linen plan would need to be examined under better light.
+
+The archive director arranged a supervised inspection. The conservator placed the sheet on a support and photographed the margin. The words were visible when the light was angled. The note read "records return". The hinge symbol was also visible.
+
+Ira asked the conservator to preserve the raw image and the adjusted image separately. The conservator said the raw image would remain unchanged and the adjusted version would be labelled as a working copy.
+
+Devika said that the note supported the interpretation of the recess as a service opening. It did not establish whether the passage remained accessible after the 1998 renovation.
+
+The two architects also reviewed the current survey. Devika found a small discrepancy in the depth of the plan-room recess. The difference was only a few millimetres, but she asked Ira to remeasure. The second reading matched the first within the instrument's tolerance.
+
+Ira added the check to the survey record.
+
+The work reminded her of Farid's insistence that a drawing should survive another person's questions. She had once regarded the habit as criticism. Now she understood that it was a way of protecting the work from assumptions.
+
+At the end of the day, Devika asked whether Ira wanted to continue on the commission.
+
+Ira said she did.
+
+Devika said she would help with the independent measurement, but she would not take part in the police inquiry. If the work moved into a formal investigative role, Ira would need a different professional arrangement.
+
+Ira agreed.
+
+The decision gave her a boundary. She could measure the building and describe what she found. She could assist the police by providing the measured record. She would not become an investigator simply because the building belonged to her father's history.
+
+She returned to the field book and wrote the scope of the next survey.
+
+The work now had a method.
+
+The questions still had no answer.
+
+
 
 ---
 
