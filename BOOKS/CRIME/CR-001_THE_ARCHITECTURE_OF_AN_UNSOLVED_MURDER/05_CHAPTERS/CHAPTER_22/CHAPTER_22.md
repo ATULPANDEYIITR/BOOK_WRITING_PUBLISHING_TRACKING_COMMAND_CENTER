@@ -298,6 +298,39 @@ The process could not answer every question about 2008.
 It could stop the same kind of uncertainty from becoming ordinary practice again.
 
 
+The conservation team discovered that two folios in the River Register had been attached in the wrong order. The page numbers were handwritten and one had been partly obscured by a repair strip. When the pages were compared with the old index cards, the sequence appeared to have been reversed during an earlier repair.
+
+The conservator asked the archive to suspend access to the affected section until the folios could be examined. The original binding was fragile, and removing the repair strip could damage the paper. A specialist prepared a method statement using low-moisture treatment and a temporary support.
+
+The work was photographed before, during, and after. The original page order was recorded, and the proposed sequence was added to a separate conservation note. The pages were not renumbered. The catalogue retained the physical folio numbers and added a note describing the likely original sequence.
+
+The correction changed the interpretation of one household entry. A payment note that had appeared to belong to one family was actually associated with the next folio. The discrepancy did not establish a missing payment; it showed that the earlier digital copy had presented the pages in a confusing order.
+
+Aamir checked the affected household's receipt. The amount matched the corrected sequence. The family was informed that the earlier discrepancy had been caused by the folio arrangement, not necessarily by a financial error.
+
+The archive director asked whether other pages might be out of order.
+
+The conservator said it was possible. The register had been used and repaired over several years. The digital copy would need to be compared with the physical order. The team began a full folio-sequence check.
+
+The review found three more places where the page sequence was uncertain. One was caused by a missing folio. Another was caused by a fold that hid the number. The third appeared to be an old repair in which two pages had been joined out of order.
+
+The archive published a correction note for the digital copy. The original pages remained unchanged. Users could see the first scan and the revised sequence side by side.
+
+Ira asked whether the corrections affected Dev's annotations.
+
+The conservator said the blue marks were still visible and had not been altered. Their meaning remained uncertain. The new sequence might help identify patterns, but it would not restore the missing legend page.
+
+The work delayed the public release of the complete register. Some residents were impatient. The archive director explained that releasing a misleading digital sequence would create new errors. The families agreed to wait for the corrected access copy.
+
+When the revised version was ready, the archive recorded the date and the reason for the update. The earlier file was retained in the version history.
+
+The episode reinforced the value of preserving both the physical document and its digital history. A correct scan could still be misleading if pages were presented in the wrong order. The archive had to record not only what the pages said, but how they were arranged.
+
+The River Register had been recovered.
+
+Its record was still being read carefully.
+
+
 
 ---
 
