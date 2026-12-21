@@ -394,6 +394,33 @@ The panel's description had been corrected.
 The man who built it had not been asked to explain the murder, and he had not claimed to know who used it.
 
 
+Farzana asked Javed whether he wanted to attend the archive's public session. He said he did not want to stand beside a display about a murder. She said the display also described the construction work and that people would continue to ask him about the panel whether he attended or not.
+
+They went together.
+
+The curator explained the original records-return mechanism and showed the timber frame behind the glass. Javed pointed out a repair mark near the lower hinge and said it had been made after the panel was fitted. The curator recorded the observation but did not change the caption until the conservation team could check it.
+
+A visitor asked whether Javed had built the passage. He said he had not built the original recess. He had repaired the timber panel and frame during the renovation. He said the passage had been part of the building before his work.
+
+The visitor asked whether he had hidden anything inside it.
+
+Javed said he had not. He had been paid to repair a panel. He had never been asked to conceal the River Register.
+
+Farzana noticed that he was uncomfortable. She asked the curator to explain that the construction record did not show who had used the passage on the night Dev died. The curator added the clarification to the display.
+
+After the session, Javed said he was glad the panel was visible. He wanted the public to see the actual work rather than imagine a tunnel that had never existed.
+
+Farzana said that was why she had encouraged him to come.
+
+They left the building through the courtyard. Javed looked back at the service opening and said he hoped the repair would last longer than the arguments.
+
+The construction record was now part of the public history.
+
+His role was clear.
+
+The rest remained uncertain.
+
+
 
 ---
 
