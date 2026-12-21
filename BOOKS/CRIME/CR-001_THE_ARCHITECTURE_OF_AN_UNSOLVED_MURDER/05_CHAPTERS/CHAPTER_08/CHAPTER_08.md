@@ -282,6 +282,51 @@ Nandita had given it the one thing she could support: a statement that marked th
 
 It was the one she could support.
 
+The old statement and the new statement were placed side by side at the prosecutor's request. The first was dated August 2008. It contained a summary of Nandita's movements and a sentence stating that she had identified Bedi. The second was dated 2026 and described a figure whose face she could not identify.
+
+The prosecutor asked whether the new statement contradicted the old one.
+
+Samar said it corrected the way the old statement had presented her answer. Nandita had not denied that she thought the figure might have been Bedi. She had denied that she could identify him. The distinction was important because the original summary had converted a tentative belief into a definite identification.
+
+The prosecutor asked whether the old statement had been signed.
+
+Nandita had signed the final page. The officer who recorded it had retired. The form did not show whether the statement had been read back in full. Nandita said she had asked for a copy and had been told to apply later. The application was not in the file.
+
+The prosecutor said the old document should not be discarded. It was part of the history of the investigation. The new statement should be added as a correction and clarification. The court, if the matter ever reached trial, would decide what weight to give both versions.
+
+Nandita was asked whether she wanted to make another statement. She said she had already explained the limit of her memory. She did not want to be shown more photographs or asked to identify anyone. She was willing to answer questions about her work at the archive and the documents Dev had asked her to preserve.
+
+The next interview concerned the index cards she had copied before Dev died. She had kept them in a folder because he had asked her to make a duplicate. The cards contained names and parcel numbers, but no payment figures. She said Dev had wanted the index to survive if the original register was moved.
+
+Samar asked why she had not told the police about the cards in 2008.
+
+She said that she had not understood their importance. She had been worried about her job and had assumed that the archive would locate the originals. The cards were a working copy, not an official register. She had not thought they would help an investigation.
+
+The cards were compared with the recovered River Register. The names and parcel numbers matched. The order of the cards was different, suggesting that Nandita had copied them from an earlier working index. Some entries did not appear in the recovered register. Others had been updated.
+
+The comparison supported the view that Dev had been preparing a parallel index before his death. It did not prove that Nandita had seen the original register after it was transferred to Engineering Records.
+
+Nandita asked whether the cards would remain with the police.
+
+Samar said the originals would be returned after imaging and documentation. The archive could preserve a copy. She asked that the family folder not be described as a hidden archive. It had been a set of working cards she had kept at home.
+
+The catalogue note was changed.
+
+A journalist later asked Nandita whether she had been threatened into silence. She said she had been afraid of losing her job, but nobody had directly threatened her. The journalist asked whether Bedi had threatened Farid. She said she did not know. The journalist asked whether she thought Bedi had killed Dev.
+
+Nandita declined to answer.
+
+She told Ira that the questions made every uncertainty sound like a refusal. She wanted the public to understand that she could be sincere and still unable to identify a person.
+
+Ira suggested that the archive exhibition explain the difference between a recollection and an identification. Nandita agreed, provided the display did not use her name without consent.
+
+The exhibit showed a simple example: a person may remember a figure, a direction of movement, and a piece of clothing without seeing the face clearly. Those details can guide an inquiry, but they do not automatically amount to a reliable identification.
+
+Nandita read the text and approved it.
+
+She had not solved the murder. She had helped correct a false certainty in the file. That was not a small contribution.
+
+
 
 ---
 
