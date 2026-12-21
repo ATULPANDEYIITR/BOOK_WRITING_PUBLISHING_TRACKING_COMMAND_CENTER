@@ -266,6 +266,67 @@ It was a network of authentic papers whose connections had been allowed to fail.
 
 It was also harder to excuse.
 
+The archive director asked Meera to prepare a list of every transfer that had been made from the old records building during the period around Dev's death. Meera said the office had moved boxes several times, and the original transfer book was incomplete. She agreed to help but warned that the list would contain gaps.
+
+They began with the accession numbers. The River Register had a transfer reference. The engineering office had a receiving note. The archive's later catalogue had no return date. Meera's private notebook showed that she had expected the material to come back after technical review.
+
+The director asked her to sign a statement identifying the entries she had made. Meera asked whether the statement would be used to accuse Bedi. The director said it would be used to explain the record trail. The police would assess the relevance.
+
+Meera read the draft and corrected one sentence. It said she had "transferred the River Register to Nalin Bedi". She said that was not accurate. She had authorised the transfer to the engineering section. Bedi's signature appeared on the form, but she had not personally handed him the bundle.
+
+The sentence was revised.
+
+The transfer form had three parts: dispatch, receipt, and return. Meera had signed the dispatch section. The receiving signature was on a separate line. The return section was blank. The old office had used the same form for several kinds of records. Some departments signed the receipt when the box arrived. Others signed after the contents were checked. The form did not explain which process applied.
+
+The archive director asked whether the register could have been received without being entered in the receiving column.
+
+Meera said yes. It was possible that a clerk had accepted the bundle and the entry had been made later. It was also possible that the bundle had been held in the engineering office before it was formally received. The paper trail did not identify which event had occurred.
+
+They then examined the box-transfer register from the year of the archive move. It contained a list of boxes sent to the new building. The River Register did not appear. The engineering section had not returned it to the archive, or the return had not been entered.
+
+Meera remembered asking about the file after Dev died. She had spoken to a clerk in the engineering office. He said the bundle was being reviewed. She had written the note in her private notebook and moved on to the next urgent task.
+
+The director asked whether she had followed up.
+
+"Not in writing."
+
+"Why?"
+
+"I believed the office would return it. I was also afraid of creating a dispute with the engineering section."
+
+The answer was not flattering, but it was honest.
+
+Meera said she had been a deputy director, not the head of the archive. She had responsibility for the register but not control over the engineering office. She had expected the chief engineer to return the papers when the technical review ended.
+
+The director asked whether that expectation had been reasonable.
+
+Meera said it was reasonable to expect a return, but not reasonable to leave the register untracked.
+
+She agreed to add that sentence to her statement.
+
+The archive prepared a new procedure for transfers. Every movement would receive a unique record number. The receiving officer would sign when the box arrived. The return date would be entered, and overdue transfers would be reported to the director. A temporary transfer would not be marked complete until the material had been physically checked back into the archive.
+
+The new procedure was not designed only for the River Register. The director wanted it applied to all records, including the current digital archive. The system would preserve a history of who had moved an item and when.
+
+Ira asked whether the procedure would also record copies made from original documents.
+
+The director said it would. A copy would be linked to the source record and marked as a derivative. If a scan were adjusted, the unaltered file would be preserved.
+
+The archive had learned from the missing register and the ambiguous photograph.
+
+Meera signed the statement. She asked for a copy. The director provided one and asked her to review the public catalogue entry once it was prepared.
+
+She said she would.
+
+Before leaving, she looked at the old transfer form. The paper was yellowing. Her signature was clear. Bedi's was clear. The missing return line was blank.
+
+The form had not lied.
+
+It had simply stopped halfway through the transaction.
+
+The archive's new system would make that harder to do again.
+
+
 
 ---
 
