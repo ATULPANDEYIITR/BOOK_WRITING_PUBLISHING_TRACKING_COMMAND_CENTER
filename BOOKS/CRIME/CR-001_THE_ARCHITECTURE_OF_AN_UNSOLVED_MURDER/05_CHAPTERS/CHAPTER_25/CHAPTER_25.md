@@ -247,6 +247,47 @@ It would not repair the years of silence.
 It could prevent the silence from being mistaken for innocence or guilt.
 
 
+The family did not agree on whether Farid's letter should remain private. Ira's aunt wanted the personal details protected. Rupa, who had seen the letter through Nandita's work at the archive, believed that the letter explained why the official plan had been signed. The archive director said that the document could be preserved without being published in full.
+
+Ira prepared a redacted summary. It described the letter's date as recorded on the page, the fact that it had been found in a bank locker registered to Farid, and the general subject of its contents. It did not include family details or every sentence. The summary stated that Farid wrote about his knowledge of the passage, his concern about the official plan, and his decision not to provide the information to the police at the time.
+
+The prosecutor asked that the original remain in secure storage. The family could retain a certified copy. The public archive could describe the existence of the letter without displaying it.
+
+Ira asked her aunt whether she wanted the letter returned.
+
+Her aunt said she wanted a copy, but she agreed that the original should remain with the investigation until the prosecutor no longer required it. She said Farid had written the letter to Ira, not to the public. The family should decide how much of it to share.
+
+The decision was recorded in a consent form.
+
+The handwriting examiner was asked whether the letter could be dated. The examiner said that the handwriting was consistent with Farid's known samples, but the paper and ink did not permit a precise date. The letter might have been written before the construction-site accident, but the examination could not establish the month. The date at the top was part of the writing itself and had not been independently verified.
+
+Samar asked whether the bank's custody records could establish when the envelope entered the locker.
+
+The bank had no detailed inventory of contents. It could establish that the locker was registered to Farid and that it had remained in the bank's custody. The envelope could have been placed there at any time during the period the locker was active.
+
+The evidence note was updated to reflect those limitations.
+
+Ira found it difficult to accept that the letter could be authentic and still leave the date uncertain. She had hoped the bank record would settle the matter. Instead, it established the location and custodian, not the time of writing.
+
+Devika reminded her that a document had to be treated according to what its history could support. A reliable signature did not make every line true. A secure locker did not provide a timestamp. The letter could still be important without being complete.
+
+Ira returned to the text and read the final paragraph again. Farid did not ask her to forgive him. He asked her not to make him a hero. He acknowledged that he had signed the wrong plan and kept quiet. He said he had been afraid.
+
+She remembered the last time she had spoken to him. He had asked her whether she had measured the school project correctly. She had told him that she had. He had asked whether she had checked the door width. She had said the client had given her the plan. He had told her to measure it herself.
+
+At the time, she had been annoyed. She had thought he did not trust her.
+
+Now she wondered whether he had been trying to tell her something about the difference between a plan and a building.
+
+The letter had not been sent. It had remained in the locker until the case was reopened. It had entered the record only because the family had been asked to look again.
+
+Ira placed the certified copy in a folder with the two drawings. She did not use it to decide whether Bedi had killed Dev. She used it to understand why Farid had hidden the working section and why he had not corrected the official plan.
+
+The letter made her father more difficult to forgive.
+
+It also made the official record more complete.
+
+
 
 ---
 
