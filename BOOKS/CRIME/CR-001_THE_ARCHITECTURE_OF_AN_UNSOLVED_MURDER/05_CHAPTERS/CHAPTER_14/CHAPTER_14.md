@@ -359,6 +359,65 @@ The new evidence did not make his choice easier to forgive.
 It made it easier to understand.
 
 
+Ira asked her aunt to describe the last month in which Farid had been alive. The conversation took place at the family home, with the old expense diary on the table. Her aunt said she did not remember every date, but she remembered the change in his habits.
+
+Farid had begun taking his drawing tube to work and bringing it home. He used to leave the office papers in a locked cabinet. During that month, he carried them between the house and the municipal building. He said he wanted to check a measurement before the plan was finalised.
+
+He also began calling the bank more often. The family had a small locker for property papers, but Farid rarely used it. He asked Samina to keep the receipt safe and told her not to let the key be misplaced.
+
+His aunt remembered that Farid had argued with a senior engineer on the telephone. She did not hear the full conversation. She heard him say, "I have not measured it." Later he said that the department wanted a drawing for an inspection that had not been completed.
+
+Ira asked whether the engineer had been Bedi.
+
+Her aunt said she did not know. She had heard the name Bedi in the office, but she could not say whether it was the person on the call.
+
+The family had attended a wedding shortly afterwards. Farid had been quiet. When a relative asked about his work, he had said the department was making a difficult project harder than it needed to be. He did not mention Dev.
+
+Ira asked whether he had ever said that he feared for his safety.
+
+Her aunt said he had not said that directly. He had said that the family should keep its documents together and that she should not sign any paper she did not understand.
+
+The advice had seemed ordinary at the time.
+
+The diary contained a note about a meeting at the engineering office. It did not give the subject. The date was consistent with the period when Farid had prepared the working section. The aunt remembered that he returned home late that evening and sat at the drawing table without eating.
+
+Ira asked whether the family had noticed the drawing tube in the caretaker's office.
+
+Her aunt said that Farid had told them it was safer there than at home. He had not explained why. She thought it contained plans that belonged to the municipality.
+
+The information did not prove that Farid had been threatened. It showed that he had been concerned about the drawings and had taken steps to keep them outside the family home.
+
+Ira asked whether the construction-site accident had ever seemed suspicious to the family.
+
+Her aunt said the inquiry had been completed, and the contractor had paid compensation. There had been no evidence linking it to Kesar House. Farid had been inspecting a temporary platform when it failed. The family had accepted the official explanation.
+
+Ira said that the letter did not suggest the accident was deliberate.
+
+Her aunt agreed. She did not want Farid's death turned into another allegation without evidence. He had been afraid about the plan, but that did not mean the accident had been arranged.
+
+The distinction mattered to her. She had spent years carrying the grief of an accident and did not want it replaced by a new suspicion simply because the family had recovered a letter.
+
+Ira recorded the conversation as a family recollection. She did not include the aunt's name in the public summary. The police file would contain the statement under the appropriate procedure.
+
+After the interview, the two women sat in the kitchen. Her aunt said Farid had always wanted Ira to become an architect because he believed she would ask questions about buildings that other people ignored.
+
+Ira said she had not been able to help him when he needed it.
+
+Her aunt replied that she had been studying and had not known what was happening. Farid had chosen not to tell her.
+
+The answer did not remove the regret.
+
+It did move the responsibility to where it belonged.
+
+Farid had left a letter, two drawings, and a set of unanswered questions. Ira could not change what he had chosen. She could make sure the documents were preserved and the facts were not overstated.
+
+She returned the diary to her aunt.
+
+The family had given the investigation what it could support.
+
+The rest belonged to their memory.
+
+
 
 ---
 
