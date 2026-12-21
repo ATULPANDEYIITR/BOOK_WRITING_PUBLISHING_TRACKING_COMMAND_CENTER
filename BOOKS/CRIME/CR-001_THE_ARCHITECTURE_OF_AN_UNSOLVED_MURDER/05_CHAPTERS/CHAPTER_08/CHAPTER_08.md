@@ -364,6 +364,37 @@ The image now had a place in the record.
 The person in the reflection remained unknown.
 
 
+Nandita's old workstation had been assigned to a new archivist after her retirement. The desk had been moved to the opposite wall, and the drawers had been replaced. She returned with the director's permission to see whether any of the old index slips remained. The current staff member showed her a box of loose cards that had been found behind the lower drawer during the renovation.
+
+The cards were not part of the River Register. They contained cross-references between old street names and new municipal numbers. Nandita recognised her own handwriting on several. She had used a small blue mark to show that a name had been verified against a receipt. The same mark appeared on two cards associated with Dev's index.
+
+She asked the director to preserve the cards as a separate collection. They were not evidence of the murder, but they could help identify the source of the old catalogue references. The director agreed and assigned them a provisional accession number.
+
+Nandita then showed Ananya the desk where she had worked. She said she used to keep a small notebook under the blotter because the archive's official transfer register was often in use by another clerk. She wrote reminders to herself and later copied the completed entries into the register.
+
+Ananya asked whether that was how the transfer record had become incomplete.
+
+Nandita said the notebook might explain some of the missing reminders, but it did not replace the official record. She had never kept a separate list of every transfer. She had trusted the shared register.
+
+The director asked whether she remembered Dev writing the River Register index at that desk. Nandita said he used the larger table near the map cabinet. She remembered him spreading the cards across the table and asking her to check the spellings. He had been particularly concerned about one household that appeared under three different names.
+
+"Did he say why?" Ira asked.
+
+"He said the household was one family, not three entries. He wanted the references linked."
+
+Nandita could not remember the names. The cards might still contain the cross-reference. The archive began a search of the loose index slips.
+
+The search did not reveal a new fact about the death. It showed that the archive's working methods had relied on personal notebooks and informal marks as well as official registers. The system had been efficient when the people knew one another and remembered where the cards were kept. It had become fragile when staff changed and files moved.
+
+Nandita asked the director to include that history in the archive's new procedure manual. A register should not depend on one person remembering to copy an entry. A transfer should have a named custodian and a receipt. A working note should be preserved separately from an approved record.
+
+The director said the manual was being revised.
+
+Nandita smiled. "Then perhaps some good will come from all this."
+
+She left the building with a copy of the accession receipt. The new cards would remain in the archive. Her old desk was gone, but the work she had done could still be found.
+
+
 
 ---
 
