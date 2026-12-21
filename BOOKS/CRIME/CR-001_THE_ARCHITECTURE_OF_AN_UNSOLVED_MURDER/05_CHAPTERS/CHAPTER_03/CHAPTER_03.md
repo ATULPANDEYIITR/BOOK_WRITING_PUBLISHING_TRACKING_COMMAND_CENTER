@@ -278,6 +278,122 @@ An architect could not tell the police who had used a door.
 
 She could show them where the door had been.
 
+The 1964 plan was drawn on linen and had been repaired at least twice. The corners were reinforced with small patches. A coffee stain covered part of the title block. The drawing was still legible because the original draftsman had used a consistent line weight and written the dimensions carefully.
+
+Ira arranged to examine the scan at the archive. The records officer brought the digital file onto a large screen. The plan showed the service recess and the small door connecting it to the plan room. The passage was labelled "records return". A narrow shelf ran along one side. The door opened inward. A dimension beside the frame gave the opening width.
+
+The 1998 renovation plan had been prepared on translucent drafting film. It showed the recess as closed. A note referred to a timber panel and an inspection of services. The drawing did not say that the chamber had been filled. It said the opening was "not required for routine circulation".
+
+The 2008 approved plan showed no recess at all.
+
+Ira asked the records officer whether the three drawings were held in the same file. He said the 1964 plan belonged to the building archive, the 1998 sheet to the engineering renovation file, and the 2008 plan to the insurance and demolition records. The drawings had been separated because they served different administrative purposes.
+
+"Who decided that?"
+
+"Each department maintains its own file."
+
+The answer was ordinary. It was also part of the problem.
+
+She photographed the title blocks and recorded the scale and revision dates. The 1998 sheet had an amendment stamp. The amendment referred to a change in the panel material. The name of the person who approved it was partly obscured by the stamp. It might have been Bedi's signature, but she would not identify it from the scan.
+
+She requested the original sheet.
+
+The records officer said the original might be in the engineering store. Access required approval. He sent an email to the current chief engineer and copied Rao. The reply arrived that afternoon: "Record unavailable. Please use approved plan."
+
+Ira printed the message and placed it beside the drawing.
+
+Devika visited the following day. They stood in Room Seventeen with the old plan on a tablet and the laser measure on the desk. Devika measured the wall from the room side, then from the plan-room side. She checked the angle with a square and compared the external dimensions. The results matched Ira's notes.
+
+"That is not a plaster variation," Devika said.
+
+"Could it be a duct?"
+
+"It could. But the 1964 drawing shows a door. The 1998 drawing says panel. The 2008 drawing says solid wall. We need to look inside."
+
+"Can we use the inspection camera?"
+
+"Yes, if the engineer signs off."
+
+They examined the panel's likely position. The plaster was newer than the surrounding surface. A narrow vertical line appeared near the cabinet. Devika tapped the wall with a small wooden handle and listened. The sound changed slightly near the line.
+
+"That is consistent with a cavity," she said.
+
+"Could it be a false panel?"
+
+"Possibly."
+
+"Could someone pass through?"
+
+"Not enough information."
+
+Ira smiled. "You sound like Samar."
+
+"I have met him once. He has a good habit."
+
+"What habit?"
+
+"He does not let you jump ahead."
+
+The two architects prepared a technical note requesting a controlled inspection. They included the measured dimensions, the old plan references, and a description of the surface differences. They did not mention the murder in the first paragraph. They included it later as the reason the old route mattered to the police inquiry.
+
+The board's engineer objected to opening the wall. He suggested that a small camera could be inserted through an existing gap. Devika agreed that it was the least intrusive first step. The heritage board approved the inspection subject to documentation.
+
+The camera revealed a narrow void, a shelf bracket, and the outline of a timber frame. The image did not show the full depth. The team needed a second angle from the plan room.
+
+Samar arrived while the camera was being removed. He asked whether the passage was open.
+
+Ira said the camera showed a chamber behind the wall. The route to the plan room had not yet been examined. She said the structure would need a controlled opening to establish the full connection.
+
+Samar looked at the wall. "The original scene sketch says there was no other entrance."
+
+"The sketch does not show this side of the room."
+
+"Then we need the original plan."
+
+"We have three plans. They disagree."
+
+He wrote that down.
+
+Later, Sumer Bedi arrived with a tablet showing the redevelopment model. He said the building's old records wing had no continuing use and that the project would replace it with a public plaza. Ira asked whether the model included the service passage. He said it was not part of the approved plan.
+
+"Which approved plan?" she asked.
+
+"The current one."
+
+"The one that differs from the building?"
+
+Sumer said the survey should not be used to delay the project. He offered to share the engineering assessment and the proposed demolition sequence. Ira asked for the original work order and completion certificate. He said the company did not hold those records.
+
+"Then the municipal department should provide them," she said.
+
+He smiled. "You have discovered that public records are difficult to locate."
+
+"They are easier to locate when people keep them."
+
+Sumer closed the tablet.
+
+That evening, Ira and Devika reviewed the drawings at the family home. Devika said the official plan appeared to have been copied from a simplified sketch rather than a new measured survey. The same dimensions appeared in the demolition plan. The error had travelled through more than one document.
+
+Ira asked whether the change could have been innocent.
+
+"Certainly," Devika said. "Someone may have believed the panel had been permanently closed. They may have drawn the wall from the approved plan without visiting the room."
+
+"Would that explain the false dimensions?"
+
+"Yes. It would explain the error. It would not explain why nobody checked it."
+
+The question of intention remained open.
+
+Ira placed the old plan beside the 2008 drawing. One showed a door. The other showed a wall. The building contained a chamber. The official file said the space had been closed. The survey could establish the first three facts. The reason for the fourth required more evidence.
+
+She wrote a new heading in her notes: "How an error becomes an official fact."
+
+Under it she listed the 1998 panel, the missing inspection report, the 2008 plan, and the police sketch. The sequence was not proof of a conspiracy. It was a sequence that needed to be explained.
+
+The drawings had not simply been made wrong.
+
+They had been used as if they were right.
+
 ---
 
 **Expansion status:** In progress  
