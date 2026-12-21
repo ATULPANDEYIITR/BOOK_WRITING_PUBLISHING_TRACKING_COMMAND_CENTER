@@ -288,6 +288,33 @@ A false precision had been useful to the original story. It had made the room fe
 The new chronology left more space than it filled.
 
 
+The railway station's local weather diary was still kept in a bound register. The station master had recorded rainfall because heavy storms affected the approach road and train movements. Samar requested the page for the night of Dev's death. The entry showed steady rain and a short period of intense rainfall. It did not record the exact conditions at Kesar House.
+
+The weather diary helped explain why the patrol vehicle had stopped at the corner and why the watchman had difficulty opening the gate. It did not establish that the building's electrical supply had failed. The municipal maintenance log remained the better source for the corridor lights.
+
+Ira asked whether the rainfall could have moved the paper fragment found in the service chamber. Leela said the current condition of the fragment and the later repairs made that impossible to determine. The weather record was contextual, not a mechanism for dating the paper.
+
+Samar then examined the railway control log. It showed that one local train had been delayed because the track crew was clearing water from a culvert. The delay affected traffic near the old quarter. It could explain the slow arrival of the patrol but not the time at which Dev died.
+
+The patrol vehicle's log showed the departure time from the station and the return time. The entries were written by the driver, who had died. The time of arrival at Kesar House was recorded in the station diary, not the vehicle log.
+
+The driver’s daughter found a small notebook among his papers. It contained fuel readings and a few route notes. One entry referred to the old quarter in August 2008, but the date was incomplete. The notebook did not identify the case or give a reliable time.
+
+Samar asked whether the notebook should be added to the file. The prosecutor said it could be catalogued as a contextual source but should not be used to replace the station diary.
+
+The growing timeline had become a collection of sources with different purposes. The station diary recorded calls and patrol movements. The weather register recorded rainfall. The electrical log recorded a maintenance problem. The clock was unverified. The medical report did not establish a precise time of death.
+
+Ira noticed that every new source made the timeline less simple but more defensible. The original newspaper story had used one clock reading to create a fixed time. The records showed that the clock might have been stopped, the corridor lights might have failed, the road had been flooded, and the patrol had taken time to arrive.
+
+None of those facts established when Dev died.
+
+Samar marked the time of death as undetermined in the supplementary chronology.
+
+The blank remained.
+
+It was no longer being filled by a guess.
+
+
 
 ---
 
