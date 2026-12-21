@@ -97,7 +97,7 @@ def write_manuscript() -> tuple[Path, int, list[tuple[str, int]]]:
         r"\newpage",
         preface,
         r"\newpage",
-        "# Contents\n\n\\tableofcontents",
+        r"\tableofcontents",
         r"\newpage",
         introduction,
         r"\newpage",
@@ -118,6 +118,7 @@ def write_manuscript() -> tuple[Path, int, list[tuple[str, int]]]:
         r"\newpage",
         bibliography,
         r"\newpage",
+        r"\small",
         glossary,
     ])
 
