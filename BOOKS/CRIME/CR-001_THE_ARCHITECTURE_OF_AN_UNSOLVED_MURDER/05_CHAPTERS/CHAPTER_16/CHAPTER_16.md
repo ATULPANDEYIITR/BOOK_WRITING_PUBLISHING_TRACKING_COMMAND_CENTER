@@ -252,6 +252,55 @@ It prevented the file from claiming more than the building could support.
 
 It was a human one.
 
+The drawing review became a workshop because the board wanted to understand how the different plans had been prepared. Ira invited Devika, the current municipal engineer, the archive director, and two retired draftsmen. They sat around a table with copies of the 1964, 1998, and 2008 sheets.
+
+Devika began by asking each person to describe the purpose of the drawing before discussing its accuracy. The 1964 plan was a general building plan. The 1998 sheet was a renovation drawing. The 2008 plan was an approved record plan. The insurance drawing was a copy of the approved plan. The police sketch was a scene document prepared after the room had been entered.
+
+The group agreed that the drawings could not be treated as if they were interchangeable.
+
+The 1964 plan showed a service recess. The 1998 drawing showed a panel and a closure. The 2008 plan showed a continuous wall. The insurance plan repeated that wall. The police sketch showed a single entrance. Each document had been created for a different purpose, but later readers had treated the information as a continuous record of the building.
+
+One retired draftsman, Anil Kapoor, said the drawing office sometimes received a marked-up plan from an engineer and was asked to prepare a clean version. The drafter would not always return to the site. The engineer's signature would confirm the technical instruction, while the drafter's signature would identify the person who prepared the sheet.
+
+Ira asked whether the drafter was expected to verify the dimensions.
+
+Kapoor said that depended on the instruction. If the drawing was labelled "as built", the dimensions should be checked. If it was a design drawing, the dimensions could be based on the approved scheme. The title block should make the distinction clear.
+
+The 2008 title block said "record plan". It did not state whether the wall had been measured after the repair.
+
+The current engineer said that this would normally be clarified by a completion certificate or an inspection note. The file did not contain either.
+
+The group then examined the red correction on the second police sketch. Kapoor said the pencil line could have been made by a drafter or an officer. It was not possible to identify the author from the copy. The correction might have been an instruction to remove the recess because the panel was believed to be closed. It might also have been a later simplification of the scene drawing.
+
+Samar asked whether the police sketch should have shown the service chamber.
+
+Kapoor said that if the officers had been told it was closed and had accepted the engineering plan, they might have omitted it. That would be a limitation of the scene documentation, not proof that anyone intended to mislead the investigation.
+
+Leela agreed. She said the scene sketch was not a full measured survey. It was intended to record the room as the officers understood it. The problem arose when later reports treated it as a complete description of access.
+
+Ira prepared a table showing the drawing purpose, source, known dimensions, and limits. The table included a warning that the 2008 official plan should not be used as a measured drawing of the existing building.
+
+The workshop also considered whether the service opening had been altered after 2008. The panel's paint layers showed several maintenance coats. The timber frame had been repaired. The current survey could not determine when the panel was last opened. The drawings did not include a reliable completion date.
+
+The group agreed that the correct statement was: "The service opening was shown in the 1964 plan, described as closed by the 1998 renovation documents, and omitted from the 2008 approved plan. The current measured survey identifies a surviving chamber and connection to the plan room. The date and circumstances of the final closure are not established."
+
+Samar asked whether that statement could be included in the supplementary report.
+
+The prosecutor agreed.
+
+The workshop did not produce a single answer. It produced a better description of the records and their purposes. It also showed how an official plan could become authoritative beyond its original scope.
+
+Ira left with copies of the annotated table. She added it to the building archive and sent the corrected drawing notes to the heritage board.
+
+Farid's signature remained on the official plan. The board would not remove it or replace it with the new survey. Instead, the revised catalogue would show both drawings, their dates, and the conditions under which they had been prepared.
+
+The false wall would remain visible as a historical document.
+
+The measured wall would remain visible as the current condition.
+
+The record would preserve the disagreement rather than hide it.
+
+
 
 ---
 
