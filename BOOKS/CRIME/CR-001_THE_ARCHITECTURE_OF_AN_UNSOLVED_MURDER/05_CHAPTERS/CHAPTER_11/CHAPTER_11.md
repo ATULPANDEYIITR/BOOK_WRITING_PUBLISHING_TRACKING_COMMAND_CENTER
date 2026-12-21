@@ -306,6 +306,63 @@ The missing minute had been expanded into a missing evening.
 The investigation would have to work with the gap rather than fill it.
 
 
+Pawan Singh was asked to return to the station after the new maintenance records were found. He had already given a supplementary statement about leaving the building after office hours. The new material showed that the eastern wing had experienced a power interruption and that the wall clock in Room Seventeen had a known fault.
+
+Samar asked Pawan to describe the last time he had seen Dev alive. Pawan said he remembered Dev standing at the records counter with a bundle of papers. The clerk had been checking parcel references. Pawan had asked whether the office would close early because of the rain. Dev had said he needed to finish an index before the bundle was moved.
+
+"Did he say which bundle?" Samar asked.
+
+"River papers, I think."
+
+"Did he mention a meeting?"
+
+"He said someone from engineering might come."
+
+Pawan was not certain whether the conversation had happened on the same day as the death. It might have been earlier in the week. He remembered it because Dev had asked him to keep the public register open until the last entry was checked.
+
+Samar asked whether Pawan had seen Bedi.
+
+Pawan said he had seen a senior engineer near the plan room, but he could not identify him. The person had worn a pale shirt and carried a file. Pawan could not remember the time. He had been looking for his own papers and had not paid attention.
+
+The statement was recorded with the uncertainty preserved. Pawan said he did not want his memory to be treated as a definite sighting. He had been shown the newspaper article and knew that Bedi was a person of interest. He could not say whether that knowledge had influenced his recollection.
+
+Leela asked whether Pawan should be shown the photograph.
+
+Samar said no. The photograph was not a reliable identification tool, and the witness had not described the ring independently. Pawan's account would remain separate from the image.
+
+The team then examined the old station diary. The call at 11:23 was recorded. The patrol arrival at 11:41 was recorded. The entry between those times was a routine message about a street obstruction. There was no entry about a second call from the archive.
+
+The telephone exchange record for the municipal office showed one call at 9:17, but the destination number was missing. The engineering office said that several staff members had access to the line. There was no outgoing call register.
+
+Samar asked the telephone department whether the call could be reconstructed from the exchange equipment.
+
+The equipment had been replaced. The paper bill had been destroyed under the old retention schedule. The digital system did not extend back that far.
+
+The 9:17 call remained unexplained.
+
+Ira asked whether the phone call could have been the reason for Bedi's visit.
+
+Samar said it could have been, but there was no source linking the call to him. The possibility should not be entered into the chronology as a fact.
+
+Pawan later contacted Samar and said he had remembered another detail. Dev had asked him to turn off the corridor light near the plan room because the bulb was flickering. Pawan had gone to the switch panel and seen a small label marked 17A. He had assumed it was an electrical circuit number.
+
+The detail was recorded. It might have referred to the room or to the service panel. The building's electrical labels had not been preserved. The current switchboard was different.
+
+Ira asked the engineer whether 17A could have been a circuit label. He said it was possible, though the key tag used the same number. The number might have been used for more than one purpose in the building.
+
+The team searched the electrical records. The old plan showed a lighting circuit for the records wing, but the labels did not survive. No conclusion could be drawn.
+
+The new detail did not establish access or identity. It showed that the number 17A had been used in the building and that the clerk had seen it near the corridor. The key tag and the electrical label might have been connected, or they might have been unrelated.
+
+Samar added the note to the chronology and marked it as an unverified recollection.
+
+The timeline still had an open space between the afternoon and the watchman's call. The investigators could not fill it with the clock reading or with a sequence that sounded plausible.
+
+The missing minute had become a missing interval.
+
+Pawan's memory gave it another detail, but not a time.
+
+
 
 ---
 
