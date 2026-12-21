@@ -265,6 +265,41 @@ It was a short note.
 It was also the clearest description of the evidence to date.
 
 
+The access study was reviewed by a sound engineer who had worked on public buildings. He was asked to assess the likely audibility of movement between Room Seventeen, the plan room, and the rear stair. The existing walls had been repaired, and the doors had been replaced, so he could not reproduce the 2008 conditions. He could only measure the current sound transmission and compare it with the construction details.
+
+He placed a small speaker in the service chamber and measured the sound level at several points. The result showed that ordinary movement could be heard in the plan room when the doors were open. The sound was reduced in the corridor. With the western door closed, the same movement was barely distinguishable from the ventilation and street noise.
+
+The engineer warned that the test could not establish what a witness had heard during the storm. Rainfall, power interruptions, people moving through the building, and the condition of the old doors would all affect the result.
+
+Samar asked whether a person could have removed the panel without alerting the watchman.
+
+The engineer said the answer depended on where the watchman was standing and what else was happening. The sound test could identify likely transmission paths, not a historical event.
+
+Nandita's statement placed her near the upper landing. The sound engineer measured the current path from that position to the plan room. A knock against the timber frame was audible, but not clearly identifiable. It could be confused with a door closing elsewhere.
+
+Salim said the old metal shutter near the loading courtyard made a similar sound when the wind caught it. The rain often caused the shutter to move. Gopal had mentioned hearing three knocks, but he could not identify the source.
+
+The sound report included a diagram showing the points of measurement. It stated that the present building allowed some sounds to travel between the rooms but that the test could not identify the source of the sound heard on the night of the death.
+
+Ira added the report to the survey notes. The building's geometry and sound transmission were now better documented. The report did not prove that the watchman had heard the panel, the rear gate, or the shutter.
+
+The prosecutor asked whether the sound test had any evidential value. Leela said it could help evaluate whether a witness's description was physically possible, but it could not establish that the event occurred.
+
+The distinction was added to the case file.
+
+The old statement had included the phrase "three knocks". It had later been repeated in the newspaper as if it were a signal from the killer. The new review showed that the sound could have come from several ordinary sources.
+
+A witness had heard something.
+
+The source remained unknown.
+
+The sound engineer asked whether the exhibit should include the audio test. Ira said it should include the method and limitations but not a dramatic recording that might encourage visitors to imagine the sound as it had been heard in 2008.
+
+The sound was not the murder.
+
+It was a piece of the building's ordinary life, heard under uncertain conditions.
+
+
 
 ---
 
