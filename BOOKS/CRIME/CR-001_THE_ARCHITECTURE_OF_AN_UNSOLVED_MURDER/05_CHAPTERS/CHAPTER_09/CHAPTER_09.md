@@ -291,6 +291,41 @@ The blue signature connected Farid to both plans.
 It did not explain why he had allowed only one of them into the official record.
 
 
+The engineering office's former document controller, Prakash Malhotra, was invited to review the plan chain. He had worked with Farid for six years and remembered the way the draftsman prepared working sections. Farid often drew the physical condition first, then produced an approved plan after receiving instructions from the engineer.
+
+Prakash said that a working section was not necessarily the final design. It could show a proposed condition, a measured condition, or a problem that had yet to be resolved. The title block and notes were important. A reader who saw the drawing without the file might misunderstand its purpose.
+
+Ira showed him the 2 September sheet. He recognised the format and said it was consistent with the engineering office's working drawings. The note "access retained" suggested that the panel had not been permanently filled. He could not tell whether the drawing had been submitted for approval or kept as a private working record.
+
+The official plan had a different title block. Prakash said it might have been prepared for the insurance file rather than for construction. The word "approved" on the stamp could mean that the drawing was accepted for that file, not that the site had been inspected.
+
+Samar asked whether the office had a procedure for checking completed work.
+
+Prakash said the engineer would normally sign a completion report after the contractor's work had been inspected. A draftsman could prepare an as-built drawing, but the person who measured the site should record the dimensions. The office could accept a drawing without a separate inspection in some routine cases, but the decision should be recorded.
+
+"Was that done at Kesar House?" Samar asked.
+
+Prakash said he did not remember seeing the completion report. He remembered that Farid had asked him where the final measurement sheet was. Prakash told him it might be in Bedi's office. He did not know whether Farid found it.
+
+Ira asked whether Prakash had seen the working section before the death.
+
+He said he might have seen a similar drawing, but he could not identify the sheet from memory. He remembered Farid arguing that the panel had been described as sealed without a site check. The argument could have taken place before or after Dev died.
+
+Samar asked him to identify the engineer involved.
+
+Prakash said it could have been Bedi. He did not want to say it was Bedi without being certain.
+
+The statement was recorded with that limitation.
+
+The office's document controller had given the investigation a better explanation of the drawing process. He had not identified a new author or a new date. His evidence helped distinguish a working section from an approved plan and showed why the title block could not be read in isolation.
+
+The examiner added Prakash's account to the document history. The report stated that the drawings were consistent with the office's different stages of work, but their purpose and sequence could not be conclusively established without the missing file.
+
+Ira returned the sheet to its sleeve.
+
+The blue signature still carried her father's name. Its meaning depended on the document around it.
+
+
 
 ---
 
