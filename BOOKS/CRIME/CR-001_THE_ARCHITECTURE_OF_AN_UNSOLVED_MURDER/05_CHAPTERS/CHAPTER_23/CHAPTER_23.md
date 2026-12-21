@@ -428,6 +428,41 @@ The report did not recover every payment or name every responsible official.
 It created a record that could be challenged, checked, and revised.
 
 
+The first six-month review was held without a press conference. Narang asked the committee to bring the earlier status table and the latest household responses. She wanted to see whether the process had produced decisions or only a larger collection of documents.
+
+The accounts officer reported that several vouchers had been located in a treasury box filed under the year of payment rather than the relocation scheme. The vouchers matched some of the register entries. They confirmed that payments had been authorised, but a few did not include a recipient's signature. The land office had also found correction slips for parcel numbers that had changed after the road survey.
+
+The committee separated the new findings into three groups. Some claims were resolved because the voucher, receipt, and parcel reference now matched. Some remained open because the payment record existed but the recipient could not be confirmed. Others still required a land measurement or a document that had not been found.
+
+Zubeida's claim moved from "supporting record awaited" to "payment entry located; recipient and amount under review". She asked Neha whether that was progress.
+
+Neha said it was progress in the records, not yet a final decision on the claim. Zubeida said she had learned to recognise the difference.
+
+The committee also found that a few families had received payments under the name of a household representative who had since died. The receipt was valid, but the family members did not know how the amount had been divided. The legal-aid office advised them to obtain succession documents and apply through the appropriate route.
+
+A councillor asked Narang whether the audit could now publish a total of confirmed payments and disputed amounts. Narang said it could publish totals by category, provided the categories were clearly defined and the report stated that the figures might change as new documents were received. She would not publish a single headline number called "money missing".
+
+The report was prepared with an appendix showing the method and the date of each update. Every entry had a source reference. Where a figure had changed, the earlier value remained visible in the revision history.
+
+The residents' association reviewed the draft before publication. Its members asked that the report include a plain-language summary and a contact point for appeals. The committee agreed. The report was published online and in print at the community centre.
+
+The change was modest but important. A family could now see not only that a claim remained open, but why it remained open and what evidence might resolve it. The archive could provide a source document without claiming that the source decided the legal issue.
+
+After the meeting, Aamir told Ira that his grandmother had stopped asking whether the register would prove that the city had taken her money. She now asked which office had to answer the next question.
+
+Ira said that was a better question.
+
+Aamir said it was also a harder question because someone had to respond in writing.
+
+The committee assigned each open category to a named office and set a date for the next review. The archive director agreed to keep the digital access copy updated, while the original register remained in secure storage.
+
+Narang signed the audit report. She said that an audit could not repair the years in which people had been given incomplete answers. It could make future answers testable.
+
+The report did not close the claims.
+
+It made the next decision accountable.
+
+
 
 ---
 
