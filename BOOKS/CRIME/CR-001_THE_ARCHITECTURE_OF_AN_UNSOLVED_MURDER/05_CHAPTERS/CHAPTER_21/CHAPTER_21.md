@@ -326,6 +326,45 @@ The object had become part of the public archive without becoming proof of a the
 That was the point of preserving it.
 
 
+A retired archive assistant named Dinesh Verma contacted Ritu after seeing the photograph of the cabinet in the local paper. He had worked at Kesar House before the archive moved and remembered that the lower drawer had once been used for rolled maps. He did not know about the false base, but he remembered that the cabinet had a compartment that was difficult to reach when the furniture was placed against the wall.
+
+Dinesh said he had sometimes stored oversize maps in the lower compartment when the plan-room drawers were full. The maps were not confidential. They were temporarily held until the next catalogue update. He remembered Dev asking him to move a set of river survey sheets away from a damp shelf. Dinesh had moved them into the cabinet, but he could not remember whether they were later returned.
+
+Ritu asked whether he had seen Dev place the River Register in the compartment.
+
+Dinesh said no. He remembered seeing a leather-bound volume on the plan-room table, but he could not identify it as the register. He had been assigned to another section and had no reason to inspect Dev's files.
+
+The statement was recorded. It gave the cabinet a routine use history. The compartment had been used for oversized records before Dev's death. The discovery of the register there was therefore not evidence that the compartment had been created specifically for concealment.
+
+Ira asked Dinesh whether the cabinet was ever moved during the archive's daily work.
+
+He said it was moved during repairs and sometimes pulled forward to reach the wall behind it. The cabinet was heavy but could be shifted by two staff members. The floor marks visible today might have been caused by several movements over many years.
+
+Samar asked whether anyone needed permission to use the compartment.
+
+Dinesh said the plan-room staff used it. It was not a locked safe. The drawers were accessible during office hours. After hours, the room was usually locked, but engineers and maintenance staff had keys.
+
+The information did not identify who placed the register in the cabinet. It showed that more than one person could have accessed the compartment over time.
+
+Dinesh also remembered that the map cabinet had been assigned a different inventory number after the 1998 renovation. The old number remained on the furniture, but the catalogue card was replaced. He thought the change had been made when the archive reorganised its furniture records.
+
+Ritu searched the old property file. The card had indeed been reissued. The new entry described the cabinet as three-drawer storage furniture and did not include the lower compartment. The physical object had remained the same, but its catalogue description had become less complete.
+
+The archive added the earlier description to the furniture record. The note explained that the lower compartment had been used for oversized plans and that its later omission from the catalogue did not prove that it had been hidden.
+
+Dinesh asked whether the display could mention the staff who had used the cabinet. The curator said the exhibition would refer to the archive staff collectively unless a particular role was relevant and documented.
+
+Dinesh said that was fair. He did not want his name attached to the discovery of the register when he had not found it.
+
+He left a signed statement describing the cabinet's normal use. The archive retained a copy.
+
+The cabinet now had a broader history: it had been purchased for map storage, moved during repairs, used for oversized plans, and later described incompletely in the furniture register. The false base was an old feature of the cabinet, not a new invention for the murder inquiry.
+
+The register's final location remained important.
+
+The identity of the person who placed it there remained unknown.
+
+
 
 ---
 
