@@ -13,10 +13,10 @@ minimum_main_text_words: 150000
 working_main_text_words: 165000
 minimum_print_interior_pages: 500
 working_print_interior_pages: 525
-measured_main_text_words: 21172
+measured_main_text_words: 26818
 measured_print_interior_pages: 0
 planned_chapters: 34
-substantive_draft_chapters: 4
+substantive_draft_chapters: 5
 reviewed_chapters: 0
 trim_size: 5.5 x 8.5 inches
 page_numbering: "Visible folio on every interior page; Roman numerals for front matter and Arabic numerals for main text"

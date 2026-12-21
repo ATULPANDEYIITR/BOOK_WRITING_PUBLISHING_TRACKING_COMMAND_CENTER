@@ -56,6 +56,24 @@ An educational discussion of networked and temporary associations. Use it as a s
 **United Nations Office on Drugs and Crime. 2020.** “Organized Crime and Organized Criminal Groups.” Education for Justice, Firearms Module 7. https://www.unodc.org/e4j/en/firearms/module-7/key-issues/organized-crime-and-organized-criminal-groups.html.  
 Explains the scope of the UNTOC definition and distinguishes it from broader social-scientific concepts of organised crime.
 
+**Financial Action Task Force. 2018.** *Professional Money Laundering*. Paris: FATF. https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Methodsandtrends/Professional-money-laundering.html.  
+Defines professional money launderers as individuals, organisations, or networks that help criminals launder proceeds for a fee. It is used to discuss deliberate professional enabling at a high level. The report's typologies must not be reproduced as operational instructions.
+
+**Financial Action Task Force. 2019.** *Guidance for a Risk-Based Approach for Trust and Company Service Providers*. Paris: FATF. https://www.fatf-gafi.org/en/publications/fatfrecommendations/documents/rba-trust-company-service-providers.html.  
+Explains risk-based assessment and supervision for trust and company service providers. FATF notes that this guidance predates subsequent updates and should be read alongside current standards.
+
+**Financial Action Task Force. 2026.** *The FATF Recommendations*. Consolidated standards, as amended June 2026. Paris: FATF. https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html.  
+The current international framework for anti-money-laundering and counter-terrorist-financing controls as of June 2026. National implementation differs, so specific legal duties must be checked in the applicable jurisdiction.
+
+**Organisation for Economic Co-operation and Development. 2021.** *Ending the Shell Game: Cracking down on the Professionals who enable Tax and White Collar Crimes*. Paris: OECD Publishing. https://doi.org/10.1787/79e22c41-en.  
+Examines professional intermediaries who knowingly enable tax and white-collar crime. It informs the discussion of professional accountability, not assumptions about entire professions.
+
+**Organisation for Economic Co-operation and Development. 2026.** *Anti-Corruption and Integrity Outlook 2026*. Paris: OECD Publishing. https://www.oecd.org/en/publications/anti-corruption-and-integrity-outlook-2026_16708b78-en.html.  
+Discusses the dual role of legal, corporate, and financial actors as gatekeepers and possible enablers of organised crime. Sector-level risk statements must not be converted into allegations against particular people or firms.
+
+**U4 Anti-Corruption Resource Centre. 2023.** “Kleptocrats’ Trusted Helpers: The Professions That Enable Illicit Financial Flows.” 18 May 2023. https://www.u4.no/publications/kleptocrats-trusted-helpers.  
+A specialist synthesis of professional and corporate enablers of illicit financial flows. Use alongside primary records and the underlying literature.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.

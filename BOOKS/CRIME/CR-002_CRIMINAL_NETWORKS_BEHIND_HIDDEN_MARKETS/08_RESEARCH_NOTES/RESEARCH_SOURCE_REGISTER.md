@@ -98,9 +98,45 @@ For each source, record the publication date separately from the event date; jur
 **Official record:** https://www.unodc.org/e4j/en/firearms/module-7/key-issues/organized-crime-and-organized-criminal-groups.html  
 **Use and limitation:** Distinguishes the UNTOC definition of an organised criminal group from broader concepts of organised crime. Use alongside the Convention text and avoid treating the module as domestic law.
 
+### S-016. Financial Action Task Force. 2018. *Professional Money Laundering*. Paris: FATF.
+
+**Source type:** International policy and typology report  
+**Official record:** https://www.fatf-gafi.org/content/fatf-gafi/en/publications/Methodsandtrends/Professional-money-laundering.html  
+**Use and limitation:** Defines professional money launderers as individuals, organisations, or networks that provide laundering services for a fee. Use to distinguish deliberate professional enabling from ordinary professional services. Keep discussion non-operational and prevention-oriented.
+
+### S-017. Organisation for Economic Co-operation and Development. 2021. *Ending the Shell Game: Cracking down on the Professionals who enable Tax and White Collar Crimes*. Paris: OECD Publishing.
+
+**Source type:** Official international policy report  
+**Publisher record:** https://doi.org/10.1787/79e22c41-en  
+**Use and limitation:** Examines professional intermediaries who knowingly facilitate tax and white-collar crime. Its examples and recommendations must be read with the relevant jurisdiction and legal duties.
+
+### S-018. Organisation for Economic Co-operation and Development. 2026. *Anti-Corruption and Integrity Outlook 2026*. Paris: OECD Publishing.
+
+**Source type:** Current international policy report  
+**Publisher record:** https://www.oecd.org/en/publications/anti-corruption-and-integrity-outlook-2026_16708b78-en.html  
+**Use and limitation:** Describes the dual role of legal, corporate, and financial actors as potential gatekeepers and possible enablers, knowingly or unknowingly. Its sector observations are not proof of misconduct by any particular profession, firm, or individual.
+
+### S-019. U4 Anti-Corruption Resource Centre. 2023. “Kleptocrats’ Trusted Helpers: The Professions That Enable Illicit Financial Flows.” 18 May 2023.
+
+**Source type:** Specialist anti-corruption research briefing  
+**Publisher record:** https://www.u4.no/publications/kleptocrats-trusted-helpers  
+**Use and limitation:** Analyses how professional and corporate services may enable illicit financial flows. Use as a secondary synthesis and trace important claims to the original sources and cases.
+
+### S-020. Financial Action Task Force. 2019. *Guidance for a Risk-Based Approach for Trust and Company Service Providers*. Paris: FATF.
+
+**Source type:** International standards guidance  
+**Official record:** https://www.fatf-gafi.org/en/publications/fatfrecommendations/documents/rba-trust-company-service-providers.html  
+**Use and limitation:** Explains risk-based supervision and due diligence for trust and company service providers. FATF notes that this guidance predates later updates, including the 2025 revision to Recommendation 1; read it alongside the current consolidated Recommendations.
+
+### S-021. Financial Action Task Force. 2026. *The FATF Recommendations*. Consolidated standards, as amended June 2026.
+
+**Source type:** Current international standards  
+**Official record:** https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html  
+**Use and limitation:** Provides the current consolidated international standards as of June 2026. These are international standards implemented through national systems, not a substitute for jurisdiction-specific legislation and professional rules.
+
 ## Chapter-level research map
 
-Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
+Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
 
 ## Evidence and data priorities
 
