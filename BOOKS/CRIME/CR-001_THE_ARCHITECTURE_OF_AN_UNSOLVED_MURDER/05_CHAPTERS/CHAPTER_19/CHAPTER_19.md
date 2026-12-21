@@ -278,6 +278,43 @@ The difference was more than a matter of words.
 It changed the question the investigation could ask.
 
 
+The prosecutor asked Samar to prepare a separate note on the difference between an investigative lead and evidence that could support a charge. The note was intended for the officers who would inherit the file if Samar was transferred.
+
+Samar listed the major leads: the service passage, the River Register transfer, the photograph, Farid's letter, the incomplete key record, and the witness recollections. He then described the evidence supporting each lead and the missing material that prevented a stronger conclusion.
+
+The service passage was established by the measured survey. Its use on the night of the death was not established. The River Register had been transferred and later recovered, but the person who kept it in the engineering office was not identified. The photograph showed a reflection, but the figure could not be identified. Farid's letter supported his belief that Bedi had left through the rear stair, but the observation could not be tested by its author. The key register was incomplete. The witness recollections were sincere but qualified.
+
+The note included a list of next steps. The police would continue searching for the completion certificate, the engineering diary, and the missing photographic negatives. They would preserve the original plans and register. They would not describe Bedi as the killer in public statements. Any future charge would require new corroboration.
+
+The deputy superintendent read the note and asked whether it was too cautious.
+
+Samar said it was accurate. If the file was passed to another officer, the next investigator needed to know which facts were established and which were still open.
+
+The deputy asked whether the team should look for a motive. Samar said the River Register gave a possible context for the conflict between Dev and Bedi. It did not establish that the discrepancies were criminal or that they caused the death.
+
+The deputy said that an investigation could not continue indefinitely.
+
+Samar replied that the case would remain open only while there were reasonable lines of inquiry. If those lines were exhausted, the prosecutor would decide the next step. The file should not be kept active merely because the story was interesting.
+
+The deputy signed the note.
+
+Samar placed it at the front of the supplementary section. It would guide the next officer and prevent the new material from being turned into a single theory.
+
+Ira asked whether he was worried that the case would be closed again without a charge.
+
+Samar said he was worried that someone would mistake an incomplete record for a complete answer. The new inquiry had already corrected some of the old assumptions. Whether it reached a prosecution was a separate question.
+
+The prosecutor returned the note with a minor correction. He asked that the phrase "no evidence of use" be changed to "no evidence presently establishes use". The first phrase might imply that the possibility had been disproved. The second reflected the current status.
+
+Samar made the correction.
+
+The file now contained a clear statement of what remained open.
+
+The case was not solved.
+
+It was also no longer being described as if every question had been answered.
+
+
 
 ---
 
