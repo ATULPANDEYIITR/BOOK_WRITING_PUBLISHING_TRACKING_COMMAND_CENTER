@@ -416,6 +416,35 @@ The model was added to the conservation archive.
 The room now had a digital history as well as a measured plan, and neither was allowed to replace the other.
 
 
+The insurer's old risk assessor, Rajesh Nair, returned to the archive with the notebook he had used during the 2011 visit. He had made rough notes about the roof, dampness, electrical wiring, and the general condition of the rooms. The notes did not include an internal measurement of the eastern wall.
+
+Nair said he had used the municipal plan to estimate the building's floor area. He had not measured each room because the insurance assignment did not require it. He remembered the building as being partly closed and full of old furniture. The archive staff had guided him through the front rooms.
+
+Ira asked whether he had entered Room Seventeen.
+
+He said he had looked inside, but did not remember measuring the eastern wall. The room had a cabinet against that side. He did not move it. The plan appeared to show a solid wall and he had no reason at the time to question the drawing.
+
+The notebook was photographed and added to the insurer's file. It supported the statement that the internal survey had been limited. It did not establish that Nair had ignored a visible opening.
+
+The insurer agreed to add the notebook reference to the historical record. It also added a note to the old risk assessment stating that the floor-area estimate had relied on the supplied drawing and had not been independently verified room by room.
+
+The correction was not a finding of negligence. It explained the method used.
+
+Ira asked Nair whether he would have measured differently if he had known about the passage.
+
+He said yes. He would have asked for the cabinet to be moved and checked the wall. He might still have treated the panel as a service closure rather than an entrance, but he would have recorded it.
+
+The conversation helped explain how the wall's dimensions had travelled through the insurance records. The original plan had been used for a purpose that did not require an internal measured survey. Later users had treated the resulting copy as if it had been verified.
+
+Nair said that he had never intended to certify the internal layout. His report had been about risk, not conservation.
+
+The archive added a clear note to the document chain.
+
+The insurance drawing remained part of the building's history.
+
+Its limits were now part of that history too.
+
+
 
 ---
 
