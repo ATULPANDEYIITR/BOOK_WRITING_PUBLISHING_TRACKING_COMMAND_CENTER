@@ -1,38 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
-<rect width="1800" height="1200" fill="#ffffff"/>
-<text x="900" y="60" font-family="Arial,sans-serif" font-size="42" text-anchor="middle" fill="#17212b">Kesar House — simplified fictional circulation plan</text>
-<g fill="#f4f0e8" stroke="#253746" stroke-width="12">
-<rect x="160" y="190" width="490" height="360"/>
-<rect x="650" y="190" width="490" height="360"/>
-<rect x="1140" y="190" width="500" height="360"/>
-<rect x="160" y="550" width="1480" height="120"/>
-<rect x="160" y="670" width="490" height="330"/>
-<rect x="650" y="670" width="490" height="330"/>
-<rect x="1140" y="670" width="500" height="330"/>
-</g>
-<g fill="#17212b" font-family="Arial,sans-serif" font-size="34" text-anchor="middle">
-<text x="405" y="360">Plan Room</text>
-<text x="895" y="360">Records Wing</text>
-<text x="1390" y="360">Rear Stair</text>
-<text x="900" y="625">Public Corridor</text>
-<text x="405" y="825">Room Seventeen</text>
-<text x="895" y="825">Former Service</text><text x="895" y="870">Passage</text>
-<text x="1390" y="825">Courtyard</text>
-</g>
-<g stroke-width="20" fill="none">
-<path d="M405 1000 V1060 H900 V1000" stroke="#b33a32"/>
-<path d="M650 370 H780" stroke="#ba8739"/>
-<path d="M1140 370 H1270" stroke="#ba8739"/>
-<path d="M405 550 V670" stroke="#315e86"/>
-</g>
-<g fill="#17212b" font-family="Arial,sans-serif" font-size="27">
-<text x="250" y="1100">Public entrance</text>
-<text x="760" y="1100">Service connection (route geometry, not proof of use)</text>
-<text x="1320" y="1100">Rear exit to courtyard</text>
-</g>
-<g stroke="#17212b" stroke-width="5" fill="none">
-<path d="M150 1040 H1650"/>
-<path d="M150 1030 V1050 M1650 1030 V1050"/>
-</g>
-<text x="900" y="1160" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" fill="#53606c">Diagrammatic only. Not to scale. All locations and buildings are fictional.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1320" viewBox="0 0 1800 1320">
+  <rect width="1800" height="1320" fill="#ffffff"/>
+  <text x="900" y="62" font-family="Arial,sans-serif" font-size="42" text-anchor="middle" fill="#17212b">Kesar House — simplified fictional circulation plan</text>
+
+  <g fill="#f4f0e8" stroke="#253746" stroke-width="12">
+    <rect x="160" y="190" width="490" height="360"/>
+    <rect x="650" y="190" width="490" height="360"/>
+    <rect x="1140" y="190" width="500" height="360"/>
+    <rect x="160" y="550" width="1480" height="120"/>
+    <rect x="160" y="670" width="490" height="330"/>
+    <rect x="650" y="670" width="490" height="330"/>
+    <rect x="1140" y="670" width="500" height="330"/>
+  </g>
+
+  <g fill="#17212b" font-family="Arial,sans-serif" font-size="34" text-anchor="middle">
+    <text x="405" y="360">Plan Room</text>
+    <text x="895" y="360">Records Wing</text>
+    <text x="1390" y="360">Rear Stair</text>
+    <text x="900" y="625">Public Corridor</text>
+    <text x="405" y="825">Room Seventeen</text>
+    <text x="895" y="810">Former Service</text>
+    <text x="895" y="855">Passage</text>
+    <text x="1390" y="825">Courtyard</text>
+  </g>
+
+  <!-- Openings are shown on the shared walls, not as a route outside the building. -->
+  <g fill="none" stroke-width="22" stroke-linecap="square">
+    <path d="M405 562 V658" stroke="#315e86"/>
+    <path d="M650 820 V900" stroke="#b33a32"/>
+    <path d="M1140 820 V900" stroke="#ba8739"/>
+  </g>
+
+  <g font-family="Arial,sans-serif" font-size="26" fill="#17212b">
+    <rect x="250" y="1080" width="28" height="28" fill="#315e86"/>
+    <text x="294" y="1103">Public door</text>
+
+    <rect x="690" y="1080" width="28" height="28" fill="#b33a32"/>
+    <text x="734" y="1103">Records-return connection</text>
+
+    <rect x="1240" y="1080" width="28" height="28" fill="#ba8739"/>
+    <text x="1284" y="1103">Rear connection to courtyard</text>
+  </g>
+
+  <text x="900" y="1190" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" fill="#53606c">Diagrammatic only; not to scale. The openings show possible circulation, not proof of use during the fictional death.</text>
+  <text x="900" y="1230" font-family="Arial,sans-serif" font-size="23" text-anchor="middle" fill="#53606c">All locations, buildings, records, and events are fictional.</text>
 </svg>
