@@ -72,7 +72,71 @@ She folded the letter carefully and returned it to its sleeve.
 
 An unfinished statement was still a statement. It could not tell the whole truth. It could prevent the next person from saying that no one had known anything.
 
+The bank locker was in a branch that had changed its name twice since Farid opened the account. The manager found the old register in a basement cabinet. The account had been marked inactive after several years without a visit, but the locker number remained in the bank's record. Ira had to provide proof of identity, a succession document, and a declaration from her aunt.
+
+The process took several days. Each form required a different reference. The succession certificate identified the family. The bank's register identified the locker. The old receipt showed the annual rent. The signature card carried Farid's handwriting. Ira had to sign a declaration stating that she was not aware of any other person with a claim to the contents.
+
+When the locker was opened, the bank officer photographed the contents before removing them. The brass ruler lay beside a folded photograph of Kesar House. A sealed envelope rested at the bottom. The envelope had been wrapped in a sheet of tracing paper and fastened with old adhesive. The name on the front was clear: Ira.
+
+She asked whether the bank could certify the condition of the envelope. The officer said the bank could certify that it had been found in the locker and that the locker had been registered to Farid. It could not certify when the letter had been written or whether the envelope had been opened before it was placed there.
+
+The distinction was recorded in the release form. Ira signed for the contents. Her aunt signed as a witness. The bank retained a photograph of the open locker and the inventory.
+
+Ira did not open the letter in the branch. She wanted Samar present and the document handled properly. They arranged a meeting at the archive laboratory. The envelope was photographed, weighed, and examined. The adhesive was old but not dated. The paper carried a faint watermark. Farid's handwriting appeared on the front.
+
+Leela advised that the envelope should be opened by a conservator. The process was recorded. The flap was lifted with a thin tool and the letter was removed without tearing the paper. It contained three pages, written in blue ink.
+
+Farid began with an apology. He said that he had been afraid after Dev Malik's death. He had known that the service passage remained accessible. He had known that Bedi had been at Kesar House that night. He had not seen the death occur. He had seen Bedi leave through the rear stair after the police arrived, but he had not told the investigating officer.
+
+He wrote that Bedi had warned him not to make the matter into a public dispute. He had said the family's housing allotment could be withdrawn and that Farid could be reported for approving an inaccurate drawing. Farid had believed that both threats were possible. He had a daughter at university and a wife whose health was worsening. He had chosen not to speak.
+
+The letter described the official plan. Farid said that he had drawn the wall as continuous because he had been instructed to prepare the final record. He knew the passage was not filled with masonry. He had signed the plan without conducting the inspection. He wrote that he had hoped the passage would be sealed later, but he had no proof that it had been.
+
+He said that Dev had asked him to preserve the River Register. He did not know where Dev had hidden the original. He had prepared a plan showing the service route and placed it in the drawing tube. He had also made a copy of the index and stored it separately. He could not say whether the index was complete.
+
+A final paragraph was addressed to Ira.
+
+"If this reaches you, do not make me a hero. I signed a drawing I knew was incomplete. I allowed a wrong story to remain because I was afraid of what might happen to our family. I did not kill Dev, and I did not see who did. I know that I should have told the police about the passage. I did not. I am sorry."
+
+Ira read the letter twice. The first reading felt like an accusation. The second felt like an explanation that did not excuse the choice.
+
+She asked Samar whether the letter proved that Bedi had killed Dev.
+
+"No," he said. "It records what your father remembered and what he believed. It supports the fact that Bedi was at the building. It does not describe the act."
+
+"Does it support a new investigation?"
+
+"It is new material. The prosecutor will assess its relevance and reliability."
+
+Ira asked whether the handwriting could be examined. Leela said it could be compared with known samples, but the comparison would address authorship, not truth. A genuine letter could contain an incorrect memory. A document examiner could say whether the writing was consistent with Farid's known hand, but could not certify the events described.
+
+The letter was recorded as a newly discovered family document. The envelope, tracing paper, and letter were assigned separate evidence numbers. The bank inventory was attached. Every transfer was signed.
+
+Ira took a certified copy home. She placed it beside the two plans. One showed the wall as closed. The other showed the passage. The letter sat between them.
+
+Her aunt asked whether Farid had admitted wrongdoing.
+
+"Yes."
+
+"Did he say he was forced?"
+
+"He said he was afraid."
+
+Her aunt began to cry. She said Farid had never told her the full story. He had said the department was making things difficult and that the drawings were not worth arguing about. He had never said he had seen Bedi leave the building.
+
+Ira asked whether her aunt could forgive him.
+
+"That is not the question," her aunt said. "I loved him. I know what he was capable of. I also know what he failed to do."
+
+The letter did not close the distance between them. It gave the distance a name.
+
+In the formal statement, Ira described where the letter had been found and how it had been opened. She did not claim that every sentence was true. She recorded that the bank locker had been registered to her father and that the contents had remained in the bank's custody until the date of access.
+
+The prosecutor asked for the original and a handwriting comparison. The police arranged the examination.
+
+For the first time, Farid's silence had entered the case file as a document that could be examined. It did not make him innocent. It did not prove Bedi guilty. It showed that the official plan had been wrong and that Farid had known it.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
