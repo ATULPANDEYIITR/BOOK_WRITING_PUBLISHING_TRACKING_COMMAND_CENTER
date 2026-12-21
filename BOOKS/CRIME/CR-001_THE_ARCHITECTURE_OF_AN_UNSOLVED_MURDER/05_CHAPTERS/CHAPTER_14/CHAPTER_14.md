@@ -308,6 +308,57 @@ It had also left Dev's death without the testimony that might have changed the i
 
 Both drawings were his.
 
+Samina's memory of the weeks after Dev's death had been preserved in a small diary she kept for household expenses. Farid had never read it. The diary contained entries for groceries, medicines, school fees, and telephone bills. In the margin beside several dates, Samina had written that Farid had returned late from the office or had not eaten dinner.
+
+Ira found the diary in a box of family papers. She did not treat it as a statement about the murder. It was a private record of ordinary life. But the dates matched the period in which Farid had prepared the working section and stored the drawing tube.
+
+One entry said: "Farid says the office wants him to sign the wall." Another said: "He has been called again. Does not want to discuss." A later entry said: "He has not slept. Says the plan will make trouble."
+
+The diary did not identify Bedi. It did not describe a threat. It showed that Farid had been distressed about the drawing before he died.
+
+Ira asked her aunt whether Samina had ever spoken about the issue.
+
+Her aunt said Samina had been concerned that Farid was becoming isolated. She had asked him to tell the family what was happening. He had replied that it was an office matter and that the family did not need to worry.
+
+"Did she know about Dev?" Ira asked.
+
+"She knew he had died. She did not know about the register."
+
+The diary also showed that Farid had made a visit to the bank locker several times in the months after the death. The bank records showed the locker was active. Samina had written the annual fee in the household book. The note suggested that the family knew about the locker, but not necessarily what it contained.
+
+Ira placed the diary beside the letter. The dates were consistent with the period Farid had described. The diary could not prove the contents of the letter, but it corroborated that he had been worried and had kept documents outside the office.
+
+The family asked whether the diary should be given to the police. Ira said it contained personal information and that the investigator should be told about the relevant entries. The original should remain in the family. A copy of the relevant pages could be provided with consent.
+
+Her aunt agreed.
+
+Samar took the copies and recorded their source. He said the diary could help establish the period in which Farid had been preparing his working drawings. It could not independently establish what he had seen at Kesar House.
+
+Ira began to understand how much of her father's life had been shaped by the case. He had not become a different person overnight. He had continued to pay bills, attend family events, and work on other buildings. The anxiety appeared in the spaces between those duties: late evenings, unfinished meals, and repeated trips to the bank.
+
+The letter had made his fear explicit. The diary showed how it had affected the household.
+
+Her aunt said that Farid had once considered resigning from the municipal department. He had asked whether the family could manage on his savings. Samina had told him to think about his pension and Ira's education. He had stayed.
+
+Ira asked whether he had said why he wanted to leave.
+
+"He said there were things in the office he could not sign."
+
+"Did he mention the plan?"
+
+"Not by name."
+
+The family had not known the details, but they had noticed the change.
+
+Ira added the diary entries to the family chronology and marked them as personal records. She did not include the full text in the police report. The relevant facts were that Farid had been distressed about a drawing, that he had visited a bank locker, and that the entries were consistent with the period of his later letter.
+
+Her father's silence had not been complete. It had left traces in the ordinary records of a home.
+
+The new evidence did not make his choice easier to forgive.
+
+It made it easier to understand.
+
+
 
 ---
 
