@@ -327,6 +327,51 @@ It had simply stopped halfway through the transaction.
 The archive's new system would make that harder to do again.
 
 
+The archive's new transfer procedure was tested with a box of old property maps. The box had to be moved to the land office for a comparison with current parcel records. The archive director created a transfer form with a unique identifier, a list of contents, a name for the receiving officer, and a return date. The receiving officer signed at the time of collection. When the box came back, the archive checked each item and closed the transfer.
+
+Meera watched the process and said it would have prevented the River Register from disappearing so easily. The director said it would not prevent every loss, but it would make the gap visible.
+
+Nandita asked whether the procedure would apply to digital files. The director said the archive had a separate system for digital records. Every file would have a source reference, a checksum, and a record of any changes. A working copy could be made, but the original would remain unchanged.
+
+Ira said that the photograph had shown why the distinction mattered. The original scan, the contrast-adjusted version, and the test images had different purposes. If they were stored under the same name, a future user might not know which image had been examined.
+
+The archive created a digital preservation note for the River Register. It recorded the date of scanning, the equipment used, the format, the checksum, and the location of the master files. The transcription was linked separately and marked as a finding aid.
+
+The procedure was reviewed by the municipal records officer. He asked whether the archive was overcomplicating a simple process. Meera said that a transfer was simple only when the source, custodian, and return were recorded. A missing receipt could turn a routine movement into an unresolved question.
+
+The records officer said the new form would take longer to complete.
+
+Meera replied that it would take less time than trying to find a missing file eighteen years later.
+
+The director adopted the procedure.
+
+The change also affected the staff culture. Clerks began asking for transfer numbers before moving boxes. The engineering office had to identify a named recipient. The archive's digital system recorded the difference between a source file and a derivative copy.
+
+The first month produced a small backlog because staff had to learn the new forms. The director accepted the delay. He said the archive was responsible for preserving records, not merely for moving them quickly.
+
+Rupa asked Nandita whether she felt vindicated.
+
+Nandita said she did not want to be vindicated. She wanted the next clerk to have a better record than she had.
+
+The public archive created a short training session for staff. Meera attended and explained the old River Register transfer as a case study. She did not name Bedi or accuse anyone. She described how the authorisation had been signed, the return receipt had not been located, and the later catalogue had lost the connection between the original and the engineering file.
+
+A young clerk asked whether the old transfer had been illegal.
+
+Meera said she could not answer that. The procedure had been incomplete. Whether it was unlawful depended on the applicable rules and the facts. The archive should not make a legal conclusion from a missing page.
+
+The clerk asked whether the register would have been found if the new procedure had existed in 2008.
+
+Meera said it might have been easier to locate. It was impossible to know whether the book would still have been hidden, or whether the records might have been moved for another reason.
+
+The training ended with a simple rule: no item should leave the archive without a record of where it is going and who is responsible for returning it.
+
+Ira wrote the rule on a small card and placed it beside the old transfer form in the exhibition.
+
+It was not a dramatic conclusion.
+
+It was the kind of improvement that could keep an ordinary file from becoming another mystery.
+
+
 
 ---
 
