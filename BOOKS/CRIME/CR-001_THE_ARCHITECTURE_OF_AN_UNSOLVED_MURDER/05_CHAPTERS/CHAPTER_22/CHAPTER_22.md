@@ -331,6 +331,35 @@ The River Register had been recovered.
 Its record was still being read carefully.
 
 
+The archive's digital team reviewed the first preservation scan of the River Register after a researcher reported that one folio appeared blurred. Ritu checked the preservation master and found that the page had been photographed at an angle because the binding would not open further without stress. The page number was clear, but the last line of the household entry was not.
+
+The conservator examined the folio and said that forcing the binding could damage the spine. A new scan would require a support cradle and a slightly different camera angle. The team scheduled a second session with a book conservator present.
+
+The new image revealed that the household's parcel reference ended in the number 8, not 3. The difference mattered because the original digital copy had linked the entry to a different map sheet. The researcher had noticed that the plotted location did not match the family receipt.
+
+Ritu corrected the digital cross-reference but retained the first scan. The catalogue history showed the original image, the corrected image, the date of the re-scan, and the reason for the change. The original physical folio remained untouched.
+
+The correction affected one household claim. The land office located a map sheet that had previously been overlooked. The sheet showed a revised boundary and a note about a road alignment. It did not settle the payment difference, but it explained why the parcel number had changed.
+
+The family was informed. They asked for a certified extract and a copy of the revised map. The archive supplied both with a note describing the correction.
+
+Aamir asked whether the archive would need to recheck every page. Ritu said the team would review the pages that had been photographed at an angle or where the text was obscured by a fold. The process would not change the original register. It would improve the access copy.
+
+The researcher thanked the archive for making the correction. He said the first image had been good enough to read most of the entry, but the unclear digit had sent him to the wrong map.
+
+The archive director asked whether the original access copy should be withdrawn. Ritu said no. It should be retained in the version history. A later reader needed to know what had been available before the re-scan and why the reference changed.
+
+The preservation master and access copy were checked against their checksums. The updated file received a new checksum. The earlier version remained available to authorised staff.
+
+The correction was entered in the claims status report. The household's land record was now better linked, although the payment voucher remained missing.
+
+Ira read the re-scan note and thought of the old police plan. A single digit could redirect a family to a different parcel. A single line could remove a passage from a building. The problem was not that every error was deliberate. It was that small inaccuracies could become official when later users stopped checking the source.
+
+The register's digital copy was more accurate.
+
+The original page had not changed.
+
+
 
 ---
 
