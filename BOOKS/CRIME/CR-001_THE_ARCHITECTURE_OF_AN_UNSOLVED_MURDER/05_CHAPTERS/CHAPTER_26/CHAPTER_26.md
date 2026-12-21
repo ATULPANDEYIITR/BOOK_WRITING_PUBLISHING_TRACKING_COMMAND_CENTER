@@ -227,6 +227,43 @@ No one announced that the murder had been solved.
 The building had been saved from demolition, but the case remained open. The preservation work had not produced a verdict. It had protected the place where the old record had failed.
 
 
+The heritage board asked Ira to prepare a public interpretation plan for the preserved rooms. The board wanted visitors to understand the building without turning the site into a sensational attraction. The old crime had drawn attention, but the building had a longer history. It had been a municipal records office, a place where land maps, compensation schedules, and property ledgers were stored.
+
+Ira proposed four display points. The first would show the original circulation system. The second would explain the alterations made during the 1998 renovation. The third would show the 2008 approved plan beside the current measured survey. The fourth would describe the River Register and its recovery.
+
+The display would not include the reflected photograph or the private letter. Those materials belonged to the investigation file and contained unresolved or personal information. The public display would explain the evidential limits without naming a suspect.
+
+Sumer Bedi said that the displays would make the building appear connected to a crime. The board replied that the death was part of the building's history and that the information would be presented carefully. Sumer asked whether the company could review the text before installation. The chair said the company could submit comments but would not control the public interpretation.
+
+Ira wrote the captions in plain language. One described the old service passage as a records-return feature. Another explained that the official scene plan had not shown it. A third noted that the passage's use on the night of the death had not been established.
+
+The board reviewed the captions and asked for a note explaining why the original drawings were being preserved. Ira said the old plans showed how the building changed over time and how a later document could become the source for several subsequent records. The display should show the sequence, not simply call one plan wrong.
+
+The conservator prepared mounts for the drawings. The original linen plan would remain in a protective sleeve. A high-resolution copy would be displayed. The 1998 renovation sheet would be shown beside it. The 2008 plan would be labelled as the approved record plan, not as a measured survey. The current plan would show the physical condition after the opening was documented.
+
+A visitor could compare the lines and see where the service recess had disappeared.
+
+The archive director asked whether the River Register should be displayed. The original was too fragile. The board agreed to show a sample page with household names redacted and a copy of the catalogue structure. A note would explain that the register contained records of thirty-seven households and that the individual compensation entries were under review.
+
+Zubeida asked whether her name would be visible. The archive director said it would not be shown without her consent. She agreed to have a redacted example displayed, but not her family's details.
+
+The public interpretation plan was approved. The building would open one afternoon a week while conservation work continued. The front courtyard would be accessible. The records wing would be entered in small groups.
+
+Sumer's company submitted an alternative plan that removed the rear stair and converted the plan room into a service space. The board rejected it because it would destroy the circulation feature and reduce the value of the preservation work.
+
+Sumer asked the chair whether the decision would affect the land agreement. The chair said the company would have to revise its proposal.
+
+The hearing ended without a final redevelopment agreement.
+
+Ira walked through the building after the meeting. She looked at the display mounts and the protected panel. The old service chamber was visible behind glass. The rear stair had been repaired. The side gate had a new lock, but the old hinge marks remained.
+
+The building now held a public record of its own changes.
+
+The investigation remained separate.
+
+The two had become connected without becoming the same thing.
+
+
 
 ---
 
