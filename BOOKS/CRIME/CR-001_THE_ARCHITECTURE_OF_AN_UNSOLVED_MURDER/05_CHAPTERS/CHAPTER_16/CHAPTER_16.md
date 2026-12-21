@@ -252,6 +252,53 @@ It prevented the file from claiming more than the building could support.
 
 It was a human one.
 
+The municipal files contained one more version of Farid's plan. It was not in the engineering archive but in the insurance department. The sheet had been scanned in 2011 as part of a building-risk review. It showed the records wing with a thicker eastern wall than the 2008 approved plan, but it did not show the service opening. A note at the bottom stated that the building had been inspected after the renovation.
+
+The date of the inspection was missing. The name of the inspector was written in a different pen. The drawing carried a stamp that said "accepted for record", not "verified on site".
+
+Ira asked the insurance officer whether the sheet had been measured independently. He said the department had relied on the engineering plan. The thickness of the wall had been copied from the approved drawing. The inspection had concerned the roof, the electrical system, and the general condition of the building.
+
+The insurance file therefore repeated the same dimensions without checking them.
+
+Devika said this was how an error could survive. A drawing was copied into another file. The new file gave it a second official reference. Later, a third department treated the second copy as corroboration.
+
+"That is not independent verification," she said.
+
+Ira made a diagram showing the document chain. The 1998 plan marked the panel closed. The 2008 plan removed the recess. The insurance drawing copied the 2008 dimensions. The police sketch used the approved plan. The demolition report copied the insurance drawing. Five documents repeated the same wall.
+
+The measured survey contradicted all five.
+
+Samar asked whether the chain proved deliberate concealment. Ira said no. It proved that later documents had relied on an earlier plan without a new measurement. The origin of the first change remained the important question.
+
+They requested the original 1998 work specification. The file contained a page describing the timber panel and the service pipes. It did not describe masonry infill. The completion report was missing. A payment voucher showed that the contractor had been paid for the panel work. The insurance file described the wall as sealed. The building showed a removable closure.
+
+The documents could be reconciled in more than one way. The panel could have been closed and later reopened. The final plan could have been prepared before the work was completed. The completion report could have been lost. The panel could have remained accessible because the work order did not require masonry infill.
+
+The investigation could not choose among these possibilities without more evidence.
+
+Ira asked whether the paint on the panel could be compared with the paint used in 2008. The conservation laboratory collected small samples from the panel and from a nearby wall. The analysis showed several layers, but the pigments were common to the building's maintenance history. The samples could not be dated precisely enough to establish the last time the panel had been opened.
+
+The laboratory report was attached to the measured survey.
+
+Samar asked whether the panel could have been opened on the night of Dev's death without leaving a trace.
+
+The conservator said that the current condition could not answer that. The panel had been repainted and repaired. Any tool marks from 2008 could have been covered. The surviving screw holes showed the panel had been removable, not when it had been moved.
+
+Ira began to see that the false measurement had become a record in its own right. It did not merely describe the wrong wall. It explained how the police, the insurance office, and the demolition team had all inherited the same assumption.
+
+The official plan was not a single lie. It was a repeated measurement that nobody had checked.
+
+The question remained: who had first decided that the opening should disappear?
+
+The work order named Bedi as the approving engineer. Farid had signed the final drawing. Javed had installed the panel. The completion certificate was missing. The people who had handled the work could describe parts of it, but none could say exactly when the passage had become inaccessible.
+
+Ira wrote a note beside the document chain: "The date of physical closure is not established."
+
+It was a small sentence.
+
+It prevented the file from claiming more than the building could support.
+
+
 
 ---
 
