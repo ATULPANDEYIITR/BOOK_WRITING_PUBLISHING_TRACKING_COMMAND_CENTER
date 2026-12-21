@@ -242,6 +242,69 @@ It was no longer missing.
 
 The record was no longer missing.
 
+The final manuscript of the measured survey was approved by the heritage board in early winter. The report included the existing condition, the historical drawing sequence, the service passage, the rear stair, the later modifications, and the limitations of the available evidence. It did not assign a criminal purpose to the architecture. It described the passage as a records-return connection that could be physically traversed with difficulty when both panels were open.
+
+The board asked Ira whether the report should include the conclusions of the police inquiry. She said the report should refer to the supplementary investigation only where it explained why the route had been examined. The police file was separate. The architect's responsibility was to document the building, not to determine guilt.
+
+The report went into the public archive and the municipal property record. A digital copy was made available with the source drawings. The original field notes remained with Ira until the board accepted the final set. Every drawing carried the survey date and a note identifying whether it showed the current condition or an earlier record.
+
+The book's final chapter began to take shape in the reading room, where Ira had first compared the plans. She had thought that the story would end when the register was found or when Bedi was charged. Neither happened. The register had given the families a way to challenge the figures. The measured survey had corrected the building record. Farid's letter had explained why the official plan was incomplete. The criminal investigation remained under review.
+
+The remaining question was what a person should do when the record becomes more accurate but the central event remains uncertain.
+
+Ira found the answer in the work itself. She could not tell the reader who killed Dev. She could tell the reader why the room had been misdescribed, what the missing register contained, which witnesses had corrected their statements, and why the available material did not support a conviction.
+
+She could show the difference between a suspicion and a finding.
+
+The new exhibition attracted visitors who wanted the case solved. Some asked whether Bedi had escaped through the passage. Others asked whether Farid had helped him. A few asked whether Dev had hidden the register before he died. The guide answered each question with the same careful structure: what was known, what was plausible, and what remained unknown.
+
+A retired police officer came to the exhibition and recognised the original sketch. He said he remembered the night but had not been involved in the first response. He asked whether the red correction had been attributed. The guide said it had not.
+
+The officer suggested that the correction might have been made by a clerk at the station when the engineering plan was attached. He could not identify the clerk or the date. The guide recorded the suggestion as a lead and referred it to the archive director. It was not added to the official history panel.
+
+Ira met the officer later. She asked whether he would provide a written statement. He said he could only say what he remembered. He had seen the second sketch in the station file during a later review. He did not know who had altered it.
+
+Samar asked the prosecutor whether the new lead justified another search of the station records. The prosecutor agreed that the archive should be checked. The original register of incoming documents had a gap. A clerk's initials appeared on the page before and after the missing entry. The office could not determine whether the page had been removed, misfiled, or damaged.
+
+The search did not produce a name.
+
+It did produce a new question about when the red correction had entered the file.
+
+The case remained open.
+
+Ira returned to Room Seventeen and stood where the old desk had been. She imagined no figure and heard no invented footsteps. She looked at the visible passage and at the public door. The room did not offer a complete sequence of movement. It offered an accurate plan.
+
+She thought about the people who had contributed to the record: Salim, who had remembered the panel; Javed, who had explained how it was fitted; Nandita, who had corrected her statement; Meera, who had found the transfer notebook; Ritesh and Leela, who had set limits on what the image and trace material could establish; Devika, who had checked the dimensions; Samar, who had reopened the file without promising an outcome.
+
+She thought about her father. Farid had not been a secret architect who understood everything. He had been a draftsman who made a serious error, then preserved evidence of the error without finding the courage to correct the public record. His letter had reached her because he had not been able to speak while alive.
+
+A person could love someone and still refuse to excuse what they had done.
+
+A public record could be corrected without every historical wrong being repaired.
+
+An investigation could be reopened without producing a charge.
+
+These were not satisfying endings. They were the endings the evidence had permitted.
+
+The architecture of Kesar House had once made the room look closed. The archive had made the register look returned. The official plans had made the passage disappear. The people who relied on those records had not all intended to conceal anything. Some had been careless. Some had been frightened. Some had found it convenient not to ask.
+
+The death of Dev Malik remained unresolved in the legal sense. The police had not established who caused it. The prosecutor had not authorised a charge. Bedi denied the allegation. Farid's letter was a statement that could not be cross-examined. The photograph did not identify the reflected person. The clock did not provide a reliable time.
+
+The building was no longer scheduled for demolition. The River Register was available for consultation. The affected families had begun individual claims. The plans could be compared. The old scene description had been corrected.
+
+Ira walked out through the courtyard. At the gate, she turned to look back at the records wing. The service passage could be seen through its protective glass. It was no longer a blank wall on a drawing.
+
+The city continued beyond the gate. Buses moved along the road. A school bell rang. Someone was repairing a drain. A new sign had been placed above the archive entrance. Ordinary work continued, as it always had.
+
+There was no final confession, no courtroom verdict, and no single person who could explain every missing page.
+
+There was a building that had been measured properly, a register that had returned to public view, and an investigation that remained open to what might still be found.
+
+The murder was unsolved.
+
+The record was not finished.
+
+
 
 ---
 

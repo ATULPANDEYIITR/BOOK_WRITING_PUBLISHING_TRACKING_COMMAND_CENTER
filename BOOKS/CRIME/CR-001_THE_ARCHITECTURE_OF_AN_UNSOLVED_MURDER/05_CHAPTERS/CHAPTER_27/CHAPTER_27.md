@@ -212,6 +212,51 @@ The two facts could stand together.
 
 It was a place to begin.
 
+The archive's new access rules were tested by the first request from a journalist. The reporter asked for the complete River Register, all household names, and the transfer records signed by Bedi. The archive director referred the request to the legal officer because the file contained personal information and material connected to an ongoing police inquiry.
+
+The reporter complained that the archive was withholding public information. The director replied that access had to be assessed under the applicable rules and that the original could not be circulated without protection. A redacted extract was supplied. It included the transfer date, the office names, and the unresolved return entry. It withheld the household addresses and personal payment details.
+
+The article was published with a headline suggesting that the missing register had proved corruption. The body of the article was more careful. It reported that thirty-seven entries contained discrepancies and that the reconciliation committee had not determined whether the differences resulted from error, irregular payment, or fraud.
+
+Sumer Bedi issued a statement saying that his father rejected the allegations and that the family would cooperate with lawful inquiry. He criticised the press for using the old case to damage a public career.
+
+Ira did not respond. She had learned that a technical report could be made to carry more certainty than its author intended. The best defence was to keep the source available and the limitations clear.
+
+The archive held a public session on how to read the River Register. The archivist explained that the original folio numbers should be used when requesting an extract. The household names might appear in different spellings. The parcel numbers could change after a road survey. The payment amount in the register did not by itself establish the amount received by a family.
+
+Aamir demonstrated the digital comparison table. He showed how each entry linked to a map, voucher, or receipt. Blank fields were left blank. Unresolved items were marked. The audience asked whether the table would be updated when missing records were found. The archive director said it would, with each revision dated and attributed.
+
+Zubeida attended with her grandson. She said that she had spent years being told that the compensation had been paid. She now had a document showing the approved amount and a receipt showing what she had received. She still did not know why the figures differed. The archive could not answer that question, but it could ensure that the difference was not erased.
+
+The public session did not solve the claim. It showed people how to ask a better question.
+
+Meanwhile, the police received a response from the liquidator who had handled the contractor's final accounts. The company had retained a small number of payment summaries, but not the detailed work files. One summary referred to the Kesar House panel repair and listed the cost of timber and fasteners. It did not include the completion certificate.
+
+The liquidator provided a certified copy. The police added it to the file. The document supported Javed's account that the work had involved a removable timber panel. It did not establish who had opened the panel or when.
+
+Another request to the district record room produced a partial engineering diary. The relevant page was missing. The index showed that a page had been removed for copying, but the copy was not in the file. The record-room supervisor said the missing sheet might have been attached to a separate correspondence packet.
+
+Samar asked for the packet. The search continued.
+
+The prosecutor reviewed the new material and said it did not materially change the decision on prosecution. The file would remain open, and the police could continue searching for independent evidence connecting Bedi to the death. The current material remained insufficient for a charge.
+
+Nandita was relieved that the archive had not presented her as a certain witness. She asked the director to retain the old and new statements together. He agreed. The catalogue note explained that the later statement corrected the earlier summary and preserved the witness's uncertainty.
+
+Meera Bhasin visited the archive and read the new transfer rules. She said that the system was better than the one she had used. She asked whether it would apply to every department. The director said the pilot covered the archive, and the municipal administration would consider a wider rollout.
+
+The public record was not a replacement for the investigation. It was a separate responsibility. The families needed access to their records whether or not the police eventually filed a charge.
+
+At the end of the week, Ira received a copy of the catalogue's final entry for Dev Malik. It described the work he had done on the River Relocation index and listed the documents he had helped preserve. It did not call him a whistle-blower or a victim of conspiracy. It recorded his contribution and the circumstances of his death as unresolved.
+
+She read the entry and thought that Dev would have corrected one word. He would have asked whether the title "assistant registrar" was accurate. He would have checked the date. He would have wanted the original accession number included.
+
+Ira sent one correction to the archive. The director made it and recorded the revision.
+
+It was a small act.
+
+It was also the kind of act Dev had spent his life performing.
+
+
 
 ---
 

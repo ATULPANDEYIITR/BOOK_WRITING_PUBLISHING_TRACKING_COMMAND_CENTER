@@ -200,6 +200,53 @@ Her father had left an unfinished statement. The living had to decide what to do
 
 For the first time, Farid's silence had entered the case file as a document that could be examined. It did not make him innocent. It did not prove Bedi guilty. It showed that the official plan had been wrong and that Farid had known it.
 
+The family meeting after the letter was found lasted longer than Ira expected. Her aunt had brought the old photograph album and a small tin box containing Farid's fountain pens. She wanted to know whether the bank locker records could establish when he had written the letter. Ira explained that the records established when the locker had been accessed, not the precise date when the letter had been composed.
+
+"Then how can anyone know it is true?" her aunt asked.
+
+"They can assess the paper, handwriting, and the other records. They can compare it with what other people remember. They cannot ask him now."
+
+Her aunt said that Farid had never been good at explaining himself. He would draw a plan and expect the people around him to understand what he had seen. When someone questioned the drawing, he became impatient. She remembered the weeks after Dev's death as a period of repeated telephone calls and late visits to Kesar House. He had said the police were asking about the door and that the engineering office wanted a clean plan.
+
+"Did he say he had seen Bedi?" Ira asked.
+
+"He said he had seen the engineer. He did not tell me when."
+
+"Did he say Bedi left through the rear stair?"
+
+"No. He said there was a route behind the wall."
+
+Ira noted the difference. Her aunt's memory supported Farid's concern about the passage but did not corroborate the specific observation in the letter.
+
+The family reviewed the draft redaction for the archive. Ira proposed withholding personal details about her education, Samina's illness, and the family's housing allotment. Her aunt asked that the paragraph about the drawing remain intact. It showed that Farid had accepted responsibility for the plan. She did not want the archive to present him only as a man who had been frightened.
+
+The archive lawyer agreed. The letter would be catalogued as a personal account, not a sworn statement or confession. The redacted public copy would preserve the technical descriptions and the passages relevant to the building. The original would remain under restricted access.
+
+Ira asked whether the bank locker inventory should be added to the provenance record. The lawyer said it should. The archive needed to document where the letter came from, who had handled it, and when it entered the collection. The family approved the transfer.
+
+The next issue was the date. The letter did not carry one. Farid had written on paper that was consistent with the period, but the handwriting examiner could not assign a day. The bank records showed the locker existed and that Farid had access to it. A rent receipt from the same year was attached to the file. None of those facts established whether the letter was written before or after the construction-site accident investigation.
+
+Samar asked the bank to search for the last known locker inspection sheet. The branch had a record that the locker had been sealed after Farid's death. The seal number matched the one on the release form. The bank could not establish whether the envelope had been placed inside the locker on the same date as the rent receipt.
+
+The prosecutor said the letter could be used to explain why Farid retained the working section and why he believed the official plan was wrong. Its statement that he saw Bedi leave the building required independent corroboration. The letter's authorship was supported. Its factual claims remained subject to assessment.
+
+Ira asked whether the letter should be returned to the family.
+
+The prosecutor said the original might be required if the inquiry proceeded. The family could retain a certified copy. The original would stay in the archive under a formal arrangement that allowed access by the investigating authority.
+
+Her aunt agreed, though reluctantly.
+
+After the meeting, Ira sat alone in the archive reading room. She read the final paragraph again. Farid had asked her not to make him a hero. She had no intention of doing so. The letter showed a person who had known that the official drawing was incomplete and had not corrected it. It also showed that he had wanted his daughter to understand the reason for his silence.
+
+He had not sent the letter because he could not face the conversation. The bank locker had kept it safe, but safety had also made it useless until someone opened the box.
+
+The document was now in the public record, subject to limits.
+
+It would not repair the years of silence.
+
+It could prevent the silence from being mistaken for innocence or guilt.
+
+
 
 ---
 

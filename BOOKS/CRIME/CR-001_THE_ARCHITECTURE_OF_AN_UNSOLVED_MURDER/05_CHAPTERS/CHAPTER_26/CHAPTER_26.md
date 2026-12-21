@@ -188,6 +188,45 @@ It was the first time the work had a stable place to continue.
 
 For the first time in eighteen years, the city had agreed that the room should be measured before it was changed again.
 
+The first conservation tender came back over budget. The contractor had priced the roof repair and timber treatment but had not included the protective glazing for the service passage. The board asked Ira to revise the specification. She refused to reduce the quality of the glass or remove the access barrier. The passage was narrow and had a fragile frame. Visitors could not be allowed to touch it.
+
+The engineer suggested a removable screen. Ira said that a removable screen would need a secure fixing and a maintenance plan. The board asked for a second estimate. The work was delayed again.
+
+The redevelopment company offered to fund the display in exchange for a sign acknowledging its contribution. The residents' association objected. It said the company had originally asked to demolish the building and should not control the way the history was presented. The board chair asked for a neutral design that identified all funding sources without allowing any one contributor to rewrite the interpretation.
+
+Ira prepared a new display plan. It would show the 1964, 1998, and 2008 drawings side by side. A fourth panel would show Farid's working section. The current measured plan would appear last. Each plan would have a caption describing its source, date, and evidential limits. The public display would not include the photograph of the reflected hand because the image could encourage an identification that the laboratory had not made.
+
+Samar reviewed the draft captions. He asked that the police sketch be included but that the red correction be described as unattributed. Ira agreed. The display would explain that the sketch was produced after the room had been entered and that it did not show the full service connection.
+
+The board approved the design.
+
+During the next inspection, the engineer found that the rear stair landing had a crack near the wall. The crack was old but had widened. The structural report recommended temporary support and a limited repair. The conservation team photographed the crack, measured it, and marked it for monitoring. The repair did not affect the service chamber, but the work sequence had to be adjusted.
+
+Sumer Bedi objected to another delay. He said the building was being preserved at public expense while the redevelopment project remained stalled. The board replied that the site plan had been revised and that the company could proceed with the unaffected parts of the project.
+
+The argument moved to the public hearing. One resident asked whether the old building was being preserved only because a murder had taken place there. Ira said the architectural value of the records wing existed independently of the death. The passage had been part of the original records-return system. The investigation made the passage relevant, but it was not the only reason to retain it.
+
+Another resident asked whether the money spent on preservation would be better used to improve the old quarter's drainage. The municipal engineer said the two budgets were separate. The resident replied that the city always had a reason why the money could not be moved.
+
+Ira listened. She knew the question was not purely technical. The building was a public asset. The people who lived near it had a right to ask what it would contribute to them.
+
+The board proposed using the front rooms as a reading room and records consultation space. The courtyard would remain open during public hours. The plan room would hold a small exhibition. The service passage would be visible behind glass. The archive would maintain controlled access to the original documents.
+
+The proposal gave the building a new use without pretending that it could return to its earlier function.
+
+The final conservation contract was approved with a staged payment schedule. The roof repair began first. The timber panel was stabilised. The protective glazing was installed after the structural engineer certified the frame. The old paint layers were sampled and documented before the final surface treatment.
+
+When the work was complete, the building looked neither new nor untouched. The repaired roof was visible from the courtyard. The service passage remained a different colour from the adjoining wall. The new display did not hide the repair lines.
+
+Ira preferred it that way. A conservation project should show where an intervention had occurred. If the repair were made to look like the original, future visitors might mistake the new material for old.
+
+The board held a small opening ceremony. Sumer did not attend. The municipal commissioner spoke about the importance of public records. The residents' representative spoke about the families whose claims were still being reviewed. The archive director thanked the conservation team and announced the new catalogue.
+
+No one announced that the murder had been solved.
+
+The building had been saved from demolition, but the case remained open. The preservation work had not produced a verdict. It had protected the place where the old record had failed.
+
+
 
 ---
 
