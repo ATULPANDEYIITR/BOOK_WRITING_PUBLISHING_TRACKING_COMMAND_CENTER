@@ -172,7 +172,76 @@ The case remained open.
 
 The building remained standing.
 
+The guide had been trained to answer questions without improvising a verdict. She carried a copy of the measured plan and a small folder of photographs. Visitors asked about the locked door, the hidden passage, and the missing register. She answered each question by distinguishing the building's physical history from the investigation's conclusions.
+
+One student asked whether the route made the murder impossible to solve.
+
+The guide said the route had been omitted from the original scene description. Its discovery changed the investigation, but it did not establish who had used it. The police and prosecutor had reviewed the new material. No charge had been approved. The case remained open to further evidence.
+
+Another visitor asked whether the old engineer had admitted responsibility. The guide said that Bedi had disputed the account of the private conversation and continued to deny that he had caused Dev's death. The public record contained the supplementary documents but no judicial finding.
+
+The visitor said that sounded like an unsatisfying ending.
+
+The guide replied that an archive was not a place where every question had to be answered. It was a place where the available answers could be checked.
+
+Ira listened from the back. She was proud of the guide for refusing the easy story. The building had attracted visitors because it contained a mystery, but its lasting value would depend on whether people learned to read the documents carefully.
+
+After the tour, the guide asked Ira whether she should add a photograph of the reflected hand to the display. Ira said no. The image was relevant to the police file but too ambiguous to be used as a public identification. The display should show the plans and the physical route, not a photograph that might encourage visitors to name a person without evidence.
+
+The guide agreed.
+
+Ira walked into Room Seventeen and checked the brass label. The dimensions were correct. The old wall line was marked on the floor. The eastern passage was visible behind the glass. The western door had been repaired. The room no longer depended on the old police sketch to explain its shape.
+
+Samar arrived with a copy of the latest supplementary note. He had been transferred to another unit, but he continued to follow the case. The note said that the prosecutor had reviewed the material and that the investigation would remain open pending further corroboration. The old forensic limitations remained. No new physical evidence had been found that directly identified the person responsible for Dev's death.
+
+"Do you think the file will ever be solved?" Ira asked.
+
+Samar said that a case could remain open for years without producing a charge. A witness might come forward. A document might be found. A laboratory could re-examine a surviving item if a new method became available. But there was no guarantee.
+
+Ira said that the recovered register had changed the city even if it had not solved the murder.
+
+"That was part of Dev's work," Samar said. "He wanted the names to remain."
+
+They walked through the plan room. The old cabinet had been replaced by an exhibit showing the records-return system. The exhibit explained how bundles had moved between the registry and the plan room. The label included the date of the earliest drawing and the later modifications.
+
+Samar asked whether Ira would return to Delhi.
+
+"After the conservation work is finished."
+
+"Do you still want to work on old buildings?"
+
+"Yes."
+
+"Even after this?"
+
+"Especially after this."
+
+She thought of her father and the line he had written about measuring the building before drawing it. She had once believed that the work was about accuracy. Now she understood that it was also about responsibility. A drawing could shape what people believed had happened. A plan could make a route visible or erase it. A signature could authenticate a document without making every statement inside it true.
+
+At the public archive, Dev's register was stored beside the building plans. The households could search their names. The transfer record showed where the original had gone and where the return slip was missing. The public catalogue did not call the entries fraudulent. It showed the differences and linked them to the sources that needed review.
+
+The prosecutor's letter was filed in the supplementary case folder. It did not state that Bedi was innocent. It did not state that he was guilty. It said the current evidence did not support a charge. The case remained unresolved.
+
+Ira returned to Room Seventeen alone at closing time. The courtyard lights were on. The rain tree cast a shadow over the paving. She stood between the western door and the eastern wall and imagined the room as it had appeared in the first report: one door, one window, one dead man. The old plan had been accepted. The room had been described. The investigation had moved on.
+
+Now the wall was visible in its true position. The service route had been documented. The River Register had been recovered. The names had been restored to the archive. The witnesses had been allowed to say what they remembered and what they could not.
+
+The murder had not been solved in the way the public preferred. There was no final confession, no conviction, and no single object that could be held up as a complete answer. There was a reasoned reconstruction, a suspect who denied responsibility, a witness who refused to claim certainty, and a father whose silence had become part of the record.
+
+The architecture had not killed Dev Malik.
+
+It had made his death easier to misdescribe.
+
+That was enough to make the building part of the crime.
+
+Ira switched off the light and walked towards the courtyard. The front door remained open until the guide had finished counting visitors. The eastern panel was secured behind glass. The archive's new catalogue was available on the reading-room computer.
+
+The record was not complete.
+
+It was no longer missing.
+
 The record was no longer missing.
+
 
 ---
 

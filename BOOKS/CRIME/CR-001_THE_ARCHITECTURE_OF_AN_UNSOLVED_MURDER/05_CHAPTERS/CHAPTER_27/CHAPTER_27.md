@@ -150,7 +150,68 @@ Before she left, she entered the public archive's reading room and searched for 
 
 The record of the dead was not a verdict.
 
+The archive director invited the families to a small ceremony when the public catalogue was released. There were no speeches about heroes or scandals. The director explained how the River Register had been recovered, how the original had been preserved, and how the digital index would be used. He said the archive would not alter the historical entries. Any correction would be added as a later note with a source reference.
+
+Zubeida Begum attended with Aamir. She found her name and parcel number on the catalogue screen. The approved figure was higher than the amount on her receipt. She asked the archivist whether the difference could now be claimed.
+
+The archivist said the register provided a source for a review, but the claim would have to be considered under the applicable process. Aamir asked for a certified extract and the contact details of the legal-aid office. He also asked whether the archive would keep the original paper available for examination.
+
+The director said the original would remain in secure storage. A supervised consultation could be arranged if a court or authorised body required it.
+
+Meera Bhasin attended. She asked the director to include the transfer history in the catalogue. The director agreed. The entry showed when the register had been created, when it had been transferred, and the fact that the return receipt was missing. It did not assign blame to a person.
+
+Nandita asked that Dev's photograph be displayed beside the catalogue. The caption described his work in maintaining the historical land records. She did not want the caption to say he had exposed corruption or been murdered for the register. The case had not reached a judicial finding.
+
+Ira approved the wording.
+
+The prosecutor's office sent a letter confirming that the supplementary material had been reviewed. It said that the present evidence did not support a charge that could be expected to withstand trial. It did not close the investigation. It said that further corroborating evidence could justify additional steps.
+
+Samar explained the decision to the family. Ramesh asked whether that meant the police believed Bedi was innocent.
+
+"No," Samar said. "It means the evidence is not sufficient for a charge."
+
+Ramesh asked whether the police would continue searching for the missing photographs.
+
+"Yes, if there is a new lead."
+
+"Will you ask Bedi again?"
+
+"If the prosecutor directs an interview, we will."
+
+Ramesh said that the family had waited eighteen years. Samar acknowledged that. He could not promise that the next month would produce a different result.
+
+The family left with copies of the new report and the public catalogue reference. Ramesh told Ira that he had wanted a name, but he was glad that Dev's work was no longer hidden.
+
+The public catalogue became part of the archive's permanent collection. The index could be searched by household name. The original spelling was retained. Later corrections were recorded alongside it. A note explained that some entries were disputed and that the figures should not be treated as final determinations of compensation.
+
+The archive also created a preservation record for the building plans. The 1964 drawing, the 1998 renovation plan, Farid's working section, and the 2008 official plan were stored together with the measured survey. A reader could see how the building had changed and where the documents disagreed.
+
+Ira reviewed the catalogue entry for Farid. It said that he had prepared several drawings of Kesar House and that one working section showed a service passage omitted from the approved plan. It did not describe him as a whistleblower or an accomplice. It recorded what the drawings showed and where they had come from.
+
+Her aunt asked whether this was enough.
+
+Ira said it was an honest description.
+
+"Will they write about his mistake?"
+
+"They have written that he signed the official plan."
+
+"Will they write that he was afraid?"
+
+"That is in the letter, not the public catalogue."
+
+Her aunt nodded. She said she could live with that.
+
+At the end of the year, the archive was open to visitors one afternoon a week. The reading room had been repaired. The service passage was visible behind glass. A display showed the difference between the old and the new wall dimensions. The label said that the route was physically established but its use during the death was not.
+
+The public record was no longer silent.
+
+The legal case remained unresolved.
+
+The two facts could stand together.
+
 It was a place to begin.
+
 
 ---
 

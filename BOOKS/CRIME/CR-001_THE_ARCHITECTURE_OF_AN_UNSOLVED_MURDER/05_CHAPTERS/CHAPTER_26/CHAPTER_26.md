@@ -144,7 +144,50 @@ The building had been granted another period of life. The case remained open. Th
 
 But the wall would remain.
 
+The preservation order did not end the dispute over Kesar House. The municipality accepted that the records wing should be documented, but the redevelopment company continued to argue that the building could not be maintained indefinitely. The roof needed repair. The drainage system was damaged. The courtyard wall had begun to lean. The estimated cost was higher than the board's initial budget.
+
+The heritage board commissioned a structural assessment from an independent engineer. The report divided the building into three zones: the records wing, the later office additions, and the courtyard structures. The records wing could be stabilised with local repairs. Two later additions had no significant architectural value and could be adapted or removed after documentation. The roof lantern required urgent work.
+
+Ira prepared a conservation plan. It included the service passage, the old plan-room door, the rear stair, and the courtyard gate. The plan did not require the building to remain unchanged. It required the original circulation system to remain legible. The new services would be routed through later additions rather than cut through the old walls.
+
+Sumer Bedi said the plan would increase the cost of the project. The board asked him to submit an alternative that preserved the records wing. He said the company could not guarantee the commercial return. The chair replied that the project had been approved subject to heritage review and that the conditions had to be respected.
+
+The public hearing lasted most of the afternoon. Residents asked why the old records building should be preserved while the road outside flooded every year. The engineer explained that the conservation plan included drainage repairs. A shopkeeper asked whether the building would be open to the public. The archive director said the records room would become a small reading space and exhibition area. A young resident asked whether the River Register would be available online. The director said a public catalogue and selected digital copies would be provided after privacy review.
+
+A man from the relocation settlement asked whether the municipality would return the land to the original families. The chair said that question belonged to the land and compensation process, not the building decision. The man said the two could not be separated because the building had kept the records that described the land.
+
+The chair asked the archive director to respond. He said the register had been recovered and that the reconciliation process was under way. He could not promise a particular outcome for each family.
+
+The board extended the preservation order and required the municipality to retain the records wing, courtyard circulation, and service passage. The later office additions could be adapted. The final cover and spine of the printed archive catalogue would be prepared after the building work was complete.
+
+Samar attended the meeting because the police wanted the scene area protected while the inquiry remained open. He asked for a record of every structural change. The board agreed that the conservation team would photograph and log all work near Room Seventeen.
+
+After the hearing, Ira walked the route from the front entrance to the rear courtyard. The old service passage was protected behind glass. The rear stair had been repaired. The side gate had been fitted with a new lock, but the old hinge marks remained visible. The labels explained the building's history without claiming that the passage had been used during the death.
+
+Salim was pleased that the building would remain standing. He was less pleased that the caretaker's office would be converted into a visitor desk.
+
+"They will ask me where the secret door is," he said.
+
+"You can tell them it was a service passage."
+
+"They will ask whether the killer went through it."
+
+"You can tell them we do not know."
+
+Salim shook his head. "People do not like that answer."
+
+Ira said it was the only answer the evidence allowed.
+
+The building's future was now a public matter. The city had chosen to preserve the part of the structure that explained how records moved through it. It had not decided the criminal case. The preservation order could not make the missing photographs reappear, restore the clock's accuracy, or turn Nandita's memory into certainty.
+
+But it prevented the evidence from being removed by a demolition crew.
+
+For the first time since the case reopened, the building had a plan that described it honestly. That was not the end of the work.
+
+It was the first time the work had a stable place to continue.
+
 For the first time in eighteen years, the city had agreed that the room should be measured before it was changed again.
+
 
 ---
 

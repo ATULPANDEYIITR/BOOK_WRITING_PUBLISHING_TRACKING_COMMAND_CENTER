@@ -134,7 +134,72 @@ In the formal statement, Ira described where the letter had been found and how i
 
 The prosecutor asked for the original and a handwriting comparison. The police arranged the examination.
 
+The handwriting report arrived in a plain envelope with a reference number on the front. The examiner had compared Farid's letter with six known samples, including two signed plans and a personal note. The writing showed consistent features in the capital letters, spacing, and pressure. The report stated that the letter was consistent with Farid's known handwriting. It did not certify the date of writing or the truth of the contents.
+
+Samar placed the report beside the bank inventory. The bank records showed that the locker belonged to Farid and had remained in the bank's custody until Ira opened it. The letter had been sealed in an envelope, but the adhesive could not be dated. The evidence supported provenance, not every sentence in the letter.
+
+Ira asked whether the prosecutor could use it.
+
+"That is a decision for the prosecutor," Samar said. "The letter may be relevant, but its weight will be assessed with the other evidence."
+
+The prosecutor requested a formal statement from Ira about the discovery and the private meeting with Bedi. She provided the bank inventory, photographs of the unopened envelope, the laboratory report, and the certified copy of the letter. She also provided her notes from the meeting, clearly marked as notes prepared after the conversation rather than an audio record.
+
+The lawyer representing Bedi challenged the account. He said the private conversation had been informal and that Bedi had not intended to admit any criminal act. Ira's notes recorded the exact words she could remember. She did not include any sentence that she could not confidently recall.
+
+The prosecutor asked her whether Bedi had confessed to killing Dev.
+
+"No," she said.
+
+"Did he admit being present at Kesar House that night?"
+
+"He said he had been at the building that week. He did not give a clear account of the exact night."
+
+"Did he admit using the service passage?"
+
+"No."
+
+"Did he admit threatening Farid?"
+
+"He said he had told Farid to think about his family. He described it as advice."
+
+The prosecutor thanked her and asked for the original letter to be retained in secure storage. Ira agreed. She kept a certified copy and a scan with the bank's release documents.
+
+The family meeting took place at her aunt's home. Samina had died years earlier, and the house had been sold. Her aunt had kept Farid's drawings, letters, and a few personal items. Ira placed the new handwriting report beside the letter.
+
+Her aunt read the final paragraph. She did not cry. She said she had known that Farid was afraid, but she had not known how much he had hidden.
+
+"He thought he was protecting us," she said.
+
+"He also left the case where it was."
+
+"Yes."
+
+Ira asked why she had not told her about the drawing tube.
+
+Her aunt said that she had not known what it contained. Farid had told Salim to keep it, and she had assumed it was an office matter. After his death, she had been asked to collect the personal files. The tube was not on the list. She had not wanted to argue with the department.
+
+The two women sat with the letter between them. They did not agree on how to remember Farid. Her aunt saw the man who had carried the family through difficult years. Ira saw the father who had taught her to record every measurement and then signed a drawing he had not checked.
+
+Both were true.
+
+Ira asked whether her aunt wanted a copy of the letter.
+
+"Yes. But do not put it on the public website."
+
+She said she would respect the request. The letter contained family information that was not necessary for the public record. The archive could describe the existence of a family document without publishing the personal details.
+
+Later that week, the prosecutor sent a note saying that the supplementary material would be considered with the earlier case file. The current evidence did not establish a charge, but the investigation would remain open pending any additional corroboration. The old closure report would not be withdrawn. A supplementary report would explain the newly discovered material and the reasons the original scene description had been incomplete.
+
+Ira read the note and placed it in the folder.
+
+The letter had done something important. It had shown that Farid knew the official plan was wrong and had chosen not to tell the police. It had provided a reason for his later drawings and the hidden register. It had made his silence part of the evidence.
+
+It had not solved the murder.
+
+Her father had left an unfinished statement. The living had to decide what to do with it.
+
 For the first time, Farid's silence had entered the case file as a document that could be examined. It did not make him innocent. It did not prove Bedi guilty. It showed that the official plan had been wrong and that Farid had known it.
+
 
 ---
 
