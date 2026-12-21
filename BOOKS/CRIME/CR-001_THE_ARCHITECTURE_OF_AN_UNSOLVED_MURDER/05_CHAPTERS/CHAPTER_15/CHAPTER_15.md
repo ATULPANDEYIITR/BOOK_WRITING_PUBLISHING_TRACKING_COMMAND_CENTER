@@ -208,6 +208,87 @@ The documents were moving again.
 
 Now the past was being measured in centimetres.
 
+Bedi's son Sumer had never understood why his father kept old drawings in the house. The family dining room had a cabinet full of rolled plans, inspection photographs, and letters from government departments. When Sumer was young, he had used the paper tubes as swords. His father had stopped him because the drawings were official records and could not be replaced.
+
+As an adult, Sumer came to regard the collection as an inconvenience. He had studied business and spent several years in project finance before moving into redevelopment. He believed that the city needed better commercial property and that old municipal buildings should be reused or replaced according to present value. His father believed that public infrastructure carried a history that could not be measured only in rent.
+
+The disagreement was never resolved. Sumer thought his father had been too loyal to the department. Bedi thought his son treated every public project as an investment opportunity.
+
+When the redevelopment company obtained the Kesar House proposal, Sumer asked his father to review the building's condition. Bedi said that the structure was not worth preserving in full. He recommended retaining only the courtyard frontage and clearing the records wing. He did not tell Sumer that the wing contained a service passage that had been central to the old police inquiry.
+
+Sumer asked whether the building had any heritage restrictions. Bedi said there were none that could not be addressed through a new assessment. He believed the board would accept a limited preservation plan. He did not expect Ira to measure the wall or ask for the original drawings.
+
+When the discrepancy emerged, Sumer telephoned his father more often. He asked which records the board would request. Bedi told him that the approved plan was the relevant drawing. Sumer asked whether the old plans might show a passage. Bedi said old plans often showed features that had been closed during later repairs.
+
+"Then why not produce the completion certificate?" Sumer asked.
+
+Bedi said the department had the record.
+
+Sumer said the developer's lawyer wanted a copy.
+
+Bedi said the file should be in the archive.
+
+The answer irritated Sumer. He believed his father had been too casual about records that could delay the project. He began to suspect that the old death would become a public problem, not because he believed his father had caused it, but because a public inquiry could hold up the land agreement.
+
+The day the hidden panel was opened, Sumer arrived at Kesar House and found the conservator photographing the frame. He asked his father to come to the site. Bedi refused. He said the police were present and that he did not want to create the impression that he was interfering.
+
+Sumer asked whether there was anything he needed to know.
+
+Bedi said no.
+
+The conversation did not satisfy him. He had learned that the archive had recovered a register and that the police had reopened the old file. He asked whether the register named Bedi. His father said it contained his signature on the transfer form and on several technical approvals.
+
+"Does that mean you are involved?" Sumer asked.
+
+"It means I signed a document."
+
+"Could they charge you?"
+
+"Not for signing a transfer form."
+
+Sumer said the issue was not the form. It was what the form might imply.
+
+Bedi ended the call.
+
+The relationship between the two men became more strained. Sumer wanted a clear answer that he could give to the company's board. Bedi wanted the past to remain a closed administrative matter. Neither trusted the other's judgement.
+
+At the chamber-of-commerce meeting, Sumer watched his father speak about the city's future. The speech sounded confident. He had heard the same words at home: public infrastructure, efficient land use, a modern city. But he noticed that his father avoided mentioning Kesar House by name.
+
+After the meeting, Sumer asked whether he had been asked about Dev Malik.
+
+Bedi said the question was irrelevant.
+
+Sumer said that the press would ask it.
+
+Bedi told him to focus on the redevelopment.
+
+The next morning, Sumer received a legal notice from the heritage board requiring the company to preserve the records wing until the survey was complete. He forwarded it to his lawyer and asked whether the cost of delay could be recovered from the municipality.
+
+The lawyer said the preservation process was within the board's authority. The company would have to comply.
+
+Sumer asked his father whether the passage was real.
+
+Bedi said it had existed as a service opening and had been closed.
+
+"Closed permanently?"
+
+"That was the intention."
+
+"Was it inspected?"
+
+Bedi did not answer.
+
+For the first time, Sumer understood that his father might not be able to provide the simple account he had expected.
+
+He still did not believe that Bedi had killed Dev. He did believe that his father had allowed the official plan to stand without a proper inspection. The difference between those statements mattered to him, even if the public might not make the distinction.
+
+Sumer decided to keep his own correspondence separate from his father's records. He did not want the redevelopment company to become part of the old case. He also did not want to become responsible for a decision that had been made eighteen years before he took over the project.
+
+The two men stopped speaking about Kesar House unless they had to.
+
+The public story described Bedi as an engineer who had shaped the city. The private story now contained a son who no longer knew how much of his father's work had been measured and how much had been accepted.
+
+
 
 ---
 
