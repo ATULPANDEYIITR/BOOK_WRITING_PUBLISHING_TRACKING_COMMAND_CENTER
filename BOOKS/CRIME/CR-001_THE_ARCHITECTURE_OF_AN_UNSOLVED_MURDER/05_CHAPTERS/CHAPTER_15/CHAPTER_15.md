@@ -300,6 +300,45 @@ Bedi had spent years describing the project as complete. The new records forced 
 The public record was beginning to ask him questions in a language he had once used to question Dev.
 
 
+The advisory committee's secretary, Devendra Rao, asked Bedi to attend a meeting about the relocation scheme. Rao had been a junior engineer when the project was approved and was now responsible for preparing a historical review. He wanted to understand which decisions had been made by engineering and which had been made by the relief and land departments.
+
+Bedi arrived with a folder of project summaries. Rao asked for the original survey schedules. Bedi said those records were with the archive. Rao asked whether the engineering office had kept copies. Bedi said it had received working maps, not household ledgers.
+
+Rao showed him a transfer form bearing his signature. Bedi said he had signed for technical material. Rao asked why the form described the collection as River Relocation Papers. Bedi said the archive used broad titles and that the receiving office had not necessarily held every sheet.
+
+Rao asked whether the register had been returned. Bedi said he believed it had been. Rao showed him the catalogue entry marked returned without a receipt. Bedi said the archive should have maintained the return record.
+
+The meeting became uncomfortable when Rao asked whether the original documents had been checked before the project completion report was signed. Bedi said the report was based on the engineering team's inspections. Rao asked for the inspection notes. Bedi said the records might have been archived.
+
+Rao requested that Bedi identify the officers who had carried out the inspection. Bedi could not name them. He said the project had involved many engineers and contractors over several years.
+
+The secretary prepared minutes. Bedi asked him to remove a sentence saying that the completion certificate had not been located. He said the absence of a certificate in the current file did not mean that the inspection had not taken place. Rao agreed to change the sentence to "certificate not located in the records reviewed to date".
+
+The revision was accurate. It also preserved the uncertainty.
+
+After the meeting, Rao told Samar that Bedi had not refused to answer questions, but he had repeatedly directed the inquiry to records that could not be found. Rao said the engineer appeared more concerned about how the missing documents were described than about locating them.
+
+Samar asked whether Rao believed Bedi had withheld the register.
+
+Rao said he did not know. He had no direct knowledge of the transfer. His role was to review the project file, not to accuse a former colleague.
+
+The statement was recorded. It established that Bedi had been asked to explain the records and that his explanation remained general. It did not establish that he had taken or destroyed any document.
+
+Bedi later telephoned Rao and asked whether the minutes would be published. Rao said the committee would issue a report. Bedi asked whether his name would appear. Rao said the transfer form and approval stamp were part of the public record.
+
+Bedi said that the committee was turning ordinary administration into a controversy.
+
+Rao replied that ordinary administration was exactly what the committee had been asked to explain.
+
+The call ended politely.
+
+Rao added a note to the project file: "Former chief engineer's responses recorded. Supporting documents requested. No independent verification of transfer or return yet located."
+
+The note did not make Bedi guilty.
+
+It made the unanswered questions harder to overlook.
+
+
 
 ---
 
