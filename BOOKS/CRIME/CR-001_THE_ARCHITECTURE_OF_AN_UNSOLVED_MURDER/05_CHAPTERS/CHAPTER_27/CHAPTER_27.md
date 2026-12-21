@@ -257,6 +257,67 @@ It was a small act.
 It was also the kind of act Dev had spent his life performing.
 
 
+The catalogue's first month produced more questions than the archive had expected. Researchers requested the old map references. Families asked for copies of the entries. A law student wanted to compare the compensation schedule with the land-transfer records. A journalist asked whether the register proved that money had been diverted. The archive director answered each request with the same principle: the original record would be shown as it existed, and no conclusion would be added unless another source supported it.
+
+The archive created a request log. Each person who consulted the register signed for the material. The staff recorded which pages had been viewed and whether copies had been issued. Redacted pages were identified in the catalogue. The system was not intended to restrict access. It was intended to show what had been provided and to whom.
+
+Aamir helped prepare a short guide for the families. It explained how to locate an entry, how to request a certified extract, and where to submit a compensation review. It also explained that the register was not a final determination. The guide used examples from fictionalised entries, not real household details.
+
+Zubeida visited the archive again with a neighbour. The neighbour had a receipt that appeared to match one of the blue-triangle entries. The parcel number was the same, but the name was different. The archive searched the index and found a similar name under a different spelling. The two families had lived in the same block. The entry might be a duplicate or a case in which one household had been split into two records.
+
+The archive did not decide which. It created a new request and asked the land office to verify the household mapping.
+
+The neighbour said that she had already been told by three officers that the matter was closed. Aamir said that the new catalogue at least gave her a reference number.
+
+The woman asked whether a reference number would bring back the money.
+
+"No," Aamir said. "But it means someone has to look at the right file."
+
+The exchange was recorded in the public meeting minutes.
+
+Meera Bhasin attended one of the archive sessions. She said that the new process reminded her of how the office should have worked when the register was first transferred. Every movement had a receipt. Every correction had a source. A temporary hold had an expected return date. She said that the archive had relied too much on the memory of the clerks.
+
+Nandita agreed. She said that an archive could not depend on people remembering where a document had gone.
+
+The director asked whether the new procedures were too complicated for a small office.
+
+Meera said that the process could be made simple. The important part was that every transfer had to leave a trace.
+
+The archive added the new procedure to its staff handbook. The first test was a box of property maps being sent to the land office. The receiving clerk signed the date and the box number. The return date was entered. When the box came back, the archive checked the contents before closing the transfer.
+
+The process worked.
+
+The success did not undo the past, but it made the lesson practical.
+
+The public catalogue also created a new problem. Some researchers wanted to use the register as proof of a wider fraud. The archive could not prevent people from drawing conclusions, but it could make sure they saw the limits. Each page was linked to the related map and the available payment record. The catalogue showed whether the supporting voucher had been found. If it had not, the entry remained marked unresolved.
+
+A journalist asked whether the archive was protecting officials by refusing to publish a total amount of missing compensation.
+
+The director said that no reliable total could be calculated from the surviving records. Adding the differences would mix confirmed corrections, disputed payments, and missing documents. It would produce a number that looked authoritative but was not.
+
+The journalist said the public wanted a number.
+
+The director replied that the public deserved a correct one.
+
+Ira supported the decision. She had seen how a false measurement could become a permanent line on a plan. A false total could do the same in a public report. Once printed, it would be difficult to correct.
+
+The archive's annual report described the recovered register and the ongoing reconciliation. It did not call the document proof of corruption. It said that the entries had identified several discrepancies requiring review and that the affected families had been given access to certified extracts.
+
+The River Register was no longer hidden in the map chest.
+
+It had become a working public record again.
+
+Some families received answers. Others received a notice that more documents were needed. A few received a letter saying that the supporting records could not be located. The process did not promise a happy ending. It promised that the unanswered entries would not disappear without explanation.
+
+Zubeida told Ira that her husband would have wanted to see the catalogue. He had spent years keeping the receipt because he believed that a paper could still be useful. Now the paper had a place in a larger record.
+
+"Do you think the city will pay?" Ira asked.
+
+"I do not know," Zubeida said. "But at least they have read the paper."
+
+That was not justice in the full sense. It was a beginning that could be checked.
+
+
 
 ---
 
