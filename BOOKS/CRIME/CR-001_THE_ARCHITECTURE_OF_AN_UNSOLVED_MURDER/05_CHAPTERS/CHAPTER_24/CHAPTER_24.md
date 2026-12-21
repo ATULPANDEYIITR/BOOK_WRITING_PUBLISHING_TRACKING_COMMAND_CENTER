@@ -463,6 +463,69 @@ The case was no longer a question of whether Bedi knew the building. He did.
 The question was what he had done in it, and what could be established beyond his own account.
 
 
+The prosecutor asked Bedi to provide a full account of his movements at Kesar House during the week of Dev's death. Bedi's lawyer requested that the questions be supplied in writing. The prosecutor agreed to provide the topics, but not the exact questions.
+
+Bedi's formal interview took place at the district office. Samar attended with another investigator. The interview was recorded in accordance with the applicable procedure. Bedi was accompanied by counsel. He was asked to confirm his identity and whether he understood why he had been called.
+
+The first topic was the River Register. Bedi said that he had received a bundle for technical review. He did not remember the date. He said that the maps contained inconsistent parcel numbers and that he had asked the archive to keep the originals together until the review was complete.
+
+The investigator asked whether he had returned the bundle.
+
+Bedi said he believed it had been returned to the archive. He could not identify the transfer number or the receiving officer. He said that several files had moved during the archive's relocation and that the department had not kept a complete record.
+
+The second topic was the service passage. Bedi said that the records-return opening had been closed during the renovation. He said the panel was installed because the old mechanism was unsafe and no longer needed. He did not remember whether the panel had been removed after the renovation. He said the engineering office had treated the work as complete.
+
+The investigator asked whether he had personally inspected the closure.
+
+Bedi said that he had visited Kesar House during the work but did not recall inspecting the panel. He said the completion certificate should have been in the file.
+
+The third topic was Farid's drawing. Bedi said Farid had prepared the official plan at the engineering office's request. He said he did not remember seeing the later working section. When shown the document, he said it appeared to be a technical note rather than an approved plan.
+
+The investigator asked why Farid had written that the passage remained accessible.
+
+Bedi said he could not explain Farid's wording. He said the panel was closed as part of the renovation and that the engineer's office had no reason to leave it open.
+
+The fourth topic was Dev Malik. Bedi said he had met Dev several times during the weeks before the death. The conversations concerned the compensation schedule and the missing maps. He said Dev had become suspicious of ordinary differences in the records and had accused the engineering department of withholding information.
+
+The investigator asked whether he had met Dev on the night of the death.
+
+Bedi said he could not remember the exact night. He had visited Kesar House frequently during that period. He did not remember entering Room Seventeen after office hours.
+
+The investigator asked whether he had used the rear stair or side gate.
+
+Bedi said he had used the rear stair on previous visits because it was closer to the engineering store. He did not remember using it on the night in question.
+
+The fifth topic was Farid's account of seeing Bedi leave after the police arrived. Bedi said the statement was untrue. He said he had been at the building after the police arrived only to provide technical information and that he had left through the front entrance.
+
+The investigator asked whether he could confirm the time.
+
+Bedi said he could not.
+
+The interview lasted several hours. Bedi answered some questions directly and others with uncertainty. His lawyer objected when the investigator asked whether the engineer had threatened Farid. The objection was recorded. The interviewer clarified that he was asking whether Bedi had told Farid to consider the effect on his family.
+
+Bedi said he had reminded Farid of the department's procedures. He denied making a threat.
+
+At the end, Bedi was asked whether he wished to add anything. He said that he had served the city for decades and that his work should not be judged through the mistakes of an archive. He said that Dev's death had been tragic and that he had no role in it.
+
+The statement was signed after review. Bedi's lawyer requested a copy.
+
+The interview did not resolve the contradictions. It established what Bedi remembered and what he denied. It also confirmed that he had been involved in the technical review of the River Register and the closure work at Kesar House.
+
+Samar compared the answers with the transfer form, the work order, and the witness statements. Some details were consistent. Others remained uncorroborated. The absence of a completion certificate meant that the closure could not be independently verified. The absence of a receiving receipt meant that the register's return could not be established.
+
+Ira asked whether the interview made Bedi more suspicious.
+
+Samar said that suspicion was not a formal finding. The interview made the document trail clearer. It did not produce direct evidence of the killing.
+
+The prosecutor asked for a follow-up search of the engineering records and the contractor's accounts. Bedi's office would be asked to provide any surviving correspondence about the River Register. The former contractor's family would be asked whether it held a copy of the completion certificate.
+
+The inquiry continued.
+
+Bedi had now given a formal account.
+
+The account did not answer every question.
+
+
 
 ---
 
