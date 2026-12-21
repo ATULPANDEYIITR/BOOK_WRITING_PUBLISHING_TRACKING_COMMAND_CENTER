@@ -1,757 +1,384 @@
-# Chapter Plan: Money Trails Behind Criminal Enterprises
+# Money Trails Behind Criminal Enterprises: Definitive Chapter Plan
 
-**Book ID:** CR-006
-**Category:** Crime
-**Planned chapters:** 44
+**Book ID:** CR-006  
+**Author:** Atul Pandey  
+**Category:** Crime / research-led nonfiction  
+**Planned chapters:** 44  
+**Minimum main-text length:** 150,000 words  
+**Working main-text target:** 165,000 words  
+**Minimum print-interior length:** 500 pages  
+**Working page target:** 525 pages  
+**Status:** Outline architecture; manuscript drafting not yet complete
 
----
+## Book proposition
 
-## Planned chapters
+**Subtitle:** Illicit finance, financial intelligence, asset recovery, and public accountability.
 
-### Chapter 1: Foundations of Criminal Investigation
+**Central thesis:** The financial dimension of organised crime is not merely a technical compliance problem. It is a question of institutions, beneficial ownership, gatekeeper accountability, evidential standards, international cooperation, and the protection of due process and financial privacy.
 
-**File:** `05_CHAPTERS/CHAPTER_01/CHAPTER_01.md`
+The book is designed as an original, evidence-led synthesis. It will distinguish public facts, allegations, adjudicated findings, research interpretations, and the author's analysis. It will not reproduce operational instructions that facilitate offending or evasion.
 
-**Central subject:** Foundations of Criminal Investigation
+## Research questions
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+1. What concepts and definitions are needed to describe the subject accurately across jurisdictions?
+2. Which institutions, incentives, networks, technologies, and social conditions shape the issue?
+3. What reliable evidence supports the major claims, and where are the important gaps or disagreements?
+4. Who experiences harm, how is that harm measured, and whose experiences are missing from official data?
+5. Which legal, institutional, community, and preventive responses have evidence of effectiveness, and what safeguards are necessary?
+6. How should the analysis change when the evidence is uncertain, outdated, geographically narrow, or contested?
 
-**Expected contribution:**
-Explain how foundations of criminal investigation contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+## Architecture and word allocation
 
----
+| Requirement | Value |
+|---|---:|
+| Planned chapters | 44 |
+| Main-text minimum | 150,000 words |
+| Main-text target | 165,000 words |
+| Average target per chapter | 3,750 words |
+| Print-interior minimum | 500 measured PDF pages |
+| Print-interior target | 525 pages |
 
-### Chapter 2: Crime Patterns
+The chapter allocations below sum to exactly 165,000 planned main-text words. They are planning targets, not achieved counts. The final manuscript must independently pass the 150,000-word and 500-page gates.
 
-**File:** `05_CHAPTERS/CHAPTER_02/CHAPTER_02.md`
+## Part I: Illicit finance and financial systems
 
-**Central subject:** Crime Patterns
+### Chapter 01: Illicit Finance as Political Economy
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime patterns contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 02: Proceeds of Crime and Financial Intelligence
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 3: Criminal Networks
+### Chapter 03: Financial Systems: Legitimate Value and Abuse
 
-**File:** `05_CHAPTERS/CHAPTER_03/CHAPTER_03.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Networks
+### Chapter 04: Typologies, Stages, and Limits of the Laundering Model
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal networks contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 05: Cash Economies and Informal Value Transfer
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 4: Organized Crime
+### Chapter 06: Banks, Payments, and Financial Intermediaries
 
-**File:** `05_CHAPTERS/CHAPTER_04/CHAPTER_04.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Organized Crime
+### Chapter 07: Professional Enablers and Gatekeepers
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how organized crime contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 08: Corporate Vehicles and Beneficial Ownership
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 5: Criminal Markets
+### Chapter 09: Trusts and Legal Arrangements
 
-**File:** `05_CHAPTERS/CHAPTER_05/CHAPTER_05.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Markets
+### Chapter 10: Trade-Based Money Laundering: Detection and Policy Perspectives
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal markets contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 11: Real Estate and Property Markets
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 6: Criminal Intelligence
 
-**File:** `05_CHAPTERS/CHAPTER_06/CHAPTER_06.md`
+## Part II: Financial intelligence, gatekeepers, and evidence
 
-**Central subject:** Criminal Intelligence
+### Chapter 12: High-Value Goods and Art Markets
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal intelligence contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 13: Procurement, Public Contracts, and Corruption
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 7: Investigation
+### Chapter 14: Tax Crime and Cross-Border Illicit Flows
 
-**File:** `05_CHAPTERS/CHAPTER_07/CHAPTER_07.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Investigation
+### Chapter 15: Fraud, Cybercrime, and Proceeds
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how investigation contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 16: Human Trafficking and Exploitative Revenue
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 8: Evidence
+### Chapter 17: Drug Markets and Financial Harm
 
-**File:** `05_CHAPTERS/CHAPTER_08/CHAPTER_08.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Evidence
+### Chapter 18: Environmental Crime and Illicit Profits
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how evidence contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 19: Bribery and Political Corruption
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 9: Crime Scenes
+### Chapter 20: Digital Assets and Virtual Asset Service Providers
 
-**File:** `05_CHAPTERS/CHAPTER_09/CHAPTER_09.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Crime Scenes
+### Chapter 21: Payment Innovation and Financial Inclusion
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime scenes contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 22: Financial Secrecy and Transparency
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 10: Forensic Science
 
-**File:** `05_CHAPTERS/CHAPTER_10/CHAPTER_10.md`
+## Part III: Asset recovery, law, and institutional safeguards
 
-**Central subject:** Forensic Science
+### Chapter 23: Beneficial Ownership Data and Registry Design
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how forensic science contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 24: Customer Due Diligence and Risk Governance
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 11: Digital Evidence
+### Chapter 25: Suspicious Transaction Reporting and Its Limits
 
-**File:** `05_CHAPTERS/CHAPTER_11/CHAPTER_11.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Digital Evidence
+### Chapter 26: Financial Intelligence Units and Information Use
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how digital evidence contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 27: Data Analytics, False Positives, and Bias
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 12: Financial Investigation
+### Chapter 28: Forensic Accounting and Evidential Reasoning
 
-**File:** `05_CHAPTERS/CHAPTER_12/CHAPTER_12.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Financial Investigation
+### Chapter 29: Asset Tracing: Legal and Evidential Foundations
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how financial investigation contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 30: Freezing, Seizure, and Confiscation Frameworks
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 13: Money Trails
+### Chapter 31: Non-Conviction-Based Forfeiture: Comparative Safeguards
 
-**File:** `05_CHAPTERS/CHAPTER_13/CHAPTER_13.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Money Trails
+### Chapter 32: International Cooperation and Mutual Legal Assistance
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how money trails contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 33: Recovery of Stolen Assets
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 14: Cybercrime
 
-**File:** `05_CHAPTERS/CHAPTER_14/CHAPTER_14.md`
+## Part IV: Comparative cases, reform, and future risks
 
-**Central subject:** Cybercrime
+### Chapter 34: Sanctions, Proliferation, and Illicit Finance: Scope Boundaries
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how cybercrime contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 35: Professional Ethics and Legal Privilege
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 15: Criminal Psychology
+### Chapter 36: Human Rights, Due Process, and Financial Privacy
 
-**File:** `05_CHAPTERS/CHAPTER_15/CHAPTER_15.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Psychology
+### Chapter 37: Financial Investigations in India
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal psychology contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 38: Comparative Global Regulatory Systems
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 16: Serial Offending
+### Chapter 39: Institutional Effectiveness and Evaluation
 
-**File:** `05_CHAPTERS/CHAPTER_16/CHAPTER_16.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Serial Offending
+### Chapter 40: Case Studies in Financial Disruption
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how serial offending contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 41: Research Methods and Typology Limitations
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 17: Violent Crime
+### Chapter 42: Emerging Financial Technologies and Risks
 
-**File:** `05_CHAPTERS/CHAPTER_17/CHAPTER_17.md`
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Violent Crime
+### Chapter 43: Policy Reform and Systemic Resilience
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how violent crime contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+### Chapter 44: Synthesis and Future Research
 
----
+**Planned main-text allocation:** 3,750 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Money Trails Behind Criminal Enterprises*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 18: Property Crime
+## Cross-chapter analytical requirements
 
-**File:** `05_CHAPTERS/CHAPTER_18/CHAPTER_18.md`
+- Maintain a consistent set of definitions and explain changes in terminology across jurisdictions.
+- Avoid repeating broad background material in every chapter. Use cross-references and develop a distinct argument in each chapter.
+- Link each material claim to a traceable source and record date, jurisdiction, method, and limitations.
+- Use case studies only where the evidence is sufficiently documented and the example illuminates a defined analytical question.
+- Distinguish descriptive association from causal explanation and avoid unsupported prediction.
+- Include counterarguments, competing explanations, null findings, and research gaps where relevant.
+- Keep discussion of criminal methods non-operational. Emphasise harm, prevention, accountability, and lawful response.
 
-**Central subject:** Property Crime
+## Required chapter deliverables
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+Every chapter file must contain the approved title, purpose, key question, detailed section outline, evidence map, case-study decision, proposed tables or figures, counterarguments, limitations, complete manuscript prose, references, and measured chapter word count. The existing generic chapter file is a drafting scaffold only and is not a completed chapter.
 
-**Expected contribution:**
-Explain how property crime contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
+## Required book matter
 
----
+The final book must include title and copyright pages, dedication and acknowledgements where appropriate, contents, lists of tables and figures, preface, introduction, structured parts and chapters, final synthesis, glossary, complete bibliography, relevant appendices, and index. Figures must be original or appropriately licensed and fully credited.
 
-### Chapter 19: Drug Markets
+## Print build and completion gate
 
-**File:** `05_CHAPTERS/CHAPTER_19/CHAPTER_19.md`
+The final print interior must be typeset to the approved trim size and show a visible page number on every interior page. The build report must count main-text words separately from front matter and back matter and report the exact PDF page count. Release is blocked below 150,000 main-text words or 500 rendered pages, and also blocked by incomplete citation, rights, legal, editorial, proofreading, or prepress checks.
 
-**Central subject:** Drug Markets
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how drug markets contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 20: Human Trafficking
-
-**File:** `05_CHAPTERS/CHAPTER_20/CHAPTER_20.md`
-
-**Central subject:** Human Trafficking
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how human trafficking contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 21: Corruption
-
-**File:** `05_CHAPTERS/CHAPTER_21/CHAPTER_21.md`
-
-**Central subject:** Corruption
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how corruption contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 22: Criminal Organizations
-
-**File:** `05_CHAPTERS/CHAPTER_22/CHAPTER_22.md`
-
-**Central subject:** Criminal Organizations
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal organizations contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 23: Investigative Technology
-
-**File:** `05_CHAPTERS/CHAPTER_23/CHAPTER_23.md`
-
-**Central subject:** Investigative Technology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how investigative technology contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 24: Surveillance and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_24/CHAPTER_24.md`
-
-**Central subject:** Surveillance and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how surveillance and evidence contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 25: Intelligence Analysis
-
-**File:** `05_CHAPTERS/CHAPTER_25/CHAPTER_25.md`
-
-**Central subject:** Intelligence Analysis
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how intelligence analysis contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 26: Interagency Cooperation
-
-**File:** `05_CHAPTERS/CHAPTER_26/CHAPTER_26.md`
-
-**Central subject:** Interagency Cooperation
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how interagency cooperation contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 27: International Crime
-
-**File:** `05_CHAPTERS/CHAPTER_27/CHAPTER_27.md`
-
-**Central subject:** International Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how international crime contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 28: Criminal Justice
-
-**File:** `05_CHAPTERS/CHAPTER_28/CHAPTER_28.md`
-
-**Central subject:** Criminal Justice
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal justice contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 29: Prosecution
-
-**File:** `05_CHAPTERS/CHAPTER_29/CHAPTER_29.md`
-
-**Central subject:** Prosecution
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how prosecution contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 30: Courts and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_30/CHAPTER_30.md`
-
-**Central subject:** Courts and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how courts and evidence contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 31: Victimology
-
-**File:** `05_CHAPTERS/CHAPTER_31/CHAPTER_31.md`
-
-**Central subject:** Victimology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how victimology contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 32: Crime Prevention
-
-**File:** `05_CHAPTERS/CHAPTER_32/CHAPTER_32.md`
-
-**Central subject:** Crime Prevention
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how crime prevention contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 33: Policing Responses
-
-**File:** `05_CHAPTERS/CHAPTER_33/CHAPTER_33.md`
-
-**Central subject:** Policing Responses
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how policing responses contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 34: Emerging Criminal Threats
-
-**File:** `05_CHAPTERS/CHAPTER_34/CHAPTER_34.md`
-
-**Central subject:** Emerging Criminal Threats
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how emerging criminal threats contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 35: Research Methods
-
-**File:** `05_CHAPTERS/CHAPTER_35/CHAPTER_35.md`
-
-**Central subject:** Research Methods
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how research methods contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 36: Conclusion
-
-**File:** `05_CHAPTERS/CHAPTER_36/CHAPTER_36.md`
-
-**Central subject:** Conclusion
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how conclusion contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 37: Specialized Study 37
-
-**File:** `05_CHAPTERS/CHAPTER_37/CHAPTER_37.md`
-
-**Central subject:** Specialized Study 37
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how specialized study 37 contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 38: Specialized Study 38
-
-**File:** `05_CHAPTERS/CHAPTER_38/CHAPTER_38.md`
-
-**Central subject:** Specialized Study 38
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how specialized study 38 contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 39: Specialized Study 39
-
-**File:** `05_CHAPTERS/CHAPTER_39/CHAPTER_39.md`
-
-**Central subject:** Specialized Study 39
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how specialized study 39 contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 40: Specialized Study 40
-
-**File:** `05_CHAPTERS/CHAPTER_40/CHAPTER_40.md`
-
-**Central subject:** Specialized Study 40
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how specialized study 40 contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 41: Specialized Study 41
-
-**File:** `05_CHAPTERS/CHAPTER_41/CHAPTER_41.md`
-
-**Central subject:** Specialized Study 41
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how specialized study 41 contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 42: Specialized Study 42
-
-**File:** `05_CHAPTERS/CHAPTER_42/CHAPTER_42.md`
-
-**Central subject:** Specialized Study 42
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how specialized study 42 contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 43: Specialized Study 43
-
-**File:** `05_CHAPTERS/CHAPTER_43/CHAPTER_43.md`
-
-**Central subject:** Specialized Study 43
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how specialized study 43 contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
-
-### Chapter 44: Specialized Study 44
-
-**File:** `05_CHAPTERS/CHAPTER_44/CHAPTER_44.md`
-
-**Central subject:** Specialized Study 44
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how specialized study 44 contributes to the central subject of *Money Trails Behind Criminal Enterprises*.
-
----
+**Plan status:** Structure defined; full research, chapter drafting, editing, and print production remain outstanding.

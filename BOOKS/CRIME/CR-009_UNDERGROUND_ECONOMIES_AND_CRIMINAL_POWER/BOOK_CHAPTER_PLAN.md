@@ -1,468 +1,265 @@
-# Chapter Plan: Underground Economies and Criminal Power
+# Underground Economies and Criminal Power: Definitive Chapter Plan
 
-**Book ID:** CR-009
-**Category:** Crime
-**Planned chapters:** 27
+**Book ID:** CR-009  
+**Author:** Atul Pandey  
+**Category:** Crime / research-led nonfiction  
+**Planned chapters:** 27  
+**Minimum main-text length:** 150,000 words  
+**Working main-text target:** 165,000 words  
+**Minimum print-interior length:** 500 pages  
+**Working page target:** 525 pages  
+**Status:** Outline architecture; manuscript drafting not yet complete
 
----
+## Book proposition
 
-## Planned chapters
+**Subtitle:** Political economy, informal institutions, coercion, and social resilience.
 
-### Chapter 1: Foundations of Criminal Investigation
+**Central thesis:** Underground economies cannot be understood as markets operating outside society. They are connected to formal institutions, local governance, labour relations, corruption, inequality, and the distribution of coercive power. Sustainable responses address these structural conditions while protecting communities.
 
-**File:** `05_CHAPTERS/CHAPTER_01/CHAPTER_01.md`
+The book is designed as an original, evidence-led synthesis. It will distinguish public facts, allegations, adjudicated findings, research interpretations, and the author's analysis. It will not reproduce operational instructions that facilitate offending or evasion.
 
-**Central subject:** Foundations of Criminal Investigation
+## Research questions
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+1. What concepts and definitions are needed to describe the subject accurately across jurisdictions?
+2. Which institutions, incentives, networks, technologies, and social conditions shape the issue?
+3. What reliable evidence supports the major claims, and where are the important gaps or disagreements?
+4. Who experiences harm, how is that harm measured, and whose experiences are missing from official data?
+5. Which legal, institutional, community, and preventive responses have evidence of effectiveness, and what safeguards are necessary?
+6. How should the analysis change when the evidence is uncertain, outdated, geographically narrow, or contested?
 
-**Expected contribution:**
-Explain how foundations of criminal investigation contributes to the central subject of *Underground Economies and Criminal Power*.
+## Architecture and word allocation
 
----
+| Requirement | Value |
+|---|---:|
+| Planned chapters | 27 |
+| Main-text minimum | 150,000 words |
+| Main-text target | 165,000 words |
+| Average target per chapter | 6,111 words |
+| Print-interior minimum | 500 measured PDF pages |
+| Print-interior target | 525 pages |
 
-### Chapter 2: Crime Patterns
+The chapter allocations below sum to exactly 165,000 planned main-text words. They are planning targets, not achieved counts. The final manuscript must independently pass the 150,000-word and 500-page gates.
 
-**File:** `05_CHAPTERS/CHAPTER_02/CHAPTER_02.md`
+## Part I: Concepts, institutions, and political economy
 
-**Central subject:** Crime Patterns
+### Chapter 01: Understanding Underground Economies
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 6,112 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime patterns contributes to the central subject of *Underground Economies and Criminal Power*.
+### Chapter 02: Formal, Informal, and Illicit Economic Activity
 
----
+**Planned main-text allocation:** 6,112 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 3: Criminal Networks
+### Chapter 03: Institutions, Rules, and Market Governance
 
-**File:** `05_CHAPTERS/CHAPTER_03/CHAPTER_03.md`
+**Planned main-text allocation:** 6,112 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Networks
+### Chapter 04: Political Economy of Criminal Power
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal networks contributes to the central subject of *Underground Economies and Criminal Power*.
+### Chapter 05: State Capacity, Legitimacy, and Control
 
----
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 4: Organized Crime
+### Chapter 06: Corruption, Patronage, and Institutional Capture
 
-**File:** `05_CHAPTERS/CHAPTER_04/CHAPTER_04.md`
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Organized Crime
+### Chapter 07: Coercion, Protection, and Local Authority
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how organized crime contributes to the central subject of *Underground Economies and Criminal Power*.
 
----
+## Part II: Markets, coercion, and unequal social effects
 
-### Chapter 5: Criminal Markets
+### Chapter 08: Labour Markets, Exploitation, and Dependency
 
-**File:** `05_CHAPTERS/CHAPTER_05/CHAPTER_05.md`
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Markets
+### Chapter 09: Trafficking, Smuggling, and Human Harm
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal markets contributes to the central subject of *Underground Economies and Criminal Power*.
+### Chapter 10: Drug Markets and Public Health
 
----
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 6: Criminal Intelligence
+### Chapter 11: Environmental Crime and Resource Extraction
 
-**File:** `05_CHAPTERS/CHAPTER_06/CHAPTER_06.md`
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Intelligence
+### Chapter 12: Wildlife and Cultural Property Markets
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal intelligence contributes to the central subject of *Underground Economies and Criminal Power*.
+### Chapter 13: Counterfeit Goods and Consumer Harm
 
----
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 7: Investigation
+### Chapter 14: Digital Markets and Data Commodification
 
-**File:** `05_CHAPTERS/CHAPTER_07/CHAPTER_07.md`
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Investigation
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+## Part III: Comparative evidence and community resilience
 
-**Expected contribution:**
-Explain how investigation contributes to the central subject of *Underground Economies and Criminal Power*.
+### Chapter 15: Financial Secrecy and Illicit Capital
 
----
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 8: Evidence
+### Chapter 16: Territorial Influence and Urban Governance
 
-**File:** `05_CHAPTERS/CHAPTER_08/CHAPTER_08.md`
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Evidence
+### Chapter 17: Conflict, Violence, and Political Settlements
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how evidence contributes to the central subject of *Underground Economies and Criminal Power*.
+### Chapter 18: Gender, Inequality, and Vulnerable Groups
 
----
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 9: Crime Scenes
+### Chapter 19: Community Resilience and Resistance
 
-**File:** `05_CHAPTERS/CHAPTER_09/CHAPTER_09.md`
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Crime Scenes
+### Chapter 20: Measuring Hidden Economic Activity
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime scenes contributes to the central subject of *Underground Economies and Criminal Power*.
+### Chapter 21: Comparative Regional Cases
 
----
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 10: Forensic Science
 
-**File:** `05_CHAPTERS/CHAPTER_10/CHAPTER_10.md`
+## Part IV: Policy, reform, and research agenda
 
-**Central subject:** Forensic Science
+### Chapter 22: South Asian Political-Economic Contexts
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how forensic science contributes to the central subject of *Underground Economies and Criminal Power*.
+### Chapter 23: Policy Design and Unintended Consequences
 
----
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 11: Digital Evidence
+### Chapter 24: Disruption, Prevention, and Institutional Reform
 
-**File:** `05_CHAPTERS/CHAPTER_11/CHAPTER_11.md`
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Digital Evidence
+### Chapter 25: Global Cooperation and Market Adaptation
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how digital evidence contributes to the central subject of *Underground Economies and Criminal Power*.
+### Chapter 26: Research Methods and Ethical Fieldwork
 
----
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 12: Financial Investigation
+### Chapter 27: Synthesis: Power, Markets, and Social Change
 
-**File:** `05_CHAPTERS/CHAPTER_12/CHAPTER_12.md`
+**Planned main-text allocation:** 6,111 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Underground Economies and Criminal Power*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Financial Investigation
+## Cross-chapter analytical requirements
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+- Maintain a consistent set of definitions and explain changes in terminology across jurisdictions.
+- Avoid repeating broad background material in every chapter. Use cross-references and develop a distinct argument in each chapter.
+- Link each material claim to a traceable source and record date, jurisdiction, method, and limitations.
+- Use case studies only where the evidence is sufficiently documented and the example illuminates a defined analytical question.
+- Distinguish descriptive association from causal explanation and avoid unsupported prediction.
+- Include counterarguments, competing explanations, null findings, and research gaps where relevant.
+- Keep discussion of criminal methods non-operational. Emphasise harm, prevention, accountability, and lawful response.
 
-**Expected contribution:**
-Explain how financial investigation contributes to the central subject of *Underground Economies and Criminal Power*.
+## Required chapter deliverables
 
----
+Every chapter file must contain the approved title, purpose, key question, detailed section outline, evidence map, case-study decision, proposed tables or figures, counterarguments, limitations, complete manuscript prose, references, and measured chapter word count. The existing generic chapter file is a drafting scaffold only and is not a completed chapter.
 
-### Chapter 13: Money Trails
+## Required book matter
 
-**File:** `05_CHAPTERS/CHAPTER_13/CHAPTER_13.md`
+The final book must include title and copyright pages, dedication and acknowledgements where appropriate, contents, lists of tables and figures, preface, introduction, structured parts and chapters, final synthesis, glossary, complete bibliography, relevant appendices, and index. Figures must be original or appropriately licensed and fully credited.
 
-**Central subject:** Money Trails
+## Print build and completion gate
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+The final print interior must be typeset to the approved trim size and show a visible page number on every interior page. The build report must count main-text words separately from front matter and back matter and report the exact PDF page count. Release is blocked below 150,000 main-text words or 500 rendered pages, and also blocked by incomplete citation, rights, legal, editorial, proofreading, or prepress checks.
 
-**Expected contribution:**
-Explain how money trails contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 14: Cybercrime
-
-**File:** `05_CHAPTERS/CHAPTER_14/CHAPTER_14.md`
-
-**Central subject:** Cybercrime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how cybercrime contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 15: Criminal Psychology
-
-**File:** `05_CHAPTERS/CHAPTER_15/CHAPTER_15.md`
-
-**Central subject:** Criminal Psychology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal psychology contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 16: Serial Offending
-
-**File:** `05_CHAPTERS/CHAPTER_16/CHAPTER_16.md`
-
-**Central subject:** Serial Offending
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how serial offending contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 17: Violent Crime
-
-**File:** `05_CHAPTERS/CHAPTER_17/CHAPTER_17.md`
-
-**Central subject:** Violent Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how violent crime contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 18: Property Crime
-
-**File:** `05_CHAPTERS/CHAPTER_18/CHAPTER_18.md`
-
-**Central subject:** Property Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how property crime contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 19: Drug Markets
-
-**File:** `05_CHAPTERS/CHAPTER_19/CHAPTER_19.md`
-
-**Central subject:** Drug Markets
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how drug markets contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 20: Human Trafficking
-
-**File:** `05_CHAPTERS/CHAPTER_20/CHAPTER_20.md`
-
-**Central subject:** Human Trafficking
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how human trafficking contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 21: Corruption
-
-**File:** `05_CHAPTERS/CHAPTER_21/CHAPTER_21.md`
-
-**Central subject:** Corruption
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how corruption contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 22: Criminal Organizations
-
-**File:** `05_CHAPTERS/CHAPTER_22/CHAPTER_22.md`
-
-**Central subject:** Criminal Organizations
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal organizations contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 23: Investigative Technology
-
-**File:** `05_CHAPTERS/CHAPTER_23/CHAPTER_23.md`
-
-**Central subject:** Investigative Technology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how investigative technology contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 24: Surveillance and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_24/CHAPTER_24.md`
-
-**Central subject:** Surveillance and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how surveillance and evidence contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 25: Intelligence Analysis
-
-**File:** `05_CHAPTERS/CHAPTER_25/CHAPTER_25.md`
-
-**Central subject:** Intelligence Analysis
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how intelligence analysis contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 26: Interagency Cooperation
-
-**File:** `05_CHAPTERS/CHAPTER_26/CHAPTER_26.md`
-
-**Central subject:** Interagency Cooperation
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how interagency cooperation contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
-
-### Chapter 27: International Crime
-
-**File:** `05_CHAPTERS/CHAPTER_27/CHAPTER_27.md`
-
-**Central subject:** International Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how international crime contributes to the central subject of *Underground Economies and Criminal Power*.
-
----
+**Plan status:** Structure defined; full research, chapter drafting, editing, and print production remain outstanding.

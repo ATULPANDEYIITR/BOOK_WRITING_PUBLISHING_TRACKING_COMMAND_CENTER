@@ -1,536 +1,293 @@
-# Chapter Plan: Modern Policing Against Organized Crime
+# Modern Policing Against Organized Crime: Definitive Chapter Plan
 
-**Book ID:** CR-010
-**Category:** Crime
-**Planned chapters:** 31
+**Book ID:** CR-010  
+**Author:** Atul Pandey  
+**Category:** Crime / research-led nonfiction  
+**Planned chapters:** 31  
+**Minimum main-text length:** 150,000 words  
+**Working main-text target:** 165,000 words  
+**Minimum print-interior length:** 500 pages  
+**Working page target:** 525 pages  
+**Status:** Outline architecture; manuscript drafting not yet complete
 
----
+## Book proposition
 
-## Planned chapters
+**Subtitle:** Intelligence, prevention, institutional capability, and democratic accountability.
 
-### Chapter 1: Foundations of Criminal Investigation
+**Central thesis:** Effective responses to organised crime depend on the quality and legitimacy of institutions, not enforcement intensity alone. Modern policing must integrate intelligence, financial and digital investigation, community trust, international cooperation, oversight, and measurable prevention outcomes.
 
-**File:** `05_CHAPTERS/CHAPTER_01/CHAPTER_01.md`
+The book is designed as an original, evidence-led synthesis. It will distinguish public facts, allegations, adjudicated findings, research interpretations, and the author's analysis. It will not reproduce operational instructions that facilitate offending or evasion.
 
-**Central subject:** Foundations of Criminal Investigation
+## Research questions
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+1. What concepts and definitions are needed to describe the subject accurately across jurisdictions?
+2. Which institutions, incentives, networks, technologies, and social conditions shape the issue?
+3. What reliable evidence supports the major claims, and where are the important gaps or disagreements?
+4. Who experiences harm, how is that harm measured, and whose experiences are missing from official data?
+5. Which legal, institutional, community, and preventive responses have evidence of effectiveness, and what safeguards are necessary?
+6. How should the analysis change when the evidence is uncertain, outdated, geographically narrow, or contested?
 
-**Expected contribution:**
-Explain how foundations of criminal investigation contributes to the central subject of *Modern Policing Against Organized Crime*.
+## Architecture and word allocation
 
----
+| Requirement | Value |
+|---|---:|
+| Planned chapters | 31 |
+| Main-text minimum | 150,000 words |
+| Main-text target | 165,000 words |
+| Average target per chapter | 5,323 words |
+| Print-interior minimum | 500 measured PDF pages |
+| Print-interior target | 525 pages |
 
-### Chapter 2: Crime Patterns
+The chapter allocations below sum to exactly 165,000 planned main-text words. They are planning targets, not achieved counts. The final manuscript must independently pass the 150,000-word and 500-page gates.
 
-**File:** `05_CHAPTERS/CHAPTER_02/CHAPTER_02.md`
+## Part I: Threat assessment and strategic foundations
 
-**Central subject:** Crime Patterns
+### Chapter 01: Rethinking Organized Crime for Modern Policing
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime patterns contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 02: Threat Assessment and Strategic Prioritisation
 
----
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 3: Criminal Networks
+### Chapter 03: Intelligence-Led and Problem-Oriented Policing
 
-**File:** `05_CHAPTERS/CHAPTER_03/CHAPTER_03.md`
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Networks
+### Chapter 04: Financial Investigation and Asset Recovery
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal networks contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 05: Digital Investigations and Evidence Integrity
 
----
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 4: Organized Crime
+### Chapter 06: Interagency Collaboration and Information Sharing
 
-**File:** `05_CHAPTERS/CHAPTER_04/CHAPTER_04.md`
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Organized Crime
+### Chapter 07: International Cooperation and Mutual Legal Assistance
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how organized crime contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 08: Community-Based Prevention and Trust
 
----
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 5: Criminal Markets
 
-**File:** `05_CHAPTERS/CHAPTER_05/CHAPTER_05.md`
+## Part II: Investigative capability and cooperation
 
-**Central subject:** Criminal Markets
+### Chapter 09: Witness Protection and Victim-Centred Practice
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal markets contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 10: Investigative Interviewing and Evidence Quality
 
----
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 6: Criminal Intelligence
+### Chapter 11: Forensic Science and Expert Evidence
 
-**File:** `05_CHAPTERS/CHAPTER_06/CHAPTER_06.md`
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Intelligence
+### Chapter 12: Corruption Prevention and Internal Integrity
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal intelligence contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 13: Accountability, Oversight, and Human Rights
 
----
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 7: Investigation
+### Chapter 14: Data Governance, Privacy, and Proportionality
 
-**File:** `05_CHAPTERS/CHAPTER_07/CHAPTER_07.md`
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Investigation
+### Chapter 15: Surveillance Law and Democratic Safeguards
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how investigation contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 16: Prosecution Partnerships and Case Building
 
----
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 8: Evidence
 
-**File:** `05_CHAPTERS/CHAPTER_08/CHAPTER_08.md`
+## Part III: Legitimacy, accountability, and prevention
 
-**Central subject:** Evidence
+### Chapter 17: Measuring Serious Organised Crime
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how evidence contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 18: Organisational Learning and Investigative Review
 
----
+**Planned main-text allocation:** 5,323 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 9: Crime Scenes
+### Chapter 19: Resource Allocation and Capability Development
 
-**File:** `05_CHAPTERS/CHAPTER_09/CHAPTER_09.md`
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Crime Scenes
+### Chapter 20: Technology Procurement and Evidence Standards
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime scenes contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 21: Policing in Complex and Resource-Constrained Settings
 
----
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 10: Forensic Science
+### Chapter 22: Organised Crime and Local Governance
 
-**File:** `05_CHAPTERS/CHAPTER_10/CHAPTER_10.md`
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Forensic Science
+### Chapter 23: South Asian and Indian Institutional Contexts
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how forensic science contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 24: Comparative International Policing Models
 
----
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 11: Digital Evidence
 
-**File:** `05_CHAPTERS/CHAPTER_11/CHAPTER_11.md`
+## Part IV: Institutional performance and future policing
 
-**Central subject:** Digital Evidence
+### Chapter 25: Public-Private Partnerships and Critical Infrastructure
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how digital evidence contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 26: Cybercrime and Financial Crime Convergence
 
----
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 12: Financial Investigation
+### Chapter 27: Prison, Reintegration, and Desistance
 
-**File:** `05_CHAPTERS/CHAPTER_12/CHAPTER_12.md`
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Financial Investigation
+### Chapter 28: Anti-Corruption Institutions and Regulatory Cooperation
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how financial investigation contributes to the central subject of *Modern Policing Against Organized Crime*.
+### Chapter 29: Evaluating Disruption and Prevention Outcomes
 
----
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 13: Money Trails
+### Chapter 30: Research Methods, Data, and Ethics
 
-**File:** `05_CHAPTERS/CHAPTER_13/CHAPTER_13.md`
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Money Trails
+### Chapter 31: Future Policing and Strategic Resilience
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 5,322 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Modern Policing Against Organized Crime*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how money trails contributes to the central subject of *Modern Policing Against Organized Crime*.
+## Cross-chapter analytical requirements
 
----
+- Maintain a consistent set of definitions and explain changes in terminology across jurisdictions.
+- Avoid repeating broad background material in every chapter. Use cross-references and develop a distinct argument in each chapter.
+- Link each material claim to a traceable source and record date, jurisdiction, method, and limitations.
+- Use case studies only where the evidence is sufficiently documented and the example illuminates a defined analytical question.
+- Distinguish descriptive association from causal explanation and avoid unsupported prediction.
+- Include counterarguments, competing explanations, null findings, and research gaps where relevant.
+- Keep discussion of criminal methods non-operational. Emphasise harm, prevention, accountability, and lawful response.
 
-### Chapter 14: Cybercrime
+## Required chapter deliverables
 
-**File:** `05_CHAPTERS/CHAPTER_14/CHAPTER_14.md`
+Every chapter file must contain the approved title, purpose, key question, detailed section outline, evidence map, case-study decision, proposed tables or figures, counterarguments, limitations, complete manuscript prose, references, and measured chapter word count. The existing generic chapter file is a drafting scaffold only and is not a completed chapter.
 
-**Central subject:** Cybercrime
+## Required book matter
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+The final book must include title and copyright pages, dedication and acknowledgements where appropriate, contents, lists of tables and figures, preface, introduction, structured parts and chapters, final synthesis, glossary, complete bibliography, relevant appendices, and index. Figures must be original or appropriately licensed and fully credited.
 
-**Expected contribution:**
-Explain how cybercrime contributes to the central subject of *Modern Policing Against Organized Crime*.
+## Print build and completion gate
 
----
+The final print interior must be typeset to the approved trim size and show a visible page number on every interior page. The build report must count main-text words separately from front matter and back matter and report the exact PDF page count. Release is blocked below 150,000 main-text words or 500 rendered pages, and also blocked by incomplete citation, rights, legal, editorial, proofreading, or prepress checks.
 
-### Chapter 15: Criminal Psychology
-
-**File:** `05_CHAPTERS/CHAPTER_15/CHAPTER_15.md`
-
-**Central subject:** Criminal Psychology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal psychology contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 16: Serial Offending
-
-**File:** `05_CHAPTERS/CHAPTER_16/CHAPTER_16.md`
-
-**Central subject:** Serial Offending
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how serial offending contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 17: Violent Crime
-
-**File:** `05_CHAPTERS/CHAPTER_17/CHAPTER_17.md`
-
-**Central subject:** Violent Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how violent crime contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 18: Property Crime
-
-**File:** `05_CHAPTERS/CHAPTER_18/CHAPTER_18.md`
-
-**Central subject:** Property Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how property crime contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 19: Drug Markets
-
-**File:** `05_CHAPTERS/CHAPTER_19/CHAPTER_19.md`
-
-**Central subject:** Drug Markets
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how drug markets contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 20: Human Trafficking
-
-**File:** `05_CHAPTERS/CHAPTER_20/CHAPTER_20.md`
-
-**Central subject:** Human Trafficking
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how human trafficking contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 21: Corruption
-
-**File:** `05_CHAPTERS/CHAPTER_21/CHAPTER_21.md`
-
-**Central subject:** Corruption
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how corruption contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 22: Criminal Organizations
-
-**File:** `05_CHAPTERS/CHAPTER_22/CHAPTER_22.md`
-
-**Central subject:** Criminal Organizations
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal organizations contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 23: Investigative Technology
-
-**File:** `05_CHAPTERS/CHAPTER_23/CHAPTER_23.md`
-
-**Central subject:** Investigative Technology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how investigative technology contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 24: Surveillance and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_24/CHAPTER_24.md`
-
-**Central subject:** Surveillance and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how surveillance and evidence contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 25: Intelligence Analysis
-
-**File:** `05_CHAPTERS/CHAPTER_25/CHAPTER_25.md`
-
-**Central subject:** Intelligence Analysis
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how intelligence analysis contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 26: Interagency Cooperation
-
-**File:** `05_CHAPTERS/CHAPTER_26/CHAPTER_26.md`
-
-**Central subject:** Interagency Cooperation
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how interagency cooperation contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 27: International Crime
-
-**File:** `05_CHAPTERS/CHAPTER_27/CHAPTER_27.md`
-
-**Central subject:** International Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how international crime contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 28: Criminal Justice
-
-**File:** `05_CHAPTERS/CHAPTER_28/CHAPTER_28.md`
-
-**Central subject:** Criminal Justice
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal justice contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 29: Prosecution
-
-**File:** `05_CHAPTERS/CHAPTER_29/CHAPTER_29.md`
-
-**Central subject:** Prosecution
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how prosecution contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 30: Courts and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_30/CHAPTER_30.md`
-
-**Central subject:** Courts and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how courts and evidence contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
-
-### Chapter 31: Victimology
-
-**File:** `05_CHAPTERS/CHAPTER_31/CHAPTER_31.md`
-
-**Central subject:** Victimology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how victimology contributes to the central subject of *Modern Policing Against Organized Crime*.
-
----
+**Plan status:** Structure defined; full research, chapter drafting, editing, and print production remain outstanding.

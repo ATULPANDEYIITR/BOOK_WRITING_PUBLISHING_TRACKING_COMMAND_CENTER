@@ -1,587 +1,314 @@
-# Chapter Plan: Criminal Networks Behind Hidden Markets
+# Criminal Networks Behind Hidden Markets: Definitive Chapter Plan
 
-**Book ID:** CR-002
-**Category:** Crime
-**Planned chapters:** 34
+**Book ID:** CR-002  
+**Author:** Atul Pandey  
+**Category:** Crime / research-led nonfiction  
+**Planned chapters:** 34  
+**Minimum main-text length:** 150,000 words  
+**Working main-text target:** 165,000 words  
+**Minimum print-interior length:** 500 pages  
+**Working page target:** 525 pages  
+**Status:** Outline architecture; manuscript drafting not yet complete
 
----
+## Book proposition
 
-## Planned chapters
+**Subtitle:** How illicit exchanges are organised, sustained, measured, and challenged.
 
-### Chapter 1: Foundations of Criminal Investigation
+**Central thesis:** Hidden markets are best understood not as isolated criminal acts but as adaptive social and economic systems embedded in legitimate markets, institutions, communities, and cross-border flows. Their analysis must combine political economy, network research, victim-centred evidence, and accountable prevention.
 
-**File:** `05_CHAPTERS/CHAPTER_01/CHAPTER_01.md`
+The book is designed as an original, evidence-led synthesis. It will distinguish public facts, allegations, adjudicated findings, research interpretations, and the author's analysis. It will not reproduce operational instructions that facilitate offending or evasion.
 
-**Central subject:** Foundations of Criminal Investigation
+## Research questions
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+1. What concepts and definitions are needed to describe the subject accurately across jurisdictions?
+2. Which institutions, incentives, networks, technologies, and social conditions shape the issue?
+3. What reliable evidence supports the major claims, and where are the important gaps or disagreements?
+4. Who experiences harm, how is that harm measured, and whose experiences are missing from official data?
+5. Which legal, institutional, community, and preventive responses have evidence of effectiveness, and what safeguards are necessary?
+6. How should the analysis change when the evidence is uncertain, outdated, geographically narrow, or contested?
 
-**Expected contribution:**
-Explain how foundations of criminal investigation contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+## Architecture and word allocation
 
----
+| Requirement | Value |
+|---|---:|
+| Planned chapters | 34 |
+| Main-text minimum | 150,000 words |
+| Main-text target | 165,000 words |
+| Average target per chapter | 4,853 words |
+| Print-interior minimum | 500 measured PDF pages |
+| Print-interior target | 525 pages |
 
-### Chapter 2: Crime Patterns
+The chapter allocations below sum to exactly 165,000 planned main-text words. They are planning targets, not achieved counts. The final manuscript must independently pass the 150,000-word and 500-page gates.
 
-**File:** `05_CHAPTERS/CHAPTER_02/CHAPTER_02.md`
+## Part I: Concepts and foundations of hidden markets
 
-**Central subject:** Crime Patterns
+### Chapter 01: A Theory of Hidden Markets
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime patterns contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 02: Defining Illicit and Informal Exchange
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 3: Criminal Networks
+### Chapter 03: Why Legal and Criminal Markets Intersect
 
-**File:** `05_CHAPTERS/CHAPTER_03/CHAPTER_03.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Networks
+### Chapter 04: Network Forms and Organisational Structure
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal networks contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 05: Brokers, Facilitators, and Professional Enablers
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 4: Organized Crime
+### Chapter 06: Trust, Reputation, and Informal Governance
 
-**File:** `05_CHAPTERS/CHAPTER_04/CHAPTER_04.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Organized Crime
+### Chapter 07: Market Access, Exclusion, and Coercion
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how organized crime contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 08: Violence, Protection, and Control
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 5: Criminal Markets
+### Chapter 09: Corruption and Institutional Capture
 
-**File:** `05_CHAPTERS/CHAPTER_05/CHAPTER_05.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Markets
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+## Part II: Networks, institutions, and market structures
 
-**Expected contribution:**
-Explain how criminal markets contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 10: Drug Markets and Public Health
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 6: Criminal Intelligence
+### Chapter 11: Trafficking in Persons and Exploitation
 
-**File:** `05_CHAPTERS/CHAPTER_06/CHAPTER_06.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Intelligence
+### Chapter 12: Counterfeit Goods and Intellectual Property
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal intelligence contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 13: Environmental and Wildlife Crime
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 7: Investigation
+### Chapter 14: Cultural Property and Antiquities
 
-**File:** `05_CHAPTERS/CHAPTER_07/CHAPTER_07.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Investigation
+### Chapter 15: Illicit Arms Markets: Social and Regulatory Dimensions
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how investigation contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 16: Cyber-Enabled Illicit Markets
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 8: Evidence
+### Chapter 17: Online Brokerage and Platform Governance
 
-**File:** `05_CHAPTERS/CHAPTER_08/CHAPTER_08.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Evidence
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+## Part III: Human, social, and economic consequences
 
-**Expected contribution:**
-Explain how evidence contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 18: Logistics, Borders, and Commodity Flows
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 9: Crime Scenes
+### Chapter 19: Labour, Migration, and Vulnerability
 
-**File:** `05_CHAPTERS/CHAPTER_09/CHAPTER_09.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Crime Scenes
+### Chapter 20: Gender and Unequal Exposure to Harm
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime scenes contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 21: Communities Living with Illicit Markets
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 10: Forensic Science
+### Chapter 22: State Capacity and Local Political Economies
 
-**File:** `05_CHAPTERS/CHAPTER_10/CHAPTER_10.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Forensic Science
+### Chapter 23: Measuring Hidden Markets and Estimating Harm
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how forensic science contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 24: Data Quality, Bias, and Missingness
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 11: Digital Evidence
+### Chapter 25: Comparative Regional Case Studies
 
-**File:** `05_CHAPTERS/CHAPTER_11/CHAPTER_11.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Digital Evidence
+### Chapter 26: South Asia in Comparative Perspective
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how digital evidence contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
 
----
+## Part IV: Evidence, prevention, and public response
 
-### Chapter 12: Financial Investigation
+### Chapter 27: Global Value Chains and Cross-Border Enforcement
 
-**File:** `05_CHAPTERS/CHAPTER_12/CHAPTER_12.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Financial Investigation
+### Chapter 28: International Legal Cooperation
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how financial investigation contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 29: Disruption, Prevention, and Market Resilience
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 13: Money Trails
+### Chapter 30: Victim-Centred Responses and Safeguards
 
-**File:** `05_CHAPTERS/CHAPTER_13/CHAPTER_13.md`
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Money Trails
+### Chapter 31: Evaluating Policy Outcomes
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how money trails contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+### Chapter 32: Technology and the Changing Market Environment
 
----
+**Planned main-text allocation:** 4,853 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 14: Cybercrime
+### Chapter 33: Methods for Studying Hidden Economies
 
-**File:** `05_CHAPTERS/CHAPTER_14/CHAPTER_14.md`
+**Planned main-text allocation:** 4,852 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Cybercrime
+### Chapter 34: Synthesis and Research Agenda
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,852 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Criminal Networks Behind Hidden Markets*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how cybercrime contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+## Cross-chapter analytical requirements
 
----
+- Maintain a consistent set of definitions and explain changes in terminology across jurisdictions.
+- Avoid repeating broad background material in every chapter. Use cross-references and develop a distinct argument in each chapter.
+- Link each material claim to a traceable source and record date, jurisdiction, method, and limitations.
+- Use case studies only where the evidence is sufficiently documented and the example illuminates a defined analytical question.
+- Distinguish descriptive association from causal explanation and avoid unsupported prediction.
+- Include counterarguments, competing explanations, null findings, and research gaps where relevant.
+- Keep discussion of criminal methods non-operational. Emphasise harm, prevention, accountability, and lawful response.
 
-### Chapter 15: Criminal Psychology
+## Required chapter deliverables
 
-**File:** `05_CHAPTERS/CHAPTER_15/CHAPTER_15.md`
+Every chapter file must contain the approved title, purpose, key question, detailed section outline, evidence map, case-study decision, proposed tables or figures, counterarguments, limitations, complete manuscript prose, references, and measured chapter word count. The existing generic chapter file is a drafting scaffold only and is not a completed chapter.
 
-**Central subject:** Criminal Psychology
+## Required book matter
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+The final book must include title and copyright pages, dedication and acknowledgements where appropriate, contents, lists of tables and figures, preface, introduction, structured parts and chapters, final synthesis, glossary, complete bibliography, relevant appendices, and index. Figures must be original or appropriately licensed and fully credited.
 
-**Expected contribution:**
-Explain how criminal psychology contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
+## Print build and completion gate
 
----
+The final print interior must be typeset to the approved trim size and show a visible page number on every interior page. The build report must count main-text words separately from front matter and back matter and report the exact PDF page count. Release is blocked below 150,000 main-text words or 500 rendered pages, and also blocked by incomplete citation, rights, legal, editorial, proofreading, or prepress checks.
 
-### Chapter 16: Serial Offending
-
-**File:** `05_CHAPTERS/CHAPTER_16/CHAPTER_16.md`
-
-**Central subject:** Serial Offending
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how serial offending contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 17: Violent Crime
-
-**File:** `05_CHAPTERS/CHAPTER_17/CHAPTER_17.md`
-
-**Central subject:** Violent Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how violent crime contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 18: Property Crime
-
-**File:** `05_CHAPTERS/CHAPTER_18/CHAPTER_18.md`
-
-**Central subject:** Property Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how property crime contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 19: Drug Markets
-
-**File:** `05_CHAPTERS/CHAPTER_19/CHAPTER_19.md`
-
-**Central subject:** Drug Markets
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how drug markets contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 20: Human Trafficking
-
-**File:** `05_CHAPTERS/CHAPTER_20/CHAPTER_20.md`
-
-**Central subject:** Human Trafficking
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how human trafficking contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 21: Corruption
-
-**File:** `05_CHAPTERS/CHAPTER_21/CHAPTER_21.md`
-
-**Central subject:** Corruption
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how corruption contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 22: Criminal Organizations
-
-**File:** `05_CHAPTERS/CHAPTER_22/CHAPTER_22.md`
-
-**Central subject:** Criminal Organizations
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal organizations contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 23: Investigative Technology
-
-**File:** `05_CHAPTERS/CHAPTER_23/CHAPTER_23.md`
-
-**Central subject:** Investigative Technology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how investigative technology contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 24: Surveillance and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_24/CHAPTER_24.md`
-
-**Central subject:** Surveillance and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how surveillance and evidence contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 25: Intelligence Analysis
-
-**File:** `05_CHAPTERS/CHAPTER_25/CHAPTER_25.md`
-
-**Central subject:** Intelligence Analysis
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how intelligence analysis contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 26: Interagency Cooperation
-
-**File:** `05_CHAPTERS/CHAPTER_26/CHAPTER_26.md`
-
-**Central subject:** Interagency Cooperation
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how interagency cooperation contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 27: International Crime
-
-**File:** `05_CHAPTERS/CHAPTER_27/CHAPTER_27.md`
-
-**Central subject:** International Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how international crime contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 28: Criminal Justice
-
-**File:** `05_CHAPTERS/CHAPTER_28/CHAPTER_28.md`
-
-**Central subject:** Criminal Justice
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal justice contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 29: Prosecution
-
-**File:** `05_CHAPTERS/CHAPTER_29/CHAPTER_29.md`
-
-**Central subject:** Prosecution
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how prosecution contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 30: Courts and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_30/CHAPTER_30.md`
-
-**Central subject:** Courts and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how courts and evidence contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 31: Victimology
-
-**File:** `05_CHAPTERS/CHAPTER_31/CHAPTER_31.md`
-
-**Central subject:** Victimology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how victimology contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 32: Crime Prevention
-
-**File:** `05_CHAPTERS/CHAPTER_32/CHAPTER_32.md`
-
-**Central subject:** Crime Prevention
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how crime prevention contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 33: Policing Responses
-
-**File:** `05_CHAPTERS/CHAPTER_33/CHAPTER_33.md`
-
-**Central subject:** Policing Responses
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how policing responses contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
-
-### Chapter 34: Emerging Criminal Threats
-
-**File:** `05_CHAPTERS/CHAPTER_34/CHAPTER_34.md`
-
-**Central subject:** Emerging Criminal Threats
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how emerging criminal threats contributes to the central subject of *Criminal Networks Behind Hidden Markets*.
-
----
+**Plan status:** Structure defined; full research, chapter drafting, editing, and print production remain outstanding.

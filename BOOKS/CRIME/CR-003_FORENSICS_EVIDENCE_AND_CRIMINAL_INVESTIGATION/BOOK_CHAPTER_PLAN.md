@@ -1,621 +1,328 @@
-# Chapter Plan: Forensics Evidence and Criminal Investigation
+# Forensics Evidence and Criminal Investigation: Definitive Chapter Plan
 
-**Book ID:** CR-003
-**Category:** Crime
-**Planned chapters:** 36
+**Book ID:** CR-003  
+**Author:** Atul Pandey  
+**Category:** Crime / research-led nonfiction  
+**Planned chapters:** 36  
+**Minimum main-text length:** 150,000 words  
+**Working main-text target:** 165,000 words  
+**Minimum print-interior length:** 500 pages  
+**Working page target:** 525 pages  
+**Status:** Outline architecture; manuscript drafting not yet complete
 
----
+## Book proposition
 
-## Planned chapters
+**Subtitle:** Scientific reasoning, evidential integrity, and the limits of investigative certainty.
 
-### Chapter 1: Foundations of Criminal Investigation
+**Central thesis:** Forensic evidence contributes to justice only when scientific validity, transparent uncertainty, disciplined documentation, and fair legal process travel together. The book evaluates forensic disciplines as evidence systems rather than as instruments that produce automatic certainty.
 
-**File:** `05_CHAPTERS/CHAPTER_01/CHAPTER_01.md`
+The book is designed as an original, evidence-led synthesis. It will distinguish public facts, allegations, adjudicated findings, research interpretations, and the author's analysis. It will not reproduce operational instructions that facilitate offending or evasion.
 
-**Central subject:** Foundations of Criminal Investigation
+## Research questions
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+1. What concepts and definitions are needed to describe the subject accurately across jurisdictions?
+2. Which institutions, incentives, networks, technologies, and social conditions shape the issue?
+3. What reliable evidence supports the major claims, and where are the important gaps or disagreements?
+4. Who experiences harm, how is that harm measured, and whose experiences are missing from official data?
+5. Which legal, institutional, community, and preventive responses have evidence of effectiveness, and what safeguards are necessary?
+6. How should the analysis change when the evidence is uncertain, outdated, geographically narrow, or contested?
 
-**Expected contribution:**
-Explain how foundations of criminal investigation contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+## Architecture and word allocation
 
----
+| Requirement | Value |
+|---|---:|
+| Planned chapters | 36 |
+| Main-text minimum | 150,000 words |
+| Main-text target | 165,000 words |
+| Average target per chapter | 4,583 words |
+| Print-interior minimum | 500 measured PDF pages |
+| Print-interior target | 525 pages |
 
-### Chapter 2: Crime Patterns
+The chapter allocations below sum to exactly 165,000 planned main-text words. They are planning targets, not achieved counts. The final manuscript must independently pass the 150,000-word and 500-page gates.
 
-**File:** `05_CHAPTERS/CHAPTER_02/CHAPTER_02.md`
+## Part I: Scientific foundations and investigative reasoning
 
-**Central subject:** Crime Patterns
+### Chapter 01: What Forensic Science Can Establish
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime patterns contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 02: From Allegation to Testable Hypothesis
 
----
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 3: Criminal Networks
+### Chapter 03: Investigative Reasoning and Cognitive Bias
 
-**File:** `05_CHAPTERS/CHAPTER_03/CHAPTER_03.md`
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Networks
+### Chapter 04: Evidence Types, Transfer, and Context
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal networks contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 05: Scene-to-Laboratory Systems
 
----
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 4: Organized Crime
+### Chapter 06: Documentation and Reconstruction
 
-**File:** `05_CHAPTERS/CHAPTER_04/CHAPTER_04.md`
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Organized Crime
+### Chapter 07: Biological Evidence and DNA Interpretation
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how organized crime contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 08: Fingerprint Evidence and Its Limits
 
----
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 5: Criminal Markets
+### Chapter 09: Trace Materials and Transfer
 
-**File:** `05_CHAPTERS/CHAPTER_05/CHAPTER_05.md`
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Markets
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+## Part II: Forensic disciplines and evidence integrity
 
-**Expected contribution:**
-Explain how criminal markets contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 10: Forensic Toxicology
 
----
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 6: Criminal Intelligence
+### Chapter 11: Forensic Pathology and Death Investigation
 
-**File:** `05_CHAPTERS/CHAPTER_06/CHAPTER_06.md`
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Intelligence
+### Chapter 12: Firearms and Toolmark Evidence: Scientific and Legal Limits
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,584 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal intelligence contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 13: Impression and Pattern Evidence
 
----
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 7: Investigation
+### Chapter 14: Questioned Documents and Authentication
 
-**File:** `05_CHAPTERS/CHAPTER_07/CHAPTER_07.md`
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Investigation
+### Chapter 15: Digital Evidence Principles
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how investigation contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 16: Mobile Devices and Cloud Records
 
----
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 8: Evidence
+### Chapter 17: Video, Audio, and Image Evidence
 
-**File:** `05_CHAPTERS/CHAPTER_08/CHAPTER_08.md`
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Evidence
+### Chapter 18: Location and Time Evidence
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how evidence contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
 
----
+## Part III: Interpretation, courts, and error
 
-### Chapter 9: Crime Scenes
+### Chapter 19: Evidence Integrity and Chain of Custody
 
-**File:** `05_CHAPTERS/CHAPTER_09/CHAPTER_09.md`
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Crime Scenes
+### Chapter 20: Laboratory Quality and Accreditation
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime scenes contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 21: Validation, Uncertainty, and Error Rates
 
----
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 10: Forensic Science
+### Chapter 22: Statistics and Probabilistic Reasoning
 
-**File:** `05_CHAPTERS/CHAPTER_10/CHAPTER_10.md`
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Forensic Science
+### Chapter 23: Expert Evidence and Courtroom Communication
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how forensic science contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 24: Disclosure, Transparency, and Reproducibility
 
----
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 11: Digital Evidence
+### Chapter 25: Eyewitness Evidence and Memory
 
-**File:** `05_CHAPTERS/CHAPTER_11/CHAPTER_11.md`
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Digital Evidence
+### Chapter 26: Confessions, Interviews, and Reliability
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how digital evidence contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 27: Missing Persons and Identification Systems
 
----
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 12: Financial Investigation
 
-**File:** `05_CHAPTERS/CHAPTER_12/CHAPTER_12.md`
+## Part IV: Institutional reform and future practice
 
-**Central subject:** Financial Investigation
+### Chapter 28: Cold Case Review
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how financial investigation contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 29: Post-Conviction Review and Exoneration
 
----
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 13: Money Trails
+### Chapter 30: Forensic Databases and Privacy
 
-**File:** `05_CHAPTERS/CHAPTER_13/CHAPTER_13.md`
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Money Trails
+### Chapter 31: Multidisciplinary Investigation
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how money trails contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 32: Cross-Jurisdictional Evidence
 
----
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 14: Cybercrime
+### Chapter 33: Forensic Science in India: Law and Institutions
 
-**File:** `05_CHAPTERS/CHAPTER_14/CHAPTER_14.md`
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Cybercrime
+### Chapter 34: Comparative Legal Standards
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how cybercrime contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+### Chapter 35: Research Methods and Case Analysis
 
----
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 15: Criminal Psychology
+### Chapter 36: Future of Forensic Evidence
 
-**File:** `05_CHAPTERS/CHAPTER_15/CHAPTER_15.md`
+**Planned main-text allocation:** 4,583 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *Forensics Evidence and Criminal Investigation*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Psychology
+## Cross-chapter analytical requirements
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+- Maintain a consistent set of definitions and explain changes in terminology across jurisdictions.
+- Avoid repeating broad background material in every chapter. Use cross-references and develop a distinct argument in each chapter.
+- Link each material claim to a traceable source and record date, jurisdiction, method, and limitations.
+- Use case studies only where the evidence is sufficiently documented and the example illuminates a defined analytical question.
+- Distinguish descriptive association from causal explanation and avoid unsupported prediction.
+- Include counterarguments, competing explanations, null findings, and research gaps where relevant.
+- Keep discussion of criminal methods non-operational. Emphasise harm, prevention, accountability, and lawful response.
 
-**Expected contribution:**
-Explain how criminal psychology contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
+## Required chapter deliverables
 
----
+Every chapter file must contain the approved title, purpose, key question, detailed section outline, evidence map, case-study decision, proposed tables or figures, counterarguments, limitations, complete manuscript prose, references, and measured chapter word count. The existing generic chapter file is a drafting scaffold only and is not a completed chapter.
 
-### Chapter 16: Serial Offending
+## Required book matter
 
-**File:** `05_CHAPTERS/CHAPTER_16/CHAPTER_16.md`
+The final book must include title and copyright pages, dedication and acknowledgements where appropriate, contents, lists of tables and figures, preface, introduction, structured parts and chapters, final synthesis, glossary, complete bibliography, relevant appendices, and index. Figures must be original or appropriately licensed and fully credited.
 
-**Central subject:** Serial Offending
+## Print build and completion gate
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+The final print interior must be typeset to the approved trim size and show a visible page number on every interior page. The build report must count main-text words separately from front matter and back matter and report the exact PDF page count. Release is blocked below 150,000 main-text words or 500 rendered pages, and also blocked by incomplete citation, rights, legal, editorial, proofreading, or prepress checks.
 
-**Expected contribution:**
-Explain how serial offending contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 17: Violent Crime
-
-**File:** `05_CHAPTERS/CHAPTER_17/CHAPTER_17.md`
-
-**Central subject:** Violent Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how violent crime contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 18: Property Crime
-
-**File:** `05_CHAPTERS/CHAPTER_18/CHAPTER_18.md`
-
-**Central subject:** Property Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how property crime contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 19: Drug Markets
-
-**File:** `05_CHAPTERS/CHAPTER_19/CHAPTER_19.md`
-
-**Central subject:** Drug Markets
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how drug markets contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 20: Human Trafficking
-
-**File:** `05_CHAPTERS/CHAPTER_20/CHAPTER_20.md`
-
-**Central subject:** Human Trafficking
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how human trafficking contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 21: Corruption
-
-**File:** `05_CHAPTERS/CHAPTER_21/CHAPTER_21.md`
-
-**Central subject:** Corruption
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how corruption contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 22: Criminal Organizations
-
-**File:** `05_CHAPTERS/CHAPTER_22/CHAPTER_22.md`
-
-**Central subject:** Criminal Organizations
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal organizations contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 23: Investigative Technology
-
-**File:** `05_CHAPTERS/CHAPTER_23/CHAPTER_23.md`
-
-**Central subject:** Investigative Technology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how investigative technology contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 24: Surveillance and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_24/CHAPTER_24.md`
-
-**Central subject:** Surveillance and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how surveillance and evidence contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 25: Intelligence Analysis
-
-**File:** `05_CHAPTERS/CHAPTER_25/CHAPTER_25.md`
-
-**Central subject:** Intelligence Analysis
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how intelligence analysis contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 26: Interagency Cooperation
-
-**File:** `05_CHAPTERS/CHAPTER_26/CHAPTER_26.md`
-
-**Central subject:** Interagency Cooperation
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how interagency cooperation contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 27: International Crime
-
-**File:** `05_CHAPTERS/CHAPTER_27/CHAPTER_27.md`
-
-**Central subject:** International Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how international crime contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 28: Criminal Justice
-
-**File:** `05_CHAPTERS/CHAPTER_28/CHAPTER_28.md`
-
-**Central subject:** Criminal Justice
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal justice contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 29: Prosecution
-
-**File:** `05_CHAPTERS/CHAPTER_29/CHAPTER_29.md`
-
-**Central subject:** Prosecution
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how prosecution contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 30: Courts and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_30/CHAPTER_30.md`
-
-**Central subject:** Courts and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how courts and evidence contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 31: Victimology
-
-**File:** `05_CHAPTERS/CHAPTER_31/CHAPTER_31.md`
-
-**Central subject:** Victimology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how victimology contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 32: Crime Prevention
-
-**File:** `05_CHAPTERS/CHAPTER_32/CHAPTER_32.md`
-
-**Central subject:** Crime Prevention
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how crime prevention contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 33: Policing Responses
-
-**File:** `05_CHAPTERS/CHAPTER_33/CHAPTER_33.md`
-
-**Central subject:** Policing Responses
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how policing responses contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 34: Emerging Criminal Threats
-
-**File:** `05_CHAPTERS/CHAPTER_34/CHAPTER_34.md`
-
-**Central subject:** Emerging Criminal Threats
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how emerging criminal threats contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 35: Research Methods
-
-**File:** `05_CHAPTERS/CHAPTER_35/CHAPTER_35.md`
-
-**Central subject:** Research Methods
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how research methods contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
-
-### Chapter 36: Conclusion
-
-**File:** `05_CHAPTERS/CHAPTER_36/CHAPTER_36.md`
-
-**Central subject:** Conclusion
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how conclusion contributes to the central subject of *Forensics Evidence and Criminal Investigation*.
-
----
+**Plan status:** Structure defined; full research, chapter drafting, editing, and print production remain outstanding.

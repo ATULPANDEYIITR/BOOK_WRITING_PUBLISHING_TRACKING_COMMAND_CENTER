@@ -1,604 +1,321 @@
-# Chapter Plan: The Anatomy of Serial Offending
+# The Anatomy of Serial Offending: Definitive Chapter Plan
 
-**Book ID:** CR-007
-**Category:** Crime
-**Planned chapters:** 35
+**Book ID:** CR-007  
+**Author:** Atul Pandey  
+**Category:** Crime / research-led nonfiction  
+**Planned chapters:** 35  
+**Minimum main-text length:** 150,000 words  
+**Working main-text target:** 165,000 words  
+**Minimum print-interior length:** 500 pages  
+**Working page target:** 525 pages  
+**Status:** Outline architecture; manuscript drafting not yet complete
 
----
+## Book proposition
 
-## Planned chapters
+**Subtitle:** Research evidence, victimology, investigative inference, and prevention.
 
-### Chapter 1: Foundations of Criminal Investigation
+**Central thesis:** Serial offending is a contested analytical category that must be approached through reliable definitions, population-level evidence, victim-centred research, and careful limits on behavioural inference. Popular narratives often exaggerate certainty and obscure institutional failure and victim harm.
 
-**File:** `05_CHAPTERS/CHAPTER_01/CHAPTER_01.md`
+The book is designed as an original, evidence-led synthesis. It will distinguish public facts, allegations, adjudicated findings, research interpretations, and the author's analysis. It will not reproduce operational instructions that facilitate offending or evasion.
 
-**Central subject:** Foundations of Criminal Investigation
+## Research questions
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+1. What concepts and definitions are needed to describe the subject accurately across jurisdictions?
+2. Which institutions, incentives, networks, technologies, and social conditions shape the issue?
+3. What reliable evidence supports the major claims, and where are the important gaps or disagreements?
+4. Who experiences harm, how is that harm measured, and whose experiences are missing from official data?
+5. Which legal, institutional, community, and preventive responses have evidence of effectiveness, and what safeguards are necessary?
+6. How should the analysis change when the evidence is uncertain, outdated, geographically narrow, or contested?
 
-**Expected contribution:**
-Explain how foundations of criminal investigation contributes to the central subject of *The Anatomy of Serial Offending*.
+## Architecture and word allocation
 
----
+| Requirement | Value |
+|---|---:|
+| Planned chapters | 35 |
+| Main-text minimum | 150,000 words |
+| Main-text target | 165,000 words |
+| Average target per chapter | 4,714 words |
+| Print-interior minimum | 500 measured PDF pages |
+| Print-interior target | 525 pages |
 
-### Chapter 2: Crime Patterns
+The chapter allocations below sum to exactly 165,000 planned main-text words. They are planning targets, not achieved counts. The final manuscript must independently pass the 150,000-word and 500-page gates.
 
-**File:** `05_CHAPTERS/CHAPTER_02/CHAPTER_02.md`
+## Part I: Definitions, evidence, and research history
 
-**Central subject:** Crime Patterns
+### Chapter 01: Defining Serial Offending and the Limits of Categories
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,715 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime patterns contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 02: Historical Development of Serial Crime Research
 
----
+**Planned main-text allocation:** 4,715 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 3: Criminal Networks
+### Chapter 03: What Crime Data Can and Cannot Show
 
-**File:** `05_CHAPTERS/CHAPTER_03/CHAPTER_03.md`
+**Planned main-text allocation:** 4,715 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Networks
+### Chapter 04: Victimology, Missingness, and Unequal Visibility
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,715 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal networks contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 05: Developmental Context Without Determinism
 
----
+**Planned main-text allocation:** 4,715 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 4: Organized Crime
+### Chapter 06: Psychological Science and Individual Variation
 
-**File:** `05_CHAPTERS/CHAPTER_04/CHAPTER_04.md`
+**Planned main-text allocation:** 4,715 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Organized Crime
+### Chapter 07: Social Context, Opportunity, and Routine Activities
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,715 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how organized crime contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 08: Patterns, Linkage, and Investigative Inference
 
----
+**Planned main-text allocation:** 4,715 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 5: Criminal Markets
+### Chapter 09: Geographic Analysis and Its Limitations
 
-**File:** `05_CHAPTERS/CHAPTER_05/CHAPTER_05.md`
+**Planned main-text allocation:** 4,715 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Markets
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+## Part II: Behavioural interpretation and investigative reasoning
 
-**Expected contribution:**
-Explain how criminal markets contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 10: Case Linkage, Statistical Reasoning, and Error
 
----
+**Planned main-text allocation:** 4,715 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 6: Criminal Intelligence
+### Chapter 11: Forensic Evidence Across Separate Events
 
-**File:** `05_CHAPTERS/CHAPTER_06/CHAPTER_06.md`
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Criminal Intelligence
+### Chapter 12: Digital Traces and Modern Investigations
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how criminal intelligence contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 13: Witness Memory and Information Reliability
 
----
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 7: Investigation
+### Chapter 14: Media, Myths, and Public Fear
 
-**File:** `05_CHAPTERS/CHAPTER_07/CHAPTER_07.md`
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Investigation
+### Chapter 15: Investigation Coordination Across Jurisdictions
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how investigation contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 16: Cold Cases and Reassessment
 
----
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 8: Evidence
+### Chapter 17: Interdisciplinary Behavioural Analysis
 
-**File:** `05_CHAPTERS/CHAPTER_08/CHAPTER_08.md`
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Evidence
+### Chapter 18: Profiling: Uses, Limits, and Misuse
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how evidence contributes to the central subject of *The Anatomy of Serial Offending*.
 
----
+## Part III: Victims, institutions, and justice outcomes
 
-### Chapter 9: Crime Scenes
+### Chapter 19: Mental Health Myths and Stigma
 
-**File:** `05_CHAPTERS/CHAPTER_09/CHAPTER_09.md`
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Crime Scenes
+### Chapter 20: Gender, Age, and Population Diversity
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how crime scenes contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 21: Institutional Bias and Missed Signals
 
----
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 10: Forensic Science
+### Chapter 22: Victim Support and Family Communication
 
-**File:** `05_CHAPTERS/CHAPTER_10/CHAPTER_10.md`
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Forensic Science
+### Chapter 23: Ethical Reporting and Responsible Case Narratives
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how forensic science contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 24: Case Studies: Evidence, Context, and Uncertainty
 
----
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 11: Digital Evidence
+### Chapter 25: Preventive Systems and Safeguarding
 
-**File:** `05_CHAPTERS/CHAPTER_11/CHAPTER_11.md`
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Digital Evidence
+### Chapter 26: Cross-Agency Data and Information Governance
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how digital evidence contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 27: Prosecution and Evidential Standards
 
----
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 12: Financial Investigation
 
-**File:** `05_CHAPTERS/CHAPTER_12/CHAPTER_12.md`
+## Part IV: Prevention, ethics, and future research
 
-**Central subject:** Financial Investigation
+### Chapter 28: Wrongful Attribution and Exoneration
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how financial investigation contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 29: Public Policy and Community Trust
 
----
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 13: Money Trails
+### Chapter 30: Research Ethics and Trauma-Informed Methods
 
-**File:** `05_CHAPTERS/CHAPTER_13/CHAPTER_13.md`
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Money Trails
+### Chapter 31: Comparative International Perspectives
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how money trails contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 32: Emerging Forensic and Analytical Technologies
 
----
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 14: Cybercrime
+### Chapter 33: Measuring Outcomes and Learning From Failure
 
-**File:** `05_CHAPTERS/CHAPTER_14/CHAPTER_14.md`
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Central subject:** Cybercrime
+### Chapter 34: Open Questions in Serial Crime Research
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-**Expected contribution:**
-Explain how cybercrime contributes to the central subject of *The Anatomy of Serial Offending*.
+### Chapter 35: Synthesis and Evidence-Based Agenda
 
----
+**Planned main-text allocation:** 4,714 words  
+**Purpose:** Develop the chapter's subject as a distinct element of the central thesis of *The Anatomy of Serial Offending*.  
+**Required treatment:** Define key terms; situate the topic historically and institutionally; evaluate primary and secondary evidence; compare credible interpretations; include affected communities and relevant legal or policy safeguards; identify data and methodological limitations; and conclude with implications for the next chapter.  
+**Evidence expectation:** Use source material specific to this chapter. A generic bibliography or an uncited summary is not sufficient.
 
-### Chapter 15: Criminal Psychology
+## Cross-chapter analytical requirements
 
-**File:** `05_CHAPTERS/CHAPTER_15/CHAPTER_15.md`
+- Maintain a consistent set of definitions and explain changes in terminology across jurisdictions.
+- Avoid repeating broad background material in every chapter. Use cross-references and develop a distinct argument in each chapter.
+- Link each material claim to a traceable source and record date, jurisdiction, method, and limitations.
+- Use case studies only where the evidence is sufficiently documented and the example illuminates a defined analytical question.
+- Distinguish descriptive association from causal explanation and avoid unsupported prediction.
+- Include counterarguments, competing explanations, null findings, and research gaps where relevant.
+- Keep discussion of criminal methods non-operational. Emphasise harm, prevention, accountability, and lawful response.
 
-**Central subject:** Criminal Psychology
+## Required chapter deliverables
 
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
+Every chapter file must contain the approved title, purpose, key question, detailed section outline, evidence map, case-study decision, proposed tables or figures, counterarguments, limitations, complete manuscript prose, references, and measured chapter word count. The existing generic chapter file is a drafting scaffold only and is not a completed chapter.
 
-**Expected contribution:**
-Explain how criminal psychology contributes to the central subject of *The Anatomy of Serial Offending*.
+## Required book matter
 
----
+The final book must include title and copyright pages, dedication and acknowledgements where appropriate, contents, lists of tables and figures, preface, introduction, structured parts and chapters, final synthesis, glossary, complete bibliography, relevant appendices, and index. Figures must be original or appropriately licensed and fully credited.
 
-### Chapter 16: Serial Offending
+## Print build and completion gate
 
-**File:** `05_CHAPTERS/CHAPTER_16/CHAPTER_16.md`
+The final print interior must be typeset to the approved trim size and show a visible page number on every interior page. The build report must count main-text words separately from front matter and back matter and report the exact PDF page count. Release is blocked below 150,000 main-text words or 500 rendered pages, and also blocked by incomplete citation, rights, legal, editorial, proofreading, or prepress checks.
 
-**Central subject:** Serial Offending
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how serial offending contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 17: Violent Crime
-
-**File:** `05_CHAPTERS/CHAPTER_17/CHAPTER_17.md`
-
-**Central subject:** Violent Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how violent crime contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 18: Property Crime
-
-**File:** `05_CHAPTERS/CHAPTER_18/CHAPTER_18.md`
-
-**Central subject:** Property Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how property crime contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 19: Drug Markets
-
-**File:** `05_CHAPTERS/CHAPTER_19/CHAPTER_19.md`
-
-**Central subject:** Drug Markets
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how drug markets contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 20: Human Trafficking
-
-**File:** `05_CHAPTERS/CHAPTER_20/CHAPTER_20.md`
-
-**Central subject:** Human Trafficking
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how human trafficking contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 21: Corruption
-
-**File:** `05_CHAPTERS/CHAPTER_21/CHAPTER_21.md`
-
-**Central subject:** Corruption
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how corruption contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 22: Criminal Organizations
-
-**File:** `05_CHAPTERS/CHAPTER_22/CHAPTER_22.md`
-
-**Central subject:** Criminal Organizations
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal organizations contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 23: Investigative Technology
-
-**File:** `05_CHAPTERS/CHAPTER_23/CHAPTER_23.md`
-
-**Central subject:** Investigative Technology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how investigative technology contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 24: Surveillance and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_24/CHAPTER_24.md`
-
-**Central subject:** Surveillance and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how surveillance and evidence contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 25: Intelligence Analysis
-
-**File:** `05_CHAPTERS/CHAPTER_25/CHAPTER_25.md`
-
-**Central subject:** Intelligence Analysis
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how intelligence analysis contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 26: Interagency Cooperation
-
-**File:** `05_CHAPTERS/CHAPTER_26/CHAPTER_26.md`
-
-**Central subject:** Interagency Cooperation
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how interagency cooperation contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 27: International Crime
-
-**File:** `05_CHAPTERS/CHAPTER_27/CHAPTER_27.md`
-
-**Central subject:** International Crime
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how international crime contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 28: Criminal Justice
-
-**File:** `05_CHAPTERS/CHAPTER_28/CHAPTER_28.md`
-
-**Central subject:** Criminal Justice
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how criminal justice contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 29: Prosecution
-
-**File:** `05_CHAPTERS/CHAPTER_29/CHAPTER_29.md`
-
-**Central subject:** Prosecution
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how prosecution contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 30: Courts and Evidence
-
-**File:** `05_CHAPTERS/CHAPTER_30/CHAPTER_30.md`
-
-**Central subject:** Courts and Evidence
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how courts and evidence contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 31: Victimology
-
-**File:** `05_CHAPTERS/CHAPTER_31/CHAPTER_31.md`
-
-**Central subject:** Victimology
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how victimology contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 32: Crime Prevention
-
-**File:** `05_CHAPTERS/CHAPTER_32/CHAPTER_32.md`
-
-**Central subject:** Crime Prevention
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how crime prevention contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 33: Policing Responses
-
-**File:** `05_CHAPTERS/CHAPTER_33/CHAPTER_33.md`
-
-**Central subject:** Policing Responses
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how policing responses contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 34: Emerging Criminal Threats
-
-**File:** `05_CHAPTERS/CHAPTER_34/CHAPTER_34.md`
-
-**Central subject:** Emerging Criminal Threats
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how emerging criminal threats contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
-
-### Chapter 35: Research Methods
-
-**File:** `05_CHAPTERS/CHAPTER_35/CHAPTER_35.md`
-
-**Central subject:** Research Methods
-
-**Research requirements:**
-- Academic and authoritative sources
-- Primary sources where applicable
-- Relevant data, examples, or case studies
-- Tables, figures, timelines, or diagrams where useful
-
-**Expected contribution:**
-Explain how research methods contributes to the central subject of *The Anatomy of Serial Offending*.
-
----
+**Plan status:** Structure defined; full research, chapter drafting, editing, and print production remain outstanding.
