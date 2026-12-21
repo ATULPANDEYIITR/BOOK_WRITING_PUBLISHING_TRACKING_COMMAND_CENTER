@@ -19,6 +19,12 @@ An institutional framework for understanding rules, incentives, uncertainty, and
 **Polanyi, Karl. 1944.** *The Great Transformation: The Political and Economic Origins of Our Time*. New York: Farrar & Rinehart.  
 A historical and theoretical account of the relationship between markets and society.
 
+**Morselli, Carlo. 2005.** *Contacts, Opportunities, and Criminal Enterprise*. Toronto: University of Toronto Press. https://doi.org/10.3138/9781442673304.  
+A social-network analysis of contacts, opportunities, and criminal enterprise. Its empirical cases illustrate how relationships can shape access and activity; they should not be treated as universal models.
+
+**Morselli, Carlo. 2009.** *Inside Criminal Networks*. New York: Springer. https://doi.org/10.1007/978-0-387-09526-4.  
+Examines criminal networks, flexible organisational order, partnerships, brokerage, and the limits of fixed organisational charts. The cases support conceptual analysis but do not establish that all hidden markets use the same structure.
+
 ## International law and official policy
 
 **United Nations. 2000.** *United Nations Convention against Transnational Organized Crime*. Adopted by General Assembly resolution 55/25, 15 November 2000. https://mandates.un.org/mandate/A/RES/55/25.  
@@ -43,6 +49,12 @@ Explains the Index model, scoring, and methodological choices. Consult it before
 
 **Organisation for Economic Co-operation and Development and European Union Intellectual Property Office. 2025.** *Mapping Global Trade in Fakes 2025: Global Trends and Enforcement Challenges*. Paris: OECD Publishing. https://doi.org/10.1787/94d3b29f-en.  
 Analyses counterfeit and pirated goods trade using international trade statistics and customs seizure data, including data for 2021. The report estimates up to 2.3 per cent of global trade and up to 4.7 per cent of EU imports for that reference period. These are method-dependent estimates, not direct observations of all illicit trade or a measure of 2025 prevalence. Consult the report's scope, definitions, and limitations before using its figures.
+
+**United Nations Office on Drugs and Crime. 2018.** “Networked Structure.” Education for Justice, Organized Crime Module 7. https://www.unodc.org/e4j/en/organized-crime/module-7/key-issues/networked-structure.html.  
+An educational discussion of networked and temporary associations. Use it as a starting point and check the original sources cited by the module.
+
+**United Nations Office on Drugs and Crime. 2020.** “Organized Crime and Organized Criminal Groups.” Education for Justice, Firearms Module 7. https://www.unodc.org/e4j/en/firearms/module-7/key-issues/organized-crime-and-organized-criminal-groups.html.  
+Explains the scope of the UNTOC definition and distinguishes it from broader social-scientific concepts of organised crime.
 
 ## Citation and verification policy
 

@@ -74,9 +74,33 @@ For each source, record the publication date separately from the event date; jur
 **Official record:** https://doi.org/10.1787/94d3b29f-en  
 **Use and limitation:** Analyses global counterfeit and pirated goods trade using trade statistics and customs seizure data, with the underlying data period including 2021. The report estimates up to 2.3% of global trade and up to 4.7% of EU imports for that period. These are method-dependent estimates, not current 2025 observations or direct counts of all counterfeit activity. Consult the report's full methodology and limitations.
 
+### S-012. Morselli, Carlo. 2005. *Contacts, Opportunities, and Criminal Enterprise*. Toronto: University of Toronto Press.
+
+**Source type:** Scholarly monograph  
+**Publisher record:** https://doi.org/10.3138/9781442673304  
+**Use and limitation:** Develops a social-network perspective on criminal enterprise and the role of contacts and opportunities. Case-specific findings should not be generalised to all markets.
+
+### S-013. Morselli, Carlo. 2009. *Inside Criminal Networks*. New York: Springer. https://doi.org/10.1007/978-0-387-09526-4.
+
+**Source type:** Scholarly monograph  
+**Publisher record:** https://link.springer.com/book/10.1007/978-0-387-09526-4  
+**Use and limitation:** Examines network relationships, flexible organisational order, brokerage, and adaptation across selected case studies. Its examples illustrate analytical possibilities, not a universal template.
+
+### S-014. United Nations Office on Drugs and Crime. 2018. “Networked Structure.” Education for Justice, Organized Crime Module 7.
+
+**Source type:** Official educational resource  
+**Official record:** https://www.unodc.org/e4j/en/organized-crime/module-7/key-issues/networked-structure.html  
+**Use and limitation:** Explains networked and temporary associations as models for understanding organised crime. Claims drawn from the module should be checked against its cited studies and the specific jurisdiction.
+
+### S-015. United Nations Office on Drugs and Crime. 2020. “Organized Crime and Organized Criminal Groups.” Education for Justice, Firearms Module 7.
+
+**Source type:** Official educational resource  
+**Official record:** https://www.unodc.org/e4j/en/firearms/module-7/key-issues/organized-crime-and-organized-criminal-groups.html  
+**Use and limitation:** Distinguishes the UNTOC definition of an organised criminal group from broader concepts of organised crime. Use alongside the Convention text and avoid treating the module as domestic law.
+
 ## Chapter-level research map
 
-Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapters 3–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
+Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
 
 ## Evidence and data priorities
 
