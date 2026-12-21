@@ -235,6 +235,53 @@ The cabinet had yielded an object. It had not yielded the person who put it ther
 That distinction would matter when the story of the discovery reached the newspapers.
 
 
+The map cabinet was not the only object that had been altered to fit the space around it. The furniture inventory showed that the survey-room map chest had been moved during the 1998 renovation. The legs had been shortened and a new base fitted so that the cabinet could sit against the eastern wall. The false compartment might have been created at that time or during a later repair.
+
+The conservator asked the archive to locate the purchase record. The record showed that the map chest had been acquired in 1964 from a local furniture maker. It had four deep drawers and a lower compartment for rolled maps. The later repair sheet described a "reinforced base" but did not mention a secret compartment.
+
+The furniture maker's shop had closed. His grandson still lived in the city and kept a ledger of orders from the family business. He found an entry for Kesar House. It described a map chest with a hidden drawer designed to hold rolled plans that needed protection from damp. The drawer was not intended as a hiding place. It was part of the cabinet's original storage design.
+
+The grandson said the drawer had been built with a false base so that large sheets could remain flat. He had seen similar designs in municipal offices and survey departments. The secret compartment was not a secret to the people who had ordered the furniture. It had simply not been listed in the later inventory.
+
+Ira asked whether the cabinet's key could have been kept by the archive staff.
+
+The grandson said the original lock would have had a key. The cabinet might have been altered later. He could not identify the small key found in the pouch.
+
+The new information changed the interpretation of the cabinet. Dev may have chosen it because it had a storage compartment that was already part of the furniture. He did not need to construct a hidden space. He needed to use one that the archive had forgotten to record.
+
+The furniture ledger was copied and returned. The original remained with the family. The archive added the maker's entry to the cabinet's provenance record.
+
+The find also raised a question about the other map cabinets in the building. The archive director asked the conservation team to inspect them before any were moved. The team found one smaller drawer with a false base but no documents inside. It was recorded as a furniture feature, not evidence of a hidden file.
+
+Salim remembered that Dev had often asked him whether the map chest was locked. He had assumed Dev wanted to keep the maps safe. Now he understood that the question might have been about the lower drawer.
+
+Samar asked whether anyone had seen Dev use the hidden compartment. Salim said he had not. He remembered Dev carrying a rolled sheet to the survey room, but he could not place the date.
+
+The recollection was added to the witness file with the appropriate qualification.
+
+The map chest was photographed and measured. The conservator prepared a drawing showing the hidden drawer and the later repairs. The cabinet would be preserved as part of the exhibition because it explained how the register had been stored.
+
+Sumer Bedi asked whether the cabinet had been part of the original building. Ira said it had been installed in 1964 and moved during the renovation. It was not part of the structure but part of the archive's working history.
+
+He said the display was becoming too elaborate for a building that had been due for demolition.
+
+Ira replied that the cabinet contained the record that had made the old case relevant to the present.
+
+Sumer asked whether the register proved his father had stolen money.
+
+She said it did not. It showed discrepancies and a transfer history. The audit would determine which entries could be explained.
+
+He looked at the cabinet and said that his father had spent his career building the city.
+
+Ira said that the records should be allowed to show what he had approved.
+
+The cabinet had not been designed to hide a murder.
+
+It had been designed to keep maps dry.
+
+Its ordinary purpose had preserved a document that might otherwise have been lost.
+
+
 
 ---
 
