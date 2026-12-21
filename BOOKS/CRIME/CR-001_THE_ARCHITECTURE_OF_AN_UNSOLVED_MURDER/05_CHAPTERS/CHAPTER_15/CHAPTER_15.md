@@ -382,6 +382,35 @@ Bedi agreed.
 The project had once been described as complete. The papers were showing that several decisions had remained open long after the work was declared finished.
 
 
+Bedi's former assistant asked to meet Samar after the committee report was circulated. He said he had found a small diary in his own papers while preparing to move house. The diary belonged to the engineering office and contained reminders from the period when the River Relocation scheme was being closed.
+
+One entry said "Dev wants register; told him wait for map sign-off". Another, several days later, said "Bedi meeting at Kesar; Farid to bring final plan". The diary did not record what happened at either meeting. It did show that the register request and the drawing review had both been active matters in the office.
+
+Samar asked whether the diary was contemporaneous. The assistant said he had used it as a daily work notebook. He had not written it for the investigation and had not altered it after leaving the office. The paper and handwriting were examined. The examiner said the entries were consistent with the period and the assistant's known writing, but could not confirm the exact date of each note.
+
+The diary was handed over under a receipt. Its provenance was recorded, and the original remained with the police for examination.
+
+Bedi was asked about the diary. He said he did not remember the meetings. He said his assistant often wrote reminders that did not necessarily reflect completed events. He did not deny that Dev had asked for the register or that Farid had been asked to bring a plan.
+
+The assistant was asked whether he remembered Bedi discussing the missing register. He said Bedi had told him not to release any map copies until the technical review was finished. He did not remember being asked to hold the original register.
+
+The diary added context, not a conclusion. It showed that Dev's request was known in the engineering office and that Farid's plan was expected at a meeting. It did not establish who had custody of the original documents or what was said.
+
+Samar added the diary to the document schedule and asked the prosecutor to consider whether the meeting date could be checked against other records.
+
+The office calendar had not survived. The building visitor book was incomplete. The diary remained the best source for the assistant's reminders.
+
+Bedi's public statement had described the register transfer as a technical matter. The diary showed that the request had continued after the transfer and that the engineering office knew Dev was waiting for the original.
+
+Ira read the entry and said that the phrase "told him wait for map sign-off" mattered. It showed that Dev had not simply forgotten where the register was. He had been asking for it.
+
+Samar agreed, but noted that the assistant's diary was still only a record of what the assistant had written. It did not prove that Bedi had personally retained the register.
+
+The notebook was catalogued as a new source.
+
+The transfer had become a sequence of dated questions rather than a single missing entry.
+
+
 
 ---
 
