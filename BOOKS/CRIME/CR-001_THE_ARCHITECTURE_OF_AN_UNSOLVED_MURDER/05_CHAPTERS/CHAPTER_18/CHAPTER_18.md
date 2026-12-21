@@ -372,6 +372,33 @@ The architecture had been corrected.
 The investigation still had to establish the human act.
 
 
+The independent acoustic consultant asked to review the original statements before finalising his report. He wanted to know which witnesses had described sounds and from where they had heard them. He did not ask the witnesses to repeat their memories. He used the existing statements and the building plan to identify the reported positions.
+
+Gopal had described three knocks near the rear stair. Nandita remembered a sound near the upper landing. Pawan had recalled a noise near the plan room. The statements did not establish that the three people had heard the same sound.
+
+The consultant placed each reported position on a separate diagram. The sound paths overlapped, but the directions were not identical. A noise in the service chamber could travel towards the plan room. A shutter movement could be heard near the rear stair. A door striking its frame could travel down the corridor.
+
+The consultant said the old statements had been summarised in a way that made the noises appear connected. The original accounts were more uncertain. No witness had identified a single source.
+
+Samar asked whether the three knocks could have been the sound of the panel being opened.
+
+The consultant said that was one possibility, but not the only one. The acoustic study could show that the sound would have been audible from some positions. It could not identify the source or establish the timing.
+
+The prosecutor asked whether the report should be included in the public exhibition. Ira said a simplified diagram could explain the building's sound paths, but it should not be used to recreate the sound. A staged recording would suggest a certainty that did not exist.
+
+The curator agreed. The exhibit would show the possible paths with a note that the source of the reported noise had not been established.
+
+Nandita reviewed the final diagram and said it was the first time she had seen her sound recollection placed beside the others without being treated as the same event. She appreciated the distinction.
+
+The consultant signed the report. It stated that sound could travel between the rooms and the rear stair, but the historical conditions could not be recreated and no source could be identified.
+
+The report was placed in the supplementary file.
+
+The three knocks remained part of the case.
+
+They were no longer presented as a signal.
+
+
 
 ---
 
