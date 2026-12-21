@@ -88,7 +88,102 @@ The missing minute was not a time.
 
 It was an assumption.
 
+The station diary was not designed to reconstruct a murder. It was designed to record the work of a station.
+
+Its entries were short, often written by different hands. A call was received. A patrol was dispatched. A vehicle returned. A complaint was forwarded. A medical emergency was reported. The diary allowed a supervisor to see that an event had been entered into the system, but it did not preserve every detail of the conversation.
+
+Samar requested the original volume for the week of Dev's death. It arrived in a box with a brittle cover and several loose pages. The watchman's call was recorded at 11:23. The entry said that a light was burning in Room Seventeen and that the door could not be opened. The patrol arrived at 11:41. A second entry recorded that the room had been entered and a man was found dead.
+
+There was no exact time of death.
+
+The old newspaper report had stated that the clock stopped at 10:52. Samar traced the number to a handwritten notation on the scene inventory. The notation had been made after the room was opened. Nobody had recorded who read the clock or whether it had been running before the first response.
+
+He asked Gopal about it. The retired watchman said the clock had always been slow. Dev used to adjust it, but he did not do so regularly. Sometimes the clock stopped because the battery failed. Sometimes the minute hand slipped.
+
+"Did you look at it that night?" Samar asked.
+
+"No."
+
+"Did you tell the police it showed 10:52?"
+
+"I told them I didn't look."
+
+The old statement said that Gopal had seen the clock. He denied saying that. Samar asked whether he had signed the statement. Gopal said he had signed a page because an officer told him it contained his account. He had not read every line.
+
+"Why did you not correct it then?"
+
+"I was frightened. There was a dead man in the room. People were asking me questions as if I had locked him in."
+
+Samar wrote the answer down. He did not treat it as proof that the statement had been deliberately falsified. It was a witness account of how the statement had been prepared.
+
+The telephone log provided another time. Gopal's call had been registered at 11:23. The number used was the public telephone at the front desk. The call duration was not recorded. The station had received another call from a municipal office number at 9:17 that evening. The destination field was blank.
+
+Samar asked the telephone department whether the number could be traced. The records had been migrated twice. The original billing data was no longer available. The number belonged to the building, not to a named employee.
+
+"Could the call have been made by Dev?" Ira asked.
+
+"Possibly."
+
+"Could it have been Bedi?"
+
+"Possibly."
+
+"Can we tell?"
+
+"Not from this record."
+
+The call became an unanswered entry in the chronology.
+
+They examined the electricity log. Kesar House had a generator, but the maintenance record showed that it had been unreliable during the monsoon. A power interruption had been reported at 10:40 on the same night. The report did not say how long the interruption lasted. A later note stated that the front corridor light had been restored. The eastern wing was not mentioned.
+
+Ira asked whether the clock could have stopped during the outage.
+
+"It could," Samar said. "But we do not know whether it was electric or battery-powered."
+
+The maintenance file described the clock as battery-operated. A service note recorded that the battery had been replaced the previous month. That made the power interruption less relevant, but it did not prove the clock had been working correctly.
+
+They created a timeline with separate columns for confirmed record, witness recollection, and unresolved interval. The timeline showed what was known:
+
+- Gopal's call was logged at 11:23.
+- The patrol arrived at 11:41.
+- The room was entered after the patrol arrived.
+- Dev was found dead.
+- The first scene sketch was prepared after the room had been entered.
+- The medical report did not provide a precise time of death.
+
+The timeline did not show when Dev had last been seen alive. It did not show when the person who might have entered the room had arrived or left. It did not show whether the clock had stopped before or after the death.
+
+Samar visited the station's retired duty officer. The officer remembered the call because the rain had made the roads difficult. He said the patrol had waited for a second vehicle because the old quarter was flooded. The diary showed a single patrol arrival time. The officer could not recall why a second vehicle had been requested.
+
+"Was the room locked when you arrived?" Samar asked.
+
+"It was difficult to open."
+
+"Did you see the bolt?"
+
+"I think so."
+
+"Was it engaged?"
+
+The officer looked at the paper. "I cannot say."
+
+"Did anyone inspect the rear staircase?"
+
+"I don't remember."
+
+Samar asked him to review the scene sketch. The officer said the plan was not the one he remembered. The drawing showed a table in the wrong position. He thought the desk had been nearer the window. He could not be certain.
+
+The interview ended with no clear new fact. But the old description had begun to lose the false precision attached to it. The clock no longer provided a reliable time. The bolt no longer provided a complete account of access. The arrival time remained the only exact point in the chronology.
+
+Ira placed the timeline beside the building plan. The two documents seemed to belong to different kinds of uncertainty. One had missing minutes. The other had missing space.
+
+She thought of the phrase that appeared in the newspaper report: "The clock stopped at the moment of death."
+
+It was a memorable sentence. It was also unsupported.
+
+The missing minute was not a mystery that could be solved by looking harder at the clock. It was a gap in the record that had been filled by a story people found convenient.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
