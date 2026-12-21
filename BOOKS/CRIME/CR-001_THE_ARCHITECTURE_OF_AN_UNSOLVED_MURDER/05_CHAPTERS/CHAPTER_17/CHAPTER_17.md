@@ -319,6 +319,43 @@ It was the first time she had written the sentence clearly.
 The archive had not become honest by finding a single villain. It had become more accurate by recording the point at which its own process had failed.
 
 
+Ritu Saini had been promoted to archive supervisor after the River Register was recovered. She was proud of the new catalogue system, but she knew that the archive's older records had not been designed for digital tracking. Some files had been moved three or four times. The catalogue history recorded only the latest location. The earlier transfers remained in paper registers, if those registers survived.
+
+She asked the director for permission to prepare a retrospective transfer map for the River Relocation collection. The map would show the known movement of every box, bundle, and working copy. Where the date or receiving officer was uncertain, the entry would be marked unresolved.
+
+The work began with the register recovered from Kesar House. Its folio references appeared in Meera's notebook and Dev's index cards. The transfer form showed that the bundle had left the archive. The electronic catalogue showed a later return status. The actual return receipt was missing. The current cabinet location had not been recorded in the furniture register as a document store.
+
+Ritu drew the movement as a series of separate events. She used a solid line for a documented transfer, a dashed line for a reported but unverified movement, and a note for a possible location. The diagram did not identify a person as responsible for the loss. It showed where the record became incomplete.
+
+The archive director reviewed the diagram and asked whether it should be kept with the River Register. Ritu said it should be kept as a finding aid, not inserted into the historical register. The original document should remain unchanged. The new map would explain the modern discovery process.
+
+Meera Bhasin was invited to review the transfer history. She corrected one date and said that a box had been sent to the district record room before the engineering transfer. The correction was based on her personal notebook, not the official register. Ritu added a note showing the source.
+
+The exercise exposed another missing file. A small set of engineering drawings had been transferred with the River Register but later catalogued under a different building number. The drawings were found in a box labelled "drainage alterations". They contained a map of the old riverbank and a cross-reference to several relocation plots.
+
+The drawings did not include the missing completion certificate. They did include an annotation showing the location of a benchmark stone used during the survey. The benchmark could help verify the parcel measurements.
+
+Ritu asked whether the drawings should be treated as part of the River Register. The archive director said they should be linked in the catalogue but retained under their original accession number. The new finding aid would show the relationship.
+
+Ira asked whether Dev had known the drawings were stored in that box.
+
+Ritu said she could not tell. The old catalogue entry had not linked the two collections. The drawings might have been placed together by a clerk after the relocation project ended.
+
+The archive was finding more of the record, but it was also finding more evidence of how fragmented the records had become. No single person had held the entire history. Each office had preserved a part.
+
+Meera asked whether the new transfer map would be public.
+
+Ritu said the general version would be. Some details about personal data and the police inquiry would remain restricted. The archive would provide a clear explanation of which movements were documented and which were inferred.
+
+Meera read the final diagram and signed a review note. She said it was the first time she had seen the transfer history shown without making the missing receipt look like a completed return.
+
+Ritu saved the diagram in the collection record.
+
+The archive could not reconstruct every hand that had moved the papers.
+
+It could show where the trail ended.
+
+
 
 ---
 
