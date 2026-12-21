@@ -149,6 +149,18 @@ Explains the complex determinants of drug use disorders and the role of integrat
 **World Health Organization. 2026.** “People Who Inject Drugs.” Department for HIV, Tuberculosis, Hepatitis and STIs. https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/populations/people-who-inject-drugs.  
 Summarises a comprehensive public-health and human-rights approach to harm reduction, communicable-disease prevention, and access to care.
 
+**Government of India. 2023.** *The Bharatiya Nyaya Sanhita, 2023*. Act No. 45 of 2023. India Code. https://www.indiacode.nic.in/indiacode/handle/123456789/20062.  
+Primary legal source. Sections 143 and 144 address trafficking of persons and exploitation of a trafficked person. The Act came into force on 1 July 2024; verify the text and related law applicable to the date and jurisdiction discussed.
+
+**International Labour Organization. 2025.** *ILO Indicators of Forced Labour: Revised Edition*. Geneva: ILO. https://www.ilo.org/publications/ilo-indicators-forced-labour.  
+Provides indicators for identifying possible forced-labour situations. The indicators are not a substitute for the applicable legal definition or an evidentiary finding.
+
+**United Nations. 2000.** *Protocol to Prevent, Suppress and Punish Trafficking in Persons, Especially Women and Children*, supplementing the United Nations Convention against Transnational Organized Crime. https://www.unodc.org/unodc/en/human-trafficking/protocol.html.  
+Primary international legal source for the act-means-purpose definition of trafficking in persons and the separate rule for child trafficking. The Protocol should be read with domestic implementing law.
+
+**United Nations Office on Drugs and Crime. 2026.** *Global Report on Trafficking in Persons 2026*. Vienna: United Nations. Released 4 December 2026. https://myanmar.un.org/en/327092-global-report-trafficking-persons-2026.  
+The report draws on data from 152 countries for 2021–2024, with 70 countries also providing 2025 data. Its reported detected-victim and conviction totals reflect cases recorded in the reporting system, not a direct count of all trafficking or a global prevalence estimate. Use detailed tables and methodology for exact breakdowns.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
