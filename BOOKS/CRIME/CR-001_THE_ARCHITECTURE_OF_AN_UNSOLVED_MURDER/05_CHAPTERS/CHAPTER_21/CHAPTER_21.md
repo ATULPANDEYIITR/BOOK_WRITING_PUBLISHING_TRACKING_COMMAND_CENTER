@@ -90,7 +90,59 @@ It could also survive in places where no one thought to look.
 
 The old building had begun to return what the city had taken from it.
 
+The map cabinet had been purchased by the municipality in the early 1960s. It was made of teak, with drawers deep enough to hold rolled sheets and wide enough to store survey maps without folding them. The cabinet had been moved twice. A brass label on the side gave its original inventory number. The current inventory listed it as empty furniture.
+
+Ira noticed the discrepancy because the drawer was heavier than its contents suggested. She had measured it during the first survey and marked the weight as an observation. The false base was not obvious from above. The drawer had been repaired at some point, and a strip of paper had been pasted to the bottom to hide the joint.
+
+When the demolition team arrived, they pulled out the drawer and set it on the floor. Ira asked them to stop. The team leader said the cabinet had been listed for removal. She asked whether the furniture inventory included its internal dimensions. He said it did not.
+
+Sumer Bedi arrived before Samar. He said the team had a valid work authorisation and that loose furniture could be removed. Ira said the cabinet might contain archive material and asked for a temporary hold. Sumer asked whether she intended to stop the entire project because of a drawer.
+
+"It is one drawer," she said. "It can be documented before it is moved."
+
+He said the company could not accept responsibility for old documents found in furniture. She replied that the company would not be asked to take custody. The municipal archive would receive the material under a recorded handover.
+
+Samar arrived and asked the team to step back. The municipal officer checked the preservation request and agreed to pause the work until the board's representative arrived. Sumer called his lawyer. The workers waited in the courtyard.
+
+The cabinet was photographed in place. Each drawer was numbered. The lower drawer was lifted onto a padded table. The conservator examined the false base and found that it had been fitted with small screws. The screws were old but not original to the cabinet. A narrow compartment lay beneath the visible bottom.
+
+The compartment contained an index sheet, an envelope, and a key wrapped in cotton. The index sheet referred to the River Relocation Papers and carried Dev's initials. The envelope was sealed. The key had a tag marked 17A.
+
+The objects were not removed immediately. Leela asked that the cabinet be secured and the contents photographed. The conservator used a small spatula to lift the paper from the base without tearing it. The envelope was placed in a separate sleeve. The key was photographed from every side.
+
+When the envelope was opened in the laboratory, it contained three pages of notes. Dev had written a list of household names and parcel numbers. Several entries were marked with blue triangles. At the bottom, he had written: "Original schedule moved. Index retained. See survey room."
+
+Samar read the last sentence twice.
+
+"Survey room," he said.
+
+Ira looked towards the upper floor. The survey room contained the map chest, which had been measured but not opened. Its drawers were deeper than the wall recess. The note suggested that Dev had placed the original schedule there.
+
+Sumer returned to the room and asked whether the discovery would be treated as proof of a crime.
+
+"No," Samar said. "It is a document. We will examine what it says."
+
+"Does it implicate my father?"
+
+"It names a department and a transfer. It does not establish guilt."
+
+Sumer said the project was being delayed by speculation. Ira replied that the project had removed a drawer without recording its contents. The discovery had occurred because someone had stopped the removal long enough to measure it.
+
+The municipal officer served a temporary preservation direction. The workers covered the cabinet and left. The key and papers were transferred to secure storage. The transfer was recorded with two witnesses. The original envelope remained sealed until the laboratory examination.
+
+In the evening, Ira returned to the survey room. She measured the map chest again. Its external depth was greater than the internal dimensions shown on the old plan. The lower drawer had a small metal plate beneath the handle. It was not visible from above. The plate carried two screw holes and a narrow keyhole.
+
+The key marked 17A did not fit.
+
+She called the conservator and asked for the cabinet to remain untouched until the next examination.
+
+A building could hide a compartment without being designed as a hiding place. A false base might be a repair, a theft-prevention measure, or a way to store material that did not fit the ordinary drawers. The purpose could not be established from the shape alone.
+
+But Dev's note had directed them to the survey room.
+
+And the map chest was not what its measurements said it was.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
