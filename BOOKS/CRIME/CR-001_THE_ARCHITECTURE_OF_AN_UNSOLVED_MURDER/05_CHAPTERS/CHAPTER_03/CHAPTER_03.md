@@ -132,7 +132,153 @@ She wrote a second word in her notebook.
 
 "Preserve."
 
+The first morning of a measured survey was never spent drawing the room.
+
+Ira began outside, with the relationship between the building and the street. She recorded the gate opening, the plinth height, the drainage line, the courtyard dimensions, and the distance between the records wing and the rear boundary. She photographed each elevation from a fixed point and entered the camera position in her field book. A photograph without a location could become an attractive image that nobody could use.
+
+Salim followed her with a ring of keys. He had worked as caretaker for most of his adult life. His duties had changed with each administration, but the building had stayed the same. He knew which windows could be opened, which doors needed lifting before they would move, and which part of the courtyard flooded first. He could not always remember the year a repair had been made. He remembered who had asked for it.
+
+"Where does the water collect?" Ira asked.
+
+"Under the northern gutter, then near the rear stair."
+
+"Always?"
+
+"Not when the drain is clear."
+
+"When was it last cleared?"
+
+Salim said the contractor had come twice in the previous year. He had complained both times that the workers cleared the visible drain and ignored the pipe beneath the courtyard. He showed her the place where the water returned after a heavy shower.
+
+Ira recorded the position. It was not part of the murder inquiry, but it mattered to the physical history of the building. Water could loosen plaster, conceal a repair, or move a paper fragment from one room to another. The condition survey had to capture the building as it was, not as the approved drawing suggested it should be.
+
+At the front entrance, she measured the frame and checked the hinge. The door had been replaced, but the stone threshold carried an older groove. She took a photograph with a scale marker. In the corridor, the floor level changed by less than two centimetres near the records wing. The change was not shown on the demolition plan. She marked it for later verification.
+
+The public rooms formed a sequence of counters and waiting areas. People had entered with applications and left with receipts. The back offices were narrower and connected through internal doors. The layout reduced unnecessary movement between departments. The building was not designed for security in the modern sense. It was designed to keep paperwork moving while separating the public from the records.
+
+That distinction became important when she reached Room Seventeen.
+
+Before entering, she checked the corridor width, the distance to the plan room, and the position of the rear staircase. She measured the western door opening at three points because older frames could be out of square. The door was not original. The frame appeared to have been repaired more recently than the adjoining wall. The lock had been replaced. A fresh screw sat beside an older hole.
+
+Inside the room, she photographed the four walls clockwise from the door. She recorded the window opening, sill height, and the position of the electrical conduit. The eastern wall had a smoother patch of plaster that ran from the skirting to just above shoulder height. The paint colour differed slightly. The difference might have been caused by a repair. It might have marked the location of an old cabinet. She did not decide.
+
+She measured the room twice, once by laser and once by tape. The readings differed by less than a centimetre. She then measured the corresponding wall from the plan room. The result was the same: the physical wall was thicker than the official drawing allowed.
+
+She asked Salim whether he remembered any work on the eastern wall.
+
+"Many repairs."
+
+"Do you remember this patch?"
+
+"After the clerk died, people came to repair the room."
+
+"Who came?"
+
+"Carpenters. A painter. One engineer."
+
+"Do you remember his name?"
+
+"Not at first. I remember the ring."
+
+Ira looked at him.
+
+"What ring?"
+
+"A square one. He used to tap it on the table. When he was angry, the sound was loud."
+
+"Was it Nalin Bedi?"
+
+Salim thought for a long time. "Perhaps. There were many officers."
+
+"Did you see him in this room?"
+
+"I saw him in the corridor."
+
+"When?"
+
+"Before the wall was painted. Or after. I cannot tell you."
+
+Ira wrote down the recollection with its uncertainty. She did not place a name in the field record as if Salim had identified a person. She asked him whether anyone else had worked on the wall. He said Javed the mason had been there once, but he could not remember the date.
+
+At lunch, she compared her notes with the 1964 drawing. The older plan showed a narrow records-return recess behind the eastern wall. It opened into the plan room. The 1998 drawing labelled the recess "closed". The current plan did not show it at all. Each drawing used a different line weight. The earlier plan included a dimension that could not be reconciled with the current room.
+
+She wrote the measurements on transparent tracing paper and laid it over the scanned plan. The discrepancy did not disappear. It followed the same axis through both rooms.
+
+She called Devika.
+
+"Can you join me next week?" she asked.
+
+"What's wrong?"
+
+"I have a wall that is fourteen centimetres too thick."
+
+"Compared to what?"
+
+"The approved plan."
+
+"Which plan?"
+
+"Three plans, actually."
+
+Devika paused. "That's not one wall. That's a records problem."
+
+"Yes."
+
+"Send the dimensions."
+
+Ira sent them. Devika returned a simple calculation and asked for a second measurement taken from the outside face. Ira completed it before the day ended. The result confirmed the first reading.
+
+A building can contain a hidden space for several ordinary reasons. Pipes, ducts, old service routes, and later linings often occupy the depth between rooms. The problem at Kesar House was not that a void existed. It was that every official drawing after 1998 had described the area as solid, while the measured dimensions suggested otherwise.
+
+Ira opened the 1964 plan again. The recess was labelled in small letters: "records return". A hinge symbol appeared on one side. There was a faint pencil note near the opening, possibly a reference number. She enlarged the scan but did not sharpen it beyond recognition. The notation was still uncertain.
+
+She went back to Room Seventeen at four. The sun entered through the narrow western window and fell across the eastern wall. The plaster patch showed a shallow vertical line. She used a low-angle light and photographed the surface. The line could be a seam in the plaster. It could also be the edge of a later panel.
+
+She placed a small piece of removable tape beside the line to mark its position, then measured from the floor and the door frame. The position matched the recess on the 1964 plan within a few centimetres.
+
+Salim stood in the doorway.
+
+"Your father used to measure here," he said.
+
+"When?"
+
+"Before the building closed. He came with a long ruler and a paper roll."
+
+"Did he open the wall?"
+
+"No. He looked at it."
+
+"Did he say what he was looking for?"
+
+"He asked whether the passage was still there."
+
+Ira lowered the measuring tape.
+
+"What did you tell him?"
+
+"I said I did not know."
+
+"Was that true?"
+
+Salim looked down the corridor. "I knew there had been a passage. I did not know whether it was open."
+
+The answer was the first thing he had said that sounded like a correction rather than a recollection.
+
+Ira wrote it down.
+
+That evening, she sent the board a preliminary note. It described the discrepancies and recommended that no fixed fittings be removed until the original drawings had been located. She did not use the words "concealed route" or "murder scene". The note asked for the records that could settle the physical question.
+
+The administrator replied that the current approved plan was sufficient for the survey. He said the board had not commissioned a historical investigation. Ira answered that a measured survey could not omit a physical feature simply because the commission had not anticipated it.
+
+She printed the exchange and put it in the project file.
+
+By the time she left Kesar House, the first day's work had produced no answer. It had produced something better: a list of places where the official description did not match the building. The difference between those things mattered.
+
+An architect could not tell the police who had used a door.
+
+She could show them where the door had been.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
