@@ -2,15 +2,21 @@
 
 The visual material in this book is original and illustrates the fictional setting. It is not a measured plan of an actual building.
 
-## Figure A1. Kesar House: simplified circulation diagram
+## Figure 1. Kesar House: simplified circulation diagram
 
 The diagram shows the public corridor and entrance, Room Seventeen, the former records-return passage, the plan room, and the rear stair. Its purpose is to help readers follow the spatial relationships in the story. It does not claim that any specific person used the passage during the fictional death.
 
 ![Simplified fictional circulation diagram of Kesar House](FIGURES/kesar-house-plan.png)
 
-## Figure A2. Cover artwork
+\\newpage
 
-The cover image is original vector artwork created for this manuscript. It uses a fictional floor plan, a broken line, and an open doorway as visual motifs. Final print-cover dimensions and spine width must be set by the selected printer after the final page count and paper stock are known.
+## Figure 2. Cover artwork
+
+![Original cover artwork for The Architecture of an Unsolved Murder](dist/cover.png)
+
+The cover image is original vector artwork created for this manuscript. It uses a fictional floor plan, a broken line, and an open doorway as visual motifs. It is a front-cover concept, not a printer-approved full-wrap cover. Final spine width, bleed, barcode, and safe areas must be set by the selected printer after the final page count and paper stock are known.
+
+\\newpage
 
 ## Table A1. Fictional case chronology
 
