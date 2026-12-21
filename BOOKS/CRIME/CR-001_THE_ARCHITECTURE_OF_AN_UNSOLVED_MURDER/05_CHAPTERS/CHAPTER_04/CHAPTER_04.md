@@ -554,6 +554,65 @@ He did not feel relief.
 He felt that the file had finally begun to tell the truth about its own limitations.
 
 
+Sethi attended a reunion of retired police officers at the district club. The event was informal. Several officers had brought their spouses, and the room was full of old photographs and stories about cases that had become part of station folklore. Sethi had not planned to mention Dev Malik. He had intended to leave early.
+
+A former colleague asked whether he had heard about the Kesar House survey. Sethi said he had. The colleague asked whether the case had been reopened because of the hidden passage. Sethi said the police were reviewing the old file, but there was no new charge.
+
+The colleague said that the case had always been a strange one. He remembered the phrase "locked room" appearing in the newspaper. He said the city had believed the door could not have been opened from outside.
+
+Sethi said that the door had been difficult to open, but the record had not proved it was locked from within.
+
+The colleague looked at him. "Are you sure?"
+
+Sethi said he had read the supplementary report. The bolt position had not been photographed. The old summary had used stronger language than the surviving scene notes supported.
+
+The colleague said that the first officers had done what they could under the circumstances.
+
+Sethi agreed. He did not want the review to be used as a simple accusation against the patrol. The officers had responded to a report of a person in distress. They had to enter the room and check for life. The failure came later, when the plan was treated as a complete description without checking the building.
+
+Another retired officer joined them. He said that the engineering department had been regarded as the authority on the building. Police officers were not expected to measure walls.
+
+Sethi replied that they were expected to verify access when access mattered to the case.
+
+The conversation became quieter. Sethi said that he remembered Farid standing near the plan room with a drawing tube. The draftsman had told him that the plan did not show everything. Sethi had not understood what he meant. The approved plan had seemed sufficient.
+
+The colleague asked whether Sethi had recorded the conversation.
+
+"No."
+
+"Then how do you know?"
+
+"I remember it now. I have told the investigator that it is a later recollection and cannot be treated as a contemporaneous note."
+
+The colleague nodded. He said that memories became clearer when people discussed them.
+
+Sethi replied that they also changed.
+
+He left the club before the meal was served. On the drive home, he thought about the phrase "locked room". It had made the case easier to explain. It had also made the officers less likely to ask whether the building had another route.
+
+At home, he opened the cupboard where he kept his service papers. The old notebook was still there. He read the line about the engineer's plan and the rear access being sealed. He could not remember who had told him. He could not establish whether the note had been written before or after the engineer arrived.
+
+He placed a marker beside the line and wrote "source uncertain" in the margin.
+
+The next morning he telephoned Samar and asked whether the notebook had been added to the file. Samar said a copy had been preserved. Sethi offered to provide a signed note explaining the added annotation.
+
+Samar accepted.
+
+Sethi wrote that the phrase "rear access reported sealed" appeared in his notebook but that he could no longer identify the person who had provided the information. He said he had accepted the statement at the time and had not personally inspected the rear route.
+
+He signed the note and sent it to the station.
+
+The act did not change what he had done in 2008. It made the source of the old assumption clearer.
+
+Sethi placed the original notebook back in the cupboard.
+
+He had spent years believing that the case had been closed because no evidence remained. Now he understood that some evidence had never been sought, and some information had entered the file without a source.
+
+He could not repair the investigation.
+
+He could stop pretending that he remembered more than he did.
+
+
 
 ---
 
