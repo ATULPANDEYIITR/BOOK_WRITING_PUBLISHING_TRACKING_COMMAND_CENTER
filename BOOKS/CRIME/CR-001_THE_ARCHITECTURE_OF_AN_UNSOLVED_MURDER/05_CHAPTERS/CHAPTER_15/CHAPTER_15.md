@@ -289,6 +289,57 @@ The two men stopped speaking about Kesar House unless they had to.
 The public story described Bedi as an engineer who had shaped the city. The private story now contained a son who no longer knew how much of his father's work had been measured and how much had been accepted.
 
 
+A former colleague of Bedi's, retired engineer Prakash Menon, agreed to speak with Samar after reading the newspaper account of the hidden passage. Menon had worked in the engineering department during the river-relocation scheme. He had not signed the compensation schedules, but he had reviewed several technical maps and attended meetings with Bedi.
+
+Menon said Bedi was regarded as a capable engineer. He knew how to move a project through departments and could persuade officers to accept a provisional decision. He also disliked being questioned in public. Menon remembered an argument about the relocation maps. Dev had asked why the household entries did not match the parcel numbers. Bedi said the archive had no authority to challenge engineering measurements. Dev replied that the archive was responsible for preserving the original records.
+
+The argument had taken place in a meeting room, not in Room Seventeen. Menon could not remember the date. He remembered that Bedi had ended the discussion by saying that the files would be returned after the technical review.
+
+Samar asked whether the register had been returned.
+
+Menon said he did not know. He had left the project before the final audit. He remembered seeing a box in the engineering store, but he could not identify its contents.
+
+The interview added context to the dispute but did not establish what happened to the original register. Menon asked whether Bedi had been accused of taking money. Samar said he was not asking for a conclusion about the compensation scheme. He wanted to know what Menon had observed.
+
+Menon said that the department had been under pressure to complete the relocation before the next monsoon. The accounts section wanted the project totals. The survey team wanted corrected maps. The commissioner wanted a public completion report. In that environment, provisional numbers sometimes became final because no one wanted to delay the report.
+
+He said that Bedi was not the only person responsible for that culture. Several departments had signed papers without checking the underlying material. The engineer had been the senior officer and carried responsibility for the technical approval, but the administrative pressure had come from many directions.
+
+Samar asked whether Bedi might have been threatened by Dev's questions.
+
+Menon said he could not know what Bedi felt. He had seen him become angry during meetings, but he had not seen him threaten anyone.
+
+The statement was added to the file. It helped explain the institutional context in which the River Register had been handled. It did not establish a personal motive for the death.
+
+Sumer Bedi asked his father about Menon's interview. Bedi said that Menon had left the department before the final review and did not know the details. Sumer said that the newspaper would use the interview to suggest a larger conspiracy.
+
+Bedi told him not to speak to the press.
+
+Sumer said the company had investors asking whether the site would ever be released. He wanted a clear timeline. Bedi said that the board would decide the preservation matter and that the police would decide the investigation.
+
+Sumer said his father had always insisted that public projects should be documented. He asked why there was no completion certificate for the passage.
+
+Bedi replied that it might have been lost.
+
+Sumer asked whether he had kept a copy.
+
+Bedi said he did not remember.
+
+The answer unsettled Sumer more than an argument would have. He had expected his father to know where the old records were. He had grown up hearing that the engineer kept copies of every important plan. The missing certificate was not simply an administrative gap. It was a gap in the way Bedi had described his own work.
+
+At home, Bedi opened an old cabinet and removed a folder labelled Kesar House. It contained a copy of the work order, a plan, and an internal note about the insurance record. The folder did not contain the completion certificate. He checked the papers twice, then placed them back.
+
+He had not looked at the folder for years. The plan still showed the continuous wall. The note said that the records-return opening was no longer required. It did not say that the opening had been filled.
+
+Bedi closed the cabinet.
+
+For years he had believed that the official plan settled the question. Now the absence of the completion certificate meant that the plan could no longer do that work by itself.
+
+He did not tell Sumer that he had found the folder.
+
+The public man had spent decades building a reputation from completed projects. The old records now asked him to explain a project that had never been fully documented.
+
+
 
 ---
 
