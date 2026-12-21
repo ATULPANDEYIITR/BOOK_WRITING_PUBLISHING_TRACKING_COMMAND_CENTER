@@ -11,8 +11,8 @@
 2. National Institute of Justice. *Crime Scene Investigation: Guides for Law Enforcement*. 12 July 2017. https://nij.ojp.gov/topics/articles/crime-scene-investigation-guides-law-enforcement  
    Recommended practices for protecting scenes, preserving material, and submitting items for scientific examination. The guide explicitly notes that agency policies, laws, and jurisdictional conditions govern the use of particular procedures. This qualification informs the book's refusal to present one universal procedure.
 
-3. National Institute of Justice. *Death Investigation: A Guide for the Scene Investigator*. U.S. Department of Justice. https://www.ojp.gov/pdffiles1/nij/308955.pdf  
-   Discusses scene walkthroughs, alternate pathways, transient evidence, scene disturbance, and chain of custody. These principles informed the fictional reassessment of Room Seventeen and the treatment of its missing access route.
+3. National Institute of Justice. *Death Investigation: A Guide for the Scene Investigator*, 2024 technical update. U.S. Department of Justice, Office of Justice Programs, July 2024. https://www.ojp.gov/library/publications/death-investigation-guide-scene-investigator-2024  
+   The 2024 edition updates guidance for medicolegal death investigations, including scene response, documentation, evaluation of the scene and body, and completion of the investigation. It informed the novel's treatment of the limits of a delayed scene reconstruction.
 
 4. National Institute of Justice. *A Chain of Custody: The Typical Checklist*. https://nij.ojp.gov/nij-hosted-online-training-courses/law-101-legal-guide-forensic-expert/sources-scientific-evidence/testing-or-evaluating-evidence-and-writing-reports/chain-custody-typical-checklist  
    Explains the importance of tracking an item's location, preservation, packaging, and custodians. It informed the story's evidence-transfer scenes.
@@ -41,7 +41,7 @@
 
 ## Indian legal context
 
-11. Government of India. *The Bharatiya Nagarik Suraksha Sanhita, 2023* (Act No. 46 of 2023), section 176(3). India Code. https://www.indiacode.nic.in/bitstream/123456789/21544/1/the_bharatiya_nagarik_suraksha_sanhita%2C_2023.pdf  
+11. Government of India. *The Bharatiya Nagarik Suraksha Sanhita, 2023* (Act No. 46 of 2023), section 176(3). India Code. https://www.indiacode.nic.in/bitstream/123456789/20335/1/a2023-46.pdf  
     Section 176(3) provides for forensic-expert visits and videography for qualifying offences punishable by seven years or more, from the date notified by the State Government within the statutory five-year period. The provision is conditional on the relevant notification and facility arrangements; the novel does not imply that it operates identically in every State or case.
 
 12. Government of India. *The Bharatiya Sakshya Adhiniyam, 2023* (Act No. 47 of 2023), sections 61–63. India Code. https://www.indiacode.nic.in/bitstream/123456789/20063/1/aa202347.pdf  
