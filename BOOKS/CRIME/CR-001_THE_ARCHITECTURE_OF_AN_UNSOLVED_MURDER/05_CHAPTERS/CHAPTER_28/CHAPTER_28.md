@@ -400,6 +400,69 @@ The case was still open.
 And the building, for once, had been drawn as it stood.
 
 
+On the day the final conservation report was signed, Ira took a last set of photographs of Room Seventeen. She used the same camera position as the old scene image where possible, although the furniture and lighting had changed. The purpose was not to recreate the death. It was to create a current record that could be compared with the measured drawings.
+
+She photographed the western door, the window, the eastern wall, the service opening, and the route to the rear stair. Each image had a scale reference and a location note. The files were stored with the survey and given unique names. The original images were preserved without adjustment.
+
+The archive director asked whether the photographs would be part of the public exhibition.
+
+Ira said selected images could be shown, but the full set should remain in the building record. The display did not need to reproduce every technical photograph. It needed to show the route and explain the differences between the plans.
+
+The director agreed.
+
+At the reading-room desk, the new catalogue was open. A visitor searched for Devendra Malik and found the staff photograph, the description of his work, and the River Register reference. The catalogue did not label him as a martyr or a hero. It described his role in the archive and linked his name to the recovered index.
+
+Another visitor searched for Farid Rahman. The catalogue showed the drawings attributed to him and the note about the working section. It did not include the family letter. Ira had asked that the personal document remain outside the public record.
+
+The visitor asked the guide whether Farid had helped conceal the passage.
+
+The guide said the drawings showed that Farid knew about the service opening and that he had prepared an official plan that did not show it. The reason for the difference remained a matter for the investigation and the family records. The guide did not state that Farid had helped the person responsible for the death.
+
+The visitor asked whether that meant the case was unsolved.
+
+The guide said the police and prosecutor had reviewed the new material but had not authorised a charge. The case remained open to further evidence.
+
+Ira listened from the doorway. The guide had understood the purpose of the exhibition. The building's history could be told without turning every person who appeared in the records into a villain or a hero.
+
+Samar arrived with the final supplementary file reference. He said the district record room had accepted the updated documents and that the original file had been cross-referenced to the new measured survey. The old scene plan remained in the file, but a note explained its omission of the service route.
+
+Ira asked whether the prosecutor had given any further direction.
+
+Samar said there was none. The current evidence did not support a charge. The case would remain open if a new witness, document, or forensic result emerged. The file was no longer described as a closed matter without qualification.
+
+They walked through the plan room. The archive had preserved the service route behind glass. The map cabinet was displayed with a diagram showing the false base. A label explained that the register had been recovered from the lower compartment and that the original remained in secure storage.
+
+Samar asked whether Ira was satisfied with the result.
+
+She said she was satisfied that the building had been measured accurately and that the records were preserved. She was not satisfied that Dev's death remained unresolved.
+
+Samar said that was understandable.
+
+The two of them stood in Room Seventeen. The western door was open. The eastern passage was visible. The old clock mount remained on the wall. The building no longer presented itself as a single-entry room.
+
+Ira thought about the first report. It had described a room, a door, and a body. It had not described the key system, the service panel, the rear stair, or the missing documents. The report had been written under pressure and then repeated. Each repetition had made the room simpler than it was.
+
+The new record was longer and less satisfying. It included contradictory plans, incomplete witness memories, missing receipts, an ambiguous photograph, and a prosecutor's decision not to charge. It did not turn uncertainty into a neat answer.
+
+Ira understood that the title would remain true even after the book was read. The architecture of the room had been reconstructed. The architecture of the investigation had been exposed. The murder itself had not been resolved in law.
+
+She signed the final conservation report.
+
+On the last page, she wrote that the building's physical route was established and that its use on the night of Dev Malik's death remained unproven. She listed the sources and the limitations. She attached the current plan and the photograph schedule.
+
+The report was filed.
+
+At closing time, the guide counted the visitors and locked the public entrance. Salim checked the courtyard gate. The archive director turned off the reading-room lights. The River Register remained in secure storage, and the catalogue remained available for the families.
+
+Ira walked out through the front door. She stopped at the gate and looked back at the eastern wing.
+
+The wall that had been measured as a solid barrier was now open to inspection. The service passage had been protected. The false plan remained in the archive with its history attached. The families could search the register and ask for a review of their entries. The police file had a new account of the building.
+
+The case was not solved.
+
+But the room was no longer allowed to lie on its own.
+
+
 
 ---
 
