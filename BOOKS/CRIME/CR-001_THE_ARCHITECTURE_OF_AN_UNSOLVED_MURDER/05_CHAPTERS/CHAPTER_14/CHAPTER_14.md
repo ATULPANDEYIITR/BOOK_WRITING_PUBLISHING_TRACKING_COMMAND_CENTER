@@ -112,7 +112,133 @@ But he had not gone to the police.
 
 And silence, once measured, can become another kind of wall.
 
+Farid Rahman had not wanted to go to Kesar House that night.
+
+He had been home for less than an hour when Nandita called. The rain had interrupted the electricity twice. Samina was putting away the dishes. Ira was studying in another city and had not called that week. Farid had removed his shoes and placed them near the door when the telephone rang.
+
+Nandita's voice was low. She said something had happened in Room Seventeen and that the police had arrived. She did not say Dev was dead. Farid asked whether she needed him to come. She said she did not know what else to do.
+
+He took the drawing tube.
+
+The road to Kesar House was partly flooded. A bus had stopped near the old market, and two men were pushing a stalled scooter towards a raised pavement. Farid parked near the side gate and walked the remaining distance. The front courtyard was crowded. The watchman sat beneath the veranda with a towel around his shoulders. A police officer told Farid to wait.
+
+He recognised the senior sub-inspector, who had visited the engineering office earlier that month. The officer asked him whether Kesar House had any passage behind the records wing.
+
+Farid said there was a former records-return chamber. It had been marked closed in the renovation drawing.
+
+"Is it closed?"
+
+"It should be."
+
+"Should be or is?"
+
+"I have not inspected it."
+
+The officer looked dissatisfied. He asked whether the passage reached the rear stair. Farid said the old plan showed a service connection, but he could not say whether the route had remained open after the repair.
+
+The officer asked for the approved drawing. Farid unrolled it. The eastern wall was shown as continuous masonry. The service recess had disappeared. The officer looked at the plan and then at Farid.
+
+"Who prepared this?"
+
+"I did."
+
+"Did you inspect the closure?"
+
+"No."
+
+"Then why have you signed it?"
+
+Farid said that he had signed the drawing because it had been prepared from the engineering office's instruction. He had not certified the work. He had been told that the closure had been completed.
+
+The officer folded the plan and asked him to wait.
+
+Farid knew the answer was not enough. He had drawn a wall he had not measured. He had converted a statement from the engineering office into a fact on paper. He had not wanted to delay the building's handover. He had also not wanted Bedi to accuse him of obstructing the project.
+
+He had chosen to believe that the contractor had done what the order said.
+
+Now a man was dead in the room behind that wall.
+
+Bedi arrived through the courtyard. He was not carrying a folder. His shirt was wet at the shoulders. He spoke to the sub-inspector, then came towards Farid.
+
+"You should have brought the final plan," he said.
+
+"I did."
+
+"That one is not enough."
+
+"It is the approved version."
+
+"Then prepare a clean copy."
+
+Farid looked at him. "The passage has not been inspected."
+
+Bedi lowered his voice. "This is not the place for a technical argument."
+
+"It is exactly the place."
+
+Bedi glanced towards the officers. "Your daughter is away at university, is she not?"
+
+The sentence was not loud. It was not a threat in the form of an order. It was a reminder that Bedi knew which parts of Farid's life were vulnerable.
+
+Farid said nothing.
+
+Bedi continued. "Your family has had enough difficulty. Do not create another one over an old service opening."
+
+The sub-inspector called Farid back. He asked him to explain the drawing. Farid said the recess had been closed in the approved plan, but the physical work had not been inspected by him. He asked the officer to examine the panel from the plan-room side. The officer said the engineering department would be responsible for that.
+
+Bedi intervened. He said the panel had been sealed and that there was no reason to disturb the wall. The officer accepted the explanation because the building was wet, the room had already been opened, and the evidence team was waiting to complete its work.
+
+Farid watched the officer write a note. He could not see the words.
+
+He returned home after midnight. He did not tell Samina what Bedi had said. She asked whether Dev was alive. Farid said he had died. She sat down and held the edge of the table.
+
+"Was it an accident?" she asked.
+
+"I don't know."
+
+"Did you know he was in danger?"
+
+Farid could not answer.
+
+The next morning, he went back to Kesar House. The wall had been painted near the panel. He measured the opening from the plan room and confirmed that the timber frame remained. The panel could be removed. The passage was not filled with masonry. A strip of fresh paint covered the screw heads.
+
+He took photographs with his old camera. He recorded the dimensions in a working section and wrote a note that the closure had not been verified. He did not send the drawing to the police. He did not send it to the commissioner. He took it home and placed it in the drawing tube.
+
+Over the next week, he tried to obtain the River Register. He spoke to Nandita, called Meera, and visited the engineering office. Each person gave him a different explanation. The register had been transferred. It had been returned. It was under technical review. It might have been damaged by water.
+
+Farid asked Bedi for the completion report.
+
+Bedi said it was not his responsibility to explain a routine repair.
+
+Farid began to understand that the official plan was being used to close a question that nobody had answered. If the passage was shown as solid, the police would treat the room as having one entrance. If the room had one entrance and the door had been locked, the investigation could become a story about a person inside the room rather than a person who had entered it.
+
+He wrote the note that later appeared in the drawing tube: Do not close until the old register is found.
+
+The words were not an instruction to the contractor. They were an instruction to himself. He wanted to keep the passage visible until the register could be recovered and the building's record corrected.
+
+But he did not act.
+
+He thought of Ira at university, of Samina's health, of the housing allotment that could be withdrawn, and of the department that could accuse him of negligence. He told himself that a draftsman was not an investigator. He told himself that Dev's family would be given a proper account. He told himself that the matter would be revisited when the flood had passed.
+
+The week became a month. The month became a year.
+
+Farid kept the drawing tube in Salim's office because he did not trust the records department to preserve it. He rented a storage locker for several months and moved some papers there. He made a private copy of the working section. He wrote a letter to Ira but did not post it.
+
+The letter remained in a bank locker.
+
+When the construction-site accident happened, the official inquiry concluded that a temporary platform had failed. Farid's family received compensation. Nobody asked about Kesar House. Nobody asked why the engineer's final plan differed from the working section. The death was treated as a separate event.
+
+Years later, Ira would find the letter and the drawings. She would see that her father had not been a hero and not simply a coward. He had known enough to act and had been afraid enough not to act. He had preserved the truth in a form that nobody could use while he was alive.
+
+The rain that night had washed the courtyard and softened the timber. It had not washed away the decision.
+
+Farid had drawn the wall as closed because he had been told to.
+
+He had drawn it open because he knew it was not.
+
+Both drawings were his.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
