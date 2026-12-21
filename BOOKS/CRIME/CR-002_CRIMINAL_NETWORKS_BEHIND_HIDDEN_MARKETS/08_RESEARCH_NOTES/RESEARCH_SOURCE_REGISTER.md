@@ -350,6 +350,48 @@ For each source, record the publication date separately from the event date; jur
 **Official record:** https://ich.unesco.org/en/convention  
 **Use and limitation:** Addresses living cultural heritage and safeguarding practices. It is relevant to community context but is distinct from legal rules governing title to physical antiquities.
 
+### S-074. United Nations. 2001. *Protocol against the Illicit Manufacturing of and Trafficking in Firearms, Their Parts and Components and Ammunition*, supplementing UNTOC.
+
+**Source type:** International treaty / primary legal source  
+**Official record:** https://www.unodc.org/unodc/en/firearms-protocol/firearms-protocol.html  
+**Use and limitation:** Addresses illicit manufacture and trafficking through provisions on criminalisation, marking, records, authorisation, tracing, confiscation, and cooperation. It does not provide a universal code for every domestic possession offence.
+
+### S-075. United Nations. 2013. *Arms Trade Treaty*.
+
+**Source type:** International treaty / primary legal source  
+**Official record:** https://thearmstradetreaty.org/treaty-text.html  
+**Use and limitation:** Regulates international transfers of conventional arms within the treaty's defined scope and requires risk assessment and measures to prevent diversion. It does not govern every aspect of domestic possession.
+
+### S-076. United Nations. 2001. *Programme of Action to Prevent, Combat and Eradicate the Illicit Trade in Small Arms and Light Weapons in All Its Aspects*.
+
+**Source type:** International political framework  
+**Official record:** https://www.un.org/disarmament/convarms/salw/programme-of-action/  
+**Use and limitation:** Provides a political framework for national, regional, and international measures. It is not a treaty and should not be described as one.
+
+### S-077. United Nations. 2005. *International Instrument to Enable States to Identify and Trace, in a Timely and Reliable Manner, Illicit Small Arms and Light Weapons*.
+
+**Source type:** International political instrument  
+**Official record:** https://www.un.org/disarmament/convarms/salw/iti/  
+**Use and limitation:** Supports marking and tracing governance. It is politically binding rather than a treaty; implementation and data quality differ.
+
+### S-078. United Nations Office on Drugs and Crime. 2020. *Global Study on Firearms Trafficking 2020*. Vienna: United Nations.
+
+**Source type:** Official global analytical report  
+**Official record:** https://www.unodc.org/unodc/en/firearms-protocol/firearms-study.html  
+**Use and limitation:** Analyses firearms trafficking evidence and reporting across countries. The study's data are not a full census of illicit circulation and must be read with its coverage and methodology.
+
+### S-079. Stockholm International Peace Research Institute. 2026. “Trends in International Arms Transfers, 2025.” SIPRI Fact Sheet, 9 March 2026.
+
+**Source type:** Current research factsheet on lawful international transfers  
+**Official record:** https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-international-arms-transfers-2025  
+**Use and limitation:** Measures trends in international transfers of major arms, not illicit trafficking or domestic circulation. It is included to support the distinction between lawful transfer data and illicit-market evidence.
+
+### S-080. Government of India. 1959. *The Arms Act, 1959*. India Code.
+
+**Source type:** National legislation / primary legal source  
+**Official record:** https://www.indiacode.nic.in/indiacode/handle/123456789/1584  
+**Use and limitation:** Primary Indian statute for the regulation of arms and ammunition within its scope. The consolidated text, amendments, Arms Rules 2016, notifications, and relevant judgments should be checked at the event date.
+
 ## Chapter-level research map
 
 Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapter 7: ILO (2015; 2022; 2024), IOM (2024), UNODC (2018; 2021; 2023), with reference periods and estimation limits stated clearly. Chapter 8: UNODC (2018a; 2018b; 2021; 2023) and Varese (2011), with a focus on extortion, coercive protection, victim impacts, homicide classifications, and rights safeguards. Chapter 9: UNCAC (2003), OECD (2026), and UNODC (2021), distinguishing individual corruption, institutional vulnerability, regulatory capture, and broader state capture. Chapter 10: UNODC World Drug Report 2026; WHO treatment, harm-reduction, and overdose guidance; the 1961, 1971, and 1988 drug-control treaties; India's NDPS Act and NCB Annual Report 2025, with enforcement measures distinguished from health and prevalence estimates. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
@@ -402,3 +444,8 @@ Chapter 11: UNODC Global Report on Trafficking in Persons 2026; Palermo Protocol
 ### Chapter 14 research map
 
 Chapter 14: UNESCO 1970 Convention, UNIDROIT 1995 Convention, Hague Convention 1954 and 1999 Second Protocol, UNSC Resolution 2347 (2017), UNESCO Intangible Cultural Heritage Convention (2003), INTERPOL Stolen Works of Art Database, and India's Antiquities and Art Treasures Act 1972 and Ancient Monuments and Archaeological Sites and Remains Act 1958. Distinguish legal title, provenance gaps, ethical claims, and criminal findings.
+
+
+### Chapter 15 research map
+
+Chapter 15: UN Firearms Protocol (2001), Arms Trade Treaty (2013), UN Programme of Action (2001), International Tracing Instrument (2005), UNODC Global Study on Firearms Trafficking (2020), UNODC Global Study on Homicide (2023), SIPRI 2026 transfer statistics, and India's Arms Act 1959 / Arms Rules 2016. Keep lawful international transfer data separate from detected illicit trafficking, domestic possession, and violence outcomes.
