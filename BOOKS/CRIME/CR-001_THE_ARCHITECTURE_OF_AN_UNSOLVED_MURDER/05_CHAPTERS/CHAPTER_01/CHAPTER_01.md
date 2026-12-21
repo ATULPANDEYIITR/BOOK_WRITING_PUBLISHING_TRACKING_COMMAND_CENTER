@@ -380,6 +380,53 @@ The second began with a family that had never received an answer.
 
 Not through a single act of deception, but through a series of decisions that nobody had been asked to verify.
 
+Ramesh kept the first police acknowledgement in a folder with the family papers. The paper was thin and the ink had faded, but the date remained visible. He had written to the station three times asking for a copy of Dev's notebook inventory. The first reply acknowledged the request. The second asked for a case number that had already been changed. The third said that the matter had been examined and that no further action was proposed.
+
+He had shown the letters to a lawyer in 2010. The lawyer said that the family could file a petition, but it would require money and time. Ramesh had two children in school and a job that paid by the month. He said he would wait until he had saved enough.
+
+The lawyer told him not to wait too long.
+
+Ramesh did not file the petition. He kept the letters.
+
+When Samar visited him in 2026, Ramesh took the folder from the cupboard. He had stored the papers in a plastic sleeve because the monsoon had once flooded the room. He also had a small diary in which he had written down the dates of calls and visits to the police station.
+
+The diary showed that he had returned to Kesar House twice after the death. On the first visit, the archive supervisor had said that Dev's desk had been cleared. On the second, he had asked whether the police had found the notebook. The supervisor said it was still with the investigating officer.
+
+Ramesh had not been given a receipt for the notebook. The old inventory described it as "office record book". The family had not known whether it was a personal diary or a working index.
+
+Samar asked whether Ramesh could describe its cover.
+
+He said it was dark green, with a cloth spine and a small metal clasp. Dev had used it for years. The archive supervisor said it might have been returned to the department.
+
+The police file contained no return entry.
+
+Ramesh asked whether Samar could search the old station store. Samar said he would add the notebook to the list of missing items.
+
+The conversation took place at Ramesh's dining table. His daughter brought tea and sat quietly while the men spoke. She asked whether the police had finally found the book. Samar said no.
+
+"Then how will you know what Dev was working on?"
+
+Samar said the recovered register and index copies provided some information, but the missing notebook might have contained other references.
+
+Ramesh said that his brother had been careful with paper. He had not trusted a single copy. He used to make a second list and keep it in a different place. The family had thought it was a habit. Now it seemed like a method.
+
+Samar asked whether Dev had ever brought the notebook home.
+
+Ramesh said he had seen it once during a family visit. Dev had been checking parcel numbers while the children played in the courtyard. He had said that if a name was not recorded correctly, the money could go to someone else.
+
+The daughter asked whether the notebook could still be in the building.
+
+Ramesh said it might be. He had not seen the desk drawers after the police took the papers.
+
+Samar wrote down the description and asked the family to keep the original letters. He photographed the acknowledgement slips and returned the folder.
+
+The family had preserved a record of its attempts to obtain the missing record.
+
+It was not enough to solve the case.
+
+It was enough to show that the questions had not begun in 2026.
+
+
 
 ---
 
