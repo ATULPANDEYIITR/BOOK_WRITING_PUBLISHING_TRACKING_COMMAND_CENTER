@@ -247,6 +247,49 @@ It would not repair the years of silence.
 It could prevent the silence from being mistaken for innocence or guilt.
 
 
+The bank's legal department asked Ira to sign a supplementary declaration about the locker. The first declaration had described the contents found when the locker was opened. The second would record that the family had not known the envelope was inside and that the bank had retained the locker under its ordinary security procedure after Farid's death.
+
+The bank could not certify when Farid had placed the envelope there. It could certify the locker number, the account holder, the seal applied after his death, and the date the contents were released to the family. The distinction was important because the letter's age could not be established from the bank record alone.
+
+Ira asked the branch manager whether the locker had been inspected during the years it remained inactive. The manager said the bank performed routine checks on seals and accounts, but it did not open a locker without the account holder or a lawful order. The inspection records showed that the locker had remained sealed. The envelope had not been examined by the bank.
+
+The declaration was added to the provenance record. The letter's authorship was supported by the handwriting comparison. Its date remained uncertain. The bank record supported the fact that it had been kept in Farid's locker, not that every statement in it was true.
+
+Her aunt asked whether the family should read the letter again before it went into the archive. Ira said they could. The archive would keep the original in restricted custody and provide a redacted copy for research. The family could request access through the archive's normal process.
+
+They read it at the dining table. Her aunt stopped at the paragraph about Bedi leaving through the rear stair. She said Farid had never told her that. Ira replied that he had not told anyone in the family the full account. Her aunt asked whether the letter might have been written because Farid feared he would not live long enough to speak.
+
+Ira said the date was not known. The letter might have been written after the construction-site accident or before it. It was impossible to say.
+
+Her aunt asked whether she believed her father.
+
+Ira said she believed he had written the letter and that he had known the plan was incomplete. She did not know whether every detail of the night was accurate. Farid had been afraid, and fear could shape memory as well as action.
+
+Her aunt said she wanted the archive to preserve the letter without turning it into a confession.
+
+Ira agreed.
+
+The redacted copy was prepared. The archive retained the original, envelope, and bank provenance documents as separate accessions linked to the letter. Each item had a condition report and a custody history. The public catalogue described the letter's subject without presenting it as a proven account of the murder.
+
+Samar asked whether the police could retain the letter. The prosecutor said the original should remain available for examination, but it did not need to be held indefinitely if the archive could preserve it under a formal agreement. The police would retain a certified copy and the report of the handwriting examination.
+
+The arrangement was approved.
+
+Before signing the handover, Ira asked that the archive include a note that Farid had not been available for further questioning and that the letter could not be cross-examined. The lawyer agreed. It was important not to make the document sound more conclusive than it was.
+
+The letter entered the archive on a cold morning. The archivist checked the envelope, the pages, and the accession numbers. Ira signed the deposit form. Her aunt signed as a witness. The archivist placed the document in a protective folder and recorded the shelf location.
+
+The family had given the letter to the public record.
+
+It had not given away the right to interpret it carefully.
+
+Later that day, Ira returned to the bank and closed the inactive locker. The account was formally transferred to the family. The bank supplied a final receipt. She placed it in the family papers.
+
+The locker had held a letter for years.
+
+The archive would now hold it in a place where its source and limitations could be found.
+
+
 
 ---
 
