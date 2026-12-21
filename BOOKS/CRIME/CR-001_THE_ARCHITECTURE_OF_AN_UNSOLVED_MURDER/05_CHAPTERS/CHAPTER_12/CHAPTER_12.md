@@ -336,6 +336,33 @@ The public process was becoming more useful because it gave the families a way t
 The register had been recovered, but the claims still needed evidence.
 
 
+The legal-aid office held a private meeting for families who did not want their names read in public. Several residents had concerns that speaking about the old relocation scheme might affect their current property applications. Neha arranged for an intake process that allowed a claimant to provide documents confidentially and receive a reference number without appearing at a public hearing.
+
+A family from the eastern settlement brought a receipt with no parcel number. The receipt carried a seal from the relief office and a signature that could not be identified. The River Register contained a household with a similar name, but the family was not certain it was the same person.
+
+Aamir asked whether the family could provide another document with the name and date. They produced a school record showing the household had moved during the same period. The archive used the school record only as a contextual source. It could help locate the household in time, but it could not prove the compensation payment.
+
+Neha explained that the claim would need a link between the receipt, the household, and the relocation record. The family agreed to request a certified copy of the old survey schedule.
+
+The meeting also identified a problem with the way some residents had stored documents. Several original receipts had been laminated, making the ink difficult to examine. Others had been folded and kept near damp walls. The archive conservator prepared a short guide explaining how to store paper safely and how to request a digital copy without surrendering the original.
+
+Zubeida brought her receipt to the workshop. She had kept it in a cloth folder for years. The paper was stained but still readable. She asked whether the archive could preserve it for the family. The conservator photographed it and returned the original in a protective sleeve.
+
+The community centre became a place where residents could bring their papers, ask questions, and receive a record of what had been submitted. The process did not guarantee compensation. It made it harder for a document to disappear without a trace.
+
+The committee issued a new status report. It listed the number of households represented, the number of document requests, and the number of claims that had been referred for legal assessment. It did not publish individual names without consent.
+
+Some residents complained that the report still did not show a total amount owed. Neha explained that the evidence did not support a reliable total. A number made from incomplete records might later be used against the families.
+
+The residents' association accepted the explanation but asked for a date for the next review. The committee agreed to publish an update every two months.
+
+The claims process had become slower but more transparent. The archive was no longer asked to decide who was owed money. It was asked to preserve and provide the records on which a decision could be made.
+
+Dev had tried to create a cross-reference so that families would not be lost between departments.
+
+The new process was attempting to finish that work.
+
+
 
 ---
 
