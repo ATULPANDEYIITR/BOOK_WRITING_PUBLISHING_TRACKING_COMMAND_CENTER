@@ -255,6 +255,51 @@ The investigation had not recovered every trace.
 It had recovered a method for describing what remained.
 
 
+The supplementary forensic report was reviewed by an independent expert from the state laboratory. The expert had not worked on the original case and had not been involved in the new survey. He was asked to review the handling records and the conclusions Leela had drawn from the surviving items.
+
+He agreed that the old scene evidence was limited. The photographs were incomplete. The chain-of-custody records had gaps. The medical report did not provide a precise time of death. The clock reading could not be relied upon. The surviving key ring could not be linked to a specific lock.
+
+He also agreed that the current examination could not recreate the scene as it had been in 2008. The building had been repainted and repaired. The furniture had been moved. The wall opening had been exposed and protected. Any modern trace examination had to consider the intervening changes.
+
+The expert suggested a few wording changes. The report should say "not established" rather than "did not occur" where no evidence was available. It should state that the absence of a recoverable trace did not prove that no contact had taken place. It should distinguish between a physical possibility and a conclusion about an actual event.
+
+Leela accepted the revisions.
+
+The prosecutor asked whether the new report weakened the original cause-of-death finding. The expert said that the surviving medical records were not sufficient for him to re-evaluate the cause. The original doctor had recorded observations that were relevant, but the annexures were missing. The current review could describe the file's limitations, not replace the original medical examination.
+
+Ramesh Malik asked whether the family could obtain the full report. The prosecutor provided a copy with certain personal details removed. Ramesh read the page describing the missing medical annexures and asked why they had not been preserved.
+
+The record-room clerk said the old file did not show when they had been transferred. The hospital said that its records had been retained under an earlier schedule. The original doctor had retired and died.
+
+Ramesh said that the family had been told the medical report was complete.
+
+The prosecutor said that the surviving file contained the main report, but not every annexure. The distinction should have been made clear.
+
+Ramesh asked whether the case could be reopened on that basis.
+
+The officer said the new material justified review but did not automatically support a charge. The missing annexures were a limitation, not proof of a particular cause.
+
+The family found the answer difficult. They had spent years believing that the doctor had established the cause. Now the report showed that the surviving record was incomplete.
+
+Leela met Ramesh and explained the forensic language in plain terms. She said that the report did not change what the doctor had observed. It changed what could be independently checked from the surviving file. The family had a right to know which parts remained available.
+
+Ramesh asked whether that meant the police had lost evidence.
+
+Leela said some material could not be located. She could not say why. The file did not prove whether it had been lost, misfiled, or never attached.
+
+Ramesh said that the distinction did not bring his brother back.
+
+Leela agreed. She said the purpose of the review was not to offer comfort. It was to make sure the new record did not repeat the old certainty.
+
+The independent expert's review was attached to the supplementary report. The final version listed the findings that could be supported and the questions that remained unanswered.
+
+The forensic file was now clearer.
+
+It was not more complete.
+
+The family could see exactly what had been preserved and what had not.
+
+
 
 ---
 
