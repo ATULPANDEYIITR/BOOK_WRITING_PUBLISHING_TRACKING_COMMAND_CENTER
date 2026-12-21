@@ -310,6 +310,41 @@ The material had not changed.
 The description had.
 
 
+The heritage board asked whether the service passage should be restored to working order. The conservation engineer advised against it. The timber panel and frame were fragile, and the rear opening had been altered. Making the route usable would require repairs that could remove or cover original material. The passage had historical value as a record of the building's circulation, not as a route for current use.
+
+Ira prepared two options. The first would stabilise the panel in its present position and install a clear barrier. The second would rebuild the missing hinge and make the panel operable for demonstration. The first option required less intervention. The second would create a more complete display but would add new material and risk damaging the frame.
+
+The board chose the first option.
+
+The decision was explained to the public in a conservation note. It said that the passage would remain visible and that the original timber would be preserved. The display would use a diagram to show how the panel had worked. Visitors would not be invited to enter the chamber.
+
+Sumer Bedi objected that the board was preserving a dangerous recess. The engineer replied that the opening was secured and that the structural assessment had identified no immediate risk. The board's decision was based on preserving the original fabric, not on creating public access.
+
+The work began with a condition survey. The conservator photographed the frame, the fasteners, the paint layers, and the shelf bracket. Each loose fragment was recorded. The temporary barrier was removed only when the permanent glazing was ready.
+
+The installation required a new support frame. The contractor proposed fixing it directly into the old masonry. Ira rejected that method because it would require drilling into the historic wall. A freestanding support was designed instead. The glazing could be removed for future maintenance without disturbing the panel.
+
+The engineer checked the load and approved the installation. The conservator photographed the final position and added the measurements to the conservation record.
+
+The passage was now visible but physically protected. The display included a cross-section, a plan, and a short description of the original records-return mechanism. It stated that the route's existence had been established by survey but its use during the death had not.
+
+A visitor asked whether the police could have opened the panel during their first inspection. Ira said the opening was behind the cabinet and had not been shown in the plan used by the officers. The controlled inspection had required the cabinet to be moved and the panel to be carefully exposed.
+
+The visitor asked whether the police should have looked harder.
+
+Ira said the investigation had relied on the building records available at the time. The later survey showed that those records were incomplete. It was reasonable to review the old work, but it was not useful to pretend that the first officers had known about a feature that had been omitted from their plan.
+
+The answer did not excuse every gap. It separated the initial response from the later failure to correct the drawing.
+
+The conservation record was signed by the board, the engineer, and the architect.
+
+The passage would remain visible.
+
+Its old function would be understood.
+
+Its use in the murder would remain unproven.
+
+
 
 ---
 
