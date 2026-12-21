@@ -218,9 +218,63 @@ For each source, record the publication date separately from the event date; jur
 **Publisher record:** https://doi.org/10.1787/16708b78-en  
 **Use and limitation:** Chapter 11 analyses organised crime and corruption and discusses public-service influence, procurement, institutional integrity, and private-sector enablers. Figures cited in the report must retain their original source population and definitions; they are not universal prevalence measures.
 
+### S-036. United Nations Office on Drugs and Crime. 2026. *World Drug Report 2026*. Vienna: United Nations.
+
+**Source type:** Official global statistical and analytical report  
+**Official record:** https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026.html  
+**Use and limitation:** Provides current global analysis of drug use, supply, and market developments. Use each statistic with its defined population, reference period, and methodology; do not infer market prevalence from seizure data.
+
+### S-037. World Health Organization. 2026. “WHO Updates Guidelines on Opioid Dependence Treatment and Overdose Prevention.” 2 April 2026.
+
+**Source type:** Current official clinical and public-health guidance announcement  
+**Official record:** https://www.who.int/news/item/02-04-2026-who-updates-guidelines-on-opioid-dependence-treatment-and-overdose-prevention  
+**Use and limitation:** Reports WHO's updated recommendations on opioid agonist maintenance treatment and overdose prevention, including conditional guidance on long-acting injectable buprenorphine. The complete guideline documents are expected later in 2026 or early 2027; verify final publication before citing detailed recommendations.
+
+### S-038. World Health Organization. 2026. “Opioid Overdose.” Fact sheet.
+
+**Source type:** Official public-health guidance  
+**Official record:** https://www.who.int/news-room/fact-sheets/detail/opioid-overdose  
+**Use and limitation:** Explains the preventability of opioid overdose and the role of naloxone and emergency response. This is general public-health information and not a substitute for local clinical protocols.
+
+### S-039. World Health Organization and United Nations Office on Drugs and Crime. 2020. *International Standards for the Treatment of Drug Use Disorders*. Revised edition.
+
+**Source type:** Joint international treatment standards  
+**Official record:** https://www.who.int/publications/i/item/international-standards-for-the-treatment-of-drug-use-disorders  
+**Use and limitation:** Sets evidence-based and ethical principles for treatment systems. Apply with current national clinical standards and available guideline updates.
+
+### S-040. United Nations. 1961. *Single Convention on Narcotic Drugs, 1961*, as amended by the 1972 Protocol.
+
+**Source type:** International treaty / primary legal source  
+**Official record:** https://www.unodc.org/unodc/en/treaties/single-convention.html  
+**Use and limitation:** Establishes the international framework for control of narcotic drugs while recognising medical and scientific purposes. Read with the 1971 and 1988 conventions and national implementation.
+
+### S-041. United Nations. 1971. *Convention on Psychotropic Substances, 1971*.
+
+**Source type:** International treaty / primary legal source  
+**Official record:** https://www.unodc.org/unodc/en/treaties/psychotropics.html  
+**Use and limitation:** Establishes international controls for psychotropic substances. National schedules and regulatory implementation must be checked at the relevant date.
+
+### S-042. United Nations. 1988. *United Nations Convention against Illicit Traffic in Narcotic Drugs and Psychotropic Substances, 1988*.
+
+**Source type:** International treaty / primary legal source  
+**Official record:** https://www.unodc.org/unodc/en/treaties/illicit-trafficking.html  
+**Use and limitation:** Provides a framework for international cooperation against illicit traffic, including precursor control and criminal justice cooperation. Check national implementation and applicable safeguards.
+
+### S-043. Government of India. 1985. *The Narcotic Drugs and Psychotropic Substances Act, 1985*. Act No. 61 of 1985, consolidated text as at 1 July 2026.
+
+**Source type:** National legislation / primary legal source  
+**Official record:** https://www.indiacode.nic.in/indiacode/handle/123456789/1791  
+**Use and limitation:** Primary source for India's statutory drug-control framework. Confirm the version in force on the date of the conduct and consult current rules, notifications, and judgments.
+
+### S-044. Government of India, Narcotics Control Bureau. 2025. *Annual Report 2025*. Ministry of Home Affairs.
+
+**Source type:** Official administrative and enforcement report  
+**Official record:** https://www.narcoticsindia.nic.in/Publication/ncb-annual-report-2025.pdf  
+**Use and limitation:** Reports enforcement, seizure, coordination, and administrative activities. These figures measure institutional activity and must not be treated as a direct estimate of drug use or total illicit-market size.
+
 ## Chapter-level research map
 
-Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapter 7: ILO (2015; 2022; 2024), IOM (2024), UNODC (2018; 2021; 2023), with reference periods and estimation limits stated clearly. Chapter 8: UNODC (2018a; 2018b; 2021; 2023) and Varese (2011), with a focus on extortion, coercive protection, victim impacts, homicide classifications, and rights safeguards. Chapter 9: UNCAC (2003), OECD (2026), and UNODC (2021), distinguishing individual corruption, institutional vulnerability, regulatory capture, and broader state capture. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
+Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapter 7: ILO (2015; 2022; 2024), IOM (2024), UNODC (2018; 2021; 2023), with reference periods and estimation limits stated clearly. Chapter 8: UNODC (2018a; 2018b; 2021; 2023) and Varese (2011), with a focus on extortion, coercive protection, victim impacts, homicide classifications, and rights safeguards. Chapter 9: UNCAC (2003), OECD (2026), and UNODC (2021), distinguishing individual corruption, institutional vulnerability, regulatory capture, and broader state capture. Chapter 10: UNODC World Drug Report 2026; WHO treatment, harm-reduction, and overdose guidance; the 1961, 1971, and 1988 drug-control treaties; India's NDPS Act and NCB Annual Report 2025, with enforcement measures distinguished from health and prevalence estimates. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
 
 ## Evidence and data priorities
 

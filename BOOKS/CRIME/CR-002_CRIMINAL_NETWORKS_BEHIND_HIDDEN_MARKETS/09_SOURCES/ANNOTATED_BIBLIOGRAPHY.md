@@ -113,6 +113,42 @@ Chapter 11 analyses organised crime and corruption, including the use of corrupt
 **United Nations. 2003.** *United Nations Convention against Corruption*. Adopted by General Assembly resolution 58/4, 31 October 2003. https://www.unodc.org/unodc/en/corruption/uncac.html.  
 Primary treaty source for prevention, criminalisation, international cooperation, and asset recovery. Relevant articles should be cited precisely, with national implementation and reservations checked for each jurisdiction.
 
+**Government of India. 1985.** *The Narcotic Drugs and Psychotropic Substances Act, 1985*. Act No. 61 of 1985. India Code, consolidated text as at 1 July 2026. https://www.indiacode.nic.in/indiacode/handle/123456789/1791.  
+Primary legal source for India's drug-control regime. Check the version in force at the relevant event date and read alongside rules, notifications, and judicial decisions.
+
+**Government of India, Narcotics Control Bureau. 2025.** *Annual Report 2025*. Ministry of Home Affairs. https://www.narcoticsindia.nic.in/Publication/ncb-annual-report-2025.pdf.  
+Official administrative report on enforcement and coordination. Seizures, cases, and arrests describe agency activity, not total drug use or the full scale of illicit markets.
+
+**United Nations. 1961.** *Single Convention on Narcotic Drugs, 1961*, as amended by the 1972 Protocol. https://www.unodc.org/unodc/en/treaties/single-convention.html.  
+Primary treaty framework for control of narcotic drugs while maintaining medical and scientific availability.
+
+**United Nations. 1971.** *Convention on Psychotropic Substances, 1971*. https://www.unodc.org/unodc/en/treaties/psychotropics.html.  
+Primary treaty framework for international controls over psychotropic substances.
+
+**United Nations. 1988.** *United Nations Convention against Illicit Traffic in Narcotic Drugs and Psychotropic Substances, 1988*. https://www.unodc.org/unodc/en/treaties/illicit-trafficking.html.  
+Primary treaty source for cooperation against illicit traffic, including precursor control and criminal justice cooperation.
+
+**United Nations Office on Drugs and Crime. 2026.** *World Drug Report 2026*. Vienna: United Nations. https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2026.html.  
+Current global report on drug use, supply, and market developments. Statistics must be cited with their definitions, reference periods, and methodologies.
+
+**World Health Organization. 2019.** *The Public Health Dimension of the World Drug Problem: How WHO Works to Prevent Drug Misuse, Reduce Harm and Improve Safe Access to Medicines*. Geneva: WHO. https://www.who.int/publications/i/item/WHO-MVP-EMP-2019.02.  
+Explains the need to balance prevention, treatment, harm reduction, and access to controlled medicines for legitimate medical purposes.
+
+**World Health Organization. 2020.** *International Standards for the Treatment of Drug Use Disorders*. Revised edition. Geneva: WHO and UNODC. https://www.who.int/publications/i/item/international-standards-for-the-treatment-of-drug-use-disorders.  
+Provides evidence-based and ethical standards for treatment systems and service organisation.
+
+**World Health Organization. 2024.** “Opioid Overdose.” Fact sheet. https://www.who.int/news-room/fact-sheets/detail/opioid-overdose.  
+Summarises public-health evidence on opioid overdose prevention and the role of naloxone.
+
+**World Health Organization. 2026.** “WHO Updates Guidelines on Opioid Dependence Treatment and Overdose Prevention.” 2 April 2026. https://www.who.int/news/item/02-04-2026-who-updates-guidelines-on-opioid-dependence-treatment-and-overdose-prevention.  
+Announces updated WHO recommendations, including opioid agonist treatment and overdose prevention. The final full guidelines should be checked before detailed clinical claims are made.
+
+**World Health Organization. 2026.** “Improving Prevention and Treatment for Drug Use Disorders.” https://www.who.int/activities/improving-prevention-and-treatment-for-drug-use-disorders.  
+Explains the complex determinants of drug use disorders and the role of integrated public-health systems.
+
+**World Health Organization. 2026.** “People Who Inject Drugs.” Department for HIV, Tuberculosis, Hepatitis and STIs. https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/populations/people-who-inject-drugs.  
+Summarises a comprehensive public-health and human-rights approach to harm reduction, communicable-disease prevention, and access to care.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
