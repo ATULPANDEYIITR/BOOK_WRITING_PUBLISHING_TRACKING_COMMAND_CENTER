@@ -380,6 +380,51 @@ The second began with a family that had never received an answer.
 
 Not through a single act of deception, but through a series of decisions that nobody had been asked to verify.
 
+The district photographer, Mahesh Tiwari, arrived at the records house shortly after midnight. He had been called from home and was annoyed that the station had not sent a vehicle. He carried a camera bag and a small notebook. The sub-inspector told him to photograph the room, the body, the door, and the window. Mahesh asked whether a scene sketch had been prepared. Sethi said the engineer's plan was available.
+
+Mahesh looked at the plan and then at the room. He asked whether the eastern wall should be photographed separately. Sethi said it was a solid wall. Mahesh asked whether he should include the shelves and cabinet. Sethi told him to photograph what was relevant.
+
+The photographer worked under a portable lamp because the corridor light kept flickering. He made a wide image from the doorway, then moved to the side of the desk. He asked the constable not to touch the chair again. The constable said it had already been moved to check the body. Mahesh wrote that in his notebook but did not know whether the note would be attached to the report.
+
+He took a second photograph of the door. The brass bolt was visible at the edge of the frame, but the angle did not show whether it had entered the keeper. He moved closer. Sethi asked him to hurry because the doctor wanted the room cleared. Mahesh took one more frame and returned to the corridor.
+
+The film was sent to a private studio. The station kept the prints but did not receive the negatives. Mahesh said later that he had assumed the negatives would be returned with the invoice. The studio said it had no record of a separate transfer. The station file contained a payment voucher but no negative receipt.
+
+Mahesh's notebook was found in a box after his retirement. It contained the date and the number of frames exposed. The number was higher than the number of prints in the police file. Some frames might have failed. Others might have been discarded during printing. The notebook did not show which.
+
+Samar located the retired photographer and asked him to read the entry. Mahesh remembered the room as wet and poorly lit. He remembered taking a photograph of the eastern wall, but could not say whether the image had been clear. He thought the negative might have been among the frames that were not printed.
+
+"Could the negative show the bolt?" Samar asked.
+
+"Possibly. I cannot promise."
+
+"Could it show the wall?"
+
+"Possibly."
+
+"Do you remember the frame number?"
+
+Mahesh looked at the notebook. The entry showed a sequence of twenty-four exposures. The police file contained seven prints. The other frames were not listed.
+
+The station asked the studio's former owner to search for the negative envelope. The owner had died, and the studio records had been discarded. A box of old film was found in a storage room, but none of the labels matched the Kesar House date. The film was too degraded to process without risk. The laboratory recommended a non-destructive inspection first.
+
+The possibility of recovering an image changed the way Samar read the old report. The scene had not been photographed only once. More frames had been exposed than the file preserved. The gap might have been ordinary failure in a film workflow. It might also explain why some images were missing from the official record.
+
+Mahesh signed a statement describing his work. He said he had photographed the eastern wall but could not identify the negative or prove that it had been successfully developed. The statement was added to the supplementary file.
+
+The first officers had not invented the room's description. They had received a plan, opened the door, and documented what they could see. The later file had turned their limited record into a complete account.
+
+The photographer's notebook showed how little had survived of the first night.
+
+The room had been seen through a camera.
+
+The camera had been seen through a file.
+
+The file had been seen through a summary.
+
+At every stage, a detail had disappeared.
+
+
 
 ---
 
