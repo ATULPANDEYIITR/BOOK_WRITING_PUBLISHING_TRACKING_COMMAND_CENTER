@@ -228,6 +228,61 @@ The architecture had been restored to the record. The movement through it remain
 
 The difference between those statements was the difference between a survey and a verdict.
 
+The conservation engineer, Kunal, asked for a second meeting after reviewing the inspection-camera footage. He had compared the current opening with the structural notes from the 1998 renovation. The timber panel was not part of the load-bearing wall. It sat inside a shallow frame, and the services passed behind it. The wall could remain stable with the panel removed, provided the frame was supported and the pipe was protected.
+
+He brought a section drawing to Kesar House. It showed the wall thickness, the panel, the shelf bracket, and the line of the old service chamber. Ira asked him to include the thickness of the later plaster. Kunal said it varied, which was why he had measured at three points rather than using a single average. The old plan had shown the wall as 45 centimetres. The measured structure was close to 59 centimetres at the widest point.
+
+"Could the extra depth be explained by the service pipes?" Ira asked.
+
+"Partly. But not all of it. The chamber is still there."
+
+"Was it designed for a person?"
+
+"It was designed for records and maintenance. A person can pass through the opening, but the route is not comfortable."
+
+Kunal warned the team not to describe the passage as an escape tunnel. He said that language would create an expectation that the structure could not support. The chamber was too narrow, the floor uneven, and the rear opening partly obstructed. The fact that a person could move through it did not mean it had been intended for that purpose.
+
+Samar asked whether the panel could have been opened after the building was closed. Kunal said it was possible with ordinary tools, but the screws had been covered with filler and paint. Someone would have needed time and access to the plan room. He could not say whether that had happened on the night of the death.
+
+The conservation team then examined the rear stair. The door had been replaced, but the stone threshold remained. A strip of older paint was visible beneath the new frame. Kunal measured the width and found that the stair could accommodate a person carrying a small bundle. The side gate was lower than the stair landing, and the passage to it was partly hidden by the courtyard wall.
+
+Ira prepared two sections: one showing the wall as it had been designed, and one showing the later closure. Kunal checked the dimensions. Leela checked the location of the recovered paper fragment. Samar marked the positions of the old scene photographs.
+
+The drawings were reviewed in a meeting room at the heritage board. The administrator, Rao, asked whether the new drawings could be used to state that the original investigation had been mistaken. Ira said they could be used to show that the scene plan had not described the full physical structure. They could not identify the person responsible for the death.
+
+Rao asked whether the building should be preserved.
+
+Kunal said the records wing could be stabilised. The roof required repairs, but the service chamber itself was structurally sound. The later office additions could be altered without removing the original circulation system.
+
+Sumer Bedi attended and asked whether a separate passage for visitors could be created. Ira said the service chamber should not be used as a public route. It was narrow and had a low opening. It could be preserved behind glass as part of the building's history. A new accessible route could be designed through the later addition.
+
+Sumer asked why the chamber needed to be visible.
+
+"Because it explains how the records wing worked," Ira said. "And because it was omitted from the plans used to describe the death."
+
+He said the building was not a museum. She replied that the board could decide what the site would become, but the measured record should remain available.
+
+The meeting ended without a decision. Rao asked for a costed proposal. Kunal prepared an estimate for temporary protection and later conservation. The proposal included a timber support, a protective barrier, and a clear glazing panel that would allow visitors to see the opening without entering it.
+
+While the work was being prepared, Salim brought Ira an old key cabinet from the caretaker's office. He said it had been removed during the last renovation and left in a storeroom. The cabinet had three hooks and a small number written in pencil on the inside. One hook was marked 17A.
+
+The key tag found with the register carried the same number.
+
+Samar photographed the cabinet and asked Salim when the tag had been written. Salim could not say. He remembered that the keys had been moved after the archive closed, but he had not kept a register of the cabinet itself.
+
+The cabinet was not proof that the key had opened the service panel. It showed that 17A had been used as a key label in the building. The lock on the old panel had not survived, so no comparison could be made.
+
+Ira added the cabinet to the building inventory. The key remained in secure storage.
+
+The physical investigation had reached the limit of what the structure could establish. The chamber existed. The panel could be removed. The rear stair connected to the courtyard. The key label was consistent with an old building reference. The route was possible, but its use on the night of the death was not established.
+
+Kunal signed the final section drawing and wrote that the service chamber should be protected from further alteration. Ira attached the source references and the photographs. Samar placed a copy in the supplementary case file.
+
+The wall had become visible.
+
+The next question belonged to the records and the people who had moved through the building.
+
+
 
 ---
 
