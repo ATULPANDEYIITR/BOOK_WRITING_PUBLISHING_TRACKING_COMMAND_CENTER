@@ -206,6 +206,18 @@ A treaty regulating international transfers of conventional arms within its defi
 **United Nations Office on Drugs and Crime. 2020.** *Global Study on Firearms Trafficking 2020*. Vienna: United Nations. https://www.unodc.org/unodc/en/firearms-protocol/firearms-study.html.  
 An official study of firearms trafficking and available national data. Its estimates are constrained by the data submitted and the study's coverage.
 
+**European Union. 2022.** *Regulation (EU) 2022/1925 on Contestable and Fair Markets in the Digital Sector (Digital Markets Act)*. https://eur-lex.europa.eu/eli/reg/2022/1925/oj.  
+Regional legislation for designated gatekeepers and specified core platform services. It is distinct from the Digital Services Act.
+
+**Government of India. 2020.** *Consumer Protection (E-Commerce) Rules, 2020*. Department of Consumer Affairs. https://consumeraffairs.nic.in/.  
+Primary Indian rules governing specified e-commerce entities under the consumer-protection framework. Check amendments and current official text.
+
+**Government of India. 2021.** *Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021*. Ministry of Electronics and Information Technology. https://www.meity.gov.in/.  
+Primary Indian rules on due diligence and grievance mechanisms for intermediaries within their scope. Read with amendments and judicial interpretation.
+
+**Organisation for Economic Co-operation and Development. 2016.** *Recommendation of the Council on Consumer Protection in E-Commerce*. OECD/LEGAL/0422. https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0422.  
+International policy recommendation on consumer protection in online commerce. It is not a domestic statute.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
