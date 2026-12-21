@@ -218,6 +218,56 @@ Primary Indian rules on due diligence and grievance mechanisms for intermediarie
 **Organisation for Economic Co-operation and Development. 2016.** *Recommendation of the Council on Consumer Protection in E-Commerce*. OECD/LEGAL/0422. https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0422.  
 International policy recommendation on consumer protection in online commerce. It is not a domestic statute.
 
+## Labour migration, fair recruitment, and worker protection
+
+**Government of India. 1983.** *The Emigration Act, 1983*. Act No. 31 of 1983. India Code. https://www.indiacode.nic.in/indiacode/handle/123456789/1779.  
+Primary Indian statute governing specified overseas employment recruitment, registered recruiting agents, employer permits, and emigration clearance. Its application depends on the worker category, destination, exemptions, and applicable rules.
+
+**Government of India. 2020a.** *The Occupational Safety, Health and Working Conditions Code, 2020*. Act No. 37 of 2020. India Code. https://www.indiacode.nic.in/.  
+Primary legal source for occupational safety and working conditions, including the statutory definition and specified protections for inter-State migrant workers. Consult the operative text and relevant rules.
+
+**Government of India. 2020b.** *The Code on Social Security, 2020*. Act No. 36 of 2020. India Code. https://www.indiacode.nic.in/indiacode/handle/123456789/16823.  
+Primary legal source for social-security frameworks for organised and unorganised workers, including provisions concerning a Social Security Fund. Actual benefits depend on schemes, rules, eligibility, and implementation.
+
+**Government of India. 2025a.** “Government Makes the Four Labour Codes Effective to Simplify and Streamline Labour Laws.” Press Information Bureau, Ministry of Labour and Employment, 21 November 2025. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463.  
+Official announcement that the four Labour Codes came into effect on 21 November 2025. Read with the Acts, commencement notifications, Central Rules, and state rules.
+
+**Government of India. 2025b.** *The Overseas Mobility (Facilitation and Welfare) Bill, 2025*. Draft Bill, Ministry of External Affairs. https://www.mea.gov.in/Images/amb1/Overseas-Mobility-2025.pdf.  
+Draft proposal to replace the Emigration Act, 1983. It must not be represented as enacted law unless passage and commencement are verified.
+
+**Government of India. 2026a.** “Provisions for Workers in Labour Codes.” Press Information Bureau, Ministry of Labour and Employment, 5 February 2026. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223852.  
+Summarises provisions relevant to inter-State migrant workers, including the expanded statutory definition, journey allowance, and portability of specified benefits. The statutory text and rules remain controlling.
+
+**Government of India. 2026b.** “Delay in Implementation of Labour Codes.” Rajya Sabha, Unstarred Question No. 2186, Ministry of Labour and Employment, 6 August 2026. https://sansad.in/getFile/annex/271/AU2186_MwNy0j.pdf?source=pqars.  
+Provides a dated official status of Central and State/UT rules under the Labour Codes. Some states were still finalising rules as of the answer date.
+
+**Hindustan Times. 2026.** “Tharoor-led Panel Asks MEA to Prioritise Overhaul of Emigration Law, Flags 3,505 Illegal Recruitment Agents.” 10 December 2026. https://www.hindustantimes.com/india-news/external-affairs-house-panel-asks-centre-to-prioritise-overhaul-of-emigration-law-shashi-tharoor-parliamentary-committee-101796866626951.html.  
+Reports a December 2026 parliamentary recommendation to prioritise the proposed Overseas Mobility Bill. The reported 3,505-agent figure concerns a list connected with grievances and must not be described as a conviction count.
+
+**International Labour Organization. 2011.** *Domestic Workers Convention, 2011 (No. 189)*. Geneva: ILO. https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C189.  
+International labour convention with provisions on domestic workers' conditions, rest, freedom of movement, and identity documents. Applicable treaty obligations depend on ratification and domestic implementation.
+
+**International Labour Organization. 2015.** *Transition from the Informal to the Formal Economy Recommendation, 2015 (No. 204)*. Geneva: ILO. https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:R204.  
+Guidance for transitions to formality that protect rights, decent work, and livelihoods. It is a recommendation rather than a stand-alone statute.
+
+**International Labour Organization. 2016.** *General Principles and Operational Guidelines for Fair Recruitment*. Geneva: ILO. https://www.ilo.org/resource/ilos-2016-general-principles-and-operational-guidelines-fair-recruitment.  
+Non-binding guidance on transparent recruitment, understandable contracts, worker protection, and the principle that recruitment fees should not be borne by workers.
+
+**International Labour Organization. 2024.** *ILO Global Estimates on International Migrant Workers: International Migrant Workers in the Labour Force*. Fourth edition. Geneva: ILO. https://www.ilo.org/resource/news/international-migrants-are-vital-force-global-labour-market.  
+Estimates 167.7 million international migrants in the labour force in 2022. The data are a 2022 reference-year estimate, not a current 2026 count.
+
+**International Labour Organization. 2025.** *ILO Indicators of Forced Labour: Revised Edition*. Geneva: ILO. https://www.ilo.org/publications/ilo-indicators-forced-labour.  
+Provides indicators for identifying possible forced-labour situations. Indicators require contextual assessment and do not independently prove a criminal offence.
+
+**International Labour Organization, Walk Free, and International Organization for Migration. 2022.** *Global Estimates of Modern Slavery: Forced Labour and Forced Marriage*. Geneva: ILO. https://www.ilo.org/publications/major-publications/global-estimates-modern-slavery-forced-labour-and-forced-marriage.  
+Modelled estimates for the 2021 reference period. The reported higher risk of forced labour for migrant workers is a population-level finding and should not be converted into an individual prediction.
+
+**International Organization for Migration. 2026.** *World Migration Report 2026*. Geneva: IOM. https://publications.iom.int/books/world-migration-report-2026.  
+Provides global migration data and thematic analysis. Its estimate of approximately 304 million international migrants by mid-2024 measures migrant stock, not migrant workers or prevalence of labour abuse.
+
+**NITI Aayog. 2026.** *States’ Framework: Advancing International Mobility for Skilled Workers*. NITI Working Paper Series, Working Paper No. P-12049/2/2026/SDE. May 2026. https://www.niti.gov.in/sites/default/files/2026-05/States-Framework-on-International-Mobility.pdf.  
+Examines state-led skills development, international mobility partnerships, preparation, post-placement monitoring, and returnee reintegration. The paper states that its views are those of its authors and should not be attributed to NITI Aayog or the Government of India.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
