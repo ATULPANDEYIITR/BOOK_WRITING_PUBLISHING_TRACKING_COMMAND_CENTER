@@ -443,6 +443,41 @@ His private account remained incomplete.
 Samina was able to live with the difference.
 
 
+The old appointment register showed that Farid had been assigned to the Kesar House drawing office on the days after Dev's death. The entry did not explain why. Ira asked Samina whether Farid had continued to work at the site during that period. Samina said he had. He left early, returned late, and sometimes carried two drawing tubes instead of one.
+
+She remembered one evening when Farid returned without his usual blue pencil. He had said the pencil had been left at the office. He went back out to collect it. When he returned, he said that the plan room had been locked.
+
+Ira asked whether he had seemed afraid.
+
+Samina said he was restless. He paced between the dining room and the drawing table and checked the window more than once. She thought he was worried about a work deadline. She had not asked more because he became angry when she asked about Kesar House.
+
+The recollection was recorded as a family memory. It did not establish the date or the reason for Farid's visit. It did suggest that he had continued to return to the building after the official plan was signed.
+
+Ira found a corresponding note in Farid's calendar. It said "collect pencil, check panel". The date was written in the same hand as his other appointments. The calendar did not say whether he had completed either task.
+
+Samar asked whether the pencil could be the broken one in the police inventory.
+
+There was no way to establish that. The police item had no unique marking and the pencil was common. The calendar entry was added as context, not as an identification.
+
+The family file now contained the appointment register, the calendar, the working section, and the letter. Each showed a different part of Farid's activity. None contained a complete account of his actions.
+
+Samina asked Ira whether her father had been trying to correct the drawing.
+
+Ira said that he appeared to have been checking the panel, but she could not say what he intended to do next.
+
+Samina replied that Farid had always believed a drawing should be checked against the building. She thought he had been trying to do that, even after he signed the wrong plan.
+
+Ira accepted that as her mother's view. She did not enter it as a factual conclusion in the technical report.
+
+The calendar was scanned and returned to the family. The archive kept a reference copy with permission.
+
+Farid's activity after Dev's death was now better documented, but the central moment remained unknown. The new records showed concern and hesitation. They did not show the act that had caused Dev's death.
+
+Ira wrote a short note in the family chronology: "Evidence of continued visits and concern about the panel; purpose and precise dates not fully established."
+
+It was the most accurate sentence she could write.
+
+
 
 ---
 
