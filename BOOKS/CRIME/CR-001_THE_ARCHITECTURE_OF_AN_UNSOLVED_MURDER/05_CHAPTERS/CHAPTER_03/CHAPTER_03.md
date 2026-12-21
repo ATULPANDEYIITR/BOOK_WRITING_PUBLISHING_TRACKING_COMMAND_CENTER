@@ -462,6 +462,57 @@ The building was beginning to tell its history in layers, not in a single offici
 
 They had been used as if they were right.
 
+The heritage board asked Ira to present the measured survey at a public technical meeting. She prepared a short explanation of the drawing history and invited Devika to attend as an independent architect. The meeting was attended by the municipal engineer, the archive director, the redevelopment company's consultant, and several residents who had worked in the building.
+
+Ira began with the 1964 plan. She explained that it showed the records-return recess and the door to the plan room. She then showed the 1998 renovation sheet, which marked the opening as closed by a timber panel. The 2008 approved plan showed a continuous wall. The current measured survey showed a surviving chamber behind the wall.
+
+The redevelopment consultant said the drawings had been prepared for different purposes and should not be compared directly. Ira agreed that they served different purposes. She said that the 2008 plan had later been used as the basis for an insurance assessment and a demolition report, where it was treated as a description of the physical building.
+
+The consultant said that did not prove the plan had been intentionally altered.
+
+Ira agreed. She said the survey did not establish intent. It established a mismatch between the approved plan and the measured structure.
+
+The municipal engineer asked whether the difference could be explained by the thickness of the plaster and services.
+
+Devika showed the independent measurements. The additional depth was too large to be explained by plaster alone. The service chamber accounted for part of it. The dimensions were consistent across the two adjoining rooms.
+
+The archive director asked whether the original panel had been removed during the 1998 renovation.
+
+Ira said the renovation record described a timber panel, not masonry infill. The panel could have been designed to close the opening while leaving the chamber in place. The work specification did not say that the chamber had been destroyed.
+
+The redevelopment consultant asked whether the service route had any heritage significance.
+
+Ira said it was significant as part of the building's original circulation system. It had allowed records to move between offices without crossing the public corridor. The fact that it later became relevant to a criminal inquiry increased the need to document it, but the heritage value came from its original function.
+
+A resident who had worked in the registry asked whether the old service route had been used by clerks.
+
+Ira said the 1964 photographs showed staff using the opening to transfer bundles. The retired engineer had confirmed the same practice. The route was not a secret tunnel. It was a working feature.
+
+The resident said that he remembered Dev using the passage to move old maps. He had not thought about it for years. He could not give a date, but he remembered that Dev was careful not to bend the large sheets.
+
+The statement was recorded as a recollection. It did not establish the route's use on the night of the death, but it added to the history of the building.
+
+After the meeting, the municipal engineer asked Ira whether the survey could be used to correct the official record. She said a measured drawing could be added as a current record. The earlier plans should remain in the archive with an explanatory note. The error should not be erased because the history of how it occurred mattered.
+
+The engineer agreed.
+
+The board asked for a formal addendum that would be attached to the demolition file and the insurance record. The addendum would describe the present condition and explain that the 2008 plan should not be treated as an as-built survey of the eastern wall.
+
+The decision did not affect the police inquiry directly. It did prevent the same inaccurate drawing from being reused in future work.
+
+Ira prepared the addendum and sent it to Devika for review. Devika suggested adding a small diagram showing the differences between the three versions. She also asked that the report state the date of the current measurement and the instruments used.
+
+Ira made the changes.
+
+The final document was signed by both architects. The board's engineer acknowledged receipt. The archive director added the report to the building file.
+
+The city now had a current drawing that showed the passage.
+
+The old drawings remained beside it.
+
+The public record could finally show the disagreement rather than repeat it.
+
+
 
 ---
 
