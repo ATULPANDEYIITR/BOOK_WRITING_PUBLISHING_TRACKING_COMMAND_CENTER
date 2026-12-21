@@ -379,6 +379,43 @@ It was.
 The plan was retained as evidence of what the insurer had been given, not as proof of what the building contained.
 
 
+Devika returned to Vardhigarh for a joint review of the drawing chain. She brought an engineer from her firm who specialised in building information records. His name was Taran Kapoor. He was not asked to decide whether anyone had committed a crime. He was asked to model the building's documented changes and show where the drawings did not align.
+
+Taran began with the 1964 plan and created a simple model of the records wing. The 1998 renovation sheet added the timber panel. The 2008 approved plan removed the recess. The measured survey restored the chamber and the rear stair connection. Each stage was kept as a separate version so that later changes could not silently overwrite the earlier state.
+
+The model exposed a small inconsistency. The 1998 plan showed the panel opening into the plan room, while the 2008 reproduction placed the cabinet closer to the wall. The difference was not enough to make the route impossible, but it changed the working space required to remove the panel.
+
+Ira asked whether the cabinet could have been moved without affecting the floor.
+
+Taran said the old cabinet was heavy. It would likely have left pressure marks or a difference in dust, but the floor had been repaired and cleaned several times. The present model could show the required space, not the exact historical movement.
+
+He added the dimensions of the cabinet from the furniture register. The model showed that the false base could be reached from the lower drawer, but not without removing the drawer or shifting the cabinet slightly. That detail made the route less convenient than the original plan suggested.
+
+Samar asked whether the cabinet had to be moved before the panel could be opened.
+
+Javed had said the screws were accessible from the plan-room side if the cabinet was shifted. The work photographs showed the cabinet in front of the panel. The team could not determine whether it had been moved on the night of the death.
+
+Taran prepared three versions: the room as drawn in 1964, the room after the 1998 panel work, and the room according to the 2008 official plan. A fourth model showed the current measured condition. The models were labelled with their sources and limitations.
+
+The board asked whether the digital model could be used in the public exhibition. Ira said a simplified version could help visitors understand the circulation. The technical model should remain part of the archive, where its measurements and source data could be reviewed.
+
+Taran also recommended that the 2008 plan be stored as a scanned reproduction, not as the authoritative base for future maintenance. The current measured survey should be the starting point for any new work, while older drawings remain available as historical records.
+
+The recommendation was accepted. The municipality updated its building file and added a note that the internal circulation had been re-surveyed in 2026.
+
+Devika told Ira that this was the kind of correction she hoped the project would produce. The old drawings would not disappear. Their differences would remain visible.
+
+Ira asked whether Taran believed the model could eventually show how a person moved through the building.
+
+"It can show the space available for movement," he said. "It cannot show who chose to use it."
+
+The answer was consistent with every other source. Architecture could establish opportunity and constraint. It could not supply a person's identity or intention.
+
+The model was added to the conservation archive.
+
+The room now had a digital history as well as a measured plan, and neither was allowed to replace the other.
+
+
 
 ---
 
