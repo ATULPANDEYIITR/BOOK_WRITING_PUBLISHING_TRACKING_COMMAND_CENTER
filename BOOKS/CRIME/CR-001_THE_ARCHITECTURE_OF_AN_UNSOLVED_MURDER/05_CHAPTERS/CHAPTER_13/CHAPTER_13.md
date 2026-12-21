@@ -278,6 +278,61 @@ That limitation was part of his evidence, not a defect to be hidden.
 
 For the first time in years, he had looked at the photograph of the panel and understood that a small repair could become part of a large lie when the record described the work more completely than the people who had done it.
 
+Farzana reviewed her father's notebook and noticed that the timber quantities were listed in a way that suggested more than one panel had been repaired at Kesar House. The entry recorded two lengths of hardwood, a set of screws, and a quantity of filler. The second line referred to paint for the records wing. The amounts were small, but the date matched the work order.
+
+She asked Javed whether he had repaired the panel more than once.
+
+He said he remembered a first repair in 1998 and a later adjustment in 2008. The first had replaced a damaged hinge. The second had tightened the frame after the cabinet was moved. He could not remember whether the panel had been removed during the second job.
+
+Farzana said that the notebook had two separate entries. The first described a timber frame. The second described screws and filler. The work might have involved the same panel, but the notebook did not identify the location.
+
+Ira asked whether Javed could identify the handwriting.
+
+He said it was his. He had written the notebook at the end of each day and later copied the totals into his contractor's account book. The handwriting was consistent with the signatures on the old invoices. He agreed to provide a statement.
+
+The statement described the materials and work that he remembered. It did not claim that the panel remained open on the night of the death. Javed said that when he left the site, the panel had been fitted. He did not know whether it had been opened later.
+
+Samar asked whether the screws could be removed without damaging the frame.
+
+Javed said that was possible if the screw heads were accessible. The filler could be scraped away. A person would need a screwdriver and a little time. The panel would make a sound when moved.
+
+"Could someone put it back?" Samar asked.
+
+"Yes. The frame was made for that."
+
+The answer was added to the construction report.
+
+Farzana then brought a small box of photographs. One showed Javed with two workers in the records wing. The panel was visible behind them. Another showed the cabinet being moved. The images were not dated, but the clothing and building materials were consistent with the 2008 repair period.
+
+The photographs were scanned and returned to the family. The image of the panel showed a line of fresh plaster near the frame. It did not show whether the opening had been used.
+
+Javed asked whether he might be blamed for leaving the passage accessible.
+
+Samar said that the work order had called for a removable panel. The contractor had not been instructed to fill the chamber with masonry. Javed had fitted the panel as specified. The responsibility for describing the change in the official plan belonged to the engineering and drawing process.
+
+Javed said that he had done what the engineer asked.
+
+Ira told him that the investigation would record exactly that. She would not describe the panel as an escape route or a secret tunnel. It was a service closure that remained removable.
+
+Javed looked relieved. He had spent years worrying that his work would be turned into something it was not. The passage had been built for moving records, not for hiding a person.
+
+The next day, he returned to Kesar House with Farzana. He showed her the old frame and the places where the screws had been fixed. She took photographs for the conservation record. The frame had a small notch near the upper hinge. Javed said the notch had been made during the first repair to keep the panel aligned.
+
+The notch matched the 1998 photograph.
+
+It did not date the second repair, but it connected the physical frame to the construction history. The panel had been installed as part of the old system, not added recently.
+
+Farzana asked whether the exhibit could include a short note explaining the panel's function. Ira agreed. The note would say that the opening had been designed for records transfer and that the later timber closure had been removable. It would not suggest that anyone had used it during the death.
+
+Javed said that was enough.
+
+He wanted the building to remember the work as it had been done.
+
+The passage had served a purpose before it became evidence.
+
+The people who built it should not be made into suspects simply because the later record had failed.
+
+
 
 ---
 
