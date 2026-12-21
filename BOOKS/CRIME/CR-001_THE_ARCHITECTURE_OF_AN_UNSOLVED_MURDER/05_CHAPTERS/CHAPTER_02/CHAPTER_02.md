@@ -110,7 +110,119 @@ Salim glanced at the wall.
 
 "Many people," he said. "But not all of them came through the door."
 
+Long before she became a conservation architect, Ira had learned that a house could be a place of instruction and a place of argument.
+
+The Rahman family lived in a government quarter near the old railway line. The house was plain, with two bedrooms, a narrow kitchen, and a veranda that faced a dusty lane. Farid kept his drawing table near the eastern window because the light was steady in the morning. He stored tracing sheets in a cabinet whose bottom drawer never closed properly. The family had learned to step around it.
+
+When Ira was ten, she asked why he drew buildings that already existed.
+
+"Because they do not remain as they are," he said. "Someone changes a door. Someone blocks a window. Someone repairs a wall and forgets to write it down."
+
+"Then why not draw the new building?"
+
+"Because the new building is not the same building."
+
+She considered this a useless distinction. A school wall was a school wall whether it had one coat of paint or three. Farid took her to a house where the owners had built a staircase across an old courtyard. The new staircase worked. It also covered the only opening that had allowed light into the rear rooms.
+
+"Now the house is darker," he said. "The drawing must explain why."
+
+He taught her to measure with a tape, to read a scale, and to record a dimension twice if it seemed wrong. He did not teach her to trust a drawing simply because it carried a stamp. That lesson came later, when she learned that official plans could be approved for reasons that had little to do with accuracy.
+
+Her mother, Samina, was less interested in measurements. She worked as a school administrator and believed that a home needed routines more than drawings. She wanted Farid to spend weekends with the family, to repair the kitchen tap, and to stop bringing office files to the dining table. She liked Ira's curiosity but worried that her daughter was becoming too much like her father.
+
+"He sees what is missing," Samina once said. "He does not always see what is already there."
+
+Ira remembered the sentence because it sounded like a criticism of a person she loved. It also sounded like something she might one day say about herself.
+
+Farid's death came when Ira was nineteen and studying architecture in another city. The call arrived after midnight. Her aunt told her that there had been an accident at a construction site. The hospital had recorded the time. The department had sent a representative. The contractor had promised compensation. The family was asked to collect a document and sign a receipt.
+
+Ira returned for the rites, but she did not remain. She found the house full of people who knew what she should do next. Her father had left a salary account, a few savings certificates, and cupboards of drawings. Her aunt said the department would collect the official files. Samina wanted to close the office cabinet and move the dining table back against the wall.
+
+Ira went back to university and told herself that leaving was a practical decision. She would finish her degree, find work, and return when she could look at the city without seeing the hospital corridor.
+
+She did not return for a long time.
+
+Her professional work took her through old railway stations, public libraries, district courts, and residential buildings whose owners had grown impatient with the cost of repair. She discovered that conservation was not the preservation of every stone. It was a disciplined argument about what mattered, what could change, and what needed to be documented before it did. She learned to write condition reports that separated observation from interpretation. She learned to defend a wall that a developer considered inconvenient. She also learned that a good survey could make her unpopular with the person who had paid for it.
+
+In Delhi, she worked with Devika Sen, who became her closest professional friend. Devika was an engineer with a talent for finding errors in other people's calculations. She could look at a plan and identify a dimension that had been copied from an older sheet without being checked. She and Ira had an unspoken arrangement: one would ask the difficult question, the other would check whether the answer could be measured.
+
+Their disagreements were frequent and useful.
+
+When Ira applied for the Kesar House commission, she did not tell Devika whose name appeared on the old drawing. She submitted the standard proposal, included her previous conservation work, and accepted the fee. Only after the board approved her did she see the signature.
+
+Farid Rahman.
+
+She sat with the folder on her lap for several minutes. Her father's name had been written in the lower corner of a plan she had never seen. The date placed it after Dev Malik's death. She traced the letters with her finger, careful not to touch the old stamp.
+
+The next morning, she called her aunt.
+
+"Did Baba work on Kesar House after 2008?"
+
+Her aunt was quiet.
+
+"He worked on many buildings."
+
+"I am asking about this one."
+
+"I do not know."
+
+"Was there a plan in the house?"
+
+"There were plans everywhere."
+
+"Did the police ask for them?"
+
+"Yes."
+
+"Did they take anything?"
+
+Her aunt said she could not remember. Then she asked why Ira wanted to know now.
+
+"Because my name is on the survey commission."
+
+"Do not bring yourself into an old matter."
+
+"I am not bringing myself. The drawing is already there."
+
+Her aunt asked her to come home before making a decision. Ira said she would visit after the first site inspection. They ended the call without agreeing.
+
+She spent the evening reviewing the available drawings. The 2008 plan had been scanned at low resolution. The signature looked like Farid's, but the line around the date was blurred. The dimensions were consistent with the demolition plan. The eastern wall was shown as solid masonry. She could not see a recess or service opening.
+
+At the bottom of the sheet, in faint pencil, was a small notation. It might have been a revision mark. It might have been an old number that had been rubbed away. She increased the contrast, then stopped herself. Digital enhancement could make a mark visible, but it could not give it a meaning.
+
+She saved the file unchanged and wrote a note: "Inspect original before interpretation."
+
+The decision to return became less dramatic after that. She packed two shirts, a measuring tape, a laser measure, a camera, a notebook, and the old brass scale ruler her father had given her when she was in school. The ruler had a small dent near the one-centimetre mark. He had said that a measuring tool should be allowed to show its history.
+
+On the train, she watched the flat fields become more crowded with houses and workshops. The city appeared first as a line of water tanks and mobile towers. Then the river smell reached the station. She recognised it before she saw the old quarter.
+
+Her aunt met her at the station but did not embrace her. They spoke about the journey, the traffic, and the new flyover. When Ira mentioned Kesar House, her aunt looked away.
+
+"You are going to make yourself unhappy," she said.
+
+"I am going to measure a building."
+
+"Your father said that too."
+
+"Then perhaps he was right."
+
+Her aunt did not reply.
+
+At the family home, Farid's old drawing table had been moved to the spare room. The cabinet was gone. A new dining table stood against the wall. Ira asked where the old tracing sheets had gone. Her aunt said some had been collected by the department, some had been given to a student, and the rest had been disposed of after a damp patch appeared in the roof.
+
+"Did you keep anything?"
+
+"Only what I thought you might want."
+
+The answer made Ira feel both grateful and angry. She did not ask what had been kept. She knew the question would require another day.
+
+That night, she slept in her old room. The ceiling fan had been replaced. The window frame had been painted. On the shelf was a photograph of Farid standing beside a scale model of a municipal building. He was not smiling. He was looking at the model as if someone had asked him to explain a measurement.
+
+In the morning, Ira placed the photograph in her bag.
+
+The city had not become a question because she had returned. It had been a question all along. She was only beginning to admit that the answer might implicate the people she had trusted and the person she had refused to remember carefully.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
