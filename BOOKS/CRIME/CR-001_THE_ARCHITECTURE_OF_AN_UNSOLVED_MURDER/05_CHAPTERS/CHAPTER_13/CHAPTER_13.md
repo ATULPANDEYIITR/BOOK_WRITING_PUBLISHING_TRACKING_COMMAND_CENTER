@@ -421,6 +421,41 @@ His role was clear.
 The rest remained uncertain.
 
 
+Javed's old contractor, Mohan Lal, was located through a pension association. He remembered the Kesar House renovation as a small job that had taken longer than expected because the archive staff would not move the cabinets until the records had been listed. Mohan said the contractor had been paid for timber work, not masonry infill.
+
+He produced a duplicate invoice from his personal papers. It listed timber sections, screws, filler, and paint. The work description said "repair and close old records return panel". It did not say "fill passage" or "seal masonry opening". The invoice had been copied before submission, and the copy did not carry the final payment stamp.
+
+Samar asked whether the contractor had taken a photograph of the completed work. Mohan said the company usually took photographs for larger jobs, but this one had been treated as routine maintenance. He could not remember whether a photograph had been taken.
+
+The invoice was compared with Javed's notebook. The timber size and number of fasteners were consistent. The two documents were not identical, but they supported the same description of the job. The panel had been repaired and closed with removable fittings. The records did not show that the chamber was filled with masonry.
+
+Mohan asked whether the police were accusing the contractor of helping someone escape.
+
+Samar said no. They were documenting how the panel had been built and what the work order required. The contractor's role was limited to the repair.
+
+Mohan said he was relieved. He had spent years worrying that the old job would be treated as a secret construction project. He said the workers had been paid to fit a panel. They had not been told to make an escape route.
+
+Ira asked whether the panel could have been opened without damaging the wood.
+
+Mohan said it could, if the screws were removed. The filler would need to be scraped away. The work would take time and would leave some marks, but later repainting could cover them.
+
+The answer was added to the construction history. It was consistent with the physical examination but did not date any later opening.
+
+The contractor's invoice had survived because Mohan kept copies of old jobs. It was not an official completion certificate. It was another source that described the materials and work.
+
+The archive added the invoice to the building's maintenance history. The police received a certified copy for the supplementary file.
+
+Javed thanked Mohan for finding it. He said he had forgotten that the contractor kept a duplicate. Mohan replied that he had learned to keep a copy of every invoice after a payment dispute on another job.
+
+The two men talked about the old quarter and the changes to the river road. They did not discuss the murder again.
+
+The panel was now documented by the work order, the contractor's invoice, Javed's notebook, photographs, and the measured survey.
+
+The construction could be described with more confidence.
+
+The person who might have used it could not.
+
+
 
 ---
 
