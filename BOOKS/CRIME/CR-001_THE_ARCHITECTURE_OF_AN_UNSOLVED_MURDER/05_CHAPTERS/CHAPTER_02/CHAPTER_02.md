@@ -479,6 +479,67 @@ The work now had a method.
 The questions still had no answer.
 
 
+Devika arrived in Vardhigarh before sunrise because she wanted to see the old quarter before the market opened. She had visited the city once during university, but she remembered little beyond the river and a crowded bus stand. Ira met her near the tea stall opposite Kesar House. The stall owner recognised Ira from her childhood and asked whether she had returned to stay.
+
+"Only for the survey," Ira said.
+
+The owner looked at Devika. "Then she must be the one who checks your work."
+
+Devika laughed. "That is the arrangement."
+
+They walked the perimeter of the building. The east side was crowded by a row of shops. A narrow service lane ran behind the rear wall. The lane had not appeared in the demolition plan because the plan showed the boundary as a straight line. In reality, the wall stepped inward near the rear stair, leaving a narrow strip of municipal land.
+
+Ira measured the lane and asked Devika to record the dimensions independently. The two sets of readings matched. They marked the position of a drainage channel and the location of a later water pipe. The pipe had been installed after the 2008 investigation, according to a maintenance order.
+
+A shopkeeper named Sadiq came out and asked why they were measuring the wall. Ira explained that the board had commissioned a survey. Sadiq said that people from the municipality had measured the same wall before the redevelopment notice was issued. He said they had not entered the lane.
+
+"Did they measure the rear stair?" Devika asked.
+
+"They stood near the gate and looked."
+
+Sadiq remembered a small argument between an engineer and a contractor. The engineer had said the old wall was thicker than the plan. The contractor had replied that the plan was approved and that the work should follow it. Sadiq could not remember the date. It might have been the previous year.
+
+Ira asked whether he recognised the engineer.
+
+Sadiq said he had seen the man at the market but could not name him. He described an older person who walked with a slight stiffness in one leg. Ira did not suggest a name. She recorded the description and the uncertainty.
+
+Devika asked whether the lane could be photographed from the upper landing. Sadiq offered to move a stack of empty crates so that they could stand near the wall. They took a photograph with a scale marker and another showing the relation between the service lane and the rear gate.
+
+The new photographs showed that the outer wall had several layers. The lower stones were older. The upper brickwork had been repaired. The drain pipe crossed the line where the old passage might have met the courtyard. The survey could not establish the original gate configuration, but it could document the current condition.
+
+At the tea stall, Devika asked Ira whether she was comfortable with the way the project was changing.
+
+Ira said she wanted the building measured correctly. She had not decided what the discovery meant for the investigation or for her father.
+
+Devika said that she did not need to decide everything at once. A survey could be accurate even when the purpose of the survey changed.
+
+The tea seller brought them a second cup without being asked. He remembered Farid and said the draftsman had once corrected the measurement of the stall's awning. He had told the owner that the shade crossed the public lane by more than the permitted distance. The owner had complained, then adjusted it.
+
+"He measured everything," the seller said.
+
+Ira smiled. "He did."
+
+The seller asked whether the building would be demolished.
+
+Ira said the heritage board had not decided.
+
+He looked at the wall. "That building has seen more clerks than this street has seen shopkeepers."
+
+Devika asked him whether he remembered the service opening.
+
+The seller said he had never been inside the records wing. He remembered that bundles used to move through a small opening near the back. He had assumed it was a hatch for deliveries.
+
+The recollection was added to the building history, not the murder chronology. It supported the former use of the opening as a service feature. It did not establish who had used it during the death.
+
+Before leaving, Devika asked Ira to write down the names of every person they had spoken to and the exact location of each conversation. She wanted a record of the survey's informal sources so that they would not be mixed with formal measurements.
+
+Ira opened her notebook and began the list.
+
+The city had started to offer memories.
+
+The task was to keep each one in its proper place.
+
+
 
 ---
 
