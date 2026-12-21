@@ -368,6 +368,55 @@ Behind her, Room Seventeen was no longer a room with one door.
 It was a room whose history could be read.
 
 
+Kavita Rao arranged for the final supplementary file to be indexed before it was returned to the district record room. She wanted the next officer to be able to locate the plans, the register, the statements, and the forensic reports without repeating the search. The index included every document's source, date, custody, and status.
+
+Ira was asked to review the architectural section. She checked that the measured plan, independent survey, historical drawings, and conservation reports were linked. The 2008 reproduction was labelled as a copy with an unlocated source original. The 1964 plan was labelled as an archival drawing. Farid's working section was identified as a family-held document whose purpose was not fully established.
+
+The index also included the access study and its limitations. It stated that the service passage could be traversed with difficulty when both panels were open, but no evidence established that it had been used during the death.
+
+Kavita asked whether the public archive should hold a copy of the police sketch. Ira said it should, but the copy should retain the red correction and the note that its author was unknown. The public archive should not silently replace the original sketch with the updated measured plan.
+
+The director agreed.
+
+The final exhibition panel showed the sequence of records in separate frames. The visitor could compare the drawings and see how the wall had been described differently. The caption explained that the building's current condition had been independently measured and that the original police description had been incomplete.
+
+The panel did not describe the killer.
+
+A student asked whether the case had been solved. The guide said no. The new material had established the passage, recovered the register, and corrected some of the old records. It had not established who caused Dev's death.
+
+The student asked whether the book's title was misleading.
+
+The guide said the title referred to the unresolved murder at the centre of the story. It was not a claim that the legal process had identified a murder conviction.
+
+Ira listened from the back of the room. The guide had learned to say the hard part plainly.
+
+After the tour, Kavita told Ira that the next officer would receive the file with a clear index and the unresolved leads. She said the case might remain open for years. A missing document could still be found. A new witness might come forward. A future examination might provide a link the current record did not contain.
+
+Ira said she understood.
+
+She did not expect certainty to arrive simply because the file was better organised.
+
+She returned to Room Seventeen one last time. The wall behind the glass was visible. The public door had been repaired. The clock mount remained. The old cabinet stood in the reading room with its false base documented but closed.
+
+The building no longer hid its circulation.
+
+The register no longer hid in an unrecorded shelf.
+
+The letter no longer sat unread in a bank locker.
+
+The official file no longer described the room as if the eastern wall had been measured and found solid.
+
+The criminal act itself remained unknown.
+
+Ira closed the survey notebook. She had measured the building, compared the drawings, and recorded the limits of the evidence. She could not give Dev the answer he had wanted. She could ensure that the next person did not begin with the wrong plan.
+
+The case was still open.
+
+The building was still standing.
+
+The record was no longer silent.
+
+
 
 ---
 
