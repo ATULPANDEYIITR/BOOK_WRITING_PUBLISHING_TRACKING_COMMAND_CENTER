@@ -348,6 +348,37 @@ The case had a timetable now.
 It still did not have a verdict.
 
 
+Kavita Rao asked Samar to prepare a handover note that would explain why the case had been reopened and what had changed. She wanted the note to help the next officer avoid relying on the old closure summary without reading the supplementary material.
+
+Samar began with the original investigation. He described the call from Gopal, the patrol response, the scene sketch, and the engineering plan. He noted that the bolt had not been documented clearly and that the plan had shown only one public entrance. He described the later review, which had identified the service passage and recovered the River Register.
+
+He then listed the new material by category: architectural survey, archival transfers, witness clarifications, forensic limitations, and the prosecutor's review. Each category included a summary and a source reference.
+
+Kavita asked him to add a section on unresolved questions. It included the identity of the person who used the passage, the exact time of death, the missing completion certificate, the absent photograph negatives, the full chain of custody for the River Register, and the reason the official plan had omitted the recess.
+
+Samar added another section describing what had been ruled out or corrected. The public description of a single-entry room was incomplete. Nandita had not made a certain identification. The clock did not provide a verified time. The photograph did not identify the reflected figure. The River Register did not establish a financial loss by itself.
+
+Kavita reviewed the note and said it was the clearest summary the case had contained. It did not decide guilt, but it showed what a future investigator would need to verify.
+
+The prosecutor asked that the handover note remain in the file and be updated if new material arrived. It was not a closure report.
+
+Samar signed it. He also wrote a personal note to the next officer: "Read the source documents before relying on summaries. Preserve the difference between what a witness saw and what a later report says they saw."
+
+The note was copied into the station's case-management system. A task was created for the next quarterly review.
+
+The deputy superintendent asked whether Samar believed the police would ever identify the person responsible.
+
+Samar said he could not predict that. The new investigation had corrected the building record and recovered the register. It had not produced enough evidence to charge a person.
+
+The deputy said the case might never be solved.
+
+Samar replied that the possibility did not justify leaving the record incomplete.
+
+He handed over the file.
+
+The investigation now had a clear path for any future evidence, even though the present evidence did not reach a charge.
+
+
 
 ---
 
