@@ -42,3 +42,17 @@ The LaTeX header defines a centered page number in the footer and applies the sa
 - Reconcile the final table of contents with actual pagination.
 - Confirm ISBN, publisher/imprint, copyright data, and legal deposit requirements before release.
 - Approve a physical proof before authorising a print run.
+
+
+## Current manuscript audit
+
+- Narrative words: **160,261**.
+- Narrative chapters: **28 of 28**.
+- Shortest chapter: **5,031 words**.
+- Chapter minimum: **4,500 words**.
+- Narrative minimum: **150,000 words**.
+- Working narrative target: **160,000 words**.
+- Interior page requirement: **500 pages minimum**.
+- Actual PDF page count: **Pending the full-length GitHub Actions build**.
+
+The word-count gates have passed. The print-page gate remains pending until the generated PDF is counted. Do not claim a 500-page result from an estimate.
