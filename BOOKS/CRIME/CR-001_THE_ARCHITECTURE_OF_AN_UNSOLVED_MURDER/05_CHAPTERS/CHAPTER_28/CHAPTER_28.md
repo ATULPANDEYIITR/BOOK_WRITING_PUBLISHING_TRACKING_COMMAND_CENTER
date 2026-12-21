@@ -305,6 +305,101 @@ The murder was unsolved.
 The record was not finished.
 
 
+The final report to the heritage board was prepared in three parts. The first described the physical building. The second described the history of the plans and alterations. The third described the relationship between the service passage and the old investigation. Ira reviewed every sentence for the difference between a measured fact and an inference.
+
+The report said that the service recess appeared in the 1964 plan. The 1998 renovation sheet described a timber panel. The 2008 approved plan showed a continuous wall. The current measured survey found a surviving chamber and connection to the plan room. The rear stair and courtyard gate provided a route beyond the public corridor.
+
+The report did not say that Bedi used the passage on the night of Dev's death. It did not say that Farid had witnessed the murder. It did not say that the photograph identified the reflected figure. It said that the building's original scene description was incomplete and that the route should be considered in any further review of the case.
+
+The heritage board accepted the report and approved the conservation plan. The records wing and courtyard would be retained. The service passage would be visible behind a protective screen. The later additions could be adapted, and the new public route would be accessible from the front entrance.
+
+The municipality asked Ira whether the report could be shortened for the public website. She said a summary could be prepared, but the detailed drawings and source references should remain available. The summary should not remove the qualifications that made the report accurate.
+
+The board agreed.
+
+Samar's final supplementary note was also submitted to the prosecutor. It summarised the new evidence and identified the items that remained unavailable. The prosecutor reviewed the material and decided that the current evidence did not support a charge. The investigation would remain open if new corroboration appeared. The letter did not clear Bedi. It did not accuse him. It stated the legal position at the time of review.
+
+Ira placed the letter in the case folder and returned to Kesar House. The public exhibition had opened. The guide began with the building's administrative purpose and ended with the discovery of the service passage. Visitors could compare the plans and see how the room's description had changed.
+
+One visitor asked whether the hidden passage was the secret of the murder.
+
+The guide said that it was a missing part of the building's history, not proof of who had used it.
+
+The visitor said the answer was unsatisfying.
+
+The guide replied that the building had been measured, and the case remained under review. The visitor could decide what he believed, but the public record should not claim more than it could establish.
+
+Ira listened from the back of the room.
+
+The archive had also opened a small reading desk. Families could request extracts from the River Register. The old maps were stored under controlled conditions. The catalogue showed the transfer history and the missing return receipt. The public record did not make the compensation disputes disappear. It made them traceable.
+
+Aamir had begun helping his grandmother prepare the next review request. He had learned how to ask for a source document and how to keep the original receipt separate from a certified copy. Zubeida still did not know whether the family would receive the difference. She said that she would continue the process because the register had made the question visible.
+
+Nandita visited once and stood beside Dev's photograph. The caption described him as an assistant registrar who worked on the historical property records. She said it was accurate. She did not ask the archive to call him a hero.
+
+Meera Bhasin looked at the new transfer desk and said that the old office should have had one. She laughed softly and said that the lesson had arrived too late for the people who needed it.
+
+Salim stood at the front gate and watched the visitors come and go. He said the building was busier than it had been for years. The old rooms were no longer locked. The records were being read. The walls were being repaired.
+
+Ira returned to Room Seventeen after the final tour. The western door was open. The old clock mount remained on the wall. The eastern passage was visible. A small label gave the measured width and explained that the original function was records transfer.
+
+Samar arrived with the latest note from the prosecutor. He said the case would stay open in the record. He did not know whether another witness or document would ever appear.
+
+Ira said that the building had changed the way the death could be understood.
+
+"That is not the same as solving it," Samar replied.
+
+"No."
+
+He asked whether she was satisfied with the conservation result.
+
+She said the building had been measured, the plans had been preserved, and the passage would remain visible. It was more than she had expected when she arrived.
+
+Samar said that he wished the original investigation had asked one more question.
+
+"Which one?"
+
+"Who measured the wall?"
+
+Ira thought about the answer. Farid had signed the plan. Bedi had approved it. The contractor had fitted the panel. The police had accepted the drawing. Each person had handled a different part of the record.
+
+"The question should have been asked by all of them," she said.
+
+They stood in silence.
+
+The case remained unresolved. The public record was more complete. The families could read the register. The building had been preserved. The old plan was no longer the only drawing in the file.
+
+Ira looked at the wall where the measurement had first differed by fourteen centimetres. The line on the old plan was neat. The wall in the room was not. The space behind it had existed all along.
+
+She remembered her father's letter: the plan is not the truth. It is only a record of what I was able to leave behind.
+
+The words had once sounded like an apology. Now they sounded like a warning to anyone who used a document without checking its source.
+
+A drawing could preserve a building.
+
+It could also misdescribe one.
+
+A witness could preserve a memory.
+
+It could also become more certain than the event.
+
+A register could preserve a name.
+
+It could also lose the person behind the number.
+
+The architecture of the old room had allowed records to move without crossing the public corridor. The architecture of the investigation had allowed assumptions to move from one report to another without being examined.
+
+The murder had not been solved. The official file still lacked a complete account of who entered the room, what happened there, and who left through the service route. The evidence supported serious questions about the old investigation and the missing register. It did not support a final judicial finding.
+
+Ira switched off the light and walked into the courtyard. The front gate remained open for the last visitors. The service passage stood behind glass. The public catalogue was available in the reading room.
+
+The record was no longer missing.
+
+The case was still open.
+
+And the building, for once, had been drawn as it stood.
+
+
 
 ---
 
