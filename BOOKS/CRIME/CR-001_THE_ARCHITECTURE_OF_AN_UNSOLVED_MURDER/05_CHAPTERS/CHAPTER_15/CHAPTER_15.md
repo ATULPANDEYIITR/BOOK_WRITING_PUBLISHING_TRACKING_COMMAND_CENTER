@@ -339,6 +339,49 @@ The note did not make Bedi guilty.
 It made the unanswered questions harder to overlook.
 
 
+A week after the award committee meeting, Bedi received a call from a former colleague, Professor Arvind Sahay, who had taught him project management at the engineering college. Sahay had read the newspaper report and wanted to know why an old transfer form had become a public controversy. Bedi said the archive had misplaced a register and the press had made the matter sound deliberate.
+
+Sahay asked whether the register had been returned. Bedi said he believed so.
+
+"Belief is not a receipt," Sahay replied.
+
+Bedi did not appreciate the remark. He said that a public department could not retain every paper indefinitely. The project had been completed, the families relocated, and the accounts closed. The archive had a duty to preserve its own material.
+
+Sahay said that he understood the pressure of completing a public project, but completion did not mean that every record had been reconciled. He asked whether Bedi had read the new interim report. Bedi said he had. Sahay asked whether the thirty-seven entries were all errors. Bedi said they were not necessarily errors. Some were revised measurements.
+
+"Then why not produce the revised measurements?"
+
+Bedi said the supporting material was not in his possession.
+
+Sahay paused. "You have spent your career telling young engineers that a decision must be recorded so the next person can verify it. This is exactly such a moment."
+
+Bedi ended the call politely. He spent the rest of the afternoon looking through a set of old notebooks from his years in the department. The notes were not a complete project file. They contained dates, meeting reminders, and small calculations. One page referred to a "River C schedule" and a request from Dev Malik for the original survey sheet. Bedi had written: "Do not release before map review."
+
+He stared at the line. He could not remember whether the note had been made before or after the transfer. It might have referred to a working copy rather than the register. The notebook was genuine, but its shorthand did not explain itself.
+
+He placed it in a folder and called his lawyer. The lawyer asked him not to make any further changes to his private papers. Bedi said he had not intended to destroy anything. He wanted the notebook examined if it was relevant.
+
+The lawyer arranged for a copy to be made under a documented handover. Bedi retained the original. The notebook entry was added to the investigation as a possible lead, with an explicit note that its meaning and date were uncertain.
+
+When Samar saw the entry, he recognised the phrase "map review". It could explain why Bedi had held the papers. It could also be an ordinary instruction during the survey. The note did not name Dev's meeting or the date of the death.
+
+Ira read it and noticed something else: Bedi had written "Do not release" rather than "Do not return". The difference might be no more than shorthand, but it showed that the engineer had been thinking about custody.
+
+Samar asked whether the notebook changed the inquiry.
+
+"It makes the transfer question more specific," Ira said. "It does not tell us why the register was kept."
+
+The new lead was entered in the document matrix. The investigators would compare the notebook's handwriting, paper, and date range with the other project records. They would not treat the phrase as an admission.
+
+Bedi had spent years defending the project through summary reports. Now his own shorthand had become part of the record. He could not control how later readers would interpret it, but he could provide the context he remembered.
+
+His lawyer advised him to do so only in a formal statement.
+
+Bedi agreed.
+
+The project had once been described as complete. The papers were showing that several decisions had remained open long after the work was declared finished.
+
+
 
 ---
 
