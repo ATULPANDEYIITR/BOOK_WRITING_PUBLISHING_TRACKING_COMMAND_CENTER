@@ -265,6 +265,39 @@ The city had not returned every payment.
 It had begun to return the names to the record.
 
 
+The first public meeting after the interim report was held in the community centre rather than the municipal office. The residents' association wanted the families to be able to attend without entering the building where their claims had first been recorded. Neha Kulkarni brought a set of forms and explained how each household could submit a request for review.
+
+The committee chair began by stating what had and had not been established. The River Register had been recovered. It contained inconsistencies between names, parcel numbers, payment entries, and receipts. Some discrepancies had been explained by correction slips. Others remained unresolved. The review had not calculated a total loss or found that every marked entry represented an irregular payment.
+
+A resident stood and asked whether the committee was protecting the officials who had approved the scheme. The chair said the committee was responsible for reviewing records, not assigning criminal blame. The police inquiry was separate.
+
+Another resident asked whether the families would receive compensation before the next monsoon. Neha said she could not promise a date. The claims would have to be assessed under the applicable rules, and some supporting records were still missing.
+
+Zubeida stood with her receipt in her hand. She asked why the city could spend money to build a new commercial complex but could not locate the voucher that explained her payment. The accounts officer said the voucher might be in another archive. Zubeida replied that the archive had been asked to find it for eighteen years.
+
+The chair asked the accounts officer to identify a responsible official and a date for the next status update. The officer named a deputy director and agreed to report within thirty days.
+
+The meeting then turned to the redevelopment project. Sumer Bedi said that the company could not be held responsible for historical compensation claims. The residents' representative said the company had been allowed to plan on the basis of records that were now shown to be incomplete. The chair told the meeting that the redevelopment agreement and the compensation review were separate matters.
+
+Ira presented the measured survey. She showed how the old service passage had been omitted from later plans. She also showed that the official drawing had been copied into the insurance file and demolition report without an independent measurement. She explained that the route was physically possible but had not been shown to have been used during the murder.
+
+A resident asked whether Bedi had killed Dev.
+
+Ira said the evidence did not establish that conclusion. The police had reopened the inquiry, and the prosecutor was reviewing the new material. She would not turn an architectural survey into an accusation.
+
+The resident said that this was the same language the city had used when the families first complained.
+
+Ira acknowledged that the distinction might sound familiar. She said the difference was that the records were now being made available, the missing transfers were being identified, and each family had a reference number for its claim.
+
+After the meeting, several families stayed to compare receipts. Aamir helped them locate parcel numbers in the public access copy. Neha recorded the claims that required individual legal advice. The archive staff explained how to request certified extracts.
+
+The room remained busy after the officials had left.
+
+Ira watched people use the register in a way Dev had intended. They were connecting names to parcels and payments. The process was imperfect, but it was no longer confined to a file that could be transferred without a receipt.
+
+The committee's next report would not solve every claim. It would show which documents had been found and which were still missing. That was a beginning the families could verify.
+
+
 
 ---
 
