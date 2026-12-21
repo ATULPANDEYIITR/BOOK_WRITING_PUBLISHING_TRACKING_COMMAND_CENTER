@@ -300,6 +300,39 @@ The sound was not the murder.
 It was a piece of the building's ordinary life, heard under uncertain conditions.
 
 
+The sound engineer's report was reviewed by an independent acoustic consultant who had worked on old courthouses. He agreed that the current tests could not reproduce the rain, power conditions, or room layout of 2008. He suggested that the study should focus on the building's acoustic pathways rather than try to estimate what a person would have heard on a particular night.
+
+The consultant identified three points where the sound travelled differently: the western doorway, the plan-room partition, and the rear stair. The service chamber acted as a short cavity between two rooms. A sound made in the chamber could be heard more clearly in the plan room than in the public corridor. The rear stair carried footfall noise down towards the courtyard.
+
+He asked whether the old timber panel had been fitted with a seal. Javed said there had been no rubber or felt strip. The panel sat in a wooden frame and could produce a small movement noise. The consultant said the sound would depend on the fit and the pressure used.
+
+Samar asked whether a person in the front corridor could hear the panel being moved.
+
+The consultant said that under current conditions, the sound was not always distinguishable. During heavy rain and with other building noise, it could be masked. The consultant could not say whether the same conditions existed in 2008.
+
+Ira added the report to the access study. The final diagram showed the likely acoustic paths but did not represent a timed sequence. The report said that sound could travel between the rooms and the courtyard, but the source could not be identified from the available witness statements.
+
+Nandita read the summary and said that the report helped explain why she had heard a noise but could not say where it came from. The old statement had described the sound as a knock from the rear stair. She remembered only that she had heard something.
+
+Samar asked whether she wanted to correct the statement again.
+
+Nandita said the corrected version already said that the source was unknown. The new sound study supported the uncertainty, but it did not give her a better memory.
+
+The prosecutor asked that the report remain in the file as an explanation of the building's acoustics. It should not be used to claim that a particular movement had occurred.
+
+The exhibition panel was revised. It no longer included an imagined sound effect. Instead, it showed the routes along which sounds could travel and explained that the original witness could not identify the source.
+
+The decision disappointed the exhibition designer, who had wanted visitors to hear a reconstruction of the three knocks.
+
+Ira said there was no reliable recording of the sound and no basis for recreating it. A staged sound might make visitors believe that the investigators had identified the source.
+
+The designer agreed to use a diagram instead.
+
+The building's acoustic history was now part of the survey.
+
+The night itself remained quiet in the record.
+
+
 
 ---
 
