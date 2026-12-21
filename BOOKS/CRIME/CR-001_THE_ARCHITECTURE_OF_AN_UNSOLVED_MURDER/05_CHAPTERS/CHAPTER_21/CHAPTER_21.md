@@ -282,6 +282,47 @@ It had been designed to keep maps dry.
 Its ordinary purpose had preserved a document that might otherwise have been lost.
 
 
+The archive's furniture inventory was revised after the map cabinet was examined. The new inventory recorded the original purchase, the later repairs, the false base, and the location of the key pouch. It also recorded which items had been removed for conservation and when they were returned.
+
+The director asked the staff to identify every cabinet that had been altered after installation. The team found a number of repairs: replacement runners, new locks, reinforced backs, and shelves added to fit later equipment. None contained documents. The record showed that furniture itself could carry a history of movement and storage that the archive had not previously documented.
+
+Salim recognised the cabinet as the one he had moved with Dev years earlier. He said the map chest had been difficult to carry because the drawers were heavier than they looked. The team had used a trolley and two people. The bottom drawer had always been stiff.
+
+Ira asked whether the cabinet had been opened during the 2008 investigation.
+
+Salim said he did not remember. The police had searched Room Seventeen and the desk. He did not think they had searched the survey room in detail. He could not say whether the map chest had been moved.
+
+The old scene inventory listed several map rolls but did not mention the cabinet's lower compartment. The absence of the entry did not prove that the police had not examined it. It showed that the inventory did not record a detailed search of the survey-room furniture.
+
+Samar asked whether the original search plan could be found. The file did not contain one.
+
+The conservation team prepared a new display showing the map chest's false base and the location where the register had been found. The original cabinet would remain in the archive store. A replica section would be used for public explanation so visitors could understand the compartment without exposing the original.
+
+Sumer asked whether the display implied that the cabinet had been used to hide evidence from the police.
+
+Ira said it showed where the register had been found. It did not establish who had placed it there or when. The register could have been hidden by Dev, another clerk, or someone else with access. The index note suggested that Dev knew the location, but the exact sequence had not been established.
+
+The display caption was written accordingly.
+
+The archive director said that the cabinet's history should be part of the exhibition because it illustrated the difference between an object's ordinary function and its later use. A map chest was designed to store maps. The false base had been a storage feature. The register had survived there because someone had placed it in a compartment that later inventories did not describe.
+
+Meera asked whether the public display should name Dev as the person who hid the register.
+
+Ira said the note and handwriting supported that he knew about the location. They did not prove that he had personally placed the original book there. The catalogue would say that the register was recovered from the cabinet and that Dev's index referred to the survey room.
+
+The archive director accepted the wording.
+
+The furniture inventory was published with the conservation report. It gave each cabinet a unique number and recorded the changes made to it. The new process would prevent a future transfer from describing a cabinet as empty without checking its compartments.
+
+The map chest had been ordinary furniture for sixty years.
+
+It was now also part of the record of the investigation.
+
+The archive did not need to call it a secret cabinet.
+
+It needed to describe it accurately.
+
+
 
 ---
 
