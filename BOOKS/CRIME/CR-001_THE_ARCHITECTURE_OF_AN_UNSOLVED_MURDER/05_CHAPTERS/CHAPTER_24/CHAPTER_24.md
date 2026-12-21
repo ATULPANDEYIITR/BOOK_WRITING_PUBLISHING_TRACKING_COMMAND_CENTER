@@ -463,6 +463,57 @@ The case was no longer a question of whether Bedi knew the building. He did.
 The question was what he had done in it, and what could be established beyond his own account.
 
 
+After the formal interview, Bedi returned to his home and asked Sumer to remove the old project files from the study. Sumer asked why. Bedi said the papers were not required. His son said that the police had already taken copies and that destroying or moving anything could create another problem.
+
+Bedi became angry. He said he was not asking Sumer to destroy records. He wanted the room cleared because he could no longer bear to see the old plans. Sumer said the drawings were part of the company's project history and should remain where they were.
+
+The argument was the first direct disagreement between them about Kesar House. Sumer had viewed the redevelopment as an opportunity. Bedi had treated it as a way to bring the old building to an end. Now the same plans that had supported the redevelopment were being used to question the history of the site.
+
+Sumer asked whether his father had ever told him that Dev Malik had accused him of withholding the register. Bedi said Dev had been difficult and that the archive had failed to manage its own transfers. Sumer asked whether Bedi had signed the receipt. Bedi said he had signed a form for technical documents.
+
+"Then why not say that clearly?"
+
+"I have said it."
+
+"You said you don't remember what was in the bundle."
+
+"Because I don't."
+
+Sumer asked whether Bedi had seen Farid after Dev's death. Bedi said they had discussed the drawing. He said the draftsman had been worried about the panel and that he had told him to follow the approved plan. Sumer asked whether he had threatened the family. Bedi said he had not. He had only reminded Farid of his responsibilities.
+
+Sumer looked at the old plan on the desk. "You should have told me the building had a passage."
+
+"Why?"
+
+"Because we put forward a redevelopment scheme based on that plan."
+
+"The passage was closed."
+
+"Was it?"
+
+Bedi did not answer.
+
+Sumer said he would ask the company's lawyer to preserve every drawing and email. Bedi told him not to turn the family into part of the investigation. Sumer replied that the family was already part of it because his father had signed the work order.
+
+The conversation ended badly. Bedi went to his study and closed the door.
+
+The next morning, Sumer sent a preservation instruction to the company's records manager. The instruction covered project plans, site photographs, emails with the municipal engineering department, and correspondence about Kesar House. It did not admit wrongdoing. It protected the records from being discarded during the redevelopment.
+
+The records manager acknowledged the instruction and created a separate folder. The folder contained a scanned copy of the approved 2008 plan, a later insurance plan, and a set of site photographs from the first redevelopment visit. One photograph showed the eastern wall before the cabinet was removed. The panel was not visible.
+
+Sumer sent the photograph to the heritage board. The board added it to the building history but did not treat it as evidence of the murder. The image showed the state of the wall at a later date.
+
+Bedi later told his lawyer that Sumer had overreacted. The lawyer advised him not to contact any former employee about the old case and not to alter or remove records. Bedi agreed.
+
+The family had begun to divide over a building that had once been an administrative inconvenience. One person wanted it demolished. Another wanted the files preserved. Neither could control the investigation.
+
+Ira learned of the preservation instruction when the board received a copy. She was glad that the redevelopment company had kept its own records. The company's files might contain the missing work specification or a later inspection photograph.
+
+The new material did not prove Bedi's guilt. It increased the number of records that could be checked.
+
+The case was no longer dependent on the archive alone. It had entered the files of the people who had planned to remove the building.
+
+
 
 ---
 
