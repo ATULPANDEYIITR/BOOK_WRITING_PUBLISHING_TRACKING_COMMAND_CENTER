@@ -255,6 +255,51 @@ The register had been found.
 The documents were moving again.
 
 
+The municipal award committee asked Bedi to submit a statement about the River Relocation project. The request came after the archive's interim report had been published. The committee wanted a summary of the engineering decisions, the revised parcel numbering, and the transfer of original maps. Bedi's assistant prepared a draft from the old project report.
+
+Bedi read it and crossed out the reference to the River Register. He said the register belonged to the archive, not engineering. The assistant said the transfer form showed that engineering had received it for technical verification. Bedi replied that the office had received maps and schedules, not the full archive collection.
+
+The assistant asked which documents had been returned.
+
+Bedi said the archive would have the return records.
+
+The assistant pointed out that the catalogue showed a return status without a receipt. Bedi said that was an administrative matter and the award committee did not need to know. The assistant said the committee had asked for the transfer history.
+
+Bedi told him to prepare the statement without speculation. The assistant complied, but he kept a copy of the earlier draft in the project folder.
+
+The statement described the relocation scheme as a successful coordination between land, relief, and engineering departments. It said the project had been completed within the approved budget. It did not mention the thirty-seven entries or the missing vouchers.
+
+When the assistant asked whether the figures had been reconciled, Bedi said the department had accepted the final report. The assistant said the final report did not include the detailed household schedule.
+
+Bedi told him that he was not responsible for the archive's records.
+
+The exchange unsettled the assistant. He had worked with Bedi for years and had never heard him speak so sharply about a routine document request. He later told Samar that Bedi had been concerned about the wording of the transfer history. The statement was recorded, but the assistant could not say whether Bedi was worried about the missing register or the effect on his public reputation.
+
+The award committee postponed its decision. It asked for the original project completion report and the audit summary. Bedi's office could provide the summary but not the annexures. The committee asked the archive for copies.
+
+The request created another trace in the record. The project report had been prepared from a set of supporting documents, but the annexures were not held with the final copy. The award committee could not verify every figure.
+
+Bedi called the commissioner and said the review was becoming disproportionate. The commissioner replied that the committee had requested the documents and the office would have to respond.
+
+For the first time, Bedi had to explain the project to people who were not satisfied with the summary.
+
+He sent a second statement. It said that the engineering section had handled only the technical drawings and had not controlled household payments. It described the River Register as an archive record that had been temporarily used for map verification. It did not say who had received the original or why the return receipt was missing.
+
+The statement was signed.
+
+Samar obtained a copy and added it to the supplementary file. It showed Bedi's current account of the transfer, which differed in emphasis from the form he had signed in 2008. It did not prove which account was correct.
+
+Ira read the two statements. She noticed that the newer one was more careful about the words "original register". It referred to "technical drawings and schedules". The older transfer form had used the title "River Relocation Papers".
+
+She asked Samar whether the difference mattered.
+
+"It matters because we need to know what he says he received," he said. "It does not prove that he is lying."
+
+Bedi had spent years describing the project as complete. The new records forced him to describe each part separately. He could no longer rely on one summary to cover the maps, payments, and archive transfers.
+
+The public record was beginning to ask him questions in a language he had once used to question Dev.
+
+
 
 ---
 
