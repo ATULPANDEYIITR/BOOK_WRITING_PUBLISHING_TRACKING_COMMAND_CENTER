@@ -227,6 +227,41 @@ No one announced that the murder had been solved.
 The building had been saved from demolition, but the case remained open. The preservation work had not produced a verdict. It had protected the place where the old record had failed.
 
 
+The conservation work entered its final phase with the installation of the protective glazing. The contractor prepared a sample frame and asked the board to approve the finish. Ira rejected the first sample because the fixing brackets obscured the old hinge. The second sample allowed visitors to see the panel and the timber frame without touching them.
+
+The structural engineer checked the load on the wall. The glass did not press against the original timber. A small gap allowed ventilation. The frame could be removed for future maintenance without cutting into the old masonry.
+
+The board asked whether the display should include a timeline of the murder inquiry. Ira said it should include the history of the building and a short note about the investigation, but not a speculative reconstruction of the death. The police had not established the route used by the person responsible. The exhibit should not create a sequence that the evidence did not support.
+
+The curator suggested a narrative panel titled "The night the room was found". Ira said that wording might suggest the exhibition knew more than the file did. They settled on "Room Seventeen: the surviving record". The panel described the call, the first scene sketch, the later measured survey, and the limits of the surviving material.
+
+A local historian reviewed the text. He asked whether the exhibit should name Bedi. The board's legal adviser said the public display should not present an uncharged person as guilty. The panel could explain that the engineering plan had been signed and approved by named officers, but any allegation of criminal responsibility belonged to the investigation.
+
+The final text identified the public sources and the dates of the drawings. It included a note that the case remained open and that no judicial finding had been made.
+
+Sumer Bedi asked the board to remove his father's name from the display. He said the plan was an ordinary administrative document and that public identification would damage a retired engineer's reputation. The board replied that the name was part of the source record and would remain, but the display would not accuse him of the murder.
+
+The disagreement went to the heritage board chair. The chair decided that the name could be shown because the approved drawing and work order were public records. The caption would describe the person's role and the evidence status without implying guilt.
+
+The company then asked whether its contribution to the conservation project could be acknowledged. The board agreed to list all funding sources in a standard panel, including municipal funds and private support. No contributor could control the interpretation.
+
+The building opened for limited public access. The first visitors included school students, residents, and former municipal staff. The guide explained the records-return system and showed the different plans. Some visitors asked whether the hidden passage had been used to escape. The guide said that the route was physically possible but no evidence established its use during the incident.
+
+A retired engineer said that the panel should have been repaired differently. Javed replied that the work had followed the specification available at the time. The two men disagreed about the quality of the timber, but they did not dispute the measured opening.
+
+The conversation was small, technical, and useful. It showed how people who had worked on the building could remember different parts of the same job.
+
+After the visitors left, Ira walked through the restored records wing. The panel was visible behind glass. The new display did not hide the repair lines. The old wall and the new work remained distinct.
+
+She signed the final conservation record. The board accepted it.
+
+The building had not been restored to an imagined original state. It had been stabilised and documented as a place that had changed over time. The passage remained visible, but its use on the night of Dev's death remained unknown.
+
+The city had preserved the physical record.
+
+It had not finished the criminal inquiry.
+
+
 
 ---
 
