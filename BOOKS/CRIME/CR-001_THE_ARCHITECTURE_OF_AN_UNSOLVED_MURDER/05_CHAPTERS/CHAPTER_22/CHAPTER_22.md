@@ -262,6 +262,47 @@ The names could now be searched without handling the fragile pages.
 The register had been hidden in a drawer that nobody thought to inspect. Its recovery had required the same discipline that should have kept it safe in the first place.
 
 
+The digital transcription of the River Register was reviewed by two independent cataloguers. One read the original page and dictated the entry. The second checked the transcription against the image. Where the writing was unclear, they marked the field as uncertain rather than choosing the most likely name or number.
+
+The work revealed that some entries had been corrected in more than one hand. A name might be written in the original column and a different spelling added later. A parcel number could have been changed in pencil and then entered again in blue ink. The transcription kept each version in its own field.
+
+Ira asked whether the archive could create a visual link between the old and new parcel numbers.
+
+The director said the digital catalogue could show the cross-reference, but it should not replace the historical entry. A current map might show a plot under a different number. The old number still had to remain visible because it was the link to the original compensation schedule.
+
+The cataloguers also found a page where the amount had been written and then crossed out. A new figure had been entered in the margin. The correction had no date or initials. The archive could record both figures but could not state which one had been approved.
+
+The accounts office was asked to check the amount against the surviving voucher. It found a payment summary but no individual receipt. The entry remained unresolved.
+
+The prosecutor asked whether the original register should be examined for fingerprints or other trace material. Leela advised against unnecessary testing. The book had been handled by many people over decades. The pages had been folded, stored, and conserved. Any trace result would be difficult to interpret and could damage the document.
+
+The prosecutor agreed that the register should be preserved rather than subjected to testing that was unlikely to answer a material question.
+
+Aamir asked whether the archive would provide a complete digital copy to the families. The director said each family could receive its own entry and related references. A full copy would be available to authorised researchers after privacy review.
+
+Aamir wanted the whole register because he believed the families should be able to see how the entries related to one another. The archive said it would publish a searchable index with redactions where necessary. The full preservation images would remain in controlled access.
+
+The difference was explained at a public meeting. Some residents were unhappy. They said the archive had taken years to recover the register and was now limiting access. The director said that the archive had to preserve the original and protect personal information. It would provide a transparent record of what was withheld and why.
+
+Ira suggested that the archive publish a redaction log. The log would list the page and field, the reason for withholding, and the authority under which the decision was made. That would allow users to see that information existed without revealing it.
+
+The director accepted the suggestion.
+
+The digital catalogue was released in stages. The first stage included the household index and the parcel references. The second would include the payment schedule after the audit was complete. The third would include the maps and correction slips.
+
+The families could now search the names and request an extract.
+
+The original remained in secure storage.
+
+The archive had created three ways of accessing the same record: the original book, the preservation image, and the reviewed transcription. Each had a different purpose and a different level of authority.
+
+Ira thought about the old file and the missing photograph. The archive had not preserved every source. It could not restore the negative or the medical annexures. It could at least make sure that the recovered register did not become another object with an uncertain history.
+
+The book had been found.
+
+Its new life required the same care that Dev had tried to give it.
+
+
 
 ---
 
