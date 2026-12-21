@@ -340,6 +340,67 @@ He did not tell Sumer that he had found the folder.
 The public man had spent decades building a reputation from completed projects. The old records now asked him to explain a project that had never been fully documented.
 
 
+Bedi's former assistant, Nikhil Dutta, had kept a diary of meetings during the relocation project. It was not an official record. He had written the dates of appointments, the names of officers who attended, and the files that needed follow-up. He had kept it because the chief engineer often moved from one meeting to another and asked him to remember who had promised what.
+
+Dutta agreed to meet Samar. He brought the diary and showed the entries related to the River Register. The first entry referred to a meeting with Dev Malik and Meera Bhasin. The second noted that the original maps were to be held by Engineering Records until the road corrections were completed. The third recorded a request for a revised plan from Farid Rahman.
+
+The diary did not say that the register had been concealed. It showed that Bedi's office had taken responsibility for the technical review. Dutta remembered carrying a bundle to the engineering store, but he could not say whether it contained the original register or copies of the maps.
+
+Samar asked whether Bedi had spoken about Dev after the death.
+
+Dutta said that Bedi had told him to collect the engineering file and keep it separate from the general archive transfer. He had assumed that the instruction was about the insurance plan. He had not asked why.
+
+"Did he say anything about Room Seventeen?"
+
+"He said the records wing should be closed until the repairs were finished."
+
+"Did he say whether the passage was open?"
+
+"No."
+
+Dutta's diary contained a later note that said "Farid plan disputed". The note was dated after Dev's death. Dutta said Farid had told him that the final drawing did not match the building. Dutta had passed the message to Bedi. He did not know what happened afterwards.
+
+The statement was recorded. The diary was photographed and returned. Samar added the source to the transfer chronology.
+
+Bedi's lawyer asked whether the diary had been written at the time or reconstructed later. Dutta said he had written it during the project. The handwriting and paper were consistent with the period, but no laboratory examination had been requested. The diary was not treated as a formal government record. It was a private aid that could support the sequence of meetings.
+
+The prosecutor asked for a copy and said that the original should remain with Dutta unless further examination was needed.
+
+The new diary made Bedi's involvement in the transfer more direct. It still did not show that he had taken the register or used the passage. It showed that his office had been responsible for the review and that he had known Farid disputed the final plan.
+
+Sumer learned about the diary through his lawyer. He asked his father whether Nikhil Dutta had written anything important. Bedi said that Dutta had been a junior assistant and could not know the full story.
+
+Sumer asked whether he had been told that Farid disputed the drawing.
+
+Bedi said many draftsmen had questions about plans. The office had to approve one version.
+
+Sumer said that was not an answer.
+
+Bedi replied that the project had to be completed and that the family was not responsible for the archive's failures.
+
+Sumer said that he was not asking about the archive. He was asking why his father had told him there was nothing to worry about when the old file contained so many missing records.
+
+Bedi said he did not want the redevelopment project delayed by a historical dispute.
+
+Sumer said that the project had already been delayed and that the company needed a clear statement.
+
+Bedi refused to provide one.
+
+The two men began to treat the old case differently. Sumer wanted to protect the project. Bedi wanted to protect his reputation. Neither could control the documents that had started to move through the city again.
+
+The public article about Bedi's career was revised. The newspaper added a paragraph saying that the engineer's role in the River Register transfer was under review. It did not accuse him of murder.
+
+Bedi's former colleagues began receiving calls from reporters. Some refused to comment. Others said that the records had been difficult to manage during the relocation. The public story was becoming larger than the original building dispute.
+
+Samar warned the deputy superintendent that media attention might affect witness recollections. He asked that no witness be shown the newspaper stories before giving a statement. The deputy issued a reminder to the investigation team.
+
+The more the public discussed Bedi, the more important it became to keep the witness interviews independent of the public narrative.
+
+Bedi had become a public man again.
+
+The investigation still had to establish what he had done in the building.
+
+
 
 ---
 
