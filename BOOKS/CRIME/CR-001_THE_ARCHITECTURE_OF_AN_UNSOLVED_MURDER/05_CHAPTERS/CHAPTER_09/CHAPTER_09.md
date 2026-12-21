@@ -108,7 +108,111 @@ The thought hurt more than she expected.
 
 A signature could be proof of approval. It could also be a record of the moment someone chose silence.
 
+The blue signature had first appeared on Farid's drawings when he was still a junior draftsman. He had been told that black ink was required for approved plans and blue ink for working copies. He kept using blue because it made the pressure of his hand visible. A light stroke showed where he had hesitated. A heavy one showed where he had drawn over an earlier line. In a finished drawing, those marks could be erased. In the working sheets, they remained as a record of thought.
+
+Ira found this habit in the papers her aunt had kept. She spread the sheets across the spare-room floor and sorted them by date. There were drawings of schools, culverts, a dispensary, and two staff quarters. One plan contained a note about a wall that had shifted during a repair. Another showed a doorway that had been removed after a dispute between departments. On the back of one sheet, Farid had written a small list of measurements. It ended with the phrase "verify on site, not from old plan".
+
+She recognised the handwriting immediately. The capital F began with a short upward stroke. The R ended with a slight hook. Her father wrote quickly but never carelessly. She had watched him make corrections on tracing paper, moving the scale ruler by fractions of an inch until the lines agreed.
+
+The working section of Kesar House was different. It showed the records-return passage after the official plan had marked it as closed. The date was three days after Dev's death. The passage was still drawn as a usable opening. A note beside the hinge read: "panel retained; closure not verified". There was no signature from the engineer who had approved the sealing work.
+
+Ira took the sheet to Devika.
+
+"Could this be a preliminary sketch?" Devika asked.
+
+"It is dimensioned."
+
+"Could it be a record of the proposed work rather than the completed work?"
+
+"Then why does he write that closure was not verified?"
+
+Devika studied the date. "You need the original work order and the completion certificate."
+
+Ira showed her a copy of the work order bearing Nalin Bedi's signature. The order requested that the recess be sealed after an inspection. It was dated before the death. The completion sheet was not in the engineering file.
+
+Devika asked whether the paper itself had been examined. Ira said the drawing had been in her father's family collection and had not yet been assessed by a document examiner.
+
+"Then keep the conclusion small," Devika said. "You have a sheet that appears to be in his hand and describes an opening. It does not yet tell you why he drew it or who asked him to."
+
+Ira disliked the caution because it was necessary.
+
+She returned to Vardhigarh and spoke with her aunt again. This time she asked about the weeks after Dev's death. Her aunt remembered Farid coming home late, often with wet shoes. He had stopped leaving his drawing tube in the office. He had taken phone calls in the courtyard so that Samina would not hear them. He had become angry when anyone asked about Kesar House.
+
+"He said the plan was wrong," her aunt recalled. "Then he said it did not matter because nobody would look at it."
+
+"Did he tell you who had asked him to change it?"
+
+"No."
+
+"Did he mention Bedi?"
+
+Her aunt looked towards the kitchen. "He said the engineer wanted the building closed."
+
+"Was he afraid?"
+
+"He was angry first. Then he was afraid."
+
+Ira asked whether Farid had kept a copy of the final plan. Her aunt said she had seen a roll in the drawing tube but could not remember what it contained. The tube had been left with Salim at Kesar House. She had assumed Farid would collect it later.
+
+"He was going to come back," she said.
+
+Ira did not correct her.
+
+The following day, she visited the old engineering office and asked for the completion certificate. The current records officer searched the work order number. The file had been marked "completed" in the index but the certificate was absent. The contractor's invoice had been paid. A payment voucher showed the amount and the date. The technical inspection report was not attached.
+
+"Could you request a copy from the contractor?" Ira asked.
+
+"The contractor no longer exists."
+
+"Who signed the payment?"
+
+"Accounts officer."
+
+"Who certified the work?"
+
+"Chief engineer."
+
+"Was that Bedi?"
+
+The records officer looked at the sheet. "It appears so."
+
+Ira requested a certified extract. The officer said he could provide the payment voucher but not the technical report. She asked him to record that the supporting report was missing. He did not want to write that sentence. He said it might be interpreted as an accusation.
+
+"It is a description of the file," she replied.
+
+He wrote it.
+
+The detail mattered because a certificate and a payment voucher did different work. One said that a service had been completed to the required standard. The other said that money had been released. The existence of the second did not establish the first.
+
+Samar added the voucher to his evidence register and asked for the name of the former contractor. The company had been dissolved in 2011. Its surviving accounts were held by a liquidator. A request would take time.
+
+That evening, Ira returned to the family house and searched the cupboard beneath the old drawing table. She found a small envelope addressed to her. It contained a letter from Farid written during her second year at university. He asked about her examinations and said that the city was changing too quickly. At the end, he wrote that if she ever returned to Kesar House, she should look at the eastern wall before she looked at the rooms.
+
+She had received the letter years ago and forgotten it. It had seemed like another of his instructions about buildings.
+
+Now it read differently.
+
+She called her aunt and asked whether she remembered the envelope.
+
+"Your father wrote many letters."
+
+"Did he ask me to visit Kesar House?"
+
+"He wanted you to understand his work."
+
+"He could have said that."
+
+"He did not know how to explain himself."
+
+Ira put the letter beside the working section. It did not prove that Farid knew who had killed Dev. It showed that the building had remained in his thoughts. The final plan was not an isolated drawing. It belonged to a longer attempt to record something he could not make himself say.
+
+For the first time, she began to consider that the false plan might not have been a single act of dishonesty. It might have been part of a sequence: a refusal, a compromise, a concealment, and an unfinished correction.
+
+The blue signature was not simply a name at the bottom of a page.
+
+It was the trace of a decision that her father had never explained.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
