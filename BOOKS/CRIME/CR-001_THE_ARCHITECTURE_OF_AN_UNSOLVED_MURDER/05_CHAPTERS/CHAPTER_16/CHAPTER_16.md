@@ -299,6 +299,47 @@ It was a small sentence.
 It prevented the file from claiming more than the building could support.
 
 
+The old insurance surveyor, Rajesh Nair, was located through a professional association. He had prepared the 2011 building-risk report and remembered Kesar House as a damp property with an unstable roof. He said the insurance office had asked for a plan showing the building's usable area and the location of electrical services.
+
+He had not been asked to produce a conservation survey. He had received the approved municipal drawing and used it as the base plan. He measured the roof and some of the external walls, but he did not open the records wing or inspect the service chamber.
+
+Ira asked whether he had verified the eastern wall.
+
+Nair said he had measured the outside face and compared it with the approved plan. The wall appeared consistent with the drawing at the scale he used. He did not know that a panel existed behind the cabinet.
+
+The report had been accepted by the insurer. It was later used by the demolition department as a reference. Nair said he had not expected it to become a historical record.
+
+Samar asked whether the insurance office had kept the source plan.
+
+Nair said it should have. The drawing had been returned with the report. The office's current archive contained a scan but no original. He could not say whether the sheet had been a municipal original or a photocopy.
+
+The interview helped explain how the 2008 plan had travelled into a 2011 insurance file. The surveyor had relied on the drawing because his assignment was not to check the building's internal layout. The insurance office had then treated the plan as part of its property record.
+
+Ira asked whether this process was standard.
+
+Nair said it was common for a consultant to use an approved drawing as a base where the client supplied it. A consultant should note the source and any measurements made independently. The report's limitations should be stated. The 2011 file did not contain a clear note that the internal plan had not been verified.
+
+The insurance survey had not created the original error. It had repeated it without identifying the source limitation.
+
+Nair offered to provide a signed statement. He said he did not want his report to be used as proof that the wall had been physically closed. He had never inspected the panel.
+
+The insurance company agreed to add an archive note to its copy. The note identified the drawing as a supplied base plan and recorded that the internal layout had not been independently checked.
+
+The document chain now included the consultant's account and the insurer's correction. It showed how the same line had been accepted in several contexts without each office independently measuring it.
+
+Samar asked whether the chain suggested deliberate coordination.
+
+Nair said he had no knowledge of such a thing. He had worked from the plan supplied to him. He had not discussed the investigation with Bedi. He had not been asked to hide a passage.
+
+Ira appreciated the statement because it made the chain clearer without creating another suspect.
+
+The official plan had become authoritative by repetition. Each later document seemed to confirm the earlier one, even when it was not based on a new inspection.
+
+The wall was not the only thing that had been measured incorrectly.
+
+The authority of the drawing had been measured by how many offices accepted it, not by whether anyone checked it.
+
+
 
 ---
 
