@@ -72,7 +72,87 @@ A case remained unresolved.
 
 The record of the dead was not a verdict, but it was no longer missing.
 
+The public archive opened the River Register catalogue on a Thursday morning. The original remained in secure storage. The digital copy had been checked against the pages and assigned a stable reference. The index was searchable by household name and parcel number. A short note explained that some entries contained unresolved differences and that the figures should not be treated as final determinations of compensation.
+
+The archive director invited the affected families to view the catalogue before the public announcement. Zubeida Begum arrived with Aamir. She found her entry and read it slowly. The spelling was correct. The parcel number was the one on her receipt. The compensation column showed a figure she had never been told.
+
+"Is this what they approved?" she asked.
+
+"That is what the register records," the archivist said.
+
+"Then why did we receive less?"
+
+"The records do not yet explain the difference."
+
+Aamir asked for a certified copy. The archivist prepared one. He also gave them the reference number for the legal-aid office that would assist with an individual claim.
+
+Zubeida did not smile. She placed the paper in her folder and said that her husband had died believing the family had been paid what the government owed. She did not know whether the new record would change anything. She was glad that her name had been found.
+
+Nandita attended later in the day. She brought a photograph of Dev taken at a staff gathering. The archive agreed to display it beside the catalogue entry. She asked that the caption describe him as an assistant registrar who maintained historical property records. She did not want the word hero.
+
+"He argued with everyone," she said. "He corrected spelling on forms that had been accepted for years. He could make a meeting last twice as long because he wanted the original paper."
+
+Ira said that was why she wanted him remembered properly.
+
+Nandita looked at the photograph. "He was not easy to work with. He was also not easy to replace."
+
+The archive director asked whether the recovered register should be described as evidence of fraud. Nandita said it should be described as a record containing discrepancies. The investigation and the legal process would determine what those differences meant.
+
+The prosecutor's office had received the new material. Farid's letter had been examined for consistency with known handwriting samples. The result supported the conclusion that the letter was written by Farid, but did not establish the truth of every statement. The old plans were compared with the measured survey. The passage's existence was confirmed. The police had recorded new statements from Nandita, Javed, and the former municipal officers.
+
+The prosecutor said the evidence remained insufficient for a charge at that stage. The original scene had not been properly preserved. The medical report did not provide a precise time of death. The photograph could not identify the reflected person. Nandita's recollection remained qualified. Farid's letter placed Bedi at the building but did not witness the killing. Bedi denied responsibility and disputed the interpretation of his private conversation with Ira.
+
+The case would remain open for further evidence.
+
+Samar delivered the decision to Ira in the corridor outside the archive. He said the prosecutor had asked the police to preserve the new material and continue the inquiry if further corroboration emerged.
+
+"Does that mean it is unsolved?" she asked.
+
+"It means it is still unresolved."
+
+"Is that a difference?"
+
+"An unsolved case is a description. Unresolved is a condition."
+
+She looked at him. "Which one will the file use?"
+
+"The file will use the legal classification."
+
+The public archive had made the register visible. It had not made the death easier to prove. The two achievements were related but separate.
+
+Ira visited Kesar House that afternoon. The conservation team had installed a protective glazing panel across the service opening. A small display showed the 1964 plan, the 1998 renovation sheet, the 2008 official plan, and Farid's working section. The captions explained the differences without naming a suspect. The measured dimensions were printed beside the old figures.
+
+The display included a note about the investigation: "The physical route is established. Its use on the night of the death is not established."
+
+Ira had written the sentence.
+
+Samar stood beside her. He said the police would retain the original documents and the public archive would keep certified copies. He asked whether she had decided to return to Delhi.
+
+"Not yet."
+
+"Why?"
+
+"Because the conservation work is not finished."
+
+"That is a practical reason."
+
+"It is also true."
+
+He nodded.
+
+She asked whether he thought the case would ever be solved. He said that new evidence might appear. A witness might remember a detail. A file might be found in another office. A laboratory examination might establish something that the earlier investigators had not been able to test. But he could not promise that any of those things would happen.
+
+Ira looked at the old wall. It had been repaired, opened, and documented. It no longer pretended to be a single piece of masonry. The building had become more truthful about its history.
+
+The criminal case was still less certain.
+
+Before she left, she entered the public archive's reading room and searched for Dev's name. The catalogue showed his employment record, his work on the River Relocation Papers, and the newly recovered index. The entry did not say that he had been murdered. It did not say that he had died by his own hand. It recorded the death as an unresolved event and linked the surviving material.
+
+The record of the dead was not a verdict.
+
+It was a place to begin.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
