@@ -487,6 +487,47 @@ He did not promise that he would. He knew another document would come, and anoth
 For once, he left the notebook in his bag and went to bed without opening it.
 
 
+Gopal Mishra agreed to meet Samar at the station one more time. He said he had been carrying the old night in his memory as a series of sounds rather than a sequence of events. The rain, the swollen door, the call, the officers, and the lights had blended together. He was not certain he could add anything new.
+
+Samar asked him to start with the beginning of his shift. Gopal said he had taken the keys from the caretaker's cabinet and checked the front gate. He had walked through the public corridor and the registry room. The eastern wing light had been flickering. He had noticed a bundle near the plan-room door but could not remember who had left it there.
+
+He said he had seen a vehicle near the side gate at some point during the evening. It might have been a municipal jeep. He did not see the driver. The gate was partly open because a worker had left after moving a stack of maps.
+
+Samar asked whether the person near the plan room could have been Bedi.
+
+Gopal said he had seen many engineers in the building. He could not identify the person from the distance and the light conditions. He remembered a pale shirt, but that description could fit several people.
+
+Samar asked whether he had heard the service panel.
+
+Gopal said he remembered a noise near the rear stair, but he did not know whether it came from the shutter, the gate, or the panel. He had not inspected the rear corridor because the water was gathering near the steps.
+
+The statement was recorded. Gopal read it carefully and asked Samar to remove a sentence that said he had seen a person leave through the courtyard. He said he had seen a figure but not the act of leaving. Samar made the correction.
+
+Afterwards, Gopal asked whether he had done something wrong by not checking the rear stair.
+
+Samar said the original inquiry had not asked him to inspect every internal route. The building plan had shown one public entrance and the engineering note said the passage was closed. He had followed the instructions given to him.
+
+Gopal said he had believed the room was locked from within because the door had resisted. He had never checked the bolt. He had not known there was a service passage behind the wall.
+
+Samar said that was now clear.
+
+Gopal asked whether the police would write that he had been careless.
+
+Samar said the supplementary report would describe his observations and the limits of his memory. It would not assign blame for a technical feature he had not been asked to inspect.
+
+The old watchman seemed relieved but not satisfied. He said he had spent years wondering whether he should have done something different.
+
+Samar told him that the inquiry was not a search for a person to blame for every missing detail. It was an attempt to establish what had happened and what the surviving record could support.
+
+Gopal signed the statement and requested a copy. Samar gave him one.
+
+The meeting did not produce a new identification or a precise route. It did remove another certainty from the old file. Gopal had not seen a person leave. He had heard a sound. The door had resisted. The room had later been described as locked.
+
+The corrected statement separated those events.
+
+For the first time, Gopal felt that his memory had been written down in his own words.
+
+
 
 ---
 
