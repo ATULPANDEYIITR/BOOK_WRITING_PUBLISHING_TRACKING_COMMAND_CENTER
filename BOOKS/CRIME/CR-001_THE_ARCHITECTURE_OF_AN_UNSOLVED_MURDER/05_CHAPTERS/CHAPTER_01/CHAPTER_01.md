@@ -425,6 +425,55 @@ The file had been seen through a summary.
 At every stage, a detail had disappeared.
 
 
+Raghav Sethi did not sleep after the first patrol returned to the station. He completed the diary entry, handed the keys to the duty officer, and sat at his desk while the rain moved across the window in thin lines. He knew the case would be difficult because the dead man was a municipal employee and the building belonged to the city. The commissioner would ask whether anything had been stolen. The family would ask why the room had been locked. The press would ask whether the death was a murder.
+
+He began a list of people who had access to the records wing. The watchman, the archive supervisor, the engineering section, the cleaning staff, and any clerk who had remained late. The list was incomplete because the visitor book was not at the station. He asked the duty officer to request it from the municipality. The request was written on a small slip and placed beneath the telephone.
+
+At six, the superintendent arrived. He asked whether the room had been secured.
+
+Sethi said the police had completed the initial inspection, but the building remained under municipal control. The superintendent asked why the archive supervisor had been allowed to move papers from the basement. Sethi said the water was rising and the documents had to be protected. The superintendent asked whether the papers had been recorded before they were moved.
+
+Sethi said that a municipal clerk had made a list.
+
+"Where is the list?"
+
+"I have not seen it."
+
+The superintendent looked at the file. "Then we do not know what was in the room before it was cleared."
+
+Sethi had no answer.
+
+He returned to Kesar House after sunrise. The corridor smelled of wet timber and disinfectant. A clerk was moving a stack of maps to the plan room. Sethi asked him to stop until the movement was recorded. The clerk said that the archive supervisor had authorised it. Sethi asked for the written instruction. The clerk went to fetch it and returned with a note signed by the supervisor.
+
+The note did not identify the bundles.
+
+Sethi asked the photographer whether the room had been fully documented. Mahesh said he had taken several frames but could not say whether the negatives would be returned. Sethi asked him to make a list of the frames and the studio. Mahesh wrote the details in his notebook.
+
+By noon, the municipality had sent the approved plan. It showed one door. Sethi placed it beside the scene sketch. The dimensions did not line up exactly, but he assumed that the plan had been reduced during copying. He asked the engineering office whether the room contained any concealed service access. The reply said the eastern wall was solid and the old passage had been closed during renovation.
+
+Sethi wrote the answer in his notebook.
+
+He did not ask for the completion report.
+
+In the afternoon, Dev's brother returned to the station. He asked whether the police had found the missing papers. Sethi said the inventory was being prepared. Ramesh asked whether the room had been searched for the register Dev had been working on. Sethi said the building records were under review.
+
+"Dev told us someone was taking documents," Ramesh said. "He said he had copied the list."
+
+Sethi asked whether the family had the copies. Ramesh said he did not know. He said Dev had kept work papers at the office and had not discussed them at home.
+
+The officer wrote the information in the diary. He did not know that the copies had been made by Nandita or that the original register would later be found in the map chest. The family did not know where the papers were. The archive did not know who had them. The investigation had begun with three separate accounts of the same absence.
+
+At the end of the shift, Sethi placed the key discrepancy, the missing photograph list, and the plan from Engineering Records into separate folders. He intended to return to them after the medical report arrived.
+
+The next case came in before he could.
+
+Eighteen years later, Samar would read the note and see that Sethi had recognised several gaps. He had not hidden them. He had placed them in different folders and then moved on to the next duty. The files had survived, but the questions had not been followed.
+
+Sethi's first response had been a series of reasonable tasks.
+
+The failure lay in the fact that nobody brought the tasks together.
+
+
 
 ---
 
