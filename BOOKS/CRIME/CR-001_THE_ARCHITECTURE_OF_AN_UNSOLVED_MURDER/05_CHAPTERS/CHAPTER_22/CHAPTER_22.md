@@ -66,7 +66,67 @@ The room had not been locked by magic.
 
 It had been made difficult to read.
 
+The map chest was opened under a recorded procedure. The conservator photographed the cabinet, the drawer fronts, the lock, and the surrounding wall. The smaller key found in the lower compartment of the old cabinet was inserted first. It turned but did not release the drawer. The brass key marked 17A was tried next. It also failed.
+
+A third key was discovered in a cloth pouch taped to the rear panel. It had no tag. The lock opened with a small movement.
+
+The lower drawer came out slowly. The false base was fitted into a groove, and the wood had expanded from dampness. The conservator lifted one edge and found a leather-bound register beneath it. The cover had no title. A strip of cloth was wrapped around the spine to protect the pages.
+
+Ira recognised the handwriting on the first sheet.
+
+"River Relocation Schedule, Original."
+
+Dev Malik had written the words in blue ink.
+
+The register was not a single continuous ledger. It contained maps, household schedules, correction slips, and copies of payment authorisations. The pages had been arranged by parcel number. Each household entry included the original land measurement, the new plot, the approved compensation, the amount recorded as paid, and a reference to a later transfer.
+
+Some entries carried a small blue triangle. Others had a second figure in pencil. Several names were crossed out and rewritten. The writing varied between pages, suggesting that the register had been maintained by more than one clerk.
+
+Leela asked that the register remain closed until the condition assessment was complete. The conservator photographed the cover, spine, first page, and visible edges. The binding was fragile. Some pages had stuck together. No one attempted to separate them at the site.
+
+The register was placed in an archival box and transferred to the laboratory. Samar signed the receipt. Ira signed as the person who identified the compartment. The conservator recorded the condition and the transfer time.
+
+The first examination took place the next morning. The cover was opened on a support cradle. The pages were separated with a thin spatula where necessary. The first section contained household schedules. The second contained maps. The third contained payment authorisations and notes. The final section included a list of names and signatures.
+
+Thirty-seven households had been marked with blue triangles. The numbers beside those entries did not match the public schedule in several cases. Some families appeared under two spellings. Some parcels appeared to have been reassigned after compensation was recorded. The register did not explain every discrepancy, but it showed where comparisons should begin.
+
+Dev had added notes in the margin. Beside one entry he had written: "Receipt not found." Beside another: "Measure after road correction." Beside a third: "Payment shown; recipient disputes receipt." The writing was careful and restrained. It did not accuse. It recorded questions.
+
+A folded plan fell from the back cover. It showed Kesar House with the former records-return passage and the rear stair marked in blue. A note beside the stair read: "If the front door is closed, check the rear route."
+
+Samar looked at the plan.
+
+"Did he mean the route was open?"
+
+"He meant it had to be checked," Ira said.
+
+The plan was dated three days before Dev's death. It showed the service chamber as accessible. The rear gate was marked with a small circle. The police sketch had labelled the gate sealed, but the plan did not say when that had happened.
+
+Leela asked whether the paper could be authenticated. The handwriting could be compared with known samples. The paper type and ink could be examined. The laboratory could assess whether the plan had been folded with the register or placed there later. No single examination would establish the full history.
+
+Ira asked whether the register should be made public.
+
+Samar said the original should remain secure. A digital copy could be prepared for the affected families and the archive. Personal information should be reviewed before release. The prosecutor and the municipal authority would decide what could be disclosed in the ongoing inquiry.
+
+Aamir Begum came to the archive with his grandmother. He wanted to know whether their household appeared in the original schedule. Ira showed him a certified copy of the relevant entry and explained the difference between the approved compensation and the payment recorded. Zubeida read the figures and asked whether the second amount had been paid to someone else.
+
+The records did not show that.
+
+They showed only that the amount in the public schedule differed from the amount on the receipt. The next step would be to compare the entry with the treasury vouchers and land transfers.
+
+Aamir asked whether the register would help them get the missing compensation.
+
+"It may support a claim," Ira said. "It does not decide it."
+
+The recovery of the register changed the investigation. It gave Dev's work a visible purpose. It explained why he had been asking for the transfer record and why he had feared the originals would disappear. It also created a new question: who knew the register had been hidden in the map chest, and who had access to the room?
+
+The key had been kept in a place that the archive inventory did not describe. The cabinet had been measured incorrectly. The false base had concealed the object for years.
+
+The hidden register had not been protected by an elaborate secret.
+
+It had been protected by the fact that nobody had been looking closely enough at the drawers.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
