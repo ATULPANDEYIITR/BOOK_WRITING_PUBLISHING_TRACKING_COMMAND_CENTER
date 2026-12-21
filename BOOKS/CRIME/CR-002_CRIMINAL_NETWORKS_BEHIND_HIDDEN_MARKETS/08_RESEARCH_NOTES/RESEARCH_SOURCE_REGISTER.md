@@ -272,6 +272,30 @@ For each source, record the publication date separately from the event date; jur
 **Official record:** https://www.narcoticsindia.nic.in/Publication/ncb-annual-report-2025.pdf  
 **Use and limitation:** Reports enforcement, seizure, coordination, and administrative activities. These figures measure institutional activity and must not be treated as a direct estimate of drug use or total illicit-market size.
 
+### S-045. United Nations Office on Drugs and Crime. 2026. *Global Report on Trafficking in Persons 2026*. Vienna: United Nations. Released 4 December 2026.
+
+**Source type:** Current official global analytical report  
+**Public report record:** https://myanmar.un.org/en/327092-global-report-trafficking-persons-2026  
+**Use and limitation:** The report draws on data from 152 countries for 2021–2024, with 70 countries also providing 2025 data. Its detected-victim and conviction totals are records within this reporting system, not a direct count of all trafficking or a global prevalence estimate. The report's 2024 detected-victim breakdown identifies sexual exploitation and forced labour as the two largest reported categories. Use the detailed report tables and methodology for any exact statistic.
+
+### S-046. United Nations. 2000. *Protocol to Prevent, Suppress and Punish Trafficking in Persons, Especially Women and Children*, supplementing UNTOC.
+
+**Source type:** International treaty / primary legal source  
+**Official record:** https://www.unodc.org/unodc/en/human-trafficking/protocol.html  
+**Use and limitation:** Article 3 defines trafficking through act, means, and purpose, with a separate child-trafficking rule. Read with domestic implementing law and do not collapse trafficking into migrant smuggling or forced labour.
+
+### S-047. International Labour Organization. 2025. *ILO Indicators of Forced Labour: Revised Edition*. Geneva: ILO.
+
+**Source type:** Official labour and human-rights guidance  
+**Official record:** https://www.ilo.org/publications/ilo-indicators-forced-labour  
+**Use and limitation:** Provides indicators for identifying possible forced-labour situations. Indicators support assessment and referral; they do not independently establish a criminal offence without the applicable legal test and evidence.
+
+### S-048. Government of India. 2023. *The Bharatiya Nyaya Sanhita, 2023*. Act No. 45 of 2023.
+
+**Source type:** National legislation / primary legal source  
+**Official record:** https://www.indiacode.nic.in/indiacode/handle/123456789/20062  
+**Use and limitation:** Sections 143 and 144 address trafficking of persons and exploitation of a trafficked person. The Act came into force on 1 July 2024. Check the version in force at the relevant time and consult related labour, child-protection, and procedural law.
+
 ## Chapter-level research map
 
 Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapter 7: ILO (2015; 2022; 2024), IOM (2024), UNODC (2018; 2021; 2023), with reference periods and estimation limits stated clearly. Chapter 8: UNODC (2018a; 2018b; 2021; 2023) and Varese (2011), with a focus on extortion, coercive protection, victim impacts, homicide classifications, and rights safeguards. Chapter 9: UNCAC (2003), OECD (2026), and UNODC (2021), distinguishing individual corruption, institutional vulnerability, regulatory capture, and broader state capture. Chapter 10: UNODC World Drug Report 2026; WHO treatment, harm-reduction, and overdose guidance; the 1961, 1971, and 1988 drug-control treaties; India's NDPS Act and NCB Annual Report 2025, with enforcement measures distinguished from health and prevalence estimates. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
@@ -314,3 +338,8 @@ This book is for scholarship, public understanding, justice, prevention, and ins
 - [ ] Independent research and subject-matter review is complete.
 
 **Important:** This register is a research starting point, not proof of a completed or publication-ready manuscript.
+
+
+### Chapter 11 research map
+
+Chapter 11: UNODC Global Report on Trafficking in Persons 2026; Palermo Protocol; ILO Forced Labour Convention No. 29 and 2025 indicators; ILO 2022 global estimates (2021 reference period); and India's Bharatiya Nyaya Sanhita sections 143–144. Keep trafficking, migrant smuggling, and forced labour analytically distinct. Treat detected victims and convictions as administrative observations, not prevalence estimates.
