@@ -298,6 +298,39 @@ The archive had not solved the murder.
 It had made the record more difficult to misuse.
 
 
+The prosecutor's three-month review date arrived. The district record room had not located the missing completion certificate. The engineering diary search produced a partial index but no full page for the relevant week. The photographic negative had not been recovered. The contractor's liquidator had supplied the payment summary but no final inspection record.
+
+The prosecutor asked the police to provide a final report on the searches. The report listed each archive contacted, the search terms used, and the result. It did not say that the documents had never existed. It said that they had not been located in the records searched.
+
+The report also summarised the new evidence. The service passage was established. The River Register's transfer history was incomplete. Farid's letter was authentic in authorship but could not be fully corroborated. The photograph could not identify the reflected person. The witness statements remained qualified. Bedi denied responsibility and disputed the interpretation of the records.
+
+The prosecutor concluded that the supplementary material justified continuing the inquiry only if further evidence emerged. On the current record, it did not support a charge expected to meet the required standard. The case would remain open to new material, but no prosecution would be initiated at that time.
+
+Samar read the review and felt the familiar disappointment. The old case had been reopened to correct an incomplete description. It had not produced a complete account of the death.
+
+Kavita Rao asked whether the police should issue a public update. The prosecutor agreed that a short statement could confirm that the new material had been reviewed and that the case remained unresolved. The statement would not name Bedi as the killer or describe the passage as a proven escape route.
+
+The police issued the update. Some newspapers reported that the investigation had failed. Others said that Bedi had escaped prosecution. Neither headline captured the full position. The case had not proved guilt, but it had also not established innocence. The new material had corrected the building record and preserved the River Register.
+
+Ira asked Samar whether he was satisfied with the decision.
+
+He said he was satisfied that the report was accurate. He was not satisfied that the case remained unresolved.
+
+The prosecutor's letter was placed in the supplementary file. The old closure report remained in the original section. The case history now contained both the initial conclusion and the later review.
+
+The archive director asked whether the public exhibition should be updated to reflect the review. Ira said it should. The caption would say that the supplementary material had been assessed and that no charge had been authorised at that time. It would also say that the case could be reviewed if new corroborating evidence emerged.
+
+The change was made.
+
+The public record was now clearer about the legal status. It did not call the case solved. It did not call Bedi innocent. It stated the decision and its date.
+
+For the families, the update was not the ending they wanted. For the archive, it was another entry in the history of the building. For Samar, it was the point at which the investigation had reached the limit of the evidence then available.
+
+The file remained open.
+
+The charge did not follow.
+
+
 
 ---
 
