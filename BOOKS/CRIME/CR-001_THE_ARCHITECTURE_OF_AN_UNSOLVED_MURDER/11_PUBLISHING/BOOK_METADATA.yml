@@ -9,7 +9,7 @@ edition: "First manuscript edition"
 year: 2026
 planned_chapters: 28
 narrative_word_target: 30000
-narrative_word_count_at_commit: 25466
+narrative_word_count_at_commit: 25496
 trim_size: "5.5 x 8.5 inches"
 body_font: "TeX Gyre Pagella"
 body_font_size: "10.5pt"
