@@ -487,6 +487,47 @@ The photograph's history was now better documented.
 Its identity remained unknown.
 
 
+Harish Vyas invited Ritesh to his daughter's house because he wanted to search the old family albums in their original boxes. The boxes had been stored in a loft above the kitchen. They were brought down one at a time and placed on a clean table. Harish's daughter, Kavita, had labelled them by year when she moved the family photographs after her father's retirement.
+
+The first box contained wedding prints and passport photographs. The second contained municipal events. The third had negatives, envelopes, and a few contact sheets. Harish identified several of the staff members in the contact sheets, but he could not name everyone. Some had joined the department after he stopped taking photographs.
+
+Ritesh asked whether the contact sheets could help identify the image of the corridor. Harish said the photographs might have been taken during the same period, but the sheets did not carry dates. A sequence of images showed the courtyard, the front desk, and a group near the plan room. The reflected hand did not appear in any of them.
+
+Kavita found a small envelope marked "records wing". It contained two prints of the eastern corridor, both taken from the front. One showed the cabinet in place. The other showed the cabinet moved a short distance from the wall. The service panel was partly visible in the second image, though the photograph was too small to show the screws.
+
+Ira examined the print. The cabinet position matched the old measured survey. The photograph established that the cabinet had once been moved away from the wall, but it did not show why. It might have been moved for cleaning, repair, or access to the panel.
+
+Harish said he remembered that the archive staff had moved furniture before a ventilation inspection. He could not remember whether the photograph belonged to that visit. He said the cabinet had been heavy and that two clerks had helped move it. One of them might have been Dev.
+
+Kavita asked whether the police would want the original prints.
+
+Ritesh said the photographs could be scanned and documented. The originals could remain with the family unless a formal request was made. He described the process: each print would be photographed front and back, assigned a reference, and scanned without changing the original. Any contrast adjustment would be saved as a separate derivative.
+
+Kavita agreed. She wanted the original envelopes returned to the same box. She did not want the family collection broken apart.
+
+The team scanned the two corridor images and recorded their source. The images gave the investigators another view of the eastern wall before the current conservation work. They showed that the cabinet had been moved at least once and that the panel area had been visible. They did not establish when the photographs were taken or who had moved the cabinet.
+
+Harish then found an old camera notebook. It listed rolls of film by subject rather than date. One entry said "Kesar, corridors, 2 rolls". Another said "staff album". The notebook did not identify which negative had been used for Nandita's print. It did show that Harish had photographed the building more than once.
+
+Ritesh asked whether the missing negative could have been in one of the damaged rolls.
+
+Harish said it was possible. The damp had affected several strips. He could not say which images had been lost.
+
+Kavita asked whether the family could make a copy of the scanned material for their own archive. Ritesh said yes, provided the copy was labelled as a family reference and not as an official forensic derivative. He gave her a file list and explained which version was unaltered.
+
+As they packed the albums away, Harish said he had never thought that a photograph of a corridor would become important. He had taken the pictures because the archive had asked him to document the building before the ventilation work.
+
+Ira said that the images were useful because they showed the building as it had been used, not just as it had been drawn.
+
+Harish looked at the print of the cabinet standing away from the wall. "It was always a room full of ordinary things," he said. "Nobody thought a drawer or a panel would matter."
+
+Kavita put the print in a protective sleeve and returned it to the envelope. The family collection remained intact. The police received certified scans and a note explaining that the date and full provenance of the images were not established.
+
+The new photographs helped describe the building's past.
+
+They still did not identify the person in the reflection.
+
+
 
 ---
 
