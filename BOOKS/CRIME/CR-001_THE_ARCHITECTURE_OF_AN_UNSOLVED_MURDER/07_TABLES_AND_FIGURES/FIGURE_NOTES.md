@@ -12,7 +12,7 @@ The diagram shows the public corridor and entrance, Room Seventeen, the former r
 
 ## Figure 2. Cover artwork
 
-![Original cover artwork for The Architecture of an Unsolved Murder](dist/cover.png)
+![Original cover artwork for The Architecture of an Unsolved Murder](07_TABLES_AND_FIGURES/FIGURES/cover.png)
 
 The cover image is original vector artwork created for this manuscript. It uses a fictional floor plan, a broken line, and an open doorway as visual motifs. It is a front-cover concept, not a printer-approved full-wrap cover. Final spine width, bleed, barcode, and safe areas must be set by the selected printer after the final page count and paper stock are known.
 
