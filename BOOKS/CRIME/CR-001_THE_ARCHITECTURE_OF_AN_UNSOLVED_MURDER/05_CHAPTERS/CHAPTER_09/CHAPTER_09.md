@@ -369,6 +369,23 @@ The inspection remained undocumented.
 Those were three separate facts, and they had to remain separate.
 
 
+The document controller prepared a source register for the drawings. It identified where each copy had been found, whether it was an original or reproduction, and whether the physical source could be inspected. Ira asked that the register also show the purpose for which the drawing had been used. A plan prepared for insurance should not be mistaken for an as-built survey, and a working section should not be treated as an approved construction plan.
+
+The controller added a purpose field. The 1964 sheet was recorded as an original building plan. The 1998 drawing was a renovation record. The 2008 sheet was a reproduced approved plan with its original source not located. The 2011 insurance sheet was a copy of the 2008 plan. The police annexure was a copy of a plan supplied by the engineering office. Farid's working section was a family-held document whose route and purpose were still under review.
+
+The register also showed which drawings had been used to prepare later ones. The 2008 plan had been used as a source for the insurance drawing, and the insurance drawing had been used by the demolition office. The police file contained a plan that appeared similar to the approved drawing, but the physical chain between the two copies was not established.
+
+Samar said the police would retain the original annexure and add the source register to the file. The prosecutor asked that the report avoid saying that the plan had been substituted. There was no evidence of substitution. The problem was that the source record had not been preserved.
+
+Ira approved the technical description. The old plan remained available as a historical document. The new measured survey remained a separate record. Future users could compare them without treating one as a replacement for the other.
+
+The document register was added to the archive catalogue.
+
+The plans were no longer a stack of papers with competing lines.
+
+They were a sequence with known and unknown links.
+
+
 
 ---
 
