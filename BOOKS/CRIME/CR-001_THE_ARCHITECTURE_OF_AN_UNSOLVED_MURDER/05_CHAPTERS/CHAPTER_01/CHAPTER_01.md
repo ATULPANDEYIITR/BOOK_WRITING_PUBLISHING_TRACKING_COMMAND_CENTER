@@ -236,6 +236,78 @@ That was the night the room acquired its first description.
 
 It was not yet the truth. It was only the first version that survived.
 
+The police station was not prepared for a case that involved an archive. The first responding officers had expected a theft, an assault, or a medical emergency. They carried the ordinary equipment: a torch, a first-aid bag, a notebook, and a camera that had been issued to the station photographer. Nobody arrived with a plan of the building or a list of the keys.
+
+The sub-inspector who led the patrol was called Raghav Sethi. He had been in service for eleven years and knew the old quarter as a place where roads narrowed without warning and every doorway seemed to lead into another courtyard. He had worked a flood-relief operation near the river the previous year. He remembered Kesar House because the records staff had refused to move their cabinets until the officer in charge signed a receipt.
+
+When Gopal called, Sethi was finishing a station diary entry. The watchman's voice came through unevenly. He said a light was on in Room Seventeen and the door would not open. Sethi asked whether anyone was injured. Gopal said he could see a shoe.
+
+The patrol arrived at 11:41. The rain had made the street difficult to cross. A drain cover had lifted near the gate, and the vehicle had to stop at the corner. The officers walked the last stretch. Sethi saw water running down the veranda steps. Gopal met them with the key ring in his hand.
+
+"Who has been inside?" Sethi asked.
+
+"Nobody."
+
+"Who has a key?"
+
+"I have the main key. The archive supervisor has another."
+
+"Where is the supervisor?"
+
+"At home, I think."
+
+The door resisted when Sethi tried the key. He felt the swollen timber move, then stop. He asked Gopal to push from the handle side while the constable leaned against the edge. Something scraped inside the room. The door opened by a few inches.
+
+Sethi shone his torch through the gap. The first thing he saw was a chair on its side. Then the edge of the table. Then a man's foot. He ordered the constable to stop pushing and asked Gopal to move away from the door.
+
+The room was entered. The first officer checked for a pulse. The second looked at the window and the ventilation opening. The body lay partly between the desk and the wall. There was no visible second person. The room smelled of damp paper and the chemical cleaner used by the archive.
+
+Sethi asked the photographer to come. He did not ask for the building's original plan because he had been told the room had one door. The watchman said the window was barred. The engineer's plan, later delivered by Farid, showed a solid eastern wall. The scene was treated as a room with a single entrance.
+
+The first photographs were taken after the body had been approached. One showed the door. Another showed the desk. A third showed the window. The photographer could not recall whether he had taken a separate image of the eastern wall. The film was sent to a studio in the morning. The negative envelope was not returned to the station file.
+
+Sethi asked Gopal to write down what he remembered. Gopal said he had called at 11:23. He said he had heard a sound near the rear stair but did not know whether it was a door or the metal shutter. He said he had seen no one enter or leave. He said he had given the main key to the officers.
+
+The next question was whether anyone else had been in the building. Gopal named the clerks he remembered from the evening. He did not mention the figure he had seen crossing the courtyard earlier because he had not recognised the person and was unsure whether the sighting belonged to the same night. The rain and the power interruptions had blurred his memory.
+
+Sethi asked the archive supervisor to attend. The supervisor arrived near midnight. He said the keys were stored in a cabinet in the caretaker's office. There was a master key held by the engineering section. He did not know who had taken it after office hours.
+
+Sethi asked him to open the cabinet. The hook where the duplicate key should have hung was empty. The supervisor said it might have been checked out by the caretaker. Gopal denied taking it. The supervisor said he would look for the register in the morning.
+
+The duty officer wrote the key discrepancy in the station diary. It was not entered as a separate evidence item. Nobody sealed the cabinet. The building remained open to the officers and municipal staff who were moving bundles away from the flooded basement.
+
+The first medical examination took place before dawn. The doctor recorded the visible injuries and the condition of the body. The report did not give a precise time of death. The cause was described in cautious terms pending further examination. A later summary would use a shorter phrase that made the medical conclusion sound more definite than it was.
+
+In the morning, Dev's younger brother, Ramesh, arrived at the station. He had been called by a clerk who knew the family. He asked why the body had not been released. Sethi explained that the doctor needed to complete the examination. Ramesh asked whether Dev had been robbed. Sethi said that the room was being checked.
+
+"Was anything taken?" Ramesh asked.
+
+"We do not know."
+
+"Was he alone?"
+
+Sethi looked at the file. "The room appears to have been closed."
+
+"That is not what I asked."
+
+The sub-inspector did not answer. He had no reliable account of who had last seen Dev alive. He had no complete list of people with keys. He had not inspected the rear stair. He had a room, a body, a key that did not turn easily, and a plan that showed no other route.
+
+Ramesh asked to see his brother's desk. Sethi refused because the scene had not yet been released. The family was told that the case would be investigated. The statement was entered in the file and later quoted in the closure report as evidence that the family had been informed.
+
+By the afternoon, the local newspaper carried a short story. It said a clerk had been found dead in a locked room. The phrase was repeated by a radio presenter and then by a television bulletin. The report did not say that the bolt's position had not been photographed. It did not mention the missing duplicate key. It did not say that water had entered the archive.
+
+The first public description became the strongest one.
+
+Sethi remained uneasy about the key register. He asked the engineering office to provide a list of keys. Bedi sent a plan and a note confirming that the records-return passage had been closed during the renovation. Sethi filed the note under building information. It answered the question he had asked, or appeared to.
+
+The sub-inspector did not know that the passage had not been inspected after the repair. He did not know that Farid had drawn it as open three weeks later. He did not know that the original completion certificate could not be found.
+
+He had acted on the records available to him.
+
+That was how the room became a locked room.
+
+Not through a single act of deception, but through a series of decisions that nobody had been asked to verify.
+
 ---
 
 **Expansion status:** In progress  
