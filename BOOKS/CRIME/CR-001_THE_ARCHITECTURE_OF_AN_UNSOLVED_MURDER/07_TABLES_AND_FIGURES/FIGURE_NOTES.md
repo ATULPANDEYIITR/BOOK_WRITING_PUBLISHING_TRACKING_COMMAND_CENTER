@@ -23,6 +23,8 @@ The cover image is original vector artwork created for this manuscript. It uses 
 | Eighteen years later | Ira surveys Kesar House before redevelopment | Present-day fictional inquiry |
 | Final chapters | Register recovered; case reassessed | Strong leads, no judicial finding |
 
+\newpage
+
 ## Table A2. Evidence categories
 
 | Material | What it supports | What it does not establish |
