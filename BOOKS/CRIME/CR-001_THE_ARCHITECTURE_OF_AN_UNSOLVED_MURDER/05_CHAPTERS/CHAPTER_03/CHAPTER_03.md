@@ -471,6 +471,33 @@ She placed the report beside her field notes and wrote the date of acceptance. T
 The question of who had changed the drawing remained open.
 
 
+The municipal engineer who had approved the demolition plan, Kunal Mehra, returned to Kesar House after the independent survey. He had initially believed the wall thickness was caused by a service duct. The new measurements showed a chamber wide enough to contain the records-return mechanism. He asked Ira to walk him through the older plans again.
+
+They began with the 1964 drawing. Mehra pointed to the hinge symbol and the shelf line. He said the recess had been designed for documents to be moved from the plan room without entering the public corridor. The 1998 drawing showed a panel but did not specify masonry infill. The 2008 plan removed the recess from view. The sequence suggested that the building's circulation had been simplified on paper.
+
+Mehra asked whether the panel could have been treated as closed because it was not meant for ordinary use. Ira said that was possible, but a drawing showing a solid wall implied a different physical condition. The two descriptions should not be confused.
+
+They reviewed the work order. It instructed the contractor to close the records-return opening and repair the wall lining. It did not say the chamber should be filled with masonry. Mehra said the work order and the drawing did not use the same technical language. He recommended that the municipal record include both documents and a note describing the difference.
+
+The board asked whether the contractor had followed the work order. Javed's notebook showed the timber and fasteners supplied, while the payment voucher recorded the completed work. Neither document included a final measurement. The work might have been completed exactly as specified, even though the later drawing overstated the degree of closure.
+
+Ira asked whether the engineer would sign a corrected plan. Mehra said he would sign the current measured survey, but he would not rewrite the 2008 drawing. The historical drawing had to remain as a source record. Any correction should be a separate document with its own date and author.
+
+The recommendation was accepted. The building file now included the original plans, the work order, the later reproduction, the independent survey, and a statement of the unresolved difference.
+
+Mehra asked whether the police would use the correction to change the murder case.
+
+Samar said the police would consider the new survey with the rest of the evidence. It did not establish who used the passage.
+
+Mehra said that was the right way to proceed. A building could be accurately measured without its history being fully understood. The correction should not pretend to settle more than the survey had measured.
+
+Ira added a note to the drawing schedule: "The 2008 depiction of a continuous wall is not supported by the current measured condition or by the 1998 work specification. The date and reason for the omission remain unestablished."
+
+The plan now had a more accurate history.
+
+The reason it had been made inaccurate remained a different question.
+
+
 
 ---
 
