@@ -156,7 +156,157 @@ The last survey had not been of the building.
 
 It had been of a man who had lived inside a story for eighteen years and had finally admitted that the story was not true.
 
+Bedi's office had been redesigned after his retirement. The large drawing table had been replaced by bookshelves. The walls displayed photographs of bridges and drainage works. On the desk lay a leather folder and a small brass ruler. He had kept the tools of his profession, even after he stopped practising.
+
+He invited Ira to sit but did not offer tea. She placed the old corridor photograph on the table. He looked at it and pushed it aside.
+
+"You have found the register," he said.
+
+"Yes."
+
+"Then you have found what Dev was looking for."
+
+"Not everything."
+
+Bedi asked what she wanted from him. Ira said she wanted to understand the official plan. He said the plan had been prepared to document a completed repair. She asked why the working section showed the service passage as open. He said Farid had been asked to prepare more than one drawing. She asked why one had been accepted and the other had not.
+
+Bedi said that the building had been unsafe. The records-return mechanism had been obsolete. The passage was narrow and should not have been used by staff. The final plan showed the approved condition after the repair.
+
+"Did you inspect the repair?" Ira asked.
+
+"The department did."
+
+"Who?"
+
+"I do not recall."
+
+"The completion certificate is missing."
+
+"That is not unusual."
+
+"The payment voucher exists."
+
+"Then the work was paid for."
+
+"Payment is not inspection."
+
+Bedi looked at her. "You have learned to speak like an auditor."
+
+"I have learned to read documents."
+
+She asked about Dev. Bedi said the archivist had become obsessed with the compensation records. He believed there had been fraud, but he had not presented a complete audit. He said Dev had accused people without understanding the technical changes to the maps.
+
+"Did you meet him in Room Seventeen?" Ira asked.
+
+Bedi said they had spoken several times. He could not recall whether one meeting had taken place in that room. He said the building was used by many departments and that he had no reason to remember every visit.
+
+Ira asked whether he had been there on the night Dev died.
+
+Bedi looked at the photograph again.
+
+"I was at Kesar House that week."
+
+"That is not the question."
+
+"I do not remember the night."
+
+"The photograph may show you."
+
+"The photograph may show anyone."
+
+"Yes."
+
+Bedi asked whether she had come to accuse him. She said she had come to ask about the plan. He said the plan was not a weapon and that she was turning a building survey into a campaign.
+
+She placed the work order beside the photograph. His signature was visible beneath the stamp. He examined it and said the order had been routine. Ira asked why the service opening had been marked as closed when the panel remained removable. Bedi said that the engineering department had treated the closure as complete because the panel was no longer intended for use.
+
+"Did you know it could still be opened?"
+
+"All panels can be opened."
+
+"Then why was it not recorded?"
+
+He did not answer.
+
+The conversation moved to Farid. Bedi said the draftsman had been a careful man but had lacked confidence. He had been given a difficult assignment and had been unable to make a clear decision.
+
+"What decision?" Ira asked.
+
+"Whether to accept the final drawing."
+
+"Why did he ask you for an inspection?"
+
+"Because he was worried about responsibility."
+
+"Was he right to be worried?"
+
+Bedi said that public work required decisions and that not every small defect could become a matter for the commissioner. He said Farid had signed the plan and the department had accepted it. The responsibility was shared.
+
+Ira asked whether Bedi had threatened him.
+
+Bedi looked towards the window. "I told him to think about his family."
+
+"Why?"
+
+"Because he was making a mistake."
+
+"What mistake?"
+
+"Trying to make an administrative issue into a public scandal."
+
+The words were close to an admission of pressure, but they were not a statement about the murder. Ira asked him to explain what had happened to Dev.
+
+Bedi said Dev had asked to meet him about the River Register. He said the clerk had accused him of taking money. He said that was not true. He said the figures had been adjusted because of revised measurements and the cost of relocation works. Dev refused to accept the explanation.
+
+"Did you meet him in Room Seventeen?" Ira asked again.
+
+Bedi said he did not remember the exact room.
+
+"Did you leave through the passage?"
+
+He looked at her.
+
+"I know the building," he said. "I know where the old service spaces were. That does not mean I used them."
+
+Ira asked whether he had been alone with Dev. Bedi said that he could not recall. He said the building had been full of officers and clerks.
+
+The conversation lasted more than an hour. Bedi spoke about public projects, the need to complete work, and the cost of delays. He returned repeatedly to the idea that the compensation schedule had been an administrative matter. He did not deny that he had met Dev. He did not clearly describe the final meeting. He said that Farid had known the truth about the passage but had not wanted to challenge the approved plan.
+
+Ira asked whether he had killed Dev.
+
+Bedi stood.
+
+"No."
+
+The answer came quickly, and he seemed offended that she had asked.
+
+She left without another question.
+
+In the car, she wrote down every phrase she could remember. She had no recording. The meeting had not been arranged as a formal interview. She knew that the account could be challenged. She did not call it a confession.
+
+Samar read her notes and asked whether Bedi had said that Dev fell.
+
+"No."
+
+"Did he say he lost his temper?"
+
+"No."
+
+"Did he admit being in Room Seventeen?"
+
+"He admitted meeting Dev, but not the location."
+
+Samar said the report should preserve those limits. Ira asked whether the police would interview Bedi formally. Samar said they would have to consider the new material and the prosecutor's direction.
+
+The last survey had not given Ira a clean answer. It had given her a clearer account of what Bedi would not say.
+
+For a man who remembered the engineering plans and the work orders, his memory of the night was remarkably selective.
+
+That, too, was a question.
+
+It was not yet proof.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
