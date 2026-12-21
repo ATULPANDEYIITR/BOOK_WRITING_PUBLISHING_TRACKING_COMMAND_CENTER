@@ -266,6 +266,59 @@ It was a network of authentic papers whose connections had been allowed to fail.
 
 It was also harder to excuse.
 
+Meera's notebook contained a second reference to the River Register that she had not noticed during the first interview. The entry was written beneath a list of routine transfer requests. It read: "Do not close movement until receipt confirmed." The date was a week after the bundle had been sent to Engineering Records.
+
+She remembered writing the line because Dev had complained that the return receipt was missing. She had asked the section clerk to telephone the engineering office. The clerk said the office had received the bundle and that the papers were being checked. Meera had written the reminder so she would follow up.
+
+The notebook showed another entry three weeks later: "Receipt not received. Ask again." There was no note showing that she had asked. The next page concerned a payroll dispute, then a roof repair, then a staff leave request. The River Register did not appear again.
+
+Samar asked whether the gap could mean that the document had been returned without a receipt. Meera said it could. It could also mean that the reminder had been forgotten. She had not kept the notebook as an official record, and the dates were not always written in full.
+
+The archive director asked whether the notebook should be treated as evidence. Samar said it was a personal record that could support Meera's recollection. It did not replace the official transfer register.
+
+A new archivist, Ritu Saini, compared the notebook with the electronic catalogue. She discovered that the catalogue had been updated twice after the transfer. The first update changed the status from "sent to Engineering" to "under verification". The second changed it to "returned". Neither entry had a linked receipt. The user field showed a shared office account, not the name of the clerk.
+
+The catalogue history had been migrated from an older system. The date of the second update could be established, but the identity of the person who entered it could not. The system log did not preserve the original terminal name.
+
+Ritu said the status might have been changed because the department had received a verbal confirmation. She also said that a clerk might have closed the item to clear the pending list before the archive relocation. She could not say which explanation was correct.
+
+Ira asked whether the electronic record could be restored from a backup. Ritu said the archive had a backup from the year after the move. It contained the updated status but not the earlier transaction history. The old server had been decommissioned.
+
+The missing transfer receipt now had a digital counterpart: a status field saying returned without a supporting document. The paper and electronic records had both failed to show who had taken responsibility for the return.
+
+Samar asked Meera whether she had signed off the file.
+
+She said she had not. She thought the clerk had closed the entry after receiving a verbal update. She had not checked it before moving the collection.
+
+The admission upset her. She said she had spent decades telling junior clerks to keep the receipt with the file. She had not followed her own rule.
+
+Ira asked whether Dev had known the catalogue had been changed.
+
+Meera said he might have. He had asked her for the transfer number shortly before his death. She had told him the file showed the register as returned. Dev had said that he could not find it in the archive.
+
+"Did he say who had the register?" Samar asked.
+
+"No. He said the catalogue was wrong."
+
+Meera remembered that Dev had looked angry rather than frightened. He had asked her to check the old transfer form again. She had told him to stop treating every clerical error as a personal dispute.
+
+The memory made her uncomfortable. She had dismissed a concern because she thought Dev was difficult. She could not now tell whether the missing register had been a result of negligence, a deliberate retention, or a mistake during the archive move.
+
+Ritu created a new catalogue note linking the paper transfer, Meera's notebook, and the digital history. The note stated that the receiving and return records were incomplete. It did not assign fault to a named individual.
+
+The archive director asked whether the public catalogue should show the missing receipt.
+
+Ira said it should. A blank was better than a false status.
+
+The director approved the change.
+
+Meera asked for a copy of the revised entry. She placed it with her notebook and wrote a new note in the margin: "The register was not confirmed returned by me."
+
+It was the first time she had written the sentence clearly.
+
+The archive had not become honest by finding a single villain. It had become more accurate by recording the point at which its own process had failed.
+
+
 
 ---
 
