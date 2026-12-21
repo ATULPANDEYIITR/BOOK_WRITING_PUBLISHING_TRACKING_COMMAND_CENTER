@@ -301,6 +301,47 @@ The measured wall would remain visible as the current condition.
 The record would preserve the disagreement rather than hide it.
 
 
+The archive's drawing catalogue had been built from paper cards and later migrated into a digital system. The migration had preserved the title and date of each drawing, but it had not always carried the revision history. A plan could appear in the digital catalogue as a single document even when several versions had existed.
+
+Ira asked the archive to search the revision numbers associated with Kesar House. The result showed four entries. The first was the 1964 plan. The second was the 1998 renovation drawing. The third was the 2008 approved plan. The fourth was an insurance copy prepared in 2011. The catalogue did not link the 2008 plan to Farid's working section.
+
+The archivist said that the working section had not been submitted through the formal drawing register. It had been discovered in the family collection and transferred to the investigation. The archive could add a cross-reference, but it could not classify the sheet as an approved municipal plan.
+
+Ira agreed. The catalogue should say where the sheet came from and how it was handled. It should not imply that the municipal department had accepted it.
+
+The drawing office then found a dispatch register that recorded the 2008 plan's movement to the insurance section. The entry showed that the plan had been issued as a copy of the approved drawing. It had not been described as a measured survey. The insurance office later used it as the basis for its building-risk assessment.
+
+This explained how the same dimension had appeared in later records. It did not explain why the original plan had shown the wall as continuous.
+
+The 1998 work specification was examined more closely. It described a timber panel and a repair to the service opening. The work order did not say that the chamber had to be filled. The final plan, however, showed the entire depth as masonry. The difference might have resulted from a drafter simplifying the wall after the repair. It might also have been an instruction from the engineering office. The original marked-up sheet had not been found.
+
+A retired clerk, Ritu, remembered that the insurance office had requested a clean plan because the earlier drawing was difficult to read. She said the engineering department had sent the 2008 sheet. She did not know whether the insurance office had asked for new measurements.
+
+Samar asked whether the insurance report included a site-inspection photograph. Ritu said she had not seen one. The insurance file contained a general photograph of the building facade, but not the eastern wall of Room Seventeen.
+
+The document chain now showed that later departments had relied on a plan whose original field verification was not recorded. The archive director agreed to add a note to the catalogue explaining that the drawing was an approved plan and not a verified as-built survey.
+
+The change was small but important. It prevented future users from treating the plan as proof of the building's physical condition.
+
+Ira prepared a diagram showing the route of the plan through the departments. It began in the drawing office, moved to the engineering section, then to the insurance office, and finally to the demolition assessment. Each later document copied the earlier dimensions. The service opening disappeared at the first stage and was never restored.
+
+Samar asked whether that chain could have been created deliberately.
+
+Ira said the sequence alone could not establish intention. The first drawing might have omitted the recess because the drafter believed the panel had been closed. The later departments might have copied it without inspecting the wall. The chain showed how the error spread. It did not identify who had decided to create it.
+
+The prosecutor asked for the diagram and the source list. Ira submitted both.
+
+Farid's name appeared on the first plan in the chain. His working section appeared outside it. The two documents were now linked in the public catalogue but kept in separate categories.
+
+The archive director said that future researchers would be able to see the disagreement without having to find the family papers.
+
+Ira thought of the many times a document had been copied until its source was forgotten. A drawing could travel farther than the person who made it. Its line could become an instruction, a fact, and then a memory.
+
+The wall had not moved.
+
+The records had.
+
+
 
 ---
 
