@@ -602,6 +602,61 @@ The new statement was not a confession.
 It was another document that required comparison.
 
 
+Sumer asked his father to prepare a chronology of the engineering decisions before the next company board meeting. He wanted the company to know what it could safely say about the building and which records it still needed to preserve. Bedi resisted at first. He said the matter belonged to the police and the archive, not the redevelopment company.
+
+Sumer replied that the company had relied on the approved plan when it prepared the proposal. If the plan was incomplete, the company needed to know which parts of its own work had been based on it. He was not asking his father to admit an offence. He was asking him to explain the documents.
+
+Bedi brought out his old diary and the transfer form. They sat in the study and arranged the papers by date. The first entry referred to the map review. The next mentioned Dev's request for the register. The final entry referred to Farid bringing the drawing. Bedi said the notes were reminders, not minutes. He could not reconstruct the meetings from them.
+
+Sumer asked why he had written "do not release before map review".
+
+Bedi said the engineering office had to check the parcel references before the maps could be copied. The instruction might have applied to a working set, not the original register. He could not now say which.
+
+"Then write that," Sumer said. "Don't make the note sound clearer than it is."
+
+Bedi looked at his son. He had spent years telling younger engineers that a drawing should identify its source. Now his own notes required the same treatment.
+
+They prepared a chronology with three columns: what the document said, what Bedi remembered, and what remained uncertain. Sumer asked that the original wording be preserved. Bedi agreed. The chronology was signed by Bedi and submitted to his lawyer for review.
+
+The lawyer sent a copy to the prosecutor. It did not replace Bedi's earlier statement. It supplied context for the diary entry and identified the limits of his recollection. The prosecutor added it to the supplementary file.
+
+Ira read the chronology later. She thought it was the most careful account Bedi had provided, but it still did not answer whether he had been at Kesar House during the critical period. It explained why the register might have been held for map review. It did not explain why no complete return receipt existed.
+
+Samar said the new statement gave the investigators something to compare against the records. It was not proof.
+
+Sumer asked Ira whether the company should withdraw its redevelopment plan entirely. She said that decision belonged to the company and the municipality. The heritage board had already approved a revised plan that retained the records wing. The company could proceed with the unaffected parts of the site.
+
+Sumer said his father had believed the old building would disappear and the records would stop being discussed.
+
+Ira replied that buildings did not become harmless because they were demolished. The records could survive in a different form, and the questions could follow them.
+
+Sumer did not respond. He had finally understood that the project was not only delayed by an old investigation. It had been planned on the basis of a document that nobody had independently checked.
+
+The company revised its project file. The 2008 plan was labelled as a historical reproduction. The measured survey became the current base plan. The conservation boundary was shown separately. The company preserved the original planning correspondence.
+
+Bedi's account had become another source in the record.
+
+It did not close the gap.
+
+It made the gap visible from his side.
+
+The board meeting was held a week later. Sumer presented the revised plan and explained that the company would preserve all correspondence relating to the old building. One director asked whether the company was accepting responsibility for the omissions in the municipal plan. Sumer said it was accepting responsibility for its own reliance on the plan, not for preparing it.
+
+Another director asked whether Bedi had advised the company to proceed with demolition. Sumer said his father had reviewed the site and recommended redevelopment, but the company had made its own commercial decision. The director asked whether the recommendation had included the service passage. Sumer said it had not.
+
+The board instructed the records manager to preserve the original project file and to record every copy supplied to any authority. It also asked for a revised risk assessment based on the measured survey. The company would not make a public statement about the murder inquiry beyond acknowledging the revised conservation boundary.
+
+After the meeting, Sumer asked Ira whether the company could still complete the commercial section without disturbing Kesar House. Ira said the board's drawings showed that it could, provided the drainage and access conditions were followed. She offered to review the revised interface plan.
+
+Sumer thanked her. He said he had once thought the building was only a site constraint. Now he understood that it held records that could affect families who had never heard of his company.
+
+Ira said the building had been there before the redevelopment plan and would remain after it. The project needed to respect that history.
+
+Sumer agreed.
+
+For the first time, the company file treated Kesar House as a continuing public place rather than an obstacle to be removed.
+
+
 
 ---
 
