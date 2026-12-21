@@ -256,6 +256,41 @@ For the first time, Ira stopped asking which one was her father's true work. The
 
 It was the trace of a decision that her father had never explained.
 
+The document examiner asked Ira to prepare a schedule of every known copy of Farid's Kesar House drawing. The schedule included the 2008 approved plan, the working section, the insurance reproduction, the police annexure, and the copy held in the family's papers. Each copy had a different source and condition. The examiner wanted to know whether the differences could have resulted from copying, later annotation, or separate drafting sessions.
+
+The approved plan had a faint revision cloud near the eastern wall. The working section did not. The insurance copy reproduced the cloud but not the pencil note beside it. The police annexure contained a red line that was absent from the family copy. The copies were not identical.
+
+Ira had assumed that the red line was a later correction made by someone in the police or engineering office. The examiner warned her that the copies did not establish the sequence. The red line might have been added before the plan was copied. The scan might have combined two sheets. A photocopy could preserve a mark without preserving the order in which it had been made.
+
+The examiner used magnification and side lighting to study the original working section. The blue ink had penetrated the paper fibres. The pencil notation had been made after the ink line because the pencil crossed the dried stroke. The sheet did not show a clear erasure. The dimensions appeared to have been written at the same time as the main drawing.
+
+The official plan was a reproduction, so its surface could not be examined in the same way. The examiner could compare the image with the working section, but could not determine whether the signature had been applied before or after the drawing was reproduced.
+
+The report stated that both drawings were consistent with Farid's handwriting and drafting style. It also stated that the 2008 plan was not an original physical drawing. The source of the reproduction could not be identified from the copy alone.
+
+Samar asked whether the examiner could tell which plan came first.
+
+The examiner said the dates on the sheets were consistent with their apparent sequence, but the paper and ink did not establish the exact order. Farid might have prepared the working section before the approved plan and retained it, or he might have drawn the working section after signing the official sheet. The documents did not tell them.
+
+Ira returned to the family papers and found a small note written on the back of a tracing sheet. It referred to the "panel survey" and carried the date 1 September 2008. The handwriting appeared consistent with Farid's. The note said: "Measured after inspection. Drawing not to be issued."
+
+She showed it to the examiner. The paper was part of the same group of sheets as the working section, but its relationship to the other drawings was not certain. The note could be a contemporaneous working record. It could also have been made later.
+
+The examiner added it to the schedule as a separate document.
+
+The phrase "not to be issued" troubled Ira. It suggested that Farid had deliberately kept the drawing from the official record. She asked whether he might have been waiting for the completion certificate. Devika said that was possible. He might also have been afraid that the working section contradicted the approved plan.
+
+The document examiner would not choose between those explanations. His job was to describe the handwriting, paper, and sequence of marks. The motive belonged to another investigation.
+
+Ira began to see how many different questions were contained in a single signature. Who wrote it? When was it written? Which drawing did it approve? What source did the drafter use? Who checked the dimensions? Who decided the final version would be issued?
+
+The examination answered some of these questions and left the rest open.
+
+The blue signature connected Farid to both plans.
+
+It did not explain why he had allowed only one of them into the official record.
+
+
 
 ---
 
