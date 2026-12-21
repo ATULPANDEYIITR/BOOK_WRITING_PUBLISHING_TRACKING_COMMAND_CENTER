@@ -314,6 +314,43 @@ Ira no longer expected a single sheet to explain him.
 The drawings had become a record of his choices, not just his measurements.
 
 
+The revision register revealed another small problem. The drawing number assigned to Farid's working section had been used later for a different sheet. The later drawing had a similar title but showed the east wing as a continuous wall. The archive had stored the two under a single reference because the second sheet was treated as a replacement.
+
+Ira asked the drawing office to split the records. The supervisor said that could be done, but the later plan would need a new catalogue entry. The old reference had been used in several insurance files and could not simply be changed.
+
+They prepared a cross-reference note. It showed that the original working section had been found in a family collection and that the later approved plan had been registered under the same drawing number. The note listed the two sheets separately and identified the source of each.
+
+The change was not only technical. It meant that a person searching for Farid's drawing would no longer see the approved plan as if it were the only version. The catalogue would show that two documents had existed and that they had different purposes.
+
+The supervisor asked whether the new note would imply that Farid had deliberately hidden the working section.
+
+Ira said it would not. The note recorded the discovery and source. It did not explain why the drawing had been kept outside the official file.
+
+The drawing office prepared a new sheet register. It included the revision date, source file, approval status, and any later correction. The old record remained unchanged. The new entry linked the working section to the official plan without merging them.
+
+Samar asked whether the document examiner could compare the signatures on the two sheets one more time. The examiner said the earlier report was sufficient. The signatures were consistent with Farid's known writing. There was no need to repeat the same examination unless new samples emerged.
+
+Ira asked whether the working section could be published as a public document.
+
+The archive director said it could be displayed with a note explaining that it had been recovered from a family collection and was not an approved plan. The family would be consulted. Her aunt agreed, provided the letter and personal papers were not shown.
+
+The board prepared a display showing the two drawings side by side. The official plan had a solid wall. The working section showed the service passage. A note explained that the physical survey confirmed the passage's existence but did not establish its use during the death.
+
+The display was reviewed by the prosecutor to ensure that it did not disclose material that should remain in the investigative file. The prosecutor approved the public version.
+
+Farid's signature appeared on both sheets. Visitors would be able to see the difference.
+
+The drawing office also agreed to update its internal training materials. A case study would explain the distinction between an approved plan, a working drawing, and an as-built survey. It would not name the old murder or identify the people involved. It would focus on the document-control lesson.
+
+Ira thought that was appropriate. The drawing had been part of a personal and criminal history, but it also revealed an ordinary technical failure. The same failure could occur in any office that allowed copied plans to become more authoritative than the building.
+
+The record now preserved both versions.
+
+The wall could not be changed by changing the catalogue.
+
+The catalogue could at least stop hiding the wall.
+
+
 
 ---
 
