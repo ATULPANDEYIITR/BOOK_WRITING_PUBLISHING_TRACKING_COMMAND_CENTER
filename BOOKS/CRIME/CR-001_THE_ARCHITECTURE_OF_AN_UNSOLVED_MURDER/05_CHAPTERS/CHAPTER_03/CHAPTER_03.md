@@ -392,7 +392,76 @@ Under it she listed the 1998 panel, the missing inspection report, the 2008 plan
 
 The drawings had not simply been made wrong.
 
+The city architect's office had a separate plan archive in a basement room that smelled of damp cardboard and printer toner. Ira requested access to the old Kesar House file and was given a visitor's chair beside a high metal cabinet. The assistant architect, Raghav, brought out a box marked "Municipal Buildings: Old Quarter". It contained copies of plans, repair estimates, and a series of photographs taken before the last renovation.
+
+The photographs were black and white and had been pasted into an album. One showed the records wing from the courtyard. The cabinet that later concealed the service opening was absent. The old recess was visible as a shallow doorway. A second photograph showed a clerk carrying rolled maps through the opening. The face was blurred, but the dimensions of the frame matched the 1964 drawing.
+
+Ira asked whether the photographs had been catalogued.
+
+Raghav said the album was listed under general building history. There was no index of individual images. The photographs had been scanned for a heritage survey, but the original dates were not recorded. He had assumed they were from the 1960s because the building looked old.
+
+"Could they be from the 1980s?" Ira asked.
+
+"Possibly. The print paper looks older, but that is not a date."
+
+She asked whether the photographer's name was recorded. Raghav said the album had been donated by a retired engineer. The name appeared on a handwritten label but not in the digital catalogue.
+
+The donation record included a short note from the engineer: "Photographs taken during routine inspection of records wing." It had no date. The engineer was still alive but lived in another city. Ira requested permission to contact him.
+
+The next day, she spoke with him by telephone. His name was Bhaskar Nair. He remembered the photographs and said they had been taken during a survey for a proposed ventilation upgrade. He believed the images were from 1976 or 1977. He could not be certain. He had worked on several municipal buildings and had kept a small camera in his field bag.
+
+"Was the records-return passage still in use?" Ira asked.
+
+"It was not used every day. The clerk would send a bundle through when the corridor was crowded."
+
+"Was it ever closed?"
+
+"Not while I was there."
+
+Nair said the opening had become difficult to operate because the timber had swollen. A carpenter had repaired the hinge. He did not remember the work order number. He said that after the renovation in the late 1990s, the opening was no longer used.
+
+"Did you see the 1998 work?"
+
+"No. I had retired by then."
+
+He agreed to send a short statement confirming that the photographs were his and describing what he remembered. Ira asked him not to estimate a date unless he could support it. He wrote "circa late 1970s" and described the inspection as a routine survey.
+
+The photographs did not prove the state of the passage in 2008. They showed that the opening had once been a working feature of the building. They also provided an independent visual source for the original dimensions.
+
+Raghav looked at the images and said the 1998 plan had probably simplified the records wing when the panel was installed.
+
+"Why would they not show the void?" Ira asked.
+
+"Because the drawing was made for the repair. It may have shown only what the contractor needed to build."
+
+"Then the insurance plan should not have treated it as a full measured survey."
+
+Raghav agreed. He said the insurance office had probably relied on the approved plan because it was the most recent signed drawing.
+
+Ira asked whether the city could issue a corrected plan.
+
+Raghav said a new measured survey could be filed as a current record, but the historical drawings should not be overwritten. The archive should preserve the earlier versions and attach a note explaining the discrepancy. He offered to prepare an official addendum once the heritage board approved the measured plan.
+
+The conversation changed Ira's understanding of the document chain. The 1998 drawing had not necessarily been intended to describe the entire building. It may have been a limited construction drawing. The 2008 plan had then been used for insurance and demolition. The police had received it as a building plan. The same line had moved through departments, acquiring a broader meaning each time.
+
+The origin of the error might have been an omission rather than an invented wall. The consequences were still serious.
+
+Ira returned to Room Seventeen and compared the old photograph with the current measured plan. The cabinet had been installed in the late 1990s and placed in front of the old recess. The plaster panel had been painted to match the wall. A person looking only at the room from the door would have seen what appeared to be a continuous surface. The old photographs showed what had been covered.
+
+She asked Salim whether he remembered the cabinet being moved into the room. He said it had arrived with other furniture after the renovation. It had been moved once because it blocked the window. He did not remember the date.
+
+The archive's photographs and Salim's recollection were consistent with the physical survey, but neither established when the passage had last been opened.
+
+The new source was added to the chronology. The note beside it read: "Historical use established by photographs and retired engineer's recollection; condition in 2008 not established."
+
+Devika said the wording was exact.
+
+Ira thought of her father's rule: a drawing should survive another person's questions. The old photographs had survived. The plans had survived. The problem had been that no one had asked them the same question at the same time.
+
+The building was beginning to tell its history in layers, not in a single official line.
+
 They had been used as if they were right.
+
 
 ---
 

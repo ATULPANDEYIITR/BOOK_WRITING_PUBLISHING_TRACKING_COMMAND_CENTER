@@ -380,7 +380,94 @@ Samar looked at the eastern wall.
 
 He had been told there was no other entrance.
 
+The deputy superintendent asked Samar to prepare a short briefing for the district prosecutor. He wanted the new material summarised without turning the old case into a public accusation. Samar wrote the briefing in four sections: the original scene description, the newly identified service route, the missing records, and the witness statements. He placed the limits of each source beside the finding rather than in a separate note at the end.
+
+The deputy read the draft and circled the sentence that said the original investigation had relied on an incomplete plan.
+
+"Can we say that?" he asked.
+
+"The plan did not show the service opening."
+
+"Could it have been a partial plan?"
+
+"Yes. But the scene sketch described the room as having a single entrance."
+
+"Then say the plan did not show the opening and the scene description did not account for it."
+
+Samar revised the sentence.
+
+The prosecutor asked for the original scene inventory and the chain-of-custody register. The station could not locate the first photographic envelope. It could provide photocopies of the inventory and the key register. The deputy said that the missing items should be listed, not concealed behind a general statement that the file was incomplete.
+
+Samar prepared a schedule with four headings: located, not located, described but unavailable, and newly recovered. The old key ring was located. The duplicate-key issue remained unresolved. The original negatives were not located. The medical annexures were missing. The River Register and Farid's working section had been newly recovered. The service passage had been physically documented.
+
+The schedule was sent to the prosecutor.
+
+Two days later, a request came back for an explanation of the missing key entry. Samar returned to the municipal department and asked for the original key register. The clerk produced a duplicate book from the caretaker's office. Several entries had been written in pencil. One page had been torn out. The remaining pages showed that the engineering master key had been issued to a senior engineer on the week of Dev's death. The name was abbreviated.
+
+The clerk said the master key was shared by several officers. There was no daily sign-out sheet.
+
+Samar asked whether the key had been returned after the incident.
+
+The clerk said the register showed a return several days later. The date was handwritten and the signature could not be identified.
+
+"Could the key have been used to open the service panel?" Samar asked.
+
+"It could have opened the rear stair door and several office cabinets. I don't know whether it fitted the panel."
+
+"Can we test it?"
+
+"The lock has been replaced."
+
+The old key register was photographed and a certified copy was prepared. The page with the missing entry was not recreated. The clerk signed a note stating that the original page was absent when the book was located.
+
+Samar asked the deputy whether a missing page could be treated as evidence of deliberate removal.
+
+"No," the deputy said. "It is evidence that the record is incomplete. The reason needs to be established."
+
+Samar added the missing page to the schedule.
+
+He then interviewed the former archive supervisor, who had kept the key cabinet. The supervisor said he had not been present when the duplicate key was issued. He remembered that the caretaker had a main key and the archive had a duplicate. The engineering office had a master key. He did not know whether Bedi had carried one personally.
+
+"Did you ask for the key back after the death?" Samar asked.
+
+"I asked the engineering office."
+
+"What did they say?"
+
+"They said the key had been returned."
+
+"Did you see it?"
+
+"No."
+
+The statement provided no direct account of who held the key that night. It did show that the archive supervisor had not verified the return himself.
+
+Samar looked at the old file and saw the same pattern repeating. A person said a document had been transferred. Another said it had been received. The receiving signature was missing. A key was returned, but no one had seen it. A panel was closed, but no one had inspected it. The building plan was approved, but no one had measured it.
+
+None of these gaps independently proved a crime. Together, they explained why the original investigation had been unable to reconstruct access.
+
+The briefing was revised and sent again. The prosecutor asked that the police preserve the key register and interview the former engineering staff who had used the master key. The case remained open for further inquiry.
+
+At home, Samar's daughter asked whether he had solved the case yet.
+
+"No."
+
+"Then why do you keep working on it?"
+
+"Because now we know which questions were never asked."
+
+She considered that answer. "Will you find the person?"
+
+"I don't know."
+
+The next morning, Samar returned to the station and entered the new key register into the document chronology. He did not write Bedi's name beside the missing page. He wrote "engineering master-key record incomplete". The page would remain a gap until a source could explain it.
+
+The file was becoming more accurate.
+
+It was not becoming more certain.
+
 He had not asked who had checked.
+
 
 ---
 

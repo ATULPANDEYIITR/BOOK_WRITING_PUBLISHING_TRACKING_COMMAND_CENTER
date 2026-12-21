@@ -340,6 +340,65 @@ The River Register had begun as Dev's attempt to connect separate files. Its rec
 
 The next task was to restore the connection.
 
+Nandita's daughter, Rupa, had not worked in the archive, but she had grown up listening to stories about the people who did. She remembered Dev as a man who corrected her spelling when she came to the office with her mother. She remembered that he kept a small tin of pencils on his desk and sharpened them with a blade. She remembered that he had once refused to sign a school form because the child's name did not match the birth certificate.
+
+Rupa had believed her mother when she said Dev was difficult. She had also believed that the office had treated him unfairly. The death had turned those memories into a family story that was rarely discussed.
+
+When she came to the public archive in 2026, she asked Ira whether the recovered register would be available online. Ira said the catalogue and selected pages would be accessible, but the original would remain protected. Rupa asked whether the names would be searchable. The archive director said that the families could choose whether their entries appeared in the public index.
+
+Rupa wanted Nandita's statement about the old transfer to remain private. She did not want her mother to become the subject of another newspaper story. Ira said that the police statement and the public archive served different purposes. The archive could record the existence of the source without publishing every family detail.
+
+The conversation led to a broader question about how the register would be shared. The archive could publish a digital copy of the maps and schedules, but the household entries contained personal information. Some families were still alive. Some parcels had been transferred to new owners. A public release could expose people to unwanted contact or affect current property disputes.
+
+The director asked the legal officer to review the proposed catalogue. The public version included household names only where the family had consented. It included the original parcel number and the general relocation block. It withheld private account details and the names of individuals whose status was unclear. The full register remained available to authorised investigators and the affected families under supervised access.
+
+Aamir said that the archive was making the records difficult to use. He wanted every entry public because he believed the government had already hidden too much.
+
+Ira explained that public access could help accountability, but it could also affect people who had not agreed to have their names and family details published. The record should be accessible without turning the families into evidence exhibits.
+
+Aamir said his grandmother had waited eighteen years.
+
+"She should not have to wait for permission to read her own name," he said.
+
+The archive director agreed. Every household could obtain a certified extract of its own entry without waiting for the full public release. The process would require proof of identity and a record of the copy issued. The family could use the extract in the compensation review.
+
+Zubeida came to the archive the following week. She brought her receipt and a copy of the ration card. The archivist prepared a certified extract. The entry showed the approved amount, the parcel number, and the correction reference. It did not show the missing payment voucher.
+
+Zubeida asked whether the extract would help her claim.
+
+The legal-aid representative said it would support the claim, but the outcome would depend on the full record. He explained the process and gave her a list of supporting documents. She asked whether the archive could provide the old map. The director said the map could be viewed under supervision and a certified copy could be issued if it related to her household.
+
+The meeting took an hour. When Zubeida left, she held the extract in both hands as if it were a fragile object.
+
+Rupa asked whether the process had made her mother feel better.
+
+Nandita said that the archive had done its part. The police still had to do theirs. She did not want the two things confused.
+
+The public catalogue was released with a note that the register contained unresolved discrepancies and should not be treated as a final audit. It linked each entry to the source documents and showed which pages had been reviewed. The archive also published a correction log so that later updates would not silently replace earlier records.
+
+Ira asked the director why he had chosen a correction log.
+
+"Because we do not want to repeat the same mistake," he said.
+
+The answer seemed obvious, but it had not been obvious in 2008. The city had allowed one version of the plan to replace another without preserving the route between them. The archive would now keep every revision and identify who had made it.
+
+Aamir said he wanted the same system used by the land office.
+
+The director said that was outside his authority.
+
+The family had found a record, but the institutions remained divided. The register could make a claim visible. It could not force every department to answer.
+
+Nandita looked at the public catalogue and said that Dev would have approved of the index.
+
+"He would have corrected the spelling," she said.
+
+Rupa smiled.
+
+"Then we should leave it exactly as he wrote it."
+
+They did.
+
+
 
 ---
 

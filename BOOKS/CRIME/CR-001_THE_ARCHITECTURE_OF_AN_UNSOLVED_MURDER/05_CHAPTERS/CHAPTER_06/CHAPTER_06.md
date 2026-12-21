@@ -364,6 +364,51 @@ It had not become a witness.
 
 It was no longer a substitute for a witness.
 
+The photograph's role in the inquiry became a problem for the prosecutor after the local newspaper asked whether the reflected ring belonged to Bedi. The police said no identification had been made. The paper published a photograph of Bedi wearing the ring at a public function and placed the two images side by side. The caption said that investigators were examining a possible match.
+
+The prosecutor asked Samar to clarify whether the comparison had been requested by the police. Samar said the laboratory had examined the image and described the ring-like feature. No expert had identified the person. The public comparison had been made by the newspaper.
+
+Bedi's lawyer sent a letter demanding a correction. He said the comparison implied that his client had been present at the scene. The newspaper replied that the article described an investigative lead, not a conclusion. The editor agreed to add a note clarifying that the photograph did not identify the person.
+
+Ritesh was asked to prepare a statement for the file explaining the limits of image comparison. He wrote that the two images differed in scale, angle, lighting, and resolution. The square setting in the public photograph resembled the feature in the reflection, but the reflected image did not contain sufficient detail for individual identification. The similarity could not be assigned a numerical probability.
+
+Ira read the statement and asked whether it was too cautious.
+
+Ritesh said the report should not be more certain than the image.
+
+"Would you say the ring is consistent with Bedi's?"
+
+"Yes, but that is a descriptive comparison, not an identification."
+
+The prosecutor accepted the statement and asked that the newspaper article be kept in the file as a public report, not as forensic evidence.
+
+The photograph also raised a question about consent. Nandita had supplied the print for examination, but she had not agreed to have it published. The newspaper had used a copy obtained from a public display. The archive director asked whether the image should remain in the exhibition. Ira recommended that it not be displayed until the provenance was settled and Nandita had been consulted.
+
+Nandita agreed. She did not want a photograph of a staff function turned into an accusation. She said that the people in the image were not all alive and that their families had not been asked for permission.
+
+The archive removed the photograph from the public display. It remained in the police file under controlled access.
+
+Harish Vyas later sent a note saying that he had taken the staff photographs for an internal office album. He had not given the images to the newspaper. He could not explain how a copy had reached the public display. The archive director said the image might have been copied during the building's earlier exhibition.
+
+The source history was incomplete.
+
+Ritesh added a note that the print had been examined in its current condition and that the chain of custody before Nandita produced it was not complete. It had been stored in a family drawer. The examination could describe the paper and image but not prove every stage of its history.
+
+Samar asked whether the photograph should be excluded from the inquiry.
+
+The prosecutor said it could remain as a lead. Its limitations should be recorded. It should not be used as the sole basis for an accusation or a request for a formal identification.
+
+Ira felt the weight of the decision. The image had helped them ask whether Bedi had been near the passage. It had also risked turning a blurred reflection into a public claim. The work of investigation included deciding when a clue should not be shown.
+
+Nandita asked for the original print to be returned. The police offered to retain it in secure storage because it was relevant to the inquiry. She agreed to that arrangement after receiving a signed receipt and a certified digital copy.
+
+The photograph remained in the file.
+
+The ring remained a question.
+
+The public record would not use it as a name.
+
+
 
 ---
 
