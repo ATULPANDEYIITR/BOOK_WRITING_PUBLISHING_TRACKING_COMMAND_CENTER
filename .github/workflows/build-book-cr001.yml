@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - cr001-full-length-rewrite
     paths:
       - "BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/**"
       - ".github/workflows/build-book-cr001.yml"
