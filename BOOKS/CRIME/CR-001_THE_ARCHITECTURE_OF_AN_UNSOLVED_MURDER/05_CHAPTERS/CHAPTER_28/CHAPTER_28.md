@@ -96,7 +96,85 @@ It had made his death easier to misdescribe.
 
 And that, Ira understood, was enough to make a building part of a crime.
 
+The first public tour began at eleven. The guide was a young conservation graduate who had spent three months learning the building's history. She carried a tablet with the old plans and a printed sheet showing the route through the rooms. The group included students, residents from the old quarter, and two visitors who had come after reading the newspaper account.
+
+The guide began in the courtyard. She explained that Kesar House had been designed as a working municipal archive, not as a public monument. Its corridors were arranged to move papers between departments. The records-return passage had allowed clerks to transfer bundles without carrying them through the public waiting area. Later renovations had altered the route. The official plans did not describe every surviving feature.
+
+At Room Seventeen, she described Devendra Malik's death. She said the original investigation treated the room as locked from within. A later measured survey identified the former service passage and the rear route to the courtyard. She explained that the physical connection had been established by the conservation team, but no evidence proved that a particular person had used it on the night of the death.
+
+A student asked whether the killer had escaped through the passage.
+
+The guide said it was a possible route, not a proven account.
+
+Another visitor asked whether the retired engineer had confessed.
+
+The guide said that the police had reviewed new material but that no charge had been filed. The legal position remained unresolved.
+
+The visitor seemed disappointed. "Then why call it an unsolved murder?"
+
+The guide said the title referred to the public understanding of the case. The official file did not contain a judicial finding that the death was murder. The case had not produced a prosecution. The evidence raised serious questions, but it did not establish a verdict.
+
+Ira stood at the back of the group. She listened to the guide repeat the distinctions they had worked so hard to preserve. She was pleased that the explanation was accurate. She was also aware that the public wanted a simpler story.
+
+After the tour, she walked into the plan room. The old records-return opening was visible behind the protective glass. The hinge remained. The paint layers had been preserved. A small label explained the dimensions and the date of the earliest plan. The rear stair was marked on the floor with a discreet line. Visitors could see how the routes connected without being invited to imagine a particular person moving through them.
+
+The building had been repaired rather than returned to an imagined original state. New plaster was visible beside old timber. A later electrical conduit remained because removing it would damage the wall. The conservation plan recorded each intervention.
+
+Samar arrived after lunch. He had been transferred to another unit but still followed the case. The file remained open. Bedi continued to deny that he had caused Dev's death. His lawyer had challenged the interpretation of the private meeting with Ira. Nandita's statement remained qualified. Farid's letter was part of the new record. The River Register was available to the affected families, and the municipal reconciliation process had begun.
+
+"Do you think he did it?" Samar asked.
+
+Ira knew whom he meant.
+
+"I think the evidence supports a strong suspicion that Bedi was involved in the confrontation. I think the passage gave him an opportunity. I think Farid's letter makes his presence more likely. I cannot say that the case has been proved."
+
+"Would you put that in a report?"
+
+"I would separate each part. The physical route is established. The register existed. Bedi signed the work order and received the transfer. Farid wrote that he saw him leave. The private conversation is contested. The act itself has not been independently established."
+
+Samar nodded. "That is the most honest answer."
+
+They sat in Room Seventeen for a while. The western door was open. The eastern service route was visible. The clock mount remained on the wall, two screw holes and a pale rectangle. No one had replaced the clock. The room no longer needed a time that could not be trusted.
+
+Ira thought about her father. She could now see him more clearly and less kindly. He had been a careful draftsman who had signed a false plan. He had understood the implications and had been afraid. He had kept a working section and hidden it. He had written a letter to his daughter but had not sent it. He had waited for someone else to correct the record.
+
+She had once believed that his death had been an ordinary accident. The new material did not prove otherwise. It did show that his final years had contained a conflict he had not shared with her. She could not decide whether she would have acted differently in his place. She could only decide what to do with the papers he had left.
+
+The heritage board had approved a public archive of the plans and the measured survey. The original documents would remain protected. The family's letter would be available only in a redacted form, with personal details removed. The public record would show what the documents established and what remained uncertain.
+
+A week later, Ira received a letter from the prosecutor. It stated that the supplementary material had been reviewed. The present evidence did not support a charge expected to withstand trial. The investigation would remain open if new corroborating material emerged. The letter did not state that Bedi was innocent. It did not state that he was guilty.
+
+She placed it in the file.
+
+The case had not reached the ending she wanted. It had reached the point where the record was more accurate than before.
+
+On the final evening of the year, she returned to Kesar House alone. The courtyard was wet. The rain tree had dropped leaves across the paving. The building smelled of stone, paper, and old wood. She walked through the registry room, the plan office, and the records wing. She checked the temporary labels and the new display panels. The service passage was visible behind the glass.
+
+In Room Seventeen, she stood between the western door and the eastern wall. The official drawing had placed the wall fourteen centimetres closer than it really was. The difference had been small enough to pass through three documents and large enough to change the story of the room.
+
+She thought of Dev, who had tried to connect the names in the register. She thought of Nandita, who had refused to claim a face she could not see. She thought of Javed, who had signed a statement without reading it and later corrected the record. She thought of Samar, who had reopened the file without promising that it would lead to a charge. She thought of Farid, who had drawn the passage twice and left one version hidden.
+
+The building had not killed Dev Malik.
+
+It had made his death easier to describe incorrectly.
+
+The architecture had allowed a person to move through a route absent from the official plan. The archive had allowed a register to move through offices without a final receipt. The investigation had accepted the drawing as if it were the building. The city had accepted the closure note as if it were an answer.
+
+A murder may remain unresolved because the person who knows the truth has died, because evidence has been lost, or because the people who preserve the record have decided that further questions are inconvenient. The reasons are not identical. They leave different marks.
+
+Ira turned off the light and walked towards the courtyard. She did not lock the eastern panel. The conservator had secured it in place, visible and documented.
+
+The door to Room Seventeen stood open.
+
+For eighteen years, the room had been described by what it appeared to prevent: entry, exit, knowledge, answer. Now it could be understood by what it had allowed: the movement of records, the concealment of a passage, the preservation of a lie, and the survival of a document that refused to disappear.
+
+The case remained open.
+
+The building remained standing.
+
+The record was no longer missing.
+
 ---
 
-**Chapter completion:** 100%  
+**Expansion status:** In progress  
 **Editorial status:** Awaiting independent line edit and proofread  
