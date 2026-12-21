@@ -471,6 +471,75 @@ It recorded the wall.
 The wall could now speak through two independent measurements, even if the reason for the false drawing remained unknown.
 
 
+Samina did not want Ira to take the Kesar House commission. She did not say it directly at first. She asked whether the board had other architects, whether the fee was fixed, and whether the project would require Ira to remain in Vardhigarh for several months. The questions sounded practical, but Ira understood what lay beneath them.
+
+"You can do the survey from Delhi," Samina said. "You do not have to stay in this house."
+
+"I will need to visit the building."
+
+"Then visit and come back."
+
+"The old plans are here."
+
+"Let the archive handle them."
+
+Ira folded the survey brief and placed it in her bag. "The archive has already lost some of them."
+
+Samina looked towards the spare room, where Farid's drawing table had been moved. She said that her husband had spent too much of his life arguing with people who did not want to change their minds. She did not want Ira to become the same kind of person.
+
+Ira asked whether Samina had ever seen the 2008 plan.
+
+"No."
+
+"Did Baba show you the drawings?"
+
+"He showed me the approved plan."
+
+"Did he tell you there was another one?"
+
+Samina said he had not. She remembered him speaking about the eastern wall and the need to inspect it. He had said the work was incomplete, but he had not explained what he meant.
+
+"Did you ask him?"
+
+"Yes. He said it was an office matter."
+
+"Why did you accept that?"
+
+Samina said she had been trying to keep the family together. Ira was away at university. Her own health was poor. Farid had become withdrawn. Every attempt to question him ended with an argument. She had not known that the matter involved Dev's death or a hidden passage.
+
+Ira asked whether Samina believed that Farid had been threatened.
+
+"I believe he was afraid. I do not know who made him afraid."
+
+The conversation was difficult because it did not produce the answer Ira wanted. She had imagined that her mother might know more than she had said. Instead, Samina was another person who had lived beside Farid's silence without knowing what it contained.
+
+She told Ira that she should continue the survey if she believed it was necessary, but she should not use the project to settle a family dispute.
+
+"I am not trying to prove Baba was right," Ira said.
+
+"Then do not try to prove he was wrong."
+
+Ira thought about the two drawings. Both had been signed by him. Both were part of the same story. She said she would record what she found and leave the conclusions to the people responsible for them.
+
+Samina nodded. She asked whether Ira would come home for dinner. Ira said yes.
+
+That evening, they ate at the dining table without discussing Kesar House. Samina asked about Devika's work, the apartment in Delhi, and the possibility of moving closer to the railway station. Ira answered. For a short time, they were mother and daughter rather than two people trying to understand a dead man's choices.
+
+After dinner, Samina brought out a small envelope. It contained a photograph of Farid standing beside Ira at her graduation. He had his hand on her shoulder and a folded drawing in the other hand. The image had been taken by a cousin. Farid was smiling in a way Ira had almost forgotten.
+
+"He was proud of you," Samina said.
+
+Ira placed the photograph beside the Kesar House plan.
+
+The two images belonged to different parts of her father's life. She did not want the investigation to erase one in favour of the other.
+
+The next morning, she left for the site with the photograph in her notebook. She would measure the wall as an architect. She would read the documents as a researcher. She would remember her father as a person, not as a conclusion.
+
+The commission had become personal.
+
+It did not have to become partial.
+
+
 
 ---
 
