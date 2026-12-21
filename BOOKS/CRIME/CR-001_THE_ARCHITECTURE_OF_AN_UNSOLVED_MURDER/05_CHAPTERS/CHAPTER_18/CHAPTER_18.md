@@ -333,6 +333,45 @@ The building's acoustic history was now part of the survey.
 The night itself remained quiet in the record.
 
 
+The prosecutor's office asked Ira to provide a short statement explaining the limits of the access study for a possible court record. She prepared it with the help of the independent architect and the acoustic consultant. The statement listed the physical measurements, the historical drawings, and the current condition of the panels.
+
+It also listed what the study had not established. It had not established that the passage was open on the night of Dev's death. It had not established that a person used it. It had not identified the user, the time, or the purpose of any movement. It had not recreated the lighting or weather conditions of 2008.
+
+The prosecutor asked Ira to remove a phrase describing the route as "an alternative exit". She changed it to "a physical connection between the records wing and the rear stair". The new wording was less dramatic but more exact.
+
+The independent architect reviewed the revision and signed the technical note. The acoustic consultant signed a separate note. Each report identified the instruments, dates, and limitations of the inspection.
+
+Samar asked whether the reports would be enough to challenge the old locked-room description.
+
+Ira said they showed that the old description was incomplete. They did not prove a particular alternative sequence.
+
+The prosecutor included the reports in the supplementary file and asked the police to preserve the original drawings. The legal officer noted that the old scene sketch remained part of the case history even though it did not show the full circulation.
+
+A journalist requested an interview with Ira. She agreed to answer questions about the conservation work but declined to discuss who might have killed Dev. The journalist asked whether she believed Bedi was responsible. Ira said she would not offer a conclusion the evidence did not establish.
+
+The interview was published with a headline suggesting that the architect had "found the escape route". Ira asked the editor to correct the phrase. The editor said the headline had been simplified for readers. She replied that it had changed the meaning of the technical report.
+
+The newspaper published a correction online. The printed version remained unchanged.
+
+The board added a line to the exhibition panel: "The passage demonstrates a possible physical connection; no evidence presently establishes its use during the incident."
+
+Some visitors found the wording unsatisfying. Others appreciated that the display showed what could be measured and what could not.
+
+At a school visit, a student asked why Ira had not simply drawn the route and let the police decide. Ira said that was what the survey did. The difficulty was that a drawing could easily be mistaken for a complete story. The source and limits had to travel with it.
+
+The student asked whether a building could be evidence.
+
+Ira said a building could contain evidence and could help explain how something might have happened. It could not speak for the people who used it unless their movements had been recorded or corroborated.
+
+The student wrote the sentence in a notebook.
+
+Ira watched the group move into the courtyard. The old wall was visible behind glass. The new survey was on the display.
+
+The architecture had been corrected.
+
+The investigation still had to establish the human act.
+
+
 
 ---
 
