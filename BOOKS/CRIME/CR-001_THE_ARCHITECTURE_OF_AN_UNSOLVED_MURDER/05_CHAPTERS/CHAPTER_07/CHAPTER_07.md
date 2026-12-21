@@ -228,6 +228,45 @@ The architecture had been restored to the record. The movement through it remain
 
 The difference between those statements was the difference between a survey and a verdict.
 
+The route study was reviewed by an independent architect who had not worked on the original survey. He was asked to identify any alternative interpretation of the chamber and the rear stair. He examined the old drawings, the current measurements, and the photographs made during the controlled opening.
+
+He agreed that the chamber was a former service route. He said the dimensions were consistent with the movement of files and rolled maps. The route could be traversed by a person, but it was not designed as an ordinary corridor. The panel at the stair end could be opened from the stair side, but the original latch was missing.
+
+The architect also pointed out that the chamber had no continuous floor finish. A raised timber edge separated the plan-room side from the stair side. A person carrying a bundle would have to turn and step over it. The feature was visible in the current survey but not in the 2008 police plan.
+
+Samar asked whether the route could be used without disturbing the furniture.
+
+The architect said the plan-room cabinet would have to be moved. The cabinet was heavy and stood close to the panel. If the panel were opened from behind it, the person would need enough space to remove the screws or release the hinge. The cabinet could not simply be pushed aside without leaving some indication of movement.
+
+Leela asked whether the floor could preserve such a mark.
+
+The floor had been replaced. No reliable trace remained. The architect said that even if a mark had existed in 2008, the later repair could have removed it.
+
+The team examined the old photographs for the cabinet's position. The desk and chair had been moved between images. The cabinet remained against the eastern wall in the only frame where it could be clearly seen. Its lower edge aligned with a darker patch on the floor. The patch might have been a shadow or a stain. It could not be treated as evidence of movement.
+
+Ira asked the independent architect to prepare a diagram showing the space needed to remove the panel. The diagram showed a clear zone in front of the cabinet. It did not show a person using the passage. It illustrated the physical steps required to gain access.
+
+The report stated that the route was accessible under certain conditions: the cabinet had to be moved or the panel had to be reached from the plan room; the fixings had to be released; the rear panel had to be open; and the passage had to be clear. The conditions made the route possible but not effortless.
+
+Samar asked whether this weakened the theory that someone had used the route to leave the room.
+
+"It narrows the possibilities," the architect said. "It does not rule them out."
+
+The report was added to the survey file. The independent review was important because it showed that the route had not been labelled an escape path simply because it was concealed. Its original purpose and physical limitations were recorded.
+
+The heritage board asked whether visitors could enter the chamber. The architect advised against it. The frame was fragile and the passage had no safe floor. A transparent barrier would allow the public to see the opening without disturbing it.
+
+The display was updated with a cross-section. It showed the low opening, the raised timber edge, and the pipe near the rear stair. The caption said that the passage could be traversed with difficulty but that the use of the route in the 2008 incident had not been established.
+
+Samar read the caption and said it would disappoint people who wanted a dramatic explanation.
+
+Ira said the building was not a stage set.
+
+The route study had made the mystery less theatrical and more precise. Someone could have used the passage. Someone would have had to move furniture, release fixings, and negotiate a narrow opening. The evidence did not reveal who had done those things.
+
+That was the limit of the architectural reconstruction.
+
+
 
 ---
 
