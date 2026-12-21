@@ -3,47 +3,55 @@
 **Book:** The Architecture of an Unsolved Murder  
 **Author:** Atul Pandey  
 **Book ID:** CR-001  
-**Checked:** 21 December 2026  
-**Build inspected:** GitHub Actions print-package build on commit `1bb3e3d6e8d899e1b80f23af6260c3d2ad1daff3`
+**Manuscript audit date:** 21 December 2026  
+**Branch:** cr001-full-length-rewrite
 
-## Measured output
+## Manuscript gates
 
-| Check | Result |
+| Check | Verified result | Gate |
+|---|---:|---:|
+| Narrative chapters | 28 of 28 | 28 required |
+| Narrative word count | 160,261 | At least 150,000 |
+| Working narrative target | 160,000 | Met |
+| Shortest chapter | 5,031 words | At least 4,500 |
+| Chapters below 4,500 words | 0 | 0 allowed |
+| Author attribution | Atul Pandey | Required |
+| Fictionality statement | Present | Required |
+| Preface and introduction | Present | Required |
+| Table of contents source | Present; PDF contents generated at build time | Required |
+| Original figures | Two SVG assets present | Required |
+| Research notes and annotated bibliography | Present | Required |
+| Glossary | Present | Required |
+
+The narrative word count is measured from the content within each chapter's Manuscript section. Chapter metadata, production notes, front matter, and back matter are excluded from the 160,261 narrative-word total.
+
+## PDF and print checks
+
+| Check | Current result |
 |---|---|
-| PDF page count | 116 |
-| PDF trim size | 5.5 × 8.5 inches |
-| Narrative words | 25,496 |
-| Whole assembled manuscript words | 28,437 |
-| Chapters present | 28 of 28 |
-| PDF title metadata | Present |
-| PDF author metadata | Present: Atul Pandey |
-| Fonts | TeX Gyre Pagella regular, bold and italic embedded |
-| Page numbering | Centered footer, including title and chapter-opening pages |
-| PDF encryption | None |
-| PDF preflight | Openable; not scanned; no encryption |
-| EPUB archive integrity | Passed `unzip -t` |
-| Contents page | Single heading; generated page references |
-| Evidence table | Kept together on its own page |
-| Glossary | Fits on one page |
-| Original figure | Fictional Kesar House circulation diagram included |
+| PDF page count | Pending GitHub Actions build |
+| Required PDF pages | At least 500 |
+| Trim size | 5.5 × 8.5 inches, proposed |
+| Body typeface | TeX Gyre Pagella, 10.5 pt |
+| Line spacing | 1.12 |
+| Page numbering | LaTeX header configured for centered footer on every page, including title and chapter-opening pages |
+| PDF fonts and metadata | To be verified on the new build |
+| Rendered-page inspection | To be completed on the new build |
+| EPUB integrity | To be verified on the new build |
 
-## Visual review
+The previous proof recorded 25,496 narrative words and 116 pages. It is superseded and does not represent the current manuscript. No 500-page result is claimed until the new PDF is rendered and its page count is read from the produced file.
 
-The rendered contact sheets for the opening and closing pages were inspected. The opening contains distinct title, copyright, dedication, epigraph, reading-note, preface, contents, and introduction pages. The closing pages contain the architectural diagram, fictional chronology, evidence-status table, annotated bibliography, and glossary.
+## Required final visual and print checks
 
-The PDF uses embedded fonts. The page dimensions match the proposed 5.5 × 8.5 inch trim size. The final cover spine, bleed, barcode, and safe areas are not included because those depend on the chosen printer and paper stock.
+1. Verify the exact PDF page count is at least 500.
+2. Render the PDF and inspect the opening, middle, chapter-opening, figure, bibliography, and closing pages.
+3. Confirm page numbers appear on every page, including title and chapter-opening pages.
+4. Check the table of contents against actual pagination.
+5. Verify embedded fonts, figure resolution, margins, widows, orphans, and blank pages.
+6. Run EPUB archive validation.
+7. Prepare the printer-specific full-wrap cover after the final interior page count and paper stock are confirmed.
+8. Obtain an independent literary copyedit, proofread the corrected PDF, and approve a physical proof.
 
-## Release blockers
+## Editorial status
 
-This is a successful manuscript typesetting build, not certification that the work needs no editing. The following items remain before commercial print approval:
-
-1. Independent literary copyedit and continuity review.
-2. Proofread against the final corrected PDF after any editorial changes.
-3. Final legal-reference verification at publication date.
-4. ISBN assignment and publisher/imprint details.
-5. Printer-specific full-wrap cover preparation.
-6. Physical proof review and sign-off.
-
-## Important length note
-
-The current narrative is 25,496 words and 116 interior pages. It is a compact crime-fiction manuscript, not a 500-page or 150,000-word book. The PDF page count is verified for this build and will change if the text or printer specifications change.
+The full-length narrative and chapter-count gates have passed. This prepress record does not certify that no editing is required. Independent copyediting, continuity review, proof correction, legal-reference review at release date, ISBN assignment, and printer sign-off remain outstanding.
