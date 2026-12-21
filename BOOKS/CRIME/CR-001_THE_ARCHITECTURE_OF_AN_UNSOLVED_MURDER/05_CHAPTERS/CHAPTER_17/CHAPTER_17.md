@@ -372,6 +372,53 @@ It was not a dramatic conclusion.
 It was the kind of improvement that could keep an ordinary file from becoming another mystery.
 
 
+The archive director invited Meera to speak to the younger staff about the transfer failure. She agreed, but asked that the session not be presented as a lesson about one person's mistake. She said the archive had relied on informal practices for years. Several departments had moved boxes without a standard receiving process. The River Register was only the document that made the weakness visible.
+
+The training room was full. The new clerks had read the public catalogue and knew the broad story. Meera explained how a transfer was supposed to work and how the old office had handled it. She showed the 2008 form and pointed to the blank return field.
+
+A junior clerk asked whether the engineering office had been responsible for returning the register.
+
+Meera said yes, but the archive had also been responsible for tracking the transfer. The responsibility had been shared. The system should not depend on one department remembering what another department had promised.
+
+Another clerk asked whether she had been afraid of challenging Bedi.
+
+Meera said she had been concerned about the relationship between departments. The engineering section controlled approvals that the archive needed. She did not want a dispute to delay the work. She had believed that the register would be returned once the technical review was finished.
+
+"Was that a mistake?" the clerk asked.
+
+"Yes. I should have required a receipt and a return date."
+
+The answer surprised the room. Meera did not defend herself. She said that the archive could not preserve public memory if its staff accepted verbal assurances instead of recording transfers.
+
+The director asked her to describe how she would handle the same request today. Meera said she would create an item-level transfer list, require a named receiving officer, set a review deadline, and send an overdue notice if the material was not returned. She would also keep a copy of the source catalogue so that the archive could identify what was missing.
+
+The training ended with a practical exercise. The clerks had to record a box of maps, issue a transfer, and reconcile the contents when it came back. They found that the process was slower than simply writing "sent to engineering". It was also easier to audit.
+
+Meera said that was the point.
+
+Later, she met Nandita in the corridor. Nandita asked whether she had told the young clerks about Dev.
+
+Meera said she had explained that the register had been maintained by him and that its recovery had revealed the gap in the transfer system. She had not described him as a hero. She had said he was a careful clerk who had insisted that names and numbers be recorded correctly.
+
+Nandita said Dev would have liked the new procedure.
+
+Meera replied that he might have complained about the forms being too long.
+
+They both smiled.
+
+The archive director asked whether the two women would attend the public opening. Nandita said she would attend for a short time. Meera said she would come if the display did not use her old statement without explanation.
+
+The director confirmed that the display would show the transfer form and the missing return field, but not the private statements.
+
+Meera agreed.
+
+The archive had begun to treat its own mistakes as part of its history. That was uncomfortable, but it was necessary. A public institution could not claim to preserve the truth while hiding the record of how it had lost a document.
+
+The River Register was now safe.
+
+The process that had allowed it to disappear was also recorded.
+
+
 
 ---
 
