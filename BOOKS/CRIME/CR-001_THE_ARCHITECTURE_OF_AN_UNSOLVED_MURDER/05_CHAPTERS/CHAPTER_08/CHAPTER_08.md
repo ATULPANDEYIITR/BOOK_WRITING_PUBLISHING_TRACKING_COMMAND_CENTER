@@ -395,6 +395,37 @@ Nandita smiled. "Then perhaps some good will come from all this."
 She left the building with a copy of the accession receipt. The new cards would remain in the archive. Her old desk was gone, but the work she had done could still be found.
 
 
+Nandita was asked to review a set of old staff photographs for the archive's public collection. She agreed to help identify the people she knew, but she asked that the photographs not be used to revisit the murder unless there was a clear reason. The director agreed.
+
+The photographs were arranged by event and approximate year. Some had labels. Others were marked only with a department name. Nandita recognised the retirement function, a staff picnic, and a meeting about the new records catalogue. She identified several clerks and corrected two names. One photograph showed Dev holding a rolled map beside the plan-room cabinet.
+
+She remembered the day because Dev had been trying to persuade the staff to use the new cross-reference cards. He had laid the cards on the table and asked everyone to check their household names. Several clerks had complained that the process would take too long. Dev had said that a person should not have to visit three offices to prove the spelling of a name.
+
+Nandita had supported him, though she thought his method was too demanding. She had helped copy some of the entries. The photograph showed her standing behind the table, holding a folder. She had not remembered the picture before seeing it.
+
+The archive director asked whether the photograph should be included in the River Register exhibition. Nandita said it could be, but the caption should describe the staff work rather than imply a connection to the murder. The image had been taken at a function. It showed Dev at work. It did not show the events of the night he died.
+
+The director accepted the condition.
+
+Ananya asked her mother whether seeing the photographs had brought back more memories. Nandita said it had brought back the ordinary parts of working life: the tea break, the arguments over spellings, the noise of the card drawers, and the way Dev insisted on returning every folder to its place.
+
+Ananya said she had heard only about the case for so long that she had forgotten her mother had known Dev as a colleague.
+
+Nandita said that was how a single event could take over a person's memory. Dev had not been only a dead man in a room. He had been a person who had spent years maintaining records.
+
+The archive added the photograph to the public collection with a caption approved by Nandita. It did not link the image to the forensic photograph of the reflected hand. The two images came from different sources and had different evidential value.
+
+Nandita asked for a copy. She placed it with her old statement and the corrected version. She wanted to remember Dev at the table, not only as the person the police had found.
+
+The archive director thanked her for the review.
+
+Nandita said that names should be checked before they were printed.
+
+It was a small request.
+
+It was also the reason she had worked in the archive.
+
+
 
 ---
 
