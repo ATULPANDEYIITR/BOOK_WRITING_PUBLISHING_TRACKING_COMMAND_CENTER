@@ -284,6 +284,37 @@ The same document could support both.
 Neither track would decide the other.
 
 
+The legal-aid office began receiving claims from households outside the original thirty-seven entries. Neha Kulkarni asked the archive to keep those claims separate from the River Register reconciliation so that the original list would not be mistaken for the full population affected by the relocation scheme.
+
+The office designed a two-step process. First, a claimant would provide the documents available in the household. Second, the legal-aid team would identify which government record could confirm or challenge the entry. The archive would provide certified extracts where possible. The land office would provide parcel records. The accounts section would search for payment vouchers.
+
+A family named the Qureshis had moved after the second flood. Their father had received a plot but no compensation receipt. The relocation register showed the plot number, but the payment column was blank. The family remembered a cash payment but could not say how much. The legal-aid lawyer explained that memory alone might not establish a financial claim. They would need to search for the payment record or a supporting acknowledgement.
+
+Another family had a receipt but no matching parcel number. The land office found a correction slip that connected the old and new numbers. The claim could now proceed to the accounts review.
+
+The process showed why Dev had made the cross-reference index. Without it, a household's documents could be divided across departments and appear unrelated.
+
+Aamir helped the families prepare requests, but he also learned to stop when the records did not support an answer. One woman asked him whether the archive could prove that her father had been underpaid. He said he could show the amount in the register and the amount on the receipt. He could not say why they differed.
+
+She was frustrated. She said she had come to the archive for an answer, not another list of questions.
+
+Aamir said that he understood, but a false answer would make it harder to claim the right one.
+
+Neha later praised him for not promising more than the documents could support. She said the families needed an honest process even when it was slow.
+
+The archive director asked Ira to help prepare a public guide for claims. She explained the distinction between an entry, a receipt, a voucher, and a correction slip. The guide gave examples of what each document could establish. It told families to keep their original papers and ask for a written receipt whenever they submitted a copy.
+
+The guide was printed in the local language and distributed at the community centre.
+
+Zubeida brought it home and placed it in the same folder as her old receipt. She told Aamir that Dev had wanted people to be able to find their names. Now they had a way to request the records.
+
+The family claims process was separate from the murder inquiry, but it gave the recovered register a practical purpose beyond the police file.
+
+The city was not able to return every lost document.
+
+It could stop making people prove that their names had once existed.
+
+
 
 ---
 
