@@ -356,6 +356,41 @@ The archive could not reconstruct every hand that had moved the papers.
 It could show where the trail ended.
 
 
+Ritu's transfer map was reviewed by a records-management consultant from the state archive. The consultant asked whether the map should include people as well as files. Ritu said it should identify the receiving office and the responsible custodian, but she did not want to attach blame to a person where the record did not show who had handled the box.
+
+The consultant recommended that the map distinguish between the custody of a physical item and the administration of its catalogue entry. The River Register had been transferred physically to Engineering Records. The archive's catalogue status had later been changed to returned. Those were separate actions. The person who changed the status might not have handled the paper.
+
+Ritu revised the map. She added a separate line for the catalogue update, the transfer authorisation, the missing return receipt, and the later recovery from the map chest. Each event had a source reference. Where the source was a personal notebook or recollection, the map marked it as such.
+
+The state archive consultant also asked whether the register had been accessed during its years in the hidden compartment. The paper condition suggested that the book had been handled, but not when or by whom. The compartment showed several layers of dust and the cabinet had been moved at least once. The storage history remained incomplete.
+
+The archive director asked Ritu whether the map should be used in the police inquiry. She said it could help identify the chain of custody, but it should not be treated as a finding of criminal responsibility.
+
+Samar reviewed the revised map and asked for a copy. He said it would help the investigators avoid confusing the catalogue history with the physical movement of the register.
+
+The state archive consultant suggested a wider project: a retrospective review of all high-value records transferred between departments during the municipal archive move. The director agreed to consider it. The project would not focus on the murder case. It would identify other records whose location had been changed without a receipt or custodian update.
+
+Ritu began with a small sample. She found that several maps were listed as returned without a physical check. Some had been moved to a new shelf under a different number. Others were found in boxes that had been labelled with broad department names. One file had been split into two folders, but the catalogue still treated it as one.
+
+The review was not evidence of a conspiracy. It showed that the archive's transfer procedure had been weak for years.
+
+Meera Bhasin came to review the findings. She said that the old system had relied on trust and personal memory. The clerks knew each other and often sent a file by hand. A receipt was sometimes completed later. The archive had never been designed for the number of transfers that took place during the renovation.
+
+Ritu said the new procedure would require a receipt before the transfer was considered complete. Meera said that was sensible. She added that a procedure only worked if people followed it and supervisors checked it.
+
+The director asked Meera whether she felt responsible for the missing register.
+
+She said she had signed the transfer authorisation and failed to obtain a return receipt. She could not say where the register had been after it left the archive. She accepted responsibility for the part she had performed.
+
+The statement was recorded in the archive's internal review, not the police file.
+
+Ritu published a new transfer form. It included the accession number, item description, receiving office, named custodian, reason for transfer, expected return date, and confirmation of return. A digital entry would be linked to the physical form. A transfer could not be closed until the custodian's receipt was uploaded.
+
+The register had been recovered.
+
+The archive was changing because it had been lost.
+
+
 
 ---
 
