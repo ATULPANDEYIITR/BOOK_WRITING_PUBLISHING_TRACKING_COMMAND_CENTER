@@ -211,6 +211,33 @@ The register was a partial map of an administrative system that had changed whil
 Its recovery gave the city a beginning, not a final answer.
 
 
+A full conservation report was prepared before the register could be digitised. The conservator documented the binding, paper, ink, water damage, folds, and previous repairs. The report included a folio-by-folio condition map. Pages that could not be safely separated were photographed through a transparent support. The digital copy included a note where text was hidden by a fold or a stain.
+
+The archive director asked whether the missing legend page could be reconstructed from the marks. The conservator said it might be possible to infer how some symbols were used by comparing repeated entries, but the inferred meanings should not be inserted into the original record. The catalogue could include a separate explanatory note.
+
+Ritu created a symbol index. She recorded the number of triangles, circles, initials, and correction marks. Each symbol was linked to a folio. The index did not assign a definitive meaning where the legend was missing. A second researcher reviewed the list to make sure that no mark had been missed.
+
+The review found that some blue triangles had been added in a darker ink than the surrounding entries. Others were written in the same blue as the household names. The register had been maintained over a period of months or years. The symbols might have been added at different times by different clerks.
+
+Ira asked whether Dev had drawn every mark. The handwriting comparison could not establish that. Some annotations were consistent with his writing. Others were too small or too brief to identify. The register had been used by more than one person.
+
+The team then examined the fold lines. Several pages had been folded together, suggesting that the register had once been carried or stored in a smaller space. The folds crossed both text and marks. There was no reliable way to determine when they had been made.
+
+The digital copy was prepared with two versions: a preservation master and a public access copy. The master retained the full resolution and all page edges. The access copy was smaller and included a watermark showing that it was a reproduction. The archive recorded the checksums and the storage locations of both files.
+
+Aamir asked whether the families could download the access copy. The director said the redacted version would be available online. Personal information would be limited to those who had a legitimate claim or consented to public release.
+
+The first family to request an unredacted extract was a household whose old parcel number had been changed twice. The lawyer supplied an authorisation. The archive prepared a certified extract that included the entry, the correction slip, and the related map reference. The family received a printed copy and a note explaining that the payment record remained unresolved.
+
+The process took longer than simply photographing the pages. It gave every copy a traceable source and a defined status.
+
+The archive had learned from the transfer failure. It would not send the original register to another office without a receipt, a named custodian, and a return date. Any digital copy would have its own record. Any correction to the catalogue would retain the earlier value and the identity of the person making the change.
+
+The new controls could not recover what had already been lost. They could make a future disappearance harder to disguise as a routine update.
+
+The register was no longer only a recovered object. It was becoming a managed public record.
+
+
 
 ---
 
