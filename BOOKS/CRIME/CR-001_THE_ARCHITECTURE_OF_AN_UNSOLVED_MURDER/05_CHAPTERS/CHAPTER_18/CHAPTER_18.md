@@ -218,6 +218,53 @@ They told a more accurate one.
 
 It was the first time the official file contained a drawing that showed the whole building as it now existed, including the parts that previous records had ignored.
 
+The prosecutor asked for a second access study focused on the movements described by the witnesses. The first survey had established the physical route. The second study would show which parts of the route could be observed from the front desk, the corridor, the plan room, and the courtyard.
+
+Ira prepared a scaled plan with separate sight-line diagrams. She used a dashed line for any route based on recollection, a solid line for a measured wall, and a shaded area for a region that could not be seen from a particular point. The legend was included on every sheet so that a reader would not mistake an inferred movement for a physical feature.
+
+The structural engineer checked the dimensions. A lighting consultant reviewed the old electrical plan. The current bulbs and windows were different from those in 2008, so the consultant used the surviving maintenance records to describe likely conditions rather than claiming to reproduce the night.
+
+The study considered three possible routes from Room Seventeen: through the western door, through the former service chamber into the plan room, and through the service chamber towards the rear stair. The west door led to the main corridor and the front entrance. The service chamber connected to the plan room and, when the rear panel was open, to the stair.
+
+The front desk had a limited view of the corridor. The caretaker could see a person entering through the front door but could not see the rear stair. A person in the plan room could hear movement in the corridor but would not necessarily see the front desk. The courtyard gate was partly hidden by the wall.
+
+The consultant tested the current lighting and marked the differences. The test was not a recreation of the 2008 conditions. It showed how much visibility depended on which lights were functioning and whether the doors were open.
+
+Samar asked whether the power interruption could have allowed someone to move unseen.
+
+The consultant said the lights might have been reduced or interrupted, but the surviving records did not establish the precise conditions. He could not say that the building had been dark at a particular time.
+
+Leela asked that the study avoid using the word "escape". It should describe access and visibility. Whether the person was entering, leaving, or simply moving between offices could not be established by architecture alone.
+
+The prosecutor accepted the revised terminology.
+
+Nandita reviewed the sight-line diagram. She said that the figure she remembered could have been seen from the upper landing, but she had not seen the face. She did not want the diagram to mark the person's route as certain. Ira changed the line to a dotted segment and added "witness recollection; identification uncertain".
+
+Javed reviewed the service opening and said the panel could be removed from the plan-room side. He also pointed out that the cabinet had to be shifted. The study added the approximate clearance needed to move the cabinet. The exact position of the furniture in 2008 was uncertain because the photographs were incomplete.
+
+Samar asked whether the route could be traversed while carrying the River Register.
+
+The engineer said a rolled map or a small file bundle could fit. The full register was larger and would have required the person to turn the book sideways. The chamber was narrow, but the physical movement was possible. No one had tested the route with the original register because the register was fragile and should not be used in a demonstration.
+
+The study did not attempt to show a timed passage. A person moving carefully might take several minutes. The time would depend on the panel, the cabinet, and the contents being carried. The available evidence did not permit a reliable estimate.
+
+The prosecutor asked whether this made the service route a plausible means of movement.
+
+Ira said it was a physically possible route. The evidence did not establish that it had been used during the incident.
+
+The final report contained three diagrams: the measured plan, the visibility map, and the historical plan comparison. The captions described what each one established and what remained unknown.
+
+The new access study made the old scene description impossible to repeat without qualification. Room Seventeen had one public entrance but more than one physical connection to the surrounding rooms. The original investigation had not fully documented the alternatives.
+
+Samar submitted the diagrams with the supplementary report.
+
+The prosecutor wrote in the margin: "Access opportunity identified. User and timing not established."
+
+It was a short note.
+
+It was also the clearest description of the evidence to date.
+
+
 
 ---
 
