@@ -188,6 +188,24 @@ A framework for safeguarding living cultural heritage and community practices. I
 **United Nations Security Council. 2017.** *Resolution 2347 (2017)*. S/RES/2347. https://undocs.org/S/RES/2347(2017).  
 Addresses cultural-heritage protection and illicit trafficking in contexts of international peace and security. Do not infer a terrorism nexus from cultural-property trafficking alone.
 
+**Government of India. 1959.** *The Arms Act, 1959*. India Code. https://www.indiacode.nic.in/indiacode/handle/123456789/1584.  
+Primary legal source for India's regulation of arms and ammunition. Read with the Arms Rules 2016, amendments, notifications, and relevant judicial decisions.
+
+**Stockholm International Peace Research Institute. 2026.** “Trends in International Arms Transfers, 2025.” SIPRI Fact Sheet, 9 March 2026. https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-international-arms-transfers-2025.  
+Reports trends in international transfers of major arms. These data measure observed international transfers and must not be treated as a measure of illicit trafficking.
+
+**United Nations. 2001.** *International Instrument to Enable States to Identify and Trace, in a Timely and Reliable Manner, Illicit Small Arms and Light Weapons*. https://www.un.org/disarmament/convarms/salw/iti/.  
+A politically binding international instrument supporting identification and tracing governance. It is distinct from a treaty.
+
+**United Nations. 2001.** *Programme of Action to Prevent, Combat and Eradicate the Illicit Trade in Small Arms and Light Weapons in All Its Aspects*. https://www.un.org/disarmament/convarms/salw/programme-of-action/.  
+A political framework for national, regional, and international action against illicit trade in small arms and light weapons.
+
+**United Nations. 2013.** *Arms Trade Treaty*. https://thearmstradetreaty.org/treaty-text.html.  
+A treaty regulating international transfers of conventional arms within its defined scope. It includes export-risk assessment, prohibition provisions, reporting, and diversion-prevention obligations.
+
+**United Nations Office on Drugs and Crime. 2020.** *Global Study on Firearms Trafficking 2020*. Vienna: United Nations. https://www.unodc.org/unodc/en/firearms-protocol/firearms-study.html.  
+An official study of firearms trafficking and available national data. Its estimates are constrained by the data submitted and the study's coverage.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
