@@ -306,7 +306,80 @@ He had acted on the records available to him.
 
 That was how the room became a locked room.
 
+The inquest was held three days later in a room above the district hospital. Ramesh sat beside a lawyer from the legal-aid office. The police summary described the room as secured and the death as suspicious, pending the doctor's final opinion. Ramesh asked why the report did not mention the missing duplicate key. The officer said that the key had not been found and that the matter had been recorded.
+
+"Recorded where?" Ramesh asked.
+
+The officer showed him the inventory. The key ring was listed. The missing key was not. Ramesh said that the distinction mattered. The officer replied that the archive supervisor had not confirmed whether a duplicate existed.
+
+Ramesh asked whether the room's other access had been checked. The officer said the engineering department had confirmed that the recess was closed. Ramesh said Dev had spoken about a passage behind the records wing. The officer noted the statement but said the current plan showed no opening.
+
+The lawyer asked for the plan. It was a photocopy with a purple stamp. The eastern wall was a dark line. The recess did not appear. The lawyer asked whether a physical inspection had been made. The officer said the plan had been provided by the engineering department and had been accepted as the approved drawing.
+
+Ramesh did not know how to challenge that answer. He had no architectural training and had never been inside the plan room. He knew only that his brother had spoken about a service passage and that the police had not asked anyone to show it.
+
+The doctor gave evidence about the examination. He said the cause of death required careful interpretation and that the body showed injuries that had to be considered in context. The report did not establish a precise time of death. Ramesh asked whether the clock in the room could help. The doctor said the clock was not part of the medical examination and that its accuracy had not been tested.
+
+The lawyer asked whether the police had collected the original scene photographs. The officer said copies were available. The negative envelope had not been located. The lawyer asked whether the photographs showed the eastern wall. The officer said he could not confirm that.
+
+The inquest did not reach a conclusion about who had been in the room. It recorded the death and the available findings. Ramesh left with a copy of the summary and the sense that the case had been reduced to the pages that happened to survive.
+
+After the inquest, he returned to Kesar House to collect Dev's personal belongings. The archive supervisor gave him a cloth bag containing a watch, a wallet, two pens, and a small notebook. Ramesh asked about the larger notebook that Dev kept on the desk. The supervisor said it had been taken by the police.
+
+Ramesh asked whether the notebook had been returned.
+
+The supervisor did not know.
+
+The next week, Ramesh wrote to the police station asking for a copy of the notebook inventory. He received an acknowledgement but no response. He wrote again. The second letter was returned because the case number had been changed in the new register. He corrected the number and sent it a third time. The station replied that the matter had been examined and that no further action was proposed.
+
+He did not know whether the notebook had ever been read.
+
+Nandita tried to help. She had kept a copy of the index cards Dev had asked her to prepare. She gave Ramesh a list of household names and parcel numbers, but she did not give him the photograph. She said she did not know whether the photograph was relevant. Ramesh asked whether Dev had been worried about anyone. Nandita said he was worried about the missing register and the way the transfer had been handled.
+
+"Did he say Bedi had threatened him?"
+
+"No."
+
+"Did he say the register could get him killed?"
+
+"No. He said the records should not disappear."
+
+Ramesh kept the list in a folder with the inquest papers. He did not know how to use it. He had a job, a family, and a small house in another district. The visits to Vardhigarh were expensive. The police letters went unanswered. Eventually, he stopped writing.
+
+The official case file remained in the record room. The closure note did not say that the death had been explained. It said that no further action was warranted at that stage. A clerk entered the case in the annual return as "pending/closed for want of further evidence". The entry was copied into a later database as "closed".
+
+The difference disappeared.
+
+Years later, when the heritage board asked for the old file, Samar found both terms in the record. One described the original status. The other described how the data had been entered. A single administrative label had turned an unresolved death into a closed case.
+
+Ramesh had not known that this had happened. He had continued to tell his family that the case had never been solved.
+
+When the newspaper carried the story about the hidden passage in 2026, Ramesh read it at the kitchen table. The article described a service opening behind the eastern wall. It said the original investigation had relied on an incomplete plan. It did not say whether the passage had been used.
+
+He called the police station and asked to speak to Samar Ansari.
+
+When Samar returned the call, Ramesh asked one question.
+
+"Was the room really locked?"
+
+Samar said the public door had been difficult to open and that the old report described it as secured. The new survey showed another route. The original description was incomplete.
+
+Ramesh was quiet.
+
+"Then my brother was not alone in the room just because the door was shut."
+
+Samar said that was a possibility, not a conclusion.
+
+Ramesh replied that he had waited eighteen years for someone to say the possibility existed.
+
+He agreed to provide a new statement and the papers he had kept. The old letters, the inquest summary, and the cloth bag inventory were photographed and recorded. The items did not identify the killer. They showed that the family had asked questions which the original file had not resolved.
+
+The first investigation had begun with a door that would not open.
+
+The second began with a family that had never received an answer.
+
 Not through a single act of deception, but through a series of decisions that nobody had been asked to verify.
+
 
 ---
 

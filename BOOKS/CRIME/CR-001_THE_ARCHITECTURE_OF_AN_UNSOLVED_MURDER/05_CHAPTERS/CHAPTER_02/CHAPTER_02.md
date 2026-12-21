@@ -378,7 +378,58 @@ Ira went to bed with the field book beside her. The first day had produced a mea
 
 She wrote in the notebook: "Do not let family memory determine a dimension. Do not let a dimension erase family memory."
 
+In Delhi, Ira had once been asked to prepare a conservation plan for a municipal library whose entrance was blocked by a temporary security cabin. The building's staff said the cabin had been there for years. The approved drawing showed an open courtyard. The current survey showed a narrow route between the cabin and the wall. The difference had changed how people used the building. A wheelchair could not pass. Fire access had been reduced. The library's public entrance had become a side door.
+
+The client wanted the cabin removed. The security department said it could not be moved without approval. The heritage consultant said the cabin was temporary and therefore outside the conservation plan. Ira measured it, recorded its fixings, and found that it had been bolted into the original stone paving.
+
+The problem was no longer about a cabin. It was about the difference between a temporary decision and a permanent alteration.
+
+She remembered the project when she returned to Kesar House. The city had a habit of treating a change as temporary until the change became part of the official plan. She had seen it in libraries, hospitals, and railway buildings. A partition was added. A door was blocked. A service route was converted into storage. The next drawing copied the new arrangement and forgot the older one.
+
+She asked the board for the complete drawing history, not just the approved plan. The administrator said the file was scattered across departments. She asked for the list of departments. He supplied a note with four names: engineering, archive, insurance, and estate management.
+
+Ira sent requests to each office. She asked for the 1964 original, the 1998 renovation plan, the completion certificate, the 2008 approved drawing, and every later plan that showed the records wing. She asked for the date each plan was prepared, the name of the drafter, and whether the dimensions had been checked on site.
+
+The estate office sent the demolition plan. The insurance office sent a scan. The engineering office sent the approved drawing. The archive supplied the 1964 plan. The completion certificate was not found.
+
+The documents arrived in separate emails, each with a different file name. Ira renamed them by date and source. She created a comparison table and wrote a short note explaining the difference between a drawing's approval and its measurement. She did not want the board to confuse an accepted plan with a verified plan.
+
+Rao called her into a meeting. He said the board was concerned that the survey had become too broad. Ira replied that the documents were part of the building's measured history. He said the commission did not include a forensic investigation. She agreed, but said the physical survey could not ignore a route that was visible in the older plan and suggested by the measured wall.
+
+Rao asked whether she had a conflict because her father had worked on the building.
+
+Ira said she had disclosed the relationship at the start of the commission. She had not been involved in the old project or the original investigation. She had no financial interest in the redevelopment. She was prepared to have another architect independently check the measurements.
+
+Rao said the board would consider the request.
+
+That evening, Devika looked at the draft comparison table. She said the dimensions were consistent, but the line weights in the 1998 plan were difficult to read. A later photocopy might have erased the hinge symbol. She suggested that Ira ask for the original drawing rather than rely on the scan.
+
+They also discussed whether the wall could contain a service duct rather than a passage. Devika said that was possible. The 1964 plan showed a door, but a door symbol on an old plan did not prove that the opening remained. The building had to be examined.
+
+Ira appreciated the correction. She had been so focused on the discrepancy that she had begun to see the answer in the old plan. Devika reminded her that an old drawing could be wrong too.
+
+The next morning, they returned to the site with the structural engineer. They inspected the plaster and the frame. The wall thickness remained consistent. The tapping sound changed near the patched area. The inspection camera showed a narrow void. The evidence was now physical, but the route was not yet fully exposed.
+
+Rao sent an email approving a non-destructive inspection, with a condition that no material be removed without further permission. Ira accepted the condition and prepared the method statement.
+
+At home, her aunt asked whether the commission was now about the murder.
+
+Ira said it was about the building. The murder was part of the reason the building mattered, but the survey had to remain accurate whether the case was ever solved or not.
+
+Her aunt said that Farid would have agreed.
+
+Ira did not know whether that was true. Her father had signed a plan that did not match the physical building. She could not use his memory to decide what he would have wanted.
+
+She went back to the field book and checked the dimensions again.
+
+The wall was still fourteen centimetres thicker than the approved plan.
+
+The number did not tell her why.
+
+It told her where to look.
+
 It was the first rule she had made for herself in Vardhigarh.
+
 
 ---
 
