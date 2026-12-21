@@ -264,6 +264,41 @@ The investigation remained separate.
 The two had become connected without becoming the same thing.
 
 
+The conservation work began with the roof lantern. The old glazing had been covered with a temporary board, and water had entered the records wing during heavy rain. The contractor removed the board and inspected the timber frame. Several members were sound. Two required repair. The conservation engineer recommended retaining the original timber where possible and replacing only the sections that could not be stabilised.
+
+The work was documented before each intervention. The contractor photographed the existing condition, prepared a method statement, and recorded the materials used. The heritage board's engineer reviewed the progress. The old building was no longer being changed without a record of what had been removed or repaired.
+
+The records wing was then stabilised. The service passage remained behind protective glazing. The old map chest was moved to the archive store, and a replica section was installed for the public display. The actual cabinet remained available for supervised examination if the police needed it.
+
+The redevelopment company asked whether the preservation work would delay the public project. The board said that the records wing was part of the approved heritage plan and that the later additions could be adapted after the conservation work was complete.
+
+Sumer Bedi submitted a revised proposal. It retained the courtyard and the records wing but replaced the rear offices with a new commercial structure. The proposal was less profitable than the original design. The company asked for additional floor area to compensate.
+
+The board refused to increase the floor area without a new planning review. The company considered withdrawing. The municipality said it would proceed with a public-use plan if the developer withdrew.
+
+The dispute moved to a public consultation. Residents asked whether the building would become a museum or a working archive. The archive director said the reading room would remain active and the exhibition would explain the building's history. The records would not be turned into a static display.
+
+A local business owner asked whether the site could host training sessions for students. The board said that the courtyard and one meeting room could be used for public programmes. The service passage would remain closed behind glass.
+
+Ira presented the conservation plan. She said the building should not be preserved as if it had never changed. The 1998 panel, the 2008 repairs, and the current stabilisation were all part of its history. The important thing was to make the layers visible and document each intervention.
+
+A committee member asked whether the old false wall should be rebuilt for the display.
+
+Ira said no. Rebuilding a false wall would recreate the confusion rather than explain it. The passage should remain visible. The display could show the old plan beside the current condition.
+
+The committee agreed.
+
+The conservation work continued. The contractor repaired the roof and installed new drainage. The old corridor floor was stabilised. The eastern wall was cleaned around the service frame without covering the hinge marks. The protective glazing was secured in a reversible frame.
+
+The building was now safe enough for limited public access.
+
+The demolition equipment had been removed from the gate.
+
+The city had chosen to preserve the part of the structure that explained its own records history.
+
+The choice did not resolve the compensation claims or the murder inquiry. It prevented the physical evidence from disappearing while those questions remained open.
+
+
 
 ---
 
