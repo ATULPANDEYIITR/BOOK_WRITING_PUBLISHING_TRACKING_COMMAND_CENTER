@@ -333,6 +333,65 @@ The passage had served a purpose before it became evidence.
 The people who built it should not be made into suspects simply because the later record had failed.
 
 
+Farzana asked Ira whether the conservation plan could include the work of the masons who had built the later panel. She said that most public histories described architects and engineers but rarely recorded the people who had repaired the walls and fitted the doors.
+
+Ira agreed. The building record could include the contractor's notebook, the timber receipt, and the photographs of the panel. The information would not identify who used the passage. It would preserve the construction history.
+
+Javed was pleased that his work would be recorded, but he did not want the display to make him appear responsible for the hidden route. He said he had been paid to fit a panel. He had not decided that the official plan should show a solid wall.
+
+Farzana asked him why he had not told anyone earlier that the panel was removable.
+
+Javed said nobody had asked him. The first police officer had asked whether the passage was closed. He had said that a panel had been fitted. He had not understood that the police were asking whether a person could pass through it.
+
+The difference in wording had mattered.
+
+Farzana said that she remembered her father returning home after the work and telling her that an engineer had asked him to make the panel look like part of the wall. Javed said he had meant that the paint had to match. He had not understood the statement as a request to hide the opening.
+
+The two of them disagreed about the conversation. Farzana remembered it as a warning. Javed remembered it as a normal instruction about finish.
+
+Ira recorded the two accounts separately. She did not choose one over the other.
+
+Javed then found an old bill book in the metal trunk. The bill listed the labour charges for the panel and the repair to the rear stair. It carried the date of the work and the name of the contractor. The amount matched the payment voucher in the engineering file. The bill did not describe whether the panel was permanent or removable.
+
+The receipt was scanned and returned. The archive added it to the construction history.
+
+The contractor's grandson asked whether the family could be named on the display. Javed said he did not need a public credit. He wanted the work described accurately.
+
+The board agreed to use a general caption: "Timber service closure fitted during the 1998 renovation; later maintenance recorded in 2008." It would not name the contractor unless the family requested it.
+
+Javed visited the exhibition after the panel was installed behind glass. He stood beside the frame and pointed out the hinge line and the screw holes. He said the panel had been built as a practical solution to an old problem. He had never thought anyone would be measuring it again.
+
+Farzana asked whether he felt proud that his work had survived.
+
+He said he felt relieved that it had been described properly.
+
+The conservation team asked him to explain how the frame should be protected. He advised that the timber should not be treated with a modern sealant because it would trap moisture. The conservator included the recommendation in the maintenance plan.
+
+The panel was now part of the building's public interpretation. The route remained closed to visitors, but its shape was visible.
+
+Samar asked Javed whether he could remember seeing anyone near the passage on the night of the death.
+
+Javed said no. He had left before the evening. He remembered the repair and the people who had worked on it, not the events that followed.
+
+Samar asked whether Farid had ever spoken to him about the panel after the death.
+
+Javed said Farid had asked whether it could still be opened. He had told him yes. He could not remember the exact date.
+
+The statement was recorded as a recollection. It supported the fact that Farid knew the panel remained removable. It did not establish that Javed had seen Farid use it or that he knew who had entered the room.
+
+Farzana said she wished her father had kept better records.
+
+Javed replied that he had been a mason, not an archivist.
+
+Ira said that the notebook and bill book were valuable precisely because they recorded ordinary work that would otherwise have disappeared.
+
+Javed looked at the old frame through the glass.
+
+He had built the panel to close a space.
+
+He had not built the story that grew around it.
+
+
 
 ---
 
