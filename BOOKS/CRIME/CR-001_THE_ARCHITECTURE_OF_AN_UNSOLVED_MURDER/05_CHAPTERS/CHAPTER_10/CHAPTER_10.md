@@ -282,6 +282,39 @@ The medical record had not produced a new conclusion.
 It had shown how the old conclusion had been summarised and where the underlying material was missing.
 
 
+The hospital director authorised a search of the post-mortem archive under the original case number and Dev's name. The search was conducted by two records officers. They checked the main register, the index cards, and the annual bound volumes. The case number appeared in the register, but the annexure reference pointed to a different page.
+
+The second page was found in a loose packet marked "duplicate extracts". It contained a table of observations and a note that the final opinion should be read with the accompanying examination record. The examination record was still missing.
+
+Leela reviewed the page with a current pathologist. The duplicate extract was consistent with the surviving report but did not provide enough detail to reassess every aspect of the original examination. It clarified that the initial medical opinion had been provisional. The later summary had removed the word "provisional".
+
+Samar asked whether that omission changed the legal classification of the death.
+
+The pathologist said the current review could not determine that. The medical finding and the criminal classification were separate questions. The absence of the examination record meant that a retrospective review could not be complete.
+
+Ramesh Malik asked why the family had been given the shorter summary. The hospital records officer said that the police had requested a certified extract and the hospital had provided the document available in the main file. The duplicate packet had not been linked to the request.
+
+Ramesh said the family had been told that the cause of death was settled. The new report showed that some questions had remained open.
+
+Leela explained that a provisional opinion did not mean the doctor had no conclusion. It meant that the conclusion depended on further information. The missing annexure might have contained that information, but the surviving record could not show it now.
+
+The family asked for a copy of the original and the duplicate extract. The hospital supplied certified copies and a note explaining the archive search. The missing examination record was recorded as not located.
+
+Ira asked whether the old newspaper's statement about an accidental fall was based on the medical report. Samar said the newspaper article had not cited a source. The police file contained the summary, but the exact wording did not match the report.
+
+The press story had therefore become another layer in the public account. It was not an official medical finding.
+
+The team prepared a chronology showing which medical document had been available to the investigators and which had been found later. The prosecutor asked that the report avoid suggesting that the original medical officer had made an error. The issue was the incomplete record and the later summary.
+
+Ramesh read the new chronology. He said that at least his family would no longer be told that every medical question had been settled in 2008.
+
+Leela returned the documents to the hospital archive. The duplicate extract was stored with the case record under a new reference. The hospital added a note to the main index explaining that the annexure search had produced a duplicate extract but not the full examination record.
+
+The missing page remained missing.
+
+The medical record was now more complete about what it lacked.
+
+
 
 ---
 
