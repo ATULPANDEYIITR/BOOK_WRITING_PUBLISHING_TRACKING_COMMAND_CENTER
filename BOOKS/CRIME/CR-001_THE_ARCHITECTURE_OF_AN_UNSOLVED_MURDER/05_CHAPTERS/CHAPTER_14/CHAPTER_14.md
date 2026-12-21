@@ -236,7 +236,78 @@ Farid had drawn the wall as closed because he had been told to.
 
 He had drawn it open because he knew it was not.
 
+Farid's decision to stay silent was not made in a single conversation with Bedi. It had grown through a series of small retreats. He had first delayed submitting the working section because the engineering office had asked him to wait for the completion report. He had then accepted the approved plan because the insurance file required a drawing before the records wing could be reopened. After Dev's death, he had been told not to interfere with the police inquiry. Each instruction sounded temporary. Together they became a permanent explanation for why he had done nothing.
+
+Samina noticed the change. Farid stopped discussing his work at dinner. He would sit at the drawing table after the family had gone to bed and measure a sheet that had already been measured. He began locking the small cabinet where he kept his working notes. When Ira telephoned from university, he asked about her studies but avoided questions about Kesar House.
+
+One Sunday, Samina found the drawing tube beside the dining table. She asked why he had brought it home.
+
+"Some office papers," he said.
+
+"Then return them."
+
+"I will."
+
+She asked whether the police had finished asking questions. He said the case was closed. She asked whether he believed that. He said the police had the plan and the medical report.
+
+"That is not the same as knowing what happened," she said.
+
+Farid looked at her. "I know."
+
+He did not tell her that Bedi had mentioned the family's housing allotment. He did not tell her that he had seen the engineer leave through the rear stair after the police arrived. He did not tell her that he had drawn the passage as open after signing the official plan.
+
+He believed that telling her would make her afraid. He also believed that keeping the truth to himself would protect her. In practice, it left her to explain his silences without knowing their cause.
+
+A week after the death, Farid visited Nandita. He asked whether Dev had left a copy of the River Register. Nandita said she had made an index but did not know where the original was. Farid asked whether she had heard anyone use the rear stair on the night of the death. She said she remembered a sound but could not identify it.
+
+He asked her not to repeat his visit.
+
+"Why?"
+
+"Because I am trying to establish what happened."
+
+"Then tell the police."
+
+"I have."
+
+"Not everything."
+
+Farid did not answer.
+
+Nandita understood that he was frightened. She told him that a person could be afraid and still do the right thing. He said that was easy to say when one's family was not at risk.
+
+The argument ended without a resolution.
+
+In the following days, Farid made a second copy of the working section. He used tracing paper and drew the passage carefully, including the rear stair and the side gate. He marked the panel as removable. He also wrote the dates of the old plans and the work order references. The drawing was not intended to be submitted as an official plan. It was intended to preserve the physical arrangement in a form that could be checked later.
+
+He considered going to the police. He drafted a statement but did not sign it. The draft said that he had not inspected the closure before signing the official plan. It said that Bedi had told him the passage was closed. It said that Farid had later found the panel could still be removed. It did not state that Bedi had killed Dev because he had not seen the death occur.
+
+He read the statement several times. Each time, he imagined the questions that would follow. Why had he signed the plan? Why had he not raised the issue at the time? Why had he kept the working section? Why had he not told the officers when they first asked about other access?
+
+He had answers to each question. None of them made him look good.
+
+He placed the draft in the drawing tube.
+
+When his daughter called, he thought about telling her. She was studying away from home and had enough pressure from her examinations. He asked whether she had completed the studio project. She said she had. He asked whether she had visited the old market. She said she was busy. He wanted to say that one day she should return and look at the eastern wall. Instead, he told her to focus on her course.
+
+The call ended.
+
+Farid began to understand that silence did not protect a family from a truth. It only delayed the moment when the family would have to encounter it without him.
+
+He did not know how to reverse the decision.
+
+The construction-site accident happened months later. The inquiry concluded that the temporary platform had failed. A contractor paid compensation. The department closed the file. The family received the paperwork and held the funeral. The drawing tube remained with Salim. The bank locker held the letter that Farid had written but never posted.
+
+The police later asked whether anyone had reason to believe Farid's death was connected to the old case. There was no direct evidence. The accident report had identified a structural failure. Nobody had challenged it.
+
+Ira would find the letter eighteen years later and understand that her father had been carrying the same fear into every part of his life. The letter did not suggest that the accident was deliberate. It did not turn the construction-site death into another mystery. It simply explained why he had kept the documents.
+
+Farid's silence had protected him from a confrontation he did not know how to survive.
+
+It had also left Dev's death without the testimony that might have changed the investigation.
+
 Both drawings were his.
+
 
 ---
 

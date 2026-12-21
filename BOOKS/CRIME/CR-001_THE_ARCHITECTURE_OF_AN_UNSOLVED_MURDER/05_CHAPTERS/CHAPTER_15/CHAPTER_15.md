@@ -160,7 +160,54 @@ He had not expected the photograph to reappear. He had not expected Farid's daug
 
 The city had been moving forward. That was the story he had told himself.
 
+Bedi's career had been built on a belief that the work of government was too large to be judged by any single file. A bridge could be delayed by one missing survey. A flood-relief project could be held up by a family that refused to leave. A drainage line could pass through a boundary that no map showed correctly. The engineer had learned to make decisions with incomplete information and to explain them later.
+
+The River Relocation scheme had tested that habit. The city had been under pressure to clear the riverbank before the next monsoon. The residents wanted secure plots. The finance department wanted accounts closed. The engineering section wanted the maps approved. Bedi had been asked to coordinate between offices that did not share a common record system.
+
+He believed that a good project manager had to keep the programme moving. He accepted provisional measurements. He approved revised parcel numbers. He allowed payment schedules to be prepared before every correction slip had been returned. He told himself that the audit could reconcile the differences later.
+
+When Dev began asking for the original register, Bedi believed the clerk was turning ordinary administrative problems into accusations. He told himself that the register had to remain with the technical office because the maps were still under review. He did not ask whether the transfer had been properly recorded. The paperwork had been signed. That was enough for him.
+
+The discrepancy table changed the situation. It showed that several families had not received the amounts listed in the public schedule. Bedi believed the differences could be explained by revised measurements and deductions. But the supporting vouchers were missing, and the accounts office could not produce the full audit trail.
+
+He asked the relief section to prepare a summary. The summary repeated the total amount paid and the number of families relocated. It did not reconcile each parcel. He approved the summary because the commissioner needed a figure for the public meeting.
+
+Dev challenged it.
+
+The archivist said that a summary could not replace the original records. Bedi replied that a project had to be reported at some point. Dev asked for the vouchers. Bedi said the engineering office was not responsible for payments. Dev said the engineering office had received the register.
+
+The exchange had become personal.
+
+Bedi later told himself that Dev had been insolent. He remembered the clerk refusing to accept a technical explanation. He remembered being called a thief. He did not remember the exact words. He remembered feeling that his career, his reputation, and the whole relocation programme were being reduced to a table of disputed figures.
+
+When Ira met him years later, he had already built a public identity around his achievements. He had received awards for infrastructure work and served on two advisory committees. He had been invited to advise on the redevelopment of the old quarter because the municipality regarded him as a trusted expert.
+
+Sumer's company had approached him for advice on the Kesar House project. Bedi had said the records wing was structurally poor and that the building no longer served its original purpose. He had not told his son that the eastern wall had once contained a service passage. He had not told him that Farid had questioned the closure.
+
+Sumer believed the project was a straightforward commercial redevelopment. He wanted to move quickly, attract tenants, and avoid delays. Bedi saw the proposal as an opportunity to replace a building that carried too many old disputes with something the city could call modern.
+
+He did not think of the redevelopment as destroying evidence. He thought of it as clearing a site that had become inconvenient.
+
+When the heritage architect arrived and began measuring, Bedi became irritated. He asked Sumer whether the board could change the surveyor. Sumer said there was no basis to do so. He asked whether the police had access to the old file. Sumer said Samar Ansari was reviewing it.
+
+Bedi recognised the name. He remembered the constable who had stood in the corridor in 2008. The young officer had been quiet. He had brought the key. He had accepted the plan.
+
+Bedi wondered what the inspector remembered now.
+
+He called his former assistant and asked for the old completion file. The assistant said the file was not in the office. Bedi asked him to check the archive. The assistant said the archive had already been asked.
+
+He then called the municipal commissioner. He said the investigation should not delay the redevelopment. The commissioner replied that the heritage board would make its own decision.
+
+For the first time in years, Bedi realised that the plan he had used to close the old question was no longer controlling the room.
+
+The wall had been measured.
+
+The register had been found.
+
+The documents were moving again.
+
 Now the past was being measured in centimetres.
+
 
 ---
 

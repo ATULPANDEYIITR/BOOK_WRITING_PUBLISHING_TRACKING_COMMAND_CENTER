@@ -192,7 +192,92 @@ When they left, Ira thanked him. He shook his head.
 
 He stood at the doorway until the car turned into the lane. His daughter asked whether he felt better. He said that he felt older.
 
+Javed's daughter, Farzana, had been present at the first interview but had stayed in the kitchen. When the police left, she asked her father why he had agreed to speak after so many years. Javed said he had been asked to explain a wall. Farzana replied that walls did not call the police. He said this one had been in the wrong place on paper for eighteen years.
+
+She had studied civil engineering and now worked for a small contractor. She understood the difference between a wall that had been filled and a panel that had been fixed. When Ira returned with the old plan, Farzana examined the section and said the notation did not describe a masonry infill. It described a removable timber closure.
+
+"Can you tell whether the panel was meant to be permanent?" Ira asked.
+
+"Not from the drawing alone. The work order and the specification have to be read together."
+
+They searched the family's old papers for a copy of the 2008 work specification. Javed had kept a small notebook in which he recorded labour, material, and payments. It did not include the official specification, but it did list the timber used for the repair and the screws purchased. The entry showed that the panel had been fitted with removable fasteners. The contractor had paid for a timber frame, not masonry.
+
+Farzana compared the date of the notebook with the official work order. The dates were consistent. The notebook did not prove that the panel had been left accessible on the night of the death, but it supported Javed's account that the closure was not a full masonry infill.
+
+Ira asked whether the notebook could be photographed and copied. Javed agreed. He wanted the original returned immediately. The pages were brittle, and the ink had faded. Farzana helped him place the notebook on a support so that it could be photographed without flattening the spine.
+
+The copy was added to the construction history file. The original remained with the family. Samar recorded that arrangement and obtained Javed's signature.
+
+Javed then recalled a conversation with Farid during the renovation. Farid had asked whether the panel would be accessible from the plan room after the cabinet was moved. Javed said he had told him yes. Farid asked whether the screws could be concealed under paint. Javed said that could be done, but it would not make the panel permanent.
+
+"Why did he ask?" Ira said.
+
+"I thought he was checking the finish. He was a draftsman. He wanted the drawing to match the work."
+
+"Did he seem worried?"
+
+"He was looking at the wall longer than he needed to."
+
+Javed remembered that the engineer had arrived later that day. He was not certain whether it was Bedi. The engineer had asked whether the panel could be opened without moving the cabinet. Javed had said that it could, if the screws were removed. The engineer had said the panel should not be opened after the work was approved.
+
+Javed did not know why the instruction mattered. He was paid to complete the work. He had not been asked to destroy the passage. He had not been asked to keep it open. He had fitted a panel and painted the wall.
+
+Farzana asked whether he had seen the River Register.
+
+Javed said that Dev had once come to the site with a bundle of papers and asked whether the old recess could be used to store a map roll. Javed had said yes. Dev had laughed and said that the office had made a room for papers and then forgotten how to use it.
+
+The memory did not identify the register's location. It gave a possible reason why Dev had known the service chamber so well.
+
+The next day, Javed asked to visit Kesar House. The police allowed him to enter with Samar and Ira. He stood beside the exposed frame and looked at the hinge line. He touched the wall without pressing the loose timber.
+
+"That is the same panel," he said. "The paint is different. The frame is the same."
+
+Ira asked whether he could identify the screws.
+
+He pointed to the older holes. The newer screws were replacements. He could not say when they had been changed. The panel had likely been opened and fixed again at some point, but the marks did not provide a date.
+
+Samar asked whether anyone could have used the passage without Javed knowing.
+
+"Yes. I did not live in the building."
+
+"Could a person remove the panel and put it back?"
+
+"Yes, if they had a screwdriver and time."
+
+"Would it make noise?"
+
+"Some. It depends on how tight the screws are."
+
+"Could the noise be heard from the front desk?"
+
+"Not if the door was closed and the rain was loud."
+
+Javed did not claim more than he knew. He said the passage was usable as a service space. He did not say he had seen anyone use it on the night Dev died.
+
+Before leaving, he asked Ira whether the board would preserve the panel.
+
+She said it would be displayed behind glass.
+
+"Good," he said. "Then people can see what we actually built."
+
+The statement mattered to him. He did not want his work described as a secret tunnel or an escape route. He had built a timber closure for a records-return passage. The passage had later become relevant to a death. The two facts did not change one another.
+
+On the drive back, Farzana said that her father had been afraid of giving the wrong answer. He had seen too many official summaries turn a careful statement into a broad conclusion. Javed had not wanted his memory to become someone else's certainty.
+
+Ira said that the record should preserve both what he remembered and what he did not.
+
+Farzana looked out of the window. "That is what he wanted."
+
+Javed's notebook was returned to the family. The copy remained with the municipal and police records. The physical wall was now documented. The construction history had become more complete.
+
+The man who had built the panel could describe its materials and method.
+
+He could not say who had opened it.
+
+That limitation was part of his evidence, not a defect to be hidden.
+
 For the first time in years, he had looked at the photograph of the panel and understood that a small repair could become part of a large lie when the record described the work more completely than the people who had done it.
+
 
 ---
 
