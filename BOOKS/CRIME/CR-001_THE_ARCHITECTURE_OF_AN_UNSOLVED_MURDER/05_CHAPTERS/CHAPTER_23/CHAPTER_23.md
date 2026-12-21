@@ -397,6 +397,37 @@ The report did not identify a culprit.
 It made the public claims process more accountable, and it reduced the chance that a missing record would be mistaken for a resolved case.
 
 
+Dr. Narang's independent audit report was presented at a public meeting after the revised status table had been prepared. She began by explaining the method. Every entry had been checked against the register, the available map, and any receipt or payment voucher supplied by the household. The audit did not assume that a triangle or circle meant fraud. The marks were treated as indicators that the entry had been reviewed or flagged by a clerk, because the original legend was missing.
+
+The report separated four categories: entries reconciled through supporting documents, entries where the records disagreed, entries where a required document was not located, and entries where the available records were too incomplete to assess. The categories were not interchangeable. A missing voucher did not prove that no payment had been made. A matching receipt did not prove that the land measurement was correct.
+
+A resident asked whether the committee was using technical language to avoid admitting that families had been underpaid. Narang said the audit had identified discrepancies and had referred claims for review. It had not established a single total loss. She would not publish a number that combined confirmed differences with unresolved documents.
+
+Neha supported the distinction. She said families needed an individual decision that explained which documents had been considered and why a claim had been accepted, rejected, or left open.
+
+Zubeida asked when her case would be decided. The accounts officer said the payment voucher had not been found. Neha asked whether the department could issue a written statement that the search had been completed to date and that the voucher remained unlocated. The officer agreed.
+
+The committee also accepted a recommendation to create an appeal route for households that disagreed with the status assigned to their entry. A family could request a second review by a different officer. The archive would supply the source documents, but the legal-aid office would advise on the claim.
+
+The public meeting became tense when Sumer Bedi asked whether the audit would identify the officer responsible for the original discrepancies. Narang said the terms of reference concerned the reconciliation method and the status of supporting records. Individual misconduct required a separate inquiry based on evidence.
+
+Sumer said the distinction meant that no one would ever be held accountable.
+
+Narang replied that an audit should not name a person without a documented basis. A separate administrative or criminal inquiry could examine responsibility if evidence justified it.
+
+Ira watched Sumer sit down. The same question had followed the murder inquiry: how could the city acknowledge a failure without assigning a culprit? The answer was not that responsibility did not matter. It was that a process should not invent responsibility to satisfy the public.
+
+The committee published the report with an appendix listing the document sources and unresolved items. It included the audit method, the date of each review, and the appeal procedure.
+
+The families received individual status letters. Some claims moved forward. Others required new land measurements. A few could not be assessed because the original records had been lost.
+
+The committee agreed to review the process again after six months.
+
+The report did not recover every payment or name every responsible official.
+
+It created a record that could be challenged, checked, and revised.
+
+
 
 ---
 
