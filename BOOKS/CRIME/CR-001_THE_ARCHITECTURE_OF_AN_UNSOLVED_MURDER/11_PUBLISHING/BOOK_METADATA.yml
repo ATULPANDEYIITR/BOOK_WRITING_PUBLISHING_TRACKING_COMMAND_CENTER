@@ -8,9 +8,13 @@ book_id: "CR-001"
 edition: "First manuscript edition"
 year: 2026
 planned_chapters: 28
-narrative_word_target: 30000
+narrative_word_target: 160000
+minimum_narrative_words: 150000
+minimum_print_pages: 500
 narrative_word_count_at_commit: 25496
+narrative_revision_status: "Full expansion in progress"
 current_print_pages: 116
+minimum_print_pages_met: false
 pdf_page_size: "5.5 x 8.5 inches"
 trim_size: "5.5 x 8.5 inches"
 body_font: "TeX Gyre Pagella"
@@ -21,5 +25,5 @@ isbn: "To be assigned by publisher"
 publisher: "To be selected"
 cover_art: "../07_TABLES_AND_FIGURES/FIGURES/cover.svg"
 publication_date: "Not assigned"
-editorial_status: "Draft assembled; independent copyedit and proofread required"
+editorial_status: "Full-length rewrite and expansion in progress; independent copyedit and proofread required"
 print_status: "Not approved for commercial print until final pagination, proofing, ISBN and printer specifications are confirmed"
