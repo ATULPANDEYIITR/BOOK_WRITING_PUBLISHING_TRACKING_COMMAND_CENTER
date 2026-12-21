@@ -565,6 +565,43 @@ The investigation had another statement.
 It still did not have the missing moment.
 
 
+Bedi's lawyer requested a meeting with the prosecutor after reviewing the updated access study. The lawyer said that the public exhibition had described the service passage as a physical connection and that some newspaper reports had called it an escape route. He asked that the police correct any public statement that implied Bedi had used it.
+
+The prosecutor said the police had not stated that Bedi used the passage. The measured survey established the passage's existence and dimensions. It did not establish a user's identity or timing. The prosecutor agreed to issue a clarification that the route's use during the incident remained unknown.
+
+Bedi's lawyer also asked whether the police had examined the cabinet key. Samar said the key had been examined and its purpose remained unknown. It did not match the original cabinet lock. The lawyer asked that the report not imply that it opened the hidden compartment.
+
+The prosecutor accepted the correction.
+
+Bedi then provided a supplementary written statement. He said the engineering office had treated the panel as closed for routine circulation, although it remained removable for maintenance. He said that the plan showed the intended access arrangement. He did not recall whether the passage had been opened after the renovation.
+
+He also said that the River Register had been received as part of a technical review, but he could not identify whether the original ledger had been included. He believed the archive had later received the documents back.
+
+The statement did not resolve the missing receipt. It did provide Bedi's current explanation in a form that could be compared with the earlier transfer record.
+
+Samar asked the archive to search for any correspondence Bedi had sent after the register was transferred. The archive found a letter requesting a set of map extracts, but it did not refer to the original register. The letter was dated several weeks after Dev's death. It suggested that engineering still needed survey material, but it did not establish what documents remained in the office.
+
+The prosecutor asked whether the new letter corroborated Bedi's account.
+
+It supported the fact that the engineering office had requested map material. It did not prove that the original register had been returned.
+
+The distinction was added to the case file.
+
+Ira read the supplementary statement and noticed that Bedi now described the panel as "closed for routine circulation" rather than "sealed". The wording was consistent with a removable panel. It differed from the old note that described the wall as solid.
+
+She asked Samar whether the difference mattered.
+
+"It matters because we can compare what he says now with what the drawings showed then," he said. "It still does not tell us what happened in the room."
+
+The prosecutor asked that the interview be preserved with the corrections made by Bedi's lawyer. The original statement would remain in the file. The supplementary statement would not replace it.
+
+Bedi's account had changed in detail, but the central question remained unresolved.
+
+The new statement was not a confession.
+
+It was another document that required comparison.
+
+
 
 ---
 
