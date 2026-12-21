@@ -251,6 +251,39 @@ The River Register had returned to public view.
 The claims it supported would have to be decided one family at a time.
 
 
+Neha Kulkarni asked the residents' association to appoint two volunteers to help families prepare their document requests. Aamir agreed to be one. The second was a retired teacher named Shaila Verma, who knew how to read old school and land records. Neither volunteer would decide claims. They would help residents identify the documents they already held and request copies from the relevant offices.
+
+The association created a simple register. Each household received a file number. The volunteers recorded the documents seen, the originals returned, and the office from which a certified extract was requested. A family could refuse to have its name included in the public table. The archive retained a redacted version for general access.
+
+The first workshop dealt with names. Shaila explained that a name might be written differently in a ration card, a land record, and a payment schedule. The family should preserve every version and not erase an old spelling when a new one was found. The second workshop dealt with parcel numbers. A plot could be renumbered after a road change, but the old and new numbers should be linked by a correction record.
+
+Aamir showed the group how he had matched his grandmother's receipt to the River Register. He did not show the payment amounts of other households without permission. The families asked whether they could see the anonymised entries. The archive supplied copies.
+
+One man said the process was too complicated for older residents. Neha agreed to provide a paper form with space for the family to describe the problem in its own words. The legal-aid office would help translate the statement into a formal request.
+
+The workshop did not produce immediate compensation. It gave the residents a way to make a documented request rather than relying on a verbal complaint at the counter.
+
+Zubeida said that the forms reminded her of the day she had first been moved. She had been asked to sign a receipt without being told that the plot number would later change. She wanted her grandson to understand the paperwork better than she had.
+
+Aamir said he would help.
+
+Ira watched the group work through the entries. The River Register was no longer only a source for the murder inquiry. It had become a tool for the families to test the administration's account of their relocation. The archive's responsibility was to make the record accessible without presenting uncertain figures as settled claims.
+
+Neha asked Ira whether the police might object to the archive sharing the register while the murder inquiry remained open.
+
+Ira said the archive would release only the approved redacted copy. The original would remain protected. The police had been informed of the public-access process.
+
+Neha said the separation should be written into the committee's procedure. The compensation review should not stop because the murder investigation remained open. The families had waited long enough.
+
+The committee adopted the recommendation.
+
+The criminal case and the public claims would continue on separate tracks.
+
+The same document could support both.
+
+Neither track would decide the other.
+
+
 
 ---
 
