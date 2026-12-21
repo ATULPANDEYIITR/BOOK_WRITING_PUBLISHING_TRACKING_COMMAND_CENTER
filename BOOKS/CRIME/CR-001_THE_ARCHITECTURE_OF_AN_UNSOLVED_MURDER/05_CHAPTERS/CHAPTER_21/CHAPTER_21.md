@@ -365,6 +365,39 @@ The register's final location remained important.
 The identity of the person who placed it there remained unknown.
 
 
+The curator asked Ira to prepare a short account of how the cabinet had been used before it became part of the exhibition. Ira spoke to three retired staff members and compared their memories with the furniture register. They agreed that the lower compartment had been used for rolled plans, map tubes, and temporary bundles that could not fit in the flat drawers.
+
+One clerk remembered that the cabinet was kept against the eastern wall because the plan room had limited floor space. Another remembered that the lower drawer was difficult to open unless the upper drawers were empty. The third recalled that the cabinet had been moved during the 2003 repair.
+
+Their accounts did not identify who placed the River Register in the compartment. They did show that the compartment had a routine administrative purpose and that several staff members could access it.
+
+The curator suggested that the exhibition include a short audio recording of the retired staff describing the cabinet. Ira said the archive should obtain consent and make clear that the recordings were recollections, not a reconstruction of the day the register was found.
+
+The staff agreed to be recorded. Each person was asked the same questions about the cabinet's location, storage use, and access. The archivist prepared transcripts and returned them to the speakers for correction. The final recordings were catalogued with the date and consent form.
+
+A visitor later asked whether the cabinet had been a hiding place. The guide explained that the compartment had been part of the cabinet's original design and had been used to store maps. The register was recovered there, but the date and person responsible for placing it there were not established.
+
+The visitor asked whether that meant anyone could have put it there.
+
+The guide replied that the compartment had been accessible to staff over time. The surviving record did not identify who used it at the relevant moment.
+
+Ira listened to the conversation and thought it was a better answer than the one she might have given a year earlier. The word "hidden" carried an intention. The word "stored" described an action without deciding why it had occurred. The archive could show where the register had been found. It could not prove the motive for the placement.
+
+The curator asked whether the cabinet should be called a map cabinet or a records cabinet. Ira said the old property ledger called it a map cabinet, while the later archive inventory called it storage furniture. The exhibition would use both terms and explain the change.
+
+The cabinet display was updated. The recovered register was shown in a separate case, not inside the cabinet. A diagram showed the compartment, but the original was not opened for visitors.
+
+The archive also added a warning that the cabinet key found in the compartment did not match the original lock. The key's purpose remained unknown.
+
+The display became less like a mystery prop and more like an archival object. It had a purchase record, repair history, storage use, and a later discovery history. The unknown parts remained visible.
+
+Ira approved the text.
+
+The cabinet had not been created for a murder.
+
+It had been part of the ordinary work of keeping records.
+
+
 
 ---
 
