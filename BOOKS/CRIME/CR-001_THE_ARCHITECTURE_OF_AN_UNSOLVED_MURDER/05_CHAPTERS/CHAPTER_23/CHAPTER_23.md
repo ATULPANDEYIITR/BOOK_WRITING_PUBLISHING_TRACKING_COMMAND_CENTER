@@ -265,6 +265,61 @@ The city had not returned every payment.
 It had begun to return the names to the record.
 
 
+The reconciliation group created a case file for each household rather than trying to close all thirty-seven entries at once. Each file contained the original register reference, the available map, the payment record, the household receipt, and a summary of the questions that remained. The method took longer than preparing a single report, but it prevented one explanation from being applied to every family.
+
+The first group of cases involved parcel-number corrections. These were checked against the survey notebook and the revised map. Where the correction slip existed, the archive marked the entry as reconciled. Where the correction slip was missing, the entry remained open. The accounts office could not simply assume that a changed number meant the family had received the correct amount.
+
+The second group involved compensation amounts. Some families had receipts that matched the register. Others had receipts for smaller amounts. The accounts office searched the voucher books and found a number of deductions. Some were supported by signed notices. Others had no supporting document. The group did not treat every difference as evidence of a wrongful payment. It marked the entries according to the records available.
+
+The third group involved households whose names appeared twice. The records suggested that some duplicate entries were caused by spelling differences. Others appeared to describe two separate parcels. The archive asked the families to confirm their names and old addresses. A few families had changed names after marriage or moved to another district. The group retained both spellings in the catalogue and linked them to the supporting documents.
+
+Aamir helped the archive create a simple form for families to request a correction. It asked for the household name, old parcel number, current address, and the source document. It also asked whether the family wanted its name included in the public catalogue. The form was reviewed by the legal-aid representative and the archive director.
+
+Zubeida was the first to use it. She attached her receipt and a copy of the register extract. The form did not ask her to state that money had been stolen. It asked only that the difference between the approved figure and the receipt be reviewed.
+
+The accounts office assigned a reference number. It said it would search for the payment voucher and the correction schedule. Zubeida received an acknowledgement with a date and a contact person. She put the acknowledgement in the same folder as the old receipt.
+
+A week later, the office found a summary entry showing that a payment had been transferred to a municipal relief account. It did not show the individual recipient. The officer asked the archive whether a second page of the voucher existed. The archive searched the transfer files and found a reference to a missing supporting schedule.
+
+The missing schedule had been transferred to Engineering Records in the same period as the River Register. It was not the register itself. It was a separate document that linked the household entries to the payment batches.
+
+The discovery made the reconciliation more difficult. The register contained the household names and parcel numbers. The accounts ledger contained the amount paid. The supporting schedule would have connected the two. Without it, the group could not say which family had received which payment.
+
+Samar asked whether the missing schedule had been in the same box as the register. The transfer form described a bundle of four parts. The archive could not tell whether the schedule had been included. The engineering department had no receipt showing that it had been returned.
+
+The document trail now suggested that several important records had moved together and disappeared from the archive's ordinary catalogue. It did not prove that they had been removed for the same reason.
+
+The legal-aid representative asked the municipality to preserve the remaining engineering records and search the old store. The commissioner approved the request. The search would be conducted by an archive officer and a municipal clerk, with a record of each box opened.
+
+The families were told that the review could take time. Some were disappointed. Others said that at least there was now a reference number and a person responsible for the next step.
+
+At the public meeting, a resident asked whether the recovered register would lead to an inquiry into the people who approved the payments. The commissioner said that the audit would identify discrepancies and that any allegation of misconduct would be referred to the appropriate authority. The police inquiry into Dev's death was separate.
+
+The resident said that the city had separated every part of the problem until nobody was responsible for the whole.
+
+The commissioner did not answer immediately. He said the working group would publish a progress report with the status of each household entry.
+
+Ira prepared the report format. It showed the number of entries reconciled, the number awaiting documents, and the number disputed by families. It did not publish a total amount of alleged loss. The figures were not sufficiently complete.
+
+Sumer Bedi asked whether the report would affect the redevelopment.
+
+The chair said the report concerned the relocation scheme, while the building review concerned Kesar House. The two matters were connected historically but would be decided under different processes.
+
+Sumer said that the distinction was convenient.
+
+Ira replied that it was necessary. A family's compensation claim should not depend on whether a building was preserved. A criminal inquiry should not determine whether a map was historically significant. The records could inform both processes without making them identical.
+
+The meeting ended with a schedule for the next review.
+
+The families left with copies of the forms and the reference numbers. Some carried receipts in plastic sleeves. Others had only memories and old letters. The archive could help them locate records. It could not replace documents that had never been preserved.
+
+The River Register had begun to connect those separate histories again.
+
+It was not yet a solution.
+
+It was a way to keep the questions from being closed a second time.
+
+
 
 ---
 
