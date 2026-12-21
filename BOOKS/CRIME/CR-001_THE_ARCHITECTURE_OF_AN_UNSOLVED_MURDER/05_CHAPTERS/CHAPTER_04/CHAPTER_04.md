@@ -380,7 +380,60 @@ Samar looked at the eastern wall.
 
 He had been told there was no other entrance.
 
+Samar asked the station clerk to search the old key register by the caretaker's name rather than by the case number. The register had been organised by month, and the page for August 2008 was bound between two sheets that had been repaired with tape. The main key was listed as issued to Gopal Mishra. The duplicate was listed as held by the archive supervisor. The engineering master key was entered under the section name, not under an individual.
+
+A small note in the margin read "temporary use, return pending". No date or signature followed it.
+
+The clerk said the entry might have referred to a different key. The station had used the same form for building keys, vehicle keys, and cabinet keys. There was no separate identifier for the master key to Kesar House.
+
+Samar asked whether the register could be linked to the key tag found in the cabinet compartment. The tag was marked 17A, but the old key register used a number that began with K. The two systems did not match.
+
+The police asked the municipal engineering office for its master-key log. The office had a book, but the relevant pages were missing. The current records officer said the log had been used by several departments and was sometimes taken to the site office. He could not tell whether the missing pages had been removed during an audit or lost when the office moved.
+
+Samar interviewed the retired key clerk. The clerk remembered that engineers sometimes borrowed the master key to inspect the records wing. They were supposed to sign it out and return it before leaving. He said Bedi had a key of his own, but he did not know whether it was the master.
+
+"Did you see Bedi at Kesar House on the night Dev died?" Samar asked.
+
+"I saw him that week."
+
+"Which day?"
+
+"I cannot remember."
+
+"Did he have a key?"
+
+"He had one on a ring. I do not know which door it opened."
+
+The statement was recorded. The clerk was not asked to identify a key from a photograph because he had not seen the tag closely at the time. His recollection established that Bedi had access to a key ring, not that he had used the service panel.
+
+Samar then revisited Gopal. The watchman said he had held the main key, but the lock had not turned fully. The door had resisted. He could not remember seeing the bolt. He had not looked at the key ring after handing it to the constable. He did not know whether the master key had been used.
+
+The old file's phrase "locked from within" had been built from the fact that the door resisted and the plan showed one entrance. It was not a direct statement from Gopal about the position of the bolt.
+
+Samar asked the retired sub-inspector whether he had checked the bolt. Sethi said he remembered seeing brass on the inside of the door but could not recall whether it had engaged. The old scene sketch did not show the bolt. The close photograph was missing.
+
+The door could have been locked. It could have been jammed by swelling. The bolt might have been engaged or might not have been. The evidence no longer supported a single confident description.
+
+The deputy superintendent asked Samar whether he was now saying the room had not been locked.
+
+"No," Samar said. "I am saying the file does not prove how the bolt was set."
+
+The deputy looked at the old report. "That is a narrow distinction."
+
+"It is the distinction that matters."
+
+Samar added a new note to the supplementary chronology. The public door was difficult to open. The bolt condition was not documented. The master-key record was incomplete. The service route was not included in the scene sketch. The official description of a room locked from within was therefore not established by the surviving records.
+
+He did not write that the door had been open.
+
+He did not write that someone had entered through the passage.
+
+He wrote what the file could support.
+
+When he closed the register, the missing page remained visible as a torn edge. The gap had a shape. It did not have a name.
+
 He had not asked who had checked.
+
 
 ---
 
