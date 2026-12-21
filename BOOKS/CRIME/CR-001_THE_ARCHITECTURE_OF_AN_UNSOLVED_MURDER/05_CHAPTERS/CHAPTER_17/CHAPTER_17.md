@@ -184,7 +184,88 @@ The archive of lies was not necessarily built by one person writing a false docu
 
 That was harder to investigate.
 
+Meera Bhasin had kept a private notebook during her last years at the archive. It was not an official register. It contained the names of people who had borrowed files, the dates of meetings, and reminders to request missing receipts. She had begun it because the formal transfer system had become too complicated to manage from memory. The notebook was not intended to preserve evidence. It was a personal aid for keeping the office running.
+
+When Samar asked her about it, she said it might still be in a drawer at home. Her daughter found it among old pension papers. The notebook contained several entries connected to the River Register. One said "C and D to Engineering". Another said "return expected after map check". A third, written in a different ink, said "Bedi asked to hold originals pending correction".
+
+The entries had no attached receipts. They did not prove that the register had arrived in the engineering office. They did show that Meera expected it to be returned. The note about Bedi's request had been written after the transfer.
+
+Samar asked whether the note was in Meera's handwriting. She said it was. She remembered writing it after a telephone conversation with Bedi. He had told her that the maps required technical review and that the archive should not issue duplicate copies until the review was complete.
+
+"Did he give you a file number?" Samar asked.
+
+"No."
+
+"Did you ask?"
+
+"Yes."
+
+"What did he say?"
+
+"He said the office would send it later."
+
+Meera had made the note so she would remember to follow up. She had not followed up again. The next week, Dev died. The building flooded. The archive began moving its records. The transfer disappeared beneath other urgent work.
+
+The notebook did not establish misconduct. It did show how the register had been allowed to remain outside the archive without a clear return date. Meera had known the document was outstanding and had not insisted on a receipt.
+
+She read the page again.
+
+"I should have asked for it in writing," she said.
+
+Samar asked whether she had been under pressure.
+
+"Not directly. There was always pressure. The commissioner wanted the building cleared. The engineering section wanted the maps. The archive wanted to meet its deadlines. Nobody said I should lose the register. They said I should keep the work moving."
+
+Ira looked at the notebook. "That is how it happened?"
+
+Meera shook her head. "That is one part of how it happened. I cannot tell you what happened after the file left my office."
+
+They asked whether she had ever seen Bedi or Farid together after the death. Meera remembered a meeting in the engineering conference room. Farid had complained that the drawing showed a closed wall before the panel had been inspected. Bedi had told him that the final plan was based on the approved work order. Meera had not attended the whole meeting. She remembered the argument because Farid had left without taking his drawing tube.
+
+"Did he seem afraid?" Ira asked.
+
+"He seemed angry."
+
+"Did Bedi threaten him?"
+
+"I did not hear a threat."
+
+Meera's statement was recorded with those limits.
+
+The old archive supervisor, Ritu, then identified a separate set of index cards that had been moved to the district record room. The cards were not part of the River Register. They were an index to engineering files and included the work order number for the passage closure. The card listed the completion report as "awaited" in one column and "received" in another. The two entries were written by different hands. No date appeared beside the second.
+
+Samar asked whether the card could be used to establish that the completion report existed.
+
+Ritu said it showed that someone had entered the word received. It did not show where the report was filed.
+
+The card was scanned and preserved. The archive director agreed to create a new catalogue note explaining that the source record was incomplete.
+
+The case now had three separate missing-document problems: the River Register's transfer receipt, the passage's completion certificate, and the original photographic negatives. Each had been handled by a different office. Each absence had a different explanation. None could be treated as proof that a person had deliberately destroyed evidence.
+
+Ira began to think of the archive as a system in which responsibility had been divided until no single person could answer the question. A file moved because one department requested it. Another department signed a form. A third assumed it had been returned. The archive closed its register because the transfer was marked completed. The person who wanted to know where the original had gone became the person accused of making trouble.
+
+The notebook had made the chain more complete. It had not made the chain simple.
+
+Meera asked for a copy of the page showing her own note. She said she wanted to keep it with her retirement papers. Samar provided a certified copy and recorded the handover.
+
+Before she left, she asked Ira whether the building would be preserved.
+
+"Part of it," Ira said.
+
+"Will they keep the archive room?"
+
+"Yes."
+
+Meera looked relieved. "Then perhaps the next person will not have to begin with a missing page."
+
+The remark stayed with Ira. The archive had not been designed to conceal the truth. It had been designed to hold the record of public work. But a system that did not record its own transfers could become a place where the truth had no stable address.
+
+The archive of lies was not a room filled with forged documents.
+
+It was a network of authentic papers whose connections had been allowed to fail.
+
 It was also harder to excuse.
+
 
 ---
 

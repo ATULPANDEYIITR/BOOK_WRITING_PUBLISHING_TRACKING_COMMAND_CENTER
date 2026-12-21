@@ -158,7 +158,66 @@ He did not say that the case was solved.
 
 He said the old scene description needed to be reconsidered.
 
+The second walk-through was requested by the prosecutor. The purpose was not to test a theory of escape. It was to establish what a person could see and hear from the positions described by the witnesses.
+
+Ira prepared a list of fixed points: the front desk, Room Seventeen, the plan room, the rear stair, and the side gate. The structural engineer confirmed that the floor levels had not changed significantly since the 2008 renovation. The doors had changed, but the door openings remained in approximately the same positions. The courtyard gate had been repaired, and the roof over the rear stair had been replaced.
+
+Leela asked that the walk-through be recorded with a camera and that all participants be named. She wanted the record to show the present conditions and the limitations of any comparison with the past.
+
+Samar stood at the front desk while Ira entered the corridor. From the desk, he could see the western door of Room Seventeen if the corridor light was on. He could not see the eastern wall or the plan-room entrance. The rear stair was hidden behind a turn. A person could move between the plan room and courtyard without appearing in the front desk's line of sight.
+
+The team then tested sound. The conservation technician closed the western door and moved a small panel in the service chamber. The sound was audible in the plan room but faint in the corridor. The rain was not present. The test therefore could not establish what would have been heard during the storm.
+
+Leela asked that no one describe the result as a reenactment. It was a present-day observation.
+
+Nandita returned to the upper landing and showed the position from which she remembered seeing a pale figure. The glass had been replaced, but the window frame remained. The view towards the courtyard was partly obscured by the stair wall. A person crossing the lower landing could be seen for a short interval. The face would be difficult to identify from that height and angle, especially in rain.
+
+Nandita agreed. She said she had not seen the face clearly. The new view made her more certain of that limitation.
+
+Javed was invited to inspect the service panel from the plan-room side. He identified the timber frame and the location of the old screw holes. He said that a person could remove the panel if the screws were accessible. He could not say whether the panel had been removed on the night of the death.
+
+Samar asked whether the panel could have been replaced without leaving a mark.
+
+Javed said that if the screws were the same and the paint was not damaged, it might be possible. He added that the passage was narrow, and someone moving through it would need to avoid striking the frame. The timber might creak. The noise would depend on the condition of the hinges and the amount of pressure used.
+
+Leela asked whether the old dust could be examined to date the last movement.
+
+Javed said he did not know. Leela said the current dust had accumulated after several repairs and cleanings. It could not establish the condition in 2008.
+
+The prosecutor asked Ira to prepare two plans: one showing the physical route and one showing the available lines of sight. She did so. The first was a measured plan. The second was a diagram of visibility from the witness positions. The diagrams did not show a person moving through the passage. They showed the places from which movement could or could not be observed.
+
+The distinction was important. A route could be physically possible without being seen. A route could be visible from one position and hidden from another. Neither fact identified a person.
+
+The side gate was inspected separately. The current lock was modern. The old hinge holes suggested that the gate had been changed after 2008. The municipality had no photograph of the original lock. Salim remembered that the gate was usually closed but could not say whether it had been locked on the night of Dev's death.
+
+The prosecutor asked whether the gate could be opened from inside.
+
+The engineer said the old latch could have been lifted from the courtyard. There was no evidence that the gate had been locked from the outside or that it required a key. The current arrangement was different.
+
+The walk-through ended in Room Seventeen. The team compared the old police sketch with the new plan. The police sketch had not shown the service opening. It had shown the rear stair but labelled its door sealed. The new plan showed the route as a former service connection, with a later closure at the stair.
+
+The prosecutor asked whether the new plan proved that the room had not been locked.
+
+Ira said the western door could have been locked. The building still had another route. The old description that the room had one entrance was incomplete.
+
+"Then the phrase locked room is not accurate?" the prosecutor asked.
+
+"It describes the condition of the public door. It does not describe the full building."
+
+Samar wrote the sentence in his notebook.
+
+The room was no longer an impossible space. It was a physical place with more than one route, each of which had to be assessed separately. The architecture had removed the mystery of how someone might have entered or left. It had not answered who had done so.
+
+The prosecutor thanked the team and asked for the reports to be submitted together with the source drawings.
+
+When the others had left, Ira remained in the room. She stood by the eastern wall and looked towards the front door. The distance between the two openings was small. The distance between the official plan and the physical building had been much larger.
+
+The three doorways did not tell the same story.
+
+They told a more accurate one.
+
 It was the first time the official file contained a drawing that showed the whole building as it now existed, including the parts that previous records had ignored.
+
 
 ---
 

@@ -142,7 +142,66 @@ Samar reviewed the register and said it was more useful than a narrative summary
 
 That was the first thing they agreed on without qualification.
 
+The prosecutor's review was not a dramatic meeting. It took place in a small office with a window that faced a blank wall. The legal officer had read the supplementary report and marked several paragraphs with pencil. He asked Samar to explain the source of every new fact.
+
+The first question concerned the old plans. The officer asked whether the 1964 drawing was original. Ira said it was an archival drawing with a documented history in the municipal collection. The 1998 plan was an engineering renovation record. The 2008 plan was the approved plan used in the insurance file and police annexure. Farid's working section came from his family collection and had been transferred through a documented handover.
+
+"Can you say the 2008 plan was false?" the officer asked.
+
+Ira said she could say it did not match the measured building. She could not say why the drawing had been prepared that way. The plan might have been based on an incomplete inspection, an earlier design, or an instruction from the engineering office. The missing completion certificate prevented them from confirming the physical state at the time.
+
+The second question concerned the photograph. Ritesh's report stated that the reflected hand contained a square ring-like feature. The original negative was not found. The photographer could not identify the figure. Nandita's recollection was qualified. The image could not support a reliable identification.
+
+The third question concerned Farid's letter. The handwriting examination supported the conclusion that the letter was written by Farid. The bank records established that it had been kept in a locker registered to him. The letter said that Farid had seen Bedi leave through the rear stair after the police arrived. It did not say that he saw Bedi kill Dev.
+
+The legal officer asked whether Farid's account could be challenged because it had been written years after the event.
+
+Samar said the date on the letter was earlier than Farid's death, but the exact date of writing had not been independently established. The handwriting and bank history supported its provenance. The letter still remained a statement by a deceased person, with no opportunity for cross-examination.
+
+The officer nodded.
+
+The fourth question concerned Bedi's private meeting with Ira. She had made notes after the meeting but had not recorded it. Bedi denied that he had admitted responsibility. His lawyer said the conversation had been about the history of the project, not the death. The notes were consistent with Ira's recollection, but the exchange could be disputed.
+
+The fifth question concerned the River Register. The register showed discrepancies in the compensation records. It established that Dev had reason to investigate the scheme. It did not, by itself, establish that the discrepancies were criminal or that they motivated the killing.
+
+The officer closed the file.
+
+"You have given us a more complete picture of the building and the records," he said. "But the question remains whether the evidence supports a charge."
+
+Samar said he understood.
+
+The officer explained that the investigation could remain open while the police sought additional corroboration. The current material justified preserving the file and continuing to look for the missing records. It did not necessarily justify prosecution. A charge would require evidence that connected a person to the act, not merely to the circumstances around it.
+
+Ira asked whether the old closure report could be amended.
+
+The officer said the original report should remain in the record. A supplementary report could explain the new findings and the reasons the earlier scene description had been incomplete. The archive of the investigation should preserve both versions.
+
+The answer disappointed her. She had hoped the original conclusion would be withdrawn. The officer said that an old report did not disappear because a later report corrected some of its assumptions. It remained part of the history of the case.
+
+After the meeting, Samar took her to the station record room. The file now contained a new section labelled "Supplementary material". The old closure note remained at the front. Behind it were the measured plan, the document comparison, the recovered register, the new witness statements, and the forensic reports.
+
+A clerk asked whether the new section should be given a separate case number. Samar said no. It was additional material in the same file.
+
+The clerk asked whether the case status should be changed.
+
+Samar said the prosecutor had not authorised a charge. The file should be marked under review.
+
+The clerk entered the status.
+
+Ira looked at the old phrase "no further action warranted at this stage". It was still there. The new report did not erase it. It placed it in context. The original inquiry had been based on an incomplete scene description and a limited set of documents. The new investigation had found a route that had not been considered and records that had not been available.
+
+The legal officer's caution did not mean that the new evidence was unimportant. It meant that the case would not be made stronger by claiming more than the evidence supported.
+
+Ira understood the logic. She also understood why the families found it difficult.
+
+The dead could not be brought back to answer questions. The documents could not be made complete by wishing. The strongest inference might still fall short of proof.
+
+The evidence that could not speak had been given a more careful place in the file.
+
+It still could not tell them what happened in the room.
+
 The case was not moving towards a courtroom. It was moving towards a better record of what had happened to the evidence. The distinction was unsatisfying, but it was the work that remained possible.
+
 
 ---
 
