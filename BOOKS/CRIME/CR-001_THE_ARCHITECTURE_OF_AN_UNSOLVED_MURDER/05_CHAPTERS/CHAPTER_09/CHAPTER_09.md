@@ -326,6 +326,49 @@ Ira returned the sheet to its sleeve.
 The blue signature still carried her father's name. Its meaning depended on the document around it.
 
 
+Farid's former section head, Kamal Suri, agreed to review the two drawings. He had supervised the draftsmen before retiring and remembered Farid as a careful worker who disliked issuing a plan that had not been checked against the site. He did not remember the Kesar House file in detail, but he recognised the format of the working section.
+
+Suri examined the date and the note about the panel. He said the phrase "not to be issued" was usually used when a drawing was still under internal review. It did not necessarily mean that the drafter had been ordered to conceal the plan. Sometimes a working sheet was held until the engineer had resolved a question. Sometimes it was kept because the final drawing was being prepared from a different source.
+
+Ira asked whether Farid would have been allowed to sign the approved plan without a site inspection.
+
+Suri said the department's practice varied. A draftsman could prepare a drawing based on instructions from an engineer. The signature confirmed who prepared the sheet, but it did not always certify that the drafter had measured the building. The approval stamp represented a separate step.
+
+Samar asked whether Bedi had authority to approve the plan.
+
+Suri said that as chief engineer he had authority to approve the technical drawing. He did not know whether the approval had been preceded by a physical inspection. He could not remember who had been assigned to check the panel.
+
+The interview helped clarify the professional context of Farid's signature. It did not absolve him of responsibility for issuing an incomplete drawing. It also did not mean that his signature alone proved he had verified the wall.
+
+Suri asked to see the original file. The archive did not have it. He said the working section looked like a drawing that would normally be retained in the job folder. If it had been kept privately, the office's record was incomplete.
+
+Ira asked whether Farid might have taken the sheet home after the official plan had been approved.
+
+Suri said that was possible. Draftsmen often retained working copies until the job was closed. The office rules required the final record to be filed, but the practice of returning working sheets was not always followed.
+
+Samar asked whether Farid had ever complained about a senior engineer asking him to prepare a plan that did not match the site.
+
+Suri remembered a general complaint about "drawings signed before the inspection". He could not recall whether Farid had named Kesar House. He said the complaint might have concerned a different project.
+
+The statement was recorded. Suri did not identify Bedi as the person who made the request. He did not remember the meeting date. His evidence explained the drafting process but could not establish what happened in the engineering office.
+
+Later, Ira reviewed the working section again. The note "not to be issued" now had at least two plausible meanings. It could have been a technical hold while the engineer checked the panel. It could have been a private instruction from Farid to himself. The document did not decide which.
+
+She asked Devika whether the professional context changed their view of the false plan.
+
+Devika said it changed the range of possible explanations. A draftsman could sign a drawing he had prepared from instructions, but a careful drafter should still identify the source and limits. Farid had not done that in the final plan.
+
+Ira knew the answer was uncomfortable because it applied to her father without reducing him to a villain.
+
+The drawing had been signed.
+
+The drawing had been approved.
+
+The inspection remained undocumented.
+
+Those were three separate facts, and they had to remain separate.
+
+
 
 ---
 
