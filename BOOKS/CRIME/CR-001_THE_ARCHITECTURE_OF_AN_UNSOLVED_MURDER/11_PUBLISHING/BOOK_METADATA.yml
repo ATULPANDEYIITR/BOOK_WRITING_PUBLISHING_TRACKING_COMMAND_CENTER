@@ -5,25 +5,27 @@ language: "en"
 genre: "Crime fiction"
 fiction_status: "Entirely fictional characters, city, case, records and events"
 book_id: "CR-001"
-edition: "First manuscript edition"
+edition: "First full-length manuscript edition"
 year: 2026
 planned_chapters: 28
 narrative_word_target: 160000
 minimum_narrative_words: 150000
 minimum_print_pages: 500
-narrative_word_count_at_commit: 25496
-narrative_revision_status: "Full expansion in progress"
-current_print_pages: 116
-minimum_print_pages_met: false
+narrative_word_count_at_commit: 160261
+minimum_chapter_words: 4500
+minimum_chapter_words_measured: 5031
+narrative_revision_status: "Full-length manuscript gate passed"
+current_print_pages: "Pending verified PDF build"
+minimum_print_pages_met: "Pending PDF build"
 pdf_page_size: "5.5 x 8.5 inches"
 trim_size: "5.5 x 8.5 inches"
 body_font: "TeX Gyre Pagella"
 body_font_size: "10.5pt"
 line_spacing: 1.12
-page_numbers: "Centered footer on every PDF page"
+page_numbers: "Centered footer on every PDF page, including title and chapter-opening pages"
 isbn: "To be assigned by publisher"
 publisher: "To be selected"
 cover_art: "../07_TABLES_AND_FIGURES/FIGURES/cover.svg"
 publication_date: "Not assigned"
-editorial_status: "Full-length rewrite and expansion in progress; independent copyedit and proofread required"
-print_status: "Not approved for commercial print until final pagination, proofing, ISBN and printer specifications are confirmed"
+editorial_status: "Full-length manuscript assembled; independent copyedit, continuity review and proofread remain"
+print_status: "PDF pagination and visual proof pending; not approved for commercial print until ISBN, printer template and physical proof are complete"
