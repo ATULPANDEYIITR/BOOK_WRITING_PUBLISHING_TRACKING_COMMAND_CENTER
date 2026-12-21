@@ -68,6 +68,12 @@ def write_manuscript() -> tuple[Path, int, list[tuple[str, int]]]:
             f"Narrative word gate failed: {narrative_words:,} words; requires at least {MIN_NARRATIVE_WORDS:,}."
         )
 
+    if narrative_words < TARGET_WORDS:
+        raise ValueError(
+            f"Working narrative target failed: {narrative_words:,} words; target is {TARGET_WORDS:,}."
+        )
+
+
     cover_svg = ROOT / "07_TABLES_AND_FIGURES" / "FIGURES" / "cover.svg"
     plan_svg = ROOT / "07_TABLES_AND_FIGURES" / "FIGURES" / "kesar-house-plan.svg"
     cover_png = DIST / "cover.png"
