@@ -77,7 +77,7 @@ def write_manuscript() -> tuple[Path, int, list[tuple[str, int]]]:
     for heading in ("Dedication", "Epigraph", "Reading note"):
         front = front.replace(
             f"## {heading}",
-            f"\\\\newpage\\n\\n## {heading}",
+            f"\\newpage\n\n## {heading}",
             1,
         )
 
