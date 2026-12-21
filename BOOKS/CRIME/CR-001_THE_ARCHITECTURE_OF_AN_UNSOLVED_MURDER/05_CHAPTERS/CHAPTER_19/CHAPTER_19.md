@@ -267,6 +267,43 @@ The prosecutor's letter did not solve Dev's death.
 It prevented the old description from remaining the only record.
 
 
+The legal officer asked Samar to prepare a second schedule showing which findings were independently corroborated. He wanted to know whether the new report depended on one witness or whether different sources supported the same point.
+
+The service passage was supported by the 1964 plan, the 1998 renovation sheet, the current measured survey, and the independent survey. The timber panel was supported by the work specification, the contractor's receipt, Javed's notebook, and the physical frame. The transfer of the River Register was supported by the original transfer form, Meera's private notebook, and the recovered index. The photograph's provenance was supported by Nandita's account and Harish's statement, but the original negative remained missing. Farid's letter was supported by the handwriting comparison and bank custody records, but the date of writing was not independently established.
+
+The schedule made it easier to see where the case was strong and where it remained uncertain. The route existed. The register existed. Dev had been investigating discrepancies. Bedi had approved the technical work and signed the transfer form. Farid had known the official plan was incomplete. The evidence did not establish who had caused Dev's death.
+
+The prosecutor asked whether the new material justified further investigative steps. Samar said the engineering correspondence and the missing completion report should still be searched. He also recommended locating any surviving photographs from the 1998 renovation and checking whether the original medical annexures had been transferred to another office.
+
+The prosecutor approved those requests. The police contacted the former contractor's family, the municipal records store, and the district hospital archive. The searches produced no new direct evidence. The contractor's family had a copy of the invoice but no completion certificate. The medical archive had a register showing that annexures had once been attached, but the physical pages could not be located.
+
+The prosecutor then asked whether Bedi could be charged on the present material. The legal officer said the evidence supported a strong suspicion of involvement in the administrative dispute and established that he had access to the building. It did not independently establish the act that caused Dev's death. The private conversation with Ira was contested and not recorded. Farid's letter described what he believed and what he had seen after the police arrived, but it did not describe the killing.
+
+The prosecutor decided that the evidence was insufficient to authorise a charge at that stage. The investigation would remain open if new corroborating material emerged. The decision did not declare Bedi innocent. It stated that the current evidence did not support prosecution.
+
+The decision was communicated to the family. Ramesh said that the police had found enough to reopen the case but not enough to bring it to court. Samar acknowledged the frustration. He said the supplementary report corrected the old scene description and preserved the new documents. The file would not return to the status it had held before the survey.
+
+Ramesh asked whether the police would keep looking for the missing photographs.
+
+Samar said the search had been made and would be repeated if a new source appeared. He could not promise that the negatives would ever be found.
+
+The family requested a copy of the supplementary report. The prosecutor provided a redacted version. It included the new plan, the register's recovery, the document history, and the forensic limitations. The private details of the witness statements were withheld.
+
+Ramesh read the report at home. He stopped at the section that said the service passage's use on the night of the death was not established. He said the wording seemed too cautious. Ira explained that the report described what the evidence could support. The route existed, but no reliable source placed a named person inside it at the relevant time.
+
+Ramesh said that he believed Bedi had been involved.
+
+Ira said he was entitled to his belief. The file still had to distinguish belief from proof.
+
+He folded the report and placed it beside Dev's service record.
+
+The case had not reached a verdict. It had reached a clearer statement of what was known, what was missing, and what could not yet be proved.
+
+The old closure note had not been erased.
+
+It had been followed by a new record that explained why the story was more complicated than the first report had allowed.
+
+
 
 ---
 
