@@ -247,6 +247,65 @@ The missing minute was not a mystery that could be solved by choosing the most c
 
 The missing minute was not a mystery that could be solved by looking harder at the clock. It was a gap in the record that had been filled by a story people found convenient.
 
+The retired electrician, Mahesh Tiwari, remembered the power interruption more clearly than the clock. He had been called to Kesar House on several occasions because the old wiring was unreliable. The building had a generator, but the switch-over was manual. During heavy rain, the power sometimes failed in the eastern wing even when the front corridor remained lit.
+
+Samar asked whether Tiwari had attended the building on the night Dev died.
+
+Tiwari said he had been called the following morning, not that night. He had checked the fuse board and found a loose connection. He did not know whether it had caused the earlier interruption. The maintenance slip recorded that the front corridor light had been restored, but it did not list every room.
+
+"Could the clock have stopped?" Samar asked.
+
+"It was a battery clock. The power failure would not stop it."
+
+"Could the clock have been inaccurate?"
+
+"Yes. The clock was old. The mechanism had been repaired once."
+
+Tiwari remembered Dev asking him to adjust the clock because it ran slow. He could not remember the date. He said the clock had a plastic frame and a simple quartz movement. The minute hand had slipped on the spindle once, so it could show a time that did not match the actual time.
+
+The maintenance register contained an entry for a clock repair in 2007. It did not state whether the mechanism had been replaced. Tiwari said he had not kept the old part. The service note was signed, but the time field was blank.
+
+Samar asked whether the clock could have been stopped at 10:52 before the night of the death.
+
+Tiwari said it could have been. It could also have stopped after the power interruption or when the battery ran out. The clock's hands could have been moved during the first response. There was no way to know from the surviving record.
+
+The maintenance slip made the 10:52 reading even less reliable. It showed that the clock had a known fault and had been repaired. The old scene summary had repeated the time without mentioning the fault.
+
+Ira asked whether the wall clock had been used as a reference by staff.
+
+Tiwari said that most clerks wore wristwatches or checked the time at the front desk. The wall clock was decorative as much as functional. Dev used to adjust it when it became too slow. Nobody relied on it for official timekeeping.
+
+The evidence did not support the idea that the clock stopped at the moment of death. It supported only that someone had read the hands after the room was opened.
+
+The team then examined the station telephone log. The call at 11:23 was confirmed by the diary entry. The telephone number belonged to the front desk. The call duration was not recorded. The station had no audio recording. The watchman's statement said that the door would not open, but it did not say whether he had seen the body before calling.
+
+Gopal said he had seen a shoe through the gap. The first statement did not include that detail. It appeared in a later summary. Samar asked why it had been omitted. The officer who prepared the first statement said he had focused on the lock and the light, not the view into the room.
+
+The second call, logged at 9:17 from a municipal line, remained unexplained. The number was assigned to the engineering office. The old telephone exchange no longer held call destination data. The record showed only that a call had been made from the office line to an external number.
+
+Samar asked the telephone department whether the number could be traced through billing records. The department said the paper bill had been destroyed under the retention schedule. The digital billing system began later.
+
+The call could have been routine. It could have been related to the building. It could have been made by any person with access to the office telephone. The entry did not identify the caller.
+
+The team created a chronology with separate columns for confirmed record, later recollection, and unverified possibility. The exact times were 11:23 for the watchman's call and 11:41 for the patrol arrival. The earlier 9:17 call was recorded but unexplained. The clock reading of 10:52 was not accepted as a verified time. The time of death remained unknown.
+
+Aamir asked whether the absence of a reliable time made the case impossible.
+
+Samar said it made some questions harder. It did not remove the other evidence. The building plans, the register, and the witness accounts could still be assessed.
+
+Ira thought of the way the old story had been told. The clock had stopped at 10:52, the door had been locked, and the man inside had been alone. The three details had been repeated until they appeared to form a sequence. The records did not support that sequence.
+
+The clock had not witnessed the death.
+
+It had only been found on the wall after the room was entered.
+
+Samar added the electrician's statement to the file and asked the archive to preserve the maintenance register. The note did not solve the timeline. It prevented the old clock reading from being treated as a fact.
+
+The missing minute had been expanded into a missing evening.
+
+The investigation would have to work with the gap rather than fill it.
+
+
 
 ---
 
