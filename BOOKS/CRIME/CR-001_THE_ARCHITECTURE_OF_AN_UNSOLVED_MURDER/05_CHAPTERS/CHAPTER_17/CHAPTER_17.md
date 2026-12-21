@@ -432,6 +432,41 @@ Both would continue.
 Neither would be allowed to borrow conclusions from the other.
 
 
+Ritu's audit team found a second catalogue entry for the River Relocation Papers under a shortened title. It had been created during the archive move and linked to a box of survey maps. The entry did not identify the original register, but it showed that staff had been searching for related material after the first transfer had been closed.
+
+The team compared the two catalogue entries. One described the full collection as sent to Engineering Records. The other described a set of map extracts as returned from technical review. The second entry had no page count. It might have referred to a partial return rather than the full register.
+
+Meera Bhasin reviewed the two entries. She remembered that the engineering office had asked for map extracts after the original transfer. She had assumed that the maps were copies made from the register, not the register itself. She could not remember whether the archive had received the original sheets.
+
+Ritu asked whether the shortened title might have caused the collection to be split across two records. Meera said that was possible. The archive sometimes used a broad title for the original collection and a narrower title for a working copy. If the clerk had not linked the two, the system could show one as returned while the other remained outstanding.
+
+The catalogue team searched the shelf lists and found a box of map extracts. It contained several copies with blue pencil marks. The marks matched some of the symbols in Dev's index, but the pages were not the original folios. The box had been stored under Engineering Drawings.
+
+The maps were photographed and compared with the recovered register. Several matched. Others appeared to be later revisions. The archive director decided that the map extracts should remain a separate collection linked to the River Register.
+
+Samar asked whether the discovery changed the custody history.
+
+It showed that part of the material had returned to the archive. It did not establish that the original register had returned. The earlier catalogue status had likely combined two different movements.
+
+The distinction was added to the transfer map. A partial return had occurred, but the full return remained unconfirmed.
+
+The archive's old procedure had not required the clerk to list every page or mark whether a return was partial. The new system would require both.
+
+Meera said that the shortened title had probably seemed harmless at the time. It had allowed a clerk to close the map request without closing the main collection. Years later, the titles looked similar and the catalogue appeared to show a complete return.
+
+Ritu asked whether the old record should be corrected.
+
+The director said the original entries should remain unchanged. A new note would explain the relationship between them. The archive would not overwrite the history to make it look cleaner.
+
+The new note was approved.
+
+The transfer map now showed a partial return of copies and an unresolved custody record for the original register. It did not identify who had kept the original or who had placed it in the cabinet.
+
+The archive had found another piece of the history.
+
+It had not found the missing receipt.
+
+
 
 ---
 
