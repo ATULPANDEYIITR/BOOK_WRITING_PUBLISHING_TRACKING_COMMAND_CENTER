@@ -432,6 +432,45 @@ The difference was not visible on the page.
 
 They had been used as if they were right.
 
+Anil Dutta's independent survey began with a calibration check. He measured a known distance in the courtyard and compared the result with the instrument's reading. The difference was within tolerance. He then established a reference point at the front gate and created a local coordinate grid for the building.
+
+Ira watched from the side. She had given him the room numbers but not her measurements. He asked whether she wanted to observe the process. She said she would not interfere. The point of the independent survey was to see whether another professional, using a separate method, would record the same dimensions.
+
+Dutta measured the exterior walls first. He set up the total station near the courtyard and took readings at the corners. He then moved indoors and measured the corridor, plan room, and Room Seventeen. The eastern wall was thicker than the 2008 plan by a consistent amount. The difference did not disappear when he checked the measurement from the outside.
+
+He asked Salim to identify the old cabinet position. Salim pointed to the lighter rectangle on the wall and the marks in the floor. Dutta measured the cabinet footprint and noted that the current survey could not establish its exact position in 2008. He recorded Salim's statement separately from the physical measurement.
+
+When he reached the service chamber, he measured the opening from both sides. The dimensions aligned with the 1964 plan. The 1998 renovation drawing showed a panel at the same location. The 2008 plan did not show the opening.
+
+Dutta asked whether the panel had been closed with masonry.
+
+Ira said the current inspection showed timber and removable screws. He wrote that as an observation from the conservation record, not as a direct finding from his own survey.
+
+The independent report was prepared in a different coordinate system from Ira's. The two sets of measurements were compared later. They matched within the stated tolerance. The wall thickness and opening dimensions were independently confirmed.
+
+Dutta also noted a discrepancy in the rear stair. The floor level was lower than shown in the 2008 plan. The difference could result from a later repair, but the file did not identify when. He marked the level as current condition and did not project it backwards.
+
+The report included photographs of the instrument positions and a table of readings. Each measurement could be checked from the source data. Dutta signed the report and handed it to the board.
+
+Devika reviewed the calculations. She found a small rounding difference in one corridor measurement and asked Dutta to confirm it. He did. The final report included the correction and a note explaining the tolerance.
+
+The board accepted the independent survey.
+
+Anil Dutta asked Ira whether she had found anything else.
+
+She said the original 2008 plan was a reproduction and that its source was not established.
+
+He said that was a document-control issue, not a measurement issue. He advised her to keep the two reports separate. The independent survey confirmed the building's current dimensions. It did not establish why the official drawing differed.
+
+Ira thanked him.
+
+His report was a useful form of independence. It did not agree with her because he trusted her. It agreed because his measurements supported the same result.
+
+She placed the report beside her field notes and wrote the date of acceptance. The discrepancy was no longer a personal observation. It was a verified condition.
+
+The question of who had changed the drawing remained open.
+
+
 
 ---
 
