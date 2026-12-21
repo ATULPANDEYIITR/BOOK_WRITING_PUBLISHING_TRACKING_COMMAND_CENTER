@@ -260,6 +260,71 @@ She had not identified a killer. She had corrected a statement that had misrepre
 
 The window remained open a little that night. The courtyard was quiet. Nandita looked at the glass and saw only her own reflection. She did not confuse it with a person outside.
 
+Nandita's daughter, Ananya, arrived for a weekend and asked to see the building. She had heard the story from her mother, but only in fragments. She knew that Nandita had worked at Kesar House and that Dev Malik had died there. She did not know about the first statement or the photograph.
+
+The two women walked through the courtyard with Ira. Nandita showed her daughter the old registry counter, the plan room, and the upper landing. She described the places where she had worked and the people who had sat at the desks. Her daughter asked whether the building had changed.
+
+"More than I expected," Nandita said. "Less than it should have."
+
+They stopped at the window. Nandita showed her daughter the angle from which she had seen a figure in the courtyard. The daughter stood in the same place and looked down. She said the view was poor.
+
+"That is why I did not identify him," Nandita replied.
+
+The daughter asked why the old statement said otherwise.
+
+Nandita explained that the officer had asked whether she thought the person was Bedi. She had said she could not be sure. The statement had turned her uncertainty into a clear identification. She had signed it without reading every line because she was tired and believed the officer had written what she said.
+
+"Why didn't you correct it sooner?" her daughter asked.
+
+"I tried once. Then the file was closed. I did not want to lose my job."
+
+"You should have kept pushing."
+
+"Perhaps."
+
+The daughter looked at her mother. "You always told me never to sign anything without reading it."
+
+"I learned that after."
+
+They stood quietly for a moment.
+
+Ira did not interrupt. She knew that the exchange belonged to the family, not to the case file.
+
+Later, Nandita asked to see the staff photograph again. Ritesh had provided a copy for the archive. She looked at the reflection and said that she could not be sure whether the hand belonged to the person she had seen. The square ring had become part of her memory because she had been shown it repeatedly. She no longer wanted to use the photograph as a way of identifying the figure.
+
+Samar asked whether she wished to amend her statement again.
+
+Nandita said the existing statement was accurate. It said she believed the person might have been Bedi, but she could not identify him. That was the best she could say.
+
+The investigator thanked her.
+
+On the way out, the daughter asked whether the case would ever be solved. Nandita said she did not know. She said that the old story had been wrong in some respects and incomplete in others. The new inquiry had corrected some of the record. It had not answered every question.
+
+The daughter said that must be frustrating.
+
+"It is," Nandita replied. "But I would rather be uncertain than be certain of something I did not see."
+
+The next week, Nandita sent Ira a short note. She said she had found another copy of the staff roster in a personal folder. It was a photocopy made before she retired. The page showed the names of the clerks assigned to the records wing on the week of Dev's death. A small handwritten note beside Dev's name said "late access approved". The author was not identified.
+
+The note did not establish that Dev had been present at a particular hour. It supported the fact that he had been allowed to work late. It also contradicted the later summary that suggested he had remained in the building without authorisation.
+
+Samar asked for the original folder. Nandita agreed to hand over the copy but wanted to keep the original. The police photographed it in her presence and recorded its condition. The copy was added to the supplementary file.
+
+The evidence did not change the identity of the person in the courtyard. It changed the way the evening was understood. Dev's presence after hours was not an unexplained exception. It had been approved, or at least recorded, by the office.
+
+Nandita did not make another statement.
+
+She had reached the boundary of what she could remember. The new roster helped explain why Dev remained in Kesar House, but it did not identify who had come to see him.
+
+When her daughter returned to her own city, Nandita walked her to the station. She said that she no longer wanted to keep the photograph in a drawer. The archive could preserve a copy with the proper note. The original could remain with the family until a decision was made.
+
+Her daughter asked whether she felt lighter.
+
+Nandita said that she felt finished with one part of the story.
+
+She had not identified a killer. She had corrected a statement that had misrepresented her memory. That was enough for now.
+
+
 
 ---
 
