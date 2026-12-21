@@ -331,6 +331,43 @@ The file remained open.
 The charge did not follow.
 
 
+Kavita Rao received a letter from the district record room three weeks before the prosecutor's review. The letter did not contain the missing completion certificate. It contained a search index from a box of engineering correspondence. One entry referred to "Kesar House, final drawing, retained copy". The box number was legible, but the file number had been partly torn.
+
+Kavita asked the record room to search the box. The staff found a thin folder containing two covering letters and a dispatch list. The list showed that a plan had been sent to the municipal insurance section. It did not include the drawing itself. A handwritten note at the bottom said "original returned to section".
+
+The note was unsigned. It did not identify the recipient or the date of return. The dispatch list contained a reference number that matched the number on the 2011 insurance file.
+
+The new document established that a plan had moved from the engineering section to the insurance office and that someone had recorded an original as returned. It did not establish whether the original was the 2008 plan, Farid's working section, or another drawing.
+
+Kavita asked the archive to compare the number with its own correspondence register. The archive found a partial match. The number appeared beside a note that the engineering section had requested a "clean copy". No attachment was listed.
+
+The prosecutor asked whether this was enough to reopen the question of document substitution. Kavita said it was enough to search for the original source, but not enough to claim that a document had been replaced. The records showed movement and a return note. The identities of the sheets and the person who received the original remained uncertain.
+
+Ira reviewed the dispatch list. She noticed that the reference number had been written in the same style as the one on the reproduced plan. The examiner could not say whether the two marks had been made by the same person. The number might have been copied from the office register.
+
+The archive director placed the new papers in the document history collection. The police retained certified copies.
+
+Bedi was asked whether he remembered a clean copy being sent to Insurance. He said the engineering office routinely sent approved drawings to the insurer. He could not remember whether Farid had supplied the original or whether a copy had been prepared in the office.
+
+The answer was consistent with the dispatch list but did not identify the document.
+
+The prosecutor reviewed the new material and asked for one more search of the engineering office's old drawing register. The register had several pages missing, but the index contained a reference to a drawing return under Farid's initials. The date was after Dev's death. The actual sheet was not attached.
+
+Kavita asked the former document controller whether Farid's initials would have meant he had received the drawing. He said they could indicate that the drawing was returned to his section, but another clerk might have collected it. The initials were used as a section reference as well as a personal signature.
+
+The new lead deepened the document chain. It suggested that a drawing had returned to the drafting section after the insurance copy was made. It did not show whether that drawing was the working section or the approved plan.
+
+The prosecutor asked that the case remain open for a further limited review. The search would focus on the original drawing and the missing completion certificate. No charge was authorised.
+
+Kavita added the new papers to the supplementary file and updated the unresolved-questions schedule.
+
+The old plan had travelled.
+
+The paper trail now showed more of the journey.
+
+The identity of the sheet at the end of it remained unknown.
+
+
 
 ---
 
