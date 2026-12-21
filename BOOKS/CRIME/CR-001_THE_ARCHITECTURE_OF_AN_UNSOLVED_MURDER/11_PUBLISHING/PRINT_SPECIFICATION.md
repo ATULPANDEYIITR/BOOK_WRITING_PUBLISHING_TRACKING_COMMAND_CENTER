@@ -25,7 +25,7 @@
 
 ## Pagination
 
-The latest successful build contains **116 interior pages** at the proposed 5.5 × 8.5 inch trim size. The count was read from the generated PDF and verified by rendering all pages. It is a current build count, not an immutable final count: copyediting, font substitution, printer requirements, or a change in trim size can change pagination.
+The earlier proof contained 116 pages and did not meet the required length. It is superseded. The revised book must contain at least **150,000 narrative words and 500 interior pages**. The working target is 160,000 narrative words to provide a buffer. The release build will enforce both thresholds against the assembled manuscript and rendered PDF. Any proof below either threshold is rejected.
 
 The final cover's spine width must be calculated by the chosen printer from the approved interior PDF and paper stock. Do not use the current SVG as a print-ready full-wrap cover without adding bleed, spine, barcode, and printer-specific safe areas.
 
