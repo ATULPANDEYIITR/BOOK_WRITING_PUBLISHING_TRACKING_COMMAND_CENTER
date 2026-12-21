@@ -93,6 +93,23 @@ def find_book_directory(book_id, title):
     return None
 
 
+def extract_narrative_text(text):
+    """
+    Count the manuscript body when a chapter uses the repository's
+    structured format. Older chapter templates without this marker
+    continue to use their full file content.
+    """
+    if "## Manuscript" not in text:
+        return text
+
+    section = text.split("## Manuscript", 1)[1]
+
+    if "\n---" in section:
+        section = section.split("\n---", 1)[0]
+
+    return section.strip()
+
+
 def chapter_word_count(chapter_file):
     try:
         text = chapter_file.read_text(
@@ -102,7 +119,8 @@ def chapter_word_count(chapter_file):
     except Exception:
         return 0
 
-    return len(re.findall(r"\b[\w'-]+\b", text))
+    narrative = extract_narrative_text(text)
+    return len(re.findall(r"\b[\w'-]+\b", narrative))
 
 
 def chapter_status(chapter_file):
@@ -129,6 +147,8 @@ def chapter_status(chapter_file):
         "chapter status: complete",
         "[x] completed",
         "## completed",
+        "chapter completion:** 100%",
+        "writing status:** draft complete",
     ]
 
     for marker in completed_markers:
