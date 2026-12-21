@@ -247,6 +247,47 @@ The missing minute was not a mystery that could be solved by choosing the most c
 
 The missing minute was not a mystery that could be solved by looking harder at the clock. It was a gap in the record that had been filled by a story people found convenient.
 
+The electricity department located a maintenance complaint for Kesar House. It had been submitted by the caretaker three days before Dev's death. The note said that the eastern wing light had flickered during rain and that the generator had failed to start on the first attempt. The repair order had been completed the following week.
+
+Samar asked whether the power interruption on the night of the death could have affected the clock or the lights near Room Seventeen. The engineer said the clock was listed as battery-powered, but the corridor lights were connected to the building circuit. The generator record showed that it had been tested, not that it had run during the storm.
+
+The maintenance complaint gave a reason why the corridor light might have failed. It did not establish the exact duration of any interruption on the night in question.
+
+The electricity department's log contained one more entry. A service technician had visited Kesar House after the death to inspect a damaged switch. The visit was recorded under the date of the following morning. The technician's note said that the eastern corridor switch had been found in the off position. It did not say whether the switch had been off before the patrol arrived or had been turned off during the response.
+
+Samar asked the retired technician whether he remembered the visit. The man said he had gone to check the generator and the corridor lights. He had been told that the building had experienced a power problem. He did not remember who had given the instruction.
+
+The officer asked whether the switch could have been turned off by a person leaving the building.
+
+The technician said anyone could turn it off from the corridor. There was no lock. The position of the switch did not identify who had moved it.
+
+Ira examined the building plan and found that the eastern corridor light was controlled by a switch near the registry counter. A person leaving through the rear stair would not need to pass that switch. A person entering from the front might pass it. The circuit diagram did not show a separate switch inside Room Seventeen.
+
+Samar added the maintenance log to the chronology. It explained why the light conditions could not be assumed to have been constant. It did not provide a new time or identify a person.
+
+The retired duty officer then remembered that the patrol had used a torch in the corridor because the lights were poor. He had not mentioned this in the original statement. He said the torch had been used after the door was opened, not before.
+
+Samar asked him to clarify the sequence. The officer said he could not be certain whether the corridor lights were off when the patrol arrived or whether one light had simply been flickering. He remembered the torch because the room was dark.
+
+The prosecutor asked that the chronology distinguish the power records from the witness recollection. The maintenance complaint showed a known electrical fault. The service note showed the switch was off the next morning. The officers remembered using a torch. None of those facts established that a person deliberately used darkness to enter or leave.
+
+The old newspaper report had described the building as being in darkness at the time of the murder. The new records showed that the electrical conditions were more complicated. Some lights may have worked. Others may not. The generator may have started late. The switch may have been changed during the response.
+
+The chronology was revised.
+
+The clock time of 10:52 was marked unverified. The power interruption was marked possible but not timed. The patrol arrival at 11:41 and the call at 11:23 remained documented. The exact time of death remained unknown.
+
+Samar looked at the table and said the timeline had become less precise.
+
+"It has become more accurate," Ira replied.
+
+He accepted the correction.
+
+A false precision had been useful to the original story. It had made the room feel sealed and the night feel complete.
+
+The new chronology left more space than it filled.
+
+
 
 ---
 
