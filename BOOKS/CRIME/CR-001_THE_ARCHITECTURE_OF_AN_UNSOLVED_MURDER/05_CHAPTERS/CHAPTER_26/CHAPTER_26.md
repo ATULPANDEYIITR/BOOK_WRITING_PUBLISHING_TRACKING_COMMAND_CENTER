@@ -295,6 +295,47 @@ The old wall had been hidden by a routine repair.
 The new work would not make the same mistake.
 
 
+The municipal engineer asked the maintenance team to inspect the damp patch near the reading-room window. The team found a blocked drain outside. It had filled with leaves and fine silt during the monsoon. Water had backed up against the sill and entered through a joint in the later frame.
+
+Ira asked the team to photograph the area before clearing the drain. The conservator checked the old timber and confirmed that the dampness had not reached the original service panel. The contractor cleared the drain by hand and recorded the material removed. The joint was repaired with a compatible compound that could be replaced later without damaging the frame.
+
+The municipal engineer said the repair was routine. Ira replied that routine work still needed to be recorded where it touched the historic fabric. The building's maintenance log was updated with the date, photographs, materials, and names of the workers.
+
+The exercise became a training session for the staff. They learned to distinguish a repair that changed the original material from one that simply cleared a drain. The first required a conservation note. The second required a maintenance entry. Both needed a record.
+
+A worker asked whether every small activity would now need photographs. Ira said no. The team should document work that could affect the building's condition or future interpretation. The aim was not to create paperwork for its own sake. It was to preserve a trace of decisions that might matter later.
+
+The board approved a maintenance budget for the next year. The amount included roof inspection, gutter cleaning, timber treatment, glazing checks, pest monitoring, and environmental logging in the reading room. The municipal finance officer asked why the plan required a separate conservation allowance when the building had already been repaired.
+
+Ira explained that conservation was not a one-time project. A historic building needed ongoing care. If maintenance was deferred, small problems could become major repairs. If repairs were undocumented, future staff might not know which materials were original.
+
+The finance officer agreed to the budget, but asked for quarterly reports. The archive director accepted the condition.
+
+Sumer's company also had to revise its drainage plan because the commercial block shared a boundary channel with Kesar House. The new design included an inspection chamber and a maintenance access point. The company agreed to notify the archive before work began near the protected wing.
+
+The site meeting was attended by the municipal engineer, the company contractor, Ira, and the archive director. They walked the boundary and marked the drainage route. The contractor asked whether the old service passage affected the proposed pipe alignment. Ira showed him the measured plan. The pipe would remain outside the protected wall.
+
+The contractor asked whether the panel could be moved during future maintenance.
+
+The conservator said it should not be opened without an approved method statement. The opening was not a service route for current building operations. It was a historic feature to be preserved.
+
+The meeting minutes included that instruction.
+
+The old passage had once been used for moving records. Its future purpose was to be understood and protected, not reopened for convenience.
+
+When the work was complete, the municipal engineer signed the maintenance certificate. The archive retained the photographs and materials schedule. The company retained its own copy.
+
+The building had a maintenance system that matched its new public use.
+
+It also had a record of how the system was meant to work.
+
+Ira visited after the first heavy rain. The drain was clear. The reading room was dry. The timber frame remained stable. She checked the log and found the entry signed by the worker who had completed the repair.
+
+The building had survived another monsoon.
+
+The record of its survival was more complete than before.
+
+
 
 ---
 
