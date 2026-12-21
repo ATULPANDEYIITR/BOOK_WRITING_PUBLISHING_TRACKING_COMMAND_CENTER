@@ -262,6 +262,39 @@ The city had preserved the physical record.
 It had not finished the criminal inquiry.
 
 
+The first year of the conservation project brought a new problem. Rainwater had entered the rear stair through a gap in the roof flashing. The water had not reached the service chamber, but it had dampened a section of timber near the display. The conservator asked that the public route be closed until the timber dried and the flashing was repaired.
+
+The municipal engineer said the issue was not structural, but the board did not want visitors near the affected area. The curator placed a temporary notice at the entrance. Some visitors complained that the passage was the main attraction and that they had travelled to see it.
+
+Ira explained that the panel was being protected. The building could not be treated as a static exhibition. It was still subject to weather, maintenance, and change.
+
+The repair contractor proposed sealing the gap with a modern compound. Ira asked for a sample and a method statement. The first sample was too rigid and would make future removal difficult. A second material was selected because it could be replaced without damaging the old timber.
+
+The work was recorded in the conservation log. The old condition was photographed, the new material documented, and the repair date added to the building file. The passage reopened after the conservator confirmed that the timber had dried.
+
+The board used the repair as an example in its maintenance training. Staff were told to record any intervention that affected the original fabric, even if it seemed minor. A small repair could alter the evidence of an earlier condition if it was not documented.
+
+Sumer Bedi's company asked whether the conservation work would create an ongoing maintenance obligation. The board said it would. The building was a public asset and would need regular inspection. The company was no longer responsible for the retained section, but the redevelopment agreement had to account for the shared drainage and access.
+
+The legal teams revised the site maintenance schedule. The records wing and courtyard would remain under municipal control. The new commercial block would be responsible for the drainage connection along the boundary. The division was recorded in the property file.
+
+The dispute showed that the building's preservation had not ended with the first repair. The structure would continue to require maintenance, and each future change could affect the records.
+
+Ira prepared a maintenance checklist. It included roof inspection, timber condition, glazing fixings, drainage, and the display environment. It also included a requirement to photograph the service passage before and after any work.
+
+The curator said the checklist was more detailed than the normal maintenance form.
+
+Ira replied that the building had already taught them the cost of an incomplete form.
+
+The checklist was approved.
+
+The passage remained visible, protected, and subject to a documented maintenance plan. The building was not frozen in time. It was being managed with a record of every new intervention.
+
+The old wall had been hidden by a routine repair.
+
+The new work would not make the same mistake.
+
+
 
 ---
 
