@@ -399,6 +399,51 @@ The archive had found another image.
 It had not found the negative that would connect the image to the first night.
 
 
+Ritesh prepared a second laboratory note after the contact sheet was recovered. He added the source history, the scan settings, the file checksum, and the fact that the image could not be tied to a precise date. The contact sheet was kept in a separate sleeve because it was a different physical object from Nandita's print.
+
+The police asked whether the two images could be treated as a sequence. Ritesh said they could be compared for visual similarities, but not assumed to belong to the same roll. The contact sheet showed a corridor and a person near the plan-room door. Nandita's print showed a reflection in a cabinet. There was no frame number linking them.
+
+Harish Vyas returned to the laboratory with his old camera bag. He recognised the model number on the equipment list and said he had used the same camera at several municipal functions. He remembered that the film had been sent to the studio in small batches, not always in the order in which it had been exposed.
+
+Ritesh asked whether a contact sheet could be made from a different roll with the same event label.
+
+Harish said yes. The studio had sometimes placed several jobs in one processing envelope when the workload was high. The print labels were added by the technician, not by the photographer. That practice could explain why the envelope had no date, but it did not prove that the contact sheet belonged to the Kesar House function.
+
+The information was added to the report. It made the photograph's history more complex, not more certain.
+
+Samar asked Harish whether he remembered the night Dev died. Harish said he had been called to the building, but he could not remember whether he arrived before or after midnight. He had photographed the scene and returned home. He had not known Dev personally. He had not seen anyone use the service passage.
+
+"Did the police ask you to photograph the eastern wall?" Samar asked.
+
+"They asked for the room. I photographed what I could see."
+
+"Did you know the wall had another side?"
+
+"No."
+
+"Did anyone tell you about a passage?"
+
+"Not that I remember."
+
+Harish said the photographs were not a complete record because the officers had moved through the room before he began. He was not criticising them. He said that the first responders had a duty to check for life and danger. The photographer arrived afterwards.
+
+Leela asked whether the photographs could be used to reconstruct the position of the body.
+
+Harish said the wide frame might help, but the camera angle and the movement before photography limited the result. The chair had been shifted. The desk had papers moved. The body had been examined. The photographs showed the room after those actions.
+
+The laboratory added the qualification to the scene-image note.
+
+Ira looked at the two images side by side. They no longer seemed like two pieces of a single puzzle. They were separate records from different moments, each with its own missing information.
+
+The contact sheet could help explain the building's earlier appearance. The print could show a reflected hand. Neither could identify the person who killed Dev.
+
+Ritesh returned the contact sheet to its protective sleeve. He said the work was complete until another source appeared.
+
+Ira thanked him. She knew that a laboratory report which refused to overstate its result was harder to turn into a newspaper headline, but easier to rely on.
+
+The photograph had become a better record of what it could not prove.
+
+
 
 ---
 
