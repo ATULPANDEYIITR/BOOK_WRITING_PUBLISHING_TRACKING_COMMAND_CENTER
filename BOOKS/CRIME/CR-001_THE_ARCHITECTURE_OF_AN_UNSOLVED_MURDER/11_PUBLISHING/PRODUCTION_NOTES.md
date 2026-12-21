@@ -8,7 +8,7 @@ The 28-chapter narrative draft is assembled in separate chapter files. The front
 
 This repository commit does not assign an ISBN, publisher, imprint, release date, or retail price. These details must not be invented. The vector cover art is a front-cover concept, not a printer-approved full-wrap cover. The final spine and bleed dimensions depend on the actual page count, paper, binding, and printer template.
 
-The current narrative is 25,466 words across 28 chapters. It is a compact crime novel/novella-length manuscript, not the 150,000-word, 500-page target that appeared in the original generic tracker. The revised working target is 30,000 narrative words. Actual print pagination is obtained from the PDF build and may differ from the tracker estimate.
+The previous narrative was 25,496 words and 116 pages, which did not meet the author's explicit minimum. That proof is superseded. All 28 chapters are being rewritten and expanded. The hard release requirements are at least 150,000 narrative words and at least 500 interior pages. The working narrative target is 160,000 words. The build must reject any PDF under 500 pages or manuscript under 150,000 words.
 
 ## Editorial status
 
