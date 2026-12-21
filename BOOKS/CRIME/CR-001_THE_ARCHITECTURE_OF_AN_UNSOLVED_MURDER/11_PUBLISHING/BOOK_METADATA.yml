@@ -10,6 +10,8 @@ year: 2026
 planned_chapters: 28
 narrative_word_target: 30000
 narrative_word_count_at_commit: 25496
+current_print_pages: 116
+pdf_page_size: "5.5 x 8.5 inches"
 trim_size: "5.5 x 8.5 inches"
 body_font: "TeX Gyre Pagella"
 body_font_size: "10.5pt"
