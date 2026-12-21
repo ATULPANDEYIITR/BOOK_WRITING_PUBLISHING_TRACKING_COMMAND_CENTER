@@ -379,6 +379,41 @@ He handed over the file.
 The investigation now had a clear path for any future evidence, even though the present evidence did not reach a charge.
 
 
+Kavita asked the prosecutor whether the next review should begin with a theory or with the remaining records. The prosecutor said it should begin with the records. A theory could be tested only when the source material was clear enough to support or challenge it.
+
+They reviewed the outstanding items. The missing completion certificate might establish how the panel had been inspected. The engineering diary might show who had requested the drawing. The original plan might clarify whether the police had received a signed sheet or a reproduction. The visitor book could identify authorised after-hours access. Each record answered a different question.
+
+Kavita proposed a search plan with a defined end date. The district record room would be searched by the work-order number, the drawing reference, and the names of the contractor and engineering section. The municipal garage would be searched by vehicle allocation. The police station's old correspondence bundle would be checked for the original plan-submission receipt. If the searches produced no new material, the prosecutor would review whether another investigative step was justified.
+
+The prosecutor agreed, but asked that the search not become a general inquiry into every person who had worked at Kesar House. The investigators needed a reason to contact someone and a question that person could answer.
+
+Samar, who was still assisting with the handover, said that this restraint was necessary. The case had grown because every missing document invited another possibility. The team had to distinguish a realistic line of inquiry from a question that could never be answered.
+
+Kavita asked whether the public should be told that a new search had begun.
+
+The prosecutor said the police could confirm that the case remained under review. They should not announce speculative leads or imply that a missing record would necessarily identify a suspect.
+
+The press office prepared a short statement. It said that the supplementary file had been reviewed, that no charge had been authorised, and that a limited search for additional documentary material would continue. It did not name Bedi or describe the service passage as a proven route used during the death.
+
+The statement disappointed a reporter who had expected an arrest. He asked Samar whether the police were protecting a senior engineer. Samar replied that the decision not to charge was based on the evidence available, not on a person's former position. The reporter asked whether Bedi could still be responsible. Samar said that responsibility had not been established.
+
+After the interview, Kavita asked Samar whether the statement had been too cautious.
+
+He said it was more accurate than the alternatives. A public statement could affect a witness, a family, or a person who had not been charged. It should not create a conclusion the investigators had not reached.
+
+The new search plan was signed and placed in the file. Each request would be recorded. Each response would be attached. If a document was not found, the search method and date would be recorded rather than simply marking the item missing.
+
+Ira asked whether this was how a case should have been handled in 2008.
+
+Kavita said she could not judge the first officers without understanding the conditions they faced. She could say that the new record would make it easier for a later investigator to see exactly what had been searched.
+
+The prosecutor approved the plan.
+
+The investigation had a final set of documentary questions.
+
+It still had no complete account of the death.
+
+
 
 ---
 
