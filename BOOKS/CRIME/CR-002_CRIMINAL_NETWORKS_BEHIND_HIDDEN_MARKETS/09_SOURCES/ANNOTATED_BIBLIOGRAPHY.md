@@ -98,6 +98,15 @@ Examines regular migration pathways using national and local Migration Governanc
 **United Nations Office on Drugs and Crime. 2023.** *Toolkit on Gender and Human Rights Mainstreaming in the Work of UNODC*. Vienna: United Nations. https://sherloc.unodc.org/cld/uploads/pdf/Tools_and_Publications/Toolkit-gender-_and-human-rights-mainstreaming-ebook-EN.pdf.  
 Provides a framework for understanding structural and individual determinants of vulnerability to organised crime. Its analysis should be used without turning vulnerability indicators into assumptions about criminal propensity.
 
+**United Nations Office on Drugs and Crime. 2018a.** “Key Issues: Infiltration of Organized Crime in Business and Government.” Education for Justice, Organized Crime Module 4. https://www.unodc.org/e4j/en/organized-crime/module-4/key-issues/intro.html.  
+Explains how intimidation, extortion, and coercion can create demand for illicit services and affect legitimate business and government. Use as an educational resource and check national legal definitions separately.
+
+**United Nations Office on Drugs and Crime. 2018b.** “Extortion Racketeering.” Education for Justice, Organized Crime Module 4. https://www.unodc.org/e4j/en/organized-crime/module-4/key-issues/extortion-racketeering.html.  
+Discusses systematic extortion and protection rackets. The module notes that the prevalence of extortion racketeering is not precisely known; its case examples should not be treated as global estimates.
+
+**United Nations Office on Drugs and Crime. 2023.** *Global Study on Homicide 2023*. Vienna: United Nations. https://digitallibrary.un.org/record/4091903?ln=en.  
+Provides an international analysis of intentional homicide and differentiates crime-related, interpersonal, and socio-politically motivated homicide. Categories should not be conflated.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.

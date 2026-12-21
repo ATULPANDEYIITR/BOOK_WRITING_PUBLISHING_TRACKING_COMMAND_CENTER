@@ -182,9 +182,33 @@ For each source, record the publication date separately from the event date; jur
 **Official record:** https://sherloc.unodc.org/cld/uploads/pdf/Tools_and_Publications/Toolkit-gender-_and-human-rights-mainstreaming-ebook-EN.pdf  
 **Use and limitation:** Includes a framework for structural and individual determinants of vulnerability to organised crime. Use to distinguish structural exposure from individual culpability and avoid stereotypes.
 
+### S-030. United Nations Office on Drugs and Crime. 2018. “Key Issues: Infiltration of Organized Crime in Business and Government.” Education for Justice, Organized Crime Module 4.
+
+**Source type:** Official educational and legal-analysis resource  
+**Official record:** https://www.unodc.org/e4j/en/organized-crime/module-4/key-issues/intro.html  
+**Use and limitation:** Explains how coercion and extortion may be used to create demand for illicit protection or influence. Use it as a teaching resource and trace legal propositions to the relevant national law.
+
+### S-031. United Nations Office on Drugs and Crime. 2018. “Extortion Racketeering.” Education for Justice, Organized Crime Module 4.
+
+**Source type:** Official educational and legal-analysis resource  
+**Official record:** https://www.unodc.org/e4j/en/organized-crime/module-4/key-issues/extortion-racketeering.html  
+**Use and limitation:** Describes systematic extortion, coercive protection, and the possibility of private or official abuse of authority. The module notes that prevalence cannot be estimated precisely; use local evidence rather than extrapolating its examples.
+
+### S-032. United Nations Office on Drugs and Crime. 2023. *Global Study on Homicide 2023*. Vienna: United Nations.
+
+**Source type:** Official statistical and analytical report  
+**Official record:** https://digitallibrary.un.org/record/4091903?ln=en  
+**Use and limitation:** Examines intentional homicide patterns and distinguishes criminal-activity-related, interpersonal, and socio-politically motivated homicide. A homicide category does not by itself prove an organised-crime nexus in an individual case.
+
+### S-033. United Nations Office on Drugs and Crime. 2023. *Toolkit on Gender and Human Rights Mainstreaming in the Work of UNODC*. Vienna: United Nations.
+
+**Source type:** Official policy toolkit  
+**Official record:** https://sherloc.unodc.org/cld/uploads/pdf/Tools_and_Publications/Toolkit-gender-_and-human-rights-mainstreaming-ebook-EN.pdf  
+**Use and limitation:** Supports victim-centred, gender-responsive, and rights-compliant strategies, including protection for victims and witnesses. It is policy guidance and must be applied with jurisdiction-specific law.
+
 ## Chapter-level research map
 
-Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapter 7: ILO (2015; 2022; 2024), IOM (2024), UNODC (2018; 2021; 2023), with reference periods and estimation limits stated clearly. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
+Chapter 1: Andreas (2025), Granovetter (1985), North (1990), Polanyi (1944), the UNTOC text, UNODC structural-factor material, the UNODC strategy toolkit, and the Global Organized Crime Index. Chapter 2: ILO Recommendation No. 204, ILO's 2025 report on informality and statistical methods, and UNTOC Article 2. Chapter 3: Andreas (2025), UNODC (2021) strategy toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis, including its reliance on 2021 customs seizure data. Chapter 3: Andreas (2025), UNODC (2021) Strategy Toolkit, and OECD/EUIPO (2025) trade-in-fakes analysis. Chapter 4: Morselli (2005; 2009), UNODC's networked-structure teaching material (2018), UNODC Firearms Module 7 (2020), and the UNTOC text. Chapter 5: FATF (2018; 2019; 2026), OECD (2021; 2026), and U4 (2023), with particular care to distinguish deliberate enabling from lawful, unwitting, or coerced activity. Chapter 6: Gambetta (1993; 2009), Varese (2011), and Greene (2025) on trust, reputation, signalling, social capital, extra-legal governance, and the limits of informal order. Chapter 7: ILO (2015; 2022; 2024), IOM (2024), UNODC (2018; 2021; 2023), with reference periods and estimation limits stated clearly. Chapter 8: UNODC (2018a; 2018b; 2021; 2023) and Varese (2011), with a focus on extortion, coercive protection, victim impacts, homicide classifications, and rights safeguards. Chapters 5–9: UNTOC, the Oxford Handbook of Organized Crime, and the Global Organized Crime Index. Chapters 10–20: UNODC trafficking and homicide reports plus jurisdiction-specific official datasets. Chapters 21–27: country-level index methodology, public procurement and governance research, and documented case records. Chapters 28–34: treaty texts, policy evaluations, prevention research, and comparative institutional studies.
 
 ## Evidence and data priorities
 
