@@ -202,6 +202,71 @@ It still could not tell them what happened in the room.
 
 The case was not moving towards a courtroom. It was moving towards a better record of what had happened to the evidence. The distinction was unsatisfying, but it was the work that remained possible.
 
+The prosecutor asked the police to prepare a source matrix that showed not only the content of each new document but also how it had entered the case. Samar and Leela worked on the matrix together. They divided the material into physical records, witness statements, archival documents, and technical reports. Each entry included the original custodian, the date it was obtained, whether an original or copy was available, and what the item could reasonably establish.
+
+The matrix exposed several places where the new inquiry still relied on a copy. The 2008 scene sketch was a photocopy. The original negative was missing. The key register was a later duplicate. The engineering plan was an approved copy, not a field measurement. Farid's working section was an original family document. The River Register was an original recovered from the false base. Nandita's statement was a current account of an old event. Javed's notebook was an original private record. The sources had different strengths.
+
+The prosecutor asked why the distinction mattered.
+
+Leela said that a copy might faithfully reproduce a document, but the investigation still needed to know who created it and when. A photograph of a plan could be useful, but it did not establish that the plan had been used at the scene. A witness could accurately remember a conversation, but the statement was not a contemporaneous record. A physical measurement could show the current wall, but it could not date a former panel's last movement.
+
+The prosecutor said the report should make these distinctions clear.
+
+Samar prepared a table of what each source could support. The old plans established the history of the service recess. The measured survey established the current passage. The renovation records established that a timber panel had been installed. The completion certificate remained missing. The witness statements established that several people knew of the passage, but none could directly place a named person inside Room Seventeen at the time of death.
+
+The River Register established that Dev had been working on compensation discrepancies. The transfer forms showed that the material had moved to Engineering Records. The private letter from Farid described his belief that Bedi had been present at the building after the death. The letter did not witness the killing. The photograph showed a reflected hand and a ring-like feature. It did not identify the person.
+
+The prosecutor read the matrix and asked whether the new evidence was sufficient to establish motive.
+
+Samar said the records provided a possible context for the conflict. The missing register and the compensation discrepancies could explain why Dev and Bedi had argued. They did not establish that Bedi had caused the death.
+
+The prosecutor asked whether the police should interview Bedi again.
+
+Samar said the formal interview had already been requested. The supplementary statement could be added to the file, but the private conversation with Ira remained contested.
+
+The legal officer explained that a charge required more than a plausible narrative. The material had to be capable of supporting the elements of the offence and surviving challenge. The old case had not preserved enough physical evidence to reconstruct the event. The new documents improved the context but did not close the gap.
+
+Ramesh Malik was invited to a meeting where the prosecutor explained the review. He asked whether the police had found the person who had entered through the passage.
+
+The prosecutor said the passage created a possible route, but the inquiry had not established who used it.
+
+Ramesh asked whether Bedi was still a suspect.
+
+The officer said that the documents were being examined and that no public conclusion would be made before the review was complete.
+
+Ramesh said that his brother had been dead for eighteen years and that the city had spent that time calling the room locked.
+
+The prosecutor acknowledged that the original scene description had been incomplete. He said the new report would correct the record and preserve the new material.
+
+Ramesh asked whether the old closure note would remain.
+
+The officer said it would remain as part of the historical file, with a supplementary report explaining the later discoveries.
+
+Ramesh did not like the answer. He said the old note should not be allowed to stand as the final word.
+
+Samar explained that the note would no longer be the only account. The new report would sit beside it.
+
+The family left with a copy of the supplementary findings and the source matrix. Ramesh asked whether they could submit another statement if they found old correspondence. The prosecutor said they could.
+
+The investigation remained open, but the immediate review had reached a decision. The present evidence did not support a charge that could be expected to withstand trial. The prosecutor directed that the file be preserved and that any new material be assessed.
+
+Ira read the decision and felt two things at once: frustration that there would be no trial, and relief that the case would not be forced into a conclusion that the evidence did not support.
+
+Samar said that the file was stronger than it had been in 2008.
+
+"It is not complete," she said.
+
+"No."
+
+"Does that make it better?"
+
+"It makes it more honest."
+
+The prosecutor's letter did not solve Dev's death.
+
+It prevented the old description from remaining the only record.
+
+
 
 ---
 
