@@ -153,6 +153,33 @@ def write_manuscript() -> tuple[Path, int, list[tuple[str, int]]]:
     return output, narrative_words, chapter_metrics
 
 
+
+def verify_page_numbers(pdf_path: str, expected_pages: int) -> int:
+    pdftotext = shutil.which("pdftotext")
+    if not pdftotext:
+        raise RuntimeError("pdftotext is required to verify page numbers.")
+    extracted = subprocess.run(
+        [pdftotext, "-layout", pdf_path, "-"],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout
+    pages = extracted.split("\\f")
+    if pages and not pages[-1].strip():
+        pages.pop()
+    if len(pages) != expected_pages:
+        raise ValueError(
+            f"Page-number audit found {len(pages)} text pages; PDF metadata reports {expected_pages}."
+        )
+    for page_number, page in enumerate(pages, start=1):
+        visible_lines = [line.strip() for line in page.splitlines() if line.strip()]
+        if not visible_lines or visible_lines[-1] != str(page_number):
+            raise ValueError(
+                f"Page number missing or misplaced on PDF page {page_number}."
+            )
+    return len(pages)
+
+
 def run_build(manuscript: Path) -> tuple[int | None, str]:
     pandoc = shutil.which("pandoc")
     xelatex = shutil.which("xelatex")
@@ -181,7 +208,7 @@ def run_build(manuscript: Path) -> tuple[int | None, str]:
         "--pdf-engine=xelatex",
         f"--include-in-header={header}",
         f"--variable=geometry:{geometry}",
-        "--variable=fontsize:10.5pt",
+        "--variable=fontsize:10pt",
         "--variable=mainfont:TeX Gyre Pagella",
         "--variable=linestretch:1.12",
         "-o",
@@ -223,6 +250,7 @@ def main() -> None:
         raise ValueError(
             f"Print page gate failed: {pages} pages; requires at least {MIN_PRINT_PAGES}."
         )
+    verified_page_numbers = verify_page_numbers(pdf_path, pages)
 
     whole_book_words = word_count(manuscript.read_text(encoding="utf-8"))
     estimated_pages = math.ceil(whole_book_words / 250) + math.ceil(EXPECTED_CHAPTERS * 0.4) + 12
@@ -242,7 +270,8 @@ def main() -> None:
         f"- Chapters: **{len(chapter_metrics)} of {EXPECTED_CHAPTERS}**",
         f"- Print PDF pages: **{page_value}** (minimum required: {MIN_PRINT_PAGES})",
         f"- PDF: {pdf_path}",
-        "- Page numbers: centered footer; title and chapter-opening pages included.",
+        f"- Page numbers: centered footer; verified on all {verified_page_numbers:,} pages, including title and chapter-opening pages.",
+        "- Interior body type: TeX Gyre Pagella, 10 pt; line spacing 1.12.",
         "- Full-length release gates: each chapter at least 4,500 words; narrative at least 150,000 words; print PDF at least 500 pages.",
         "",
         "## Chapter word counts",
@@ -261,6 +290,7 @@ def main() -> None:
     (DIST / "BOOK_METRICS.md").write_text("\n".join(report), encoding="utf-8")
     print(f"Narrative words: {narrative_words:,}")
     print(f"Print pages: {page_value}")
+    print(f"Page numbers verified: {verified_page_numbers:,}/{pages:,}")
     print(f"PDF created: {pdf_path}")
     print(f"EPUB created: {DIST / 'BOOK.epub'}")
 
