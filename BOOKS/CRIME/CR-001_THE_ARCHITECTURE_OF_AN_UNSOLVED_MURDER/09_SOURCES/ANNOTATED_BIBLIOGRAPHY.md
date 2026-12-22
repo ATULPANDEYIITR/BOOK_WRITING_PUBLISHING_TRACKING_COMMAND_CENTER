@@ -73,4 +73,4 @@
 
 ## Research-use statement
 
-The story's Vardhigarh, Kesar House, River Register, characters, dates, and criminal events are fictional. No real unsolved murder has been used as the plot template. These references informed general background and the author's treatment of evidence limitations. Legal rules and operational procedures change and vary by jurisdiction. Readers should consult the current official law and qualified professionals for real cases.
+All places, people, records, and crimes in this novel are fictional. Sources inform general background only; this novel is neither true crime nor legal advice.
