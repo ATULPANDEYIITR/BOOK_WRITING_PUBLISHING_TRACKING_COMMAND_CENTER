@@ -6,7 +6,7 @@
 
 ## Chapter-level manuscript audit
 
-Word counts below are measured from each chapter file's `## Manuscript` section up to (but excluding) `## Chapter references`. They exclude chapter purpose, central question, chapter argument, references, and production notes.
+Word counts are extracted from each file's `## Manuscript` section up to (but excluding) `## Chapter references`. Chapter briefs, references, and production notes are excluded.
 
 | Chapter | Title | Main-text words | Draft status |
 |---:|---|---:|---|
@@ -51,35 +51,35 @@ Word counts below are measured from each chapter file's `## Manuscript` section 
 - Main-text words: **151,148**
 - Minimum main-text requirement: 150,000 words
 - Working main-text target: 165,000 words
-- Progress against minimum word requirement: 100.77%
-- Progress against working word target: 91.60%
+- Progress against minimum: 100.77%
+- Progress against working target: 91.60%
 - Margin above minimum: **1,148 words**
-- Remaining to working word target: **13,852 words**
+- Remaining to working target: **13,852 words**
 - Planned chapters: 34
 - Substantive first-draft chapters: 34
 - Independently reviewed chapters: 0
-- Chapters fully edited and proofread: 0
+- Fully edited and proofread chapters: 0
 - Minimum print-interior pages: 500
-- Verified print-interior pages: 0; final interior PDF not yet built
+- Verified print-interior pages: 0; final PDF not yet built
 
 ## Production status
 
 - Approved 34-chapter architecture: present
 - All 34 chapter files: substantive first drafts with chapter-specific reference sections
 - Front matter, preface, and introduction: working drafts; review pending
-- Glossary: expanded working draft; copy and terminology review pending
+- Glossary: working draft; copy and terminology review pending
 - Research-source register and annotated bibliography: populated through Chapter 34; final citation-by-citation reconciliation pending
-- Print specification: 5.5 × 8.5 inches; printer-specific requirements not yet confirmed
-- Index: plan only; final page references must be added after pagination
+- Trim size: 5.5 × 8.5 inches; final printer specifications not yet confirmed
+- Index: plan only; page references must be added after pagination
 - ISBN, publisher, imprint, and publication date: not assigned
 
 ## Editorial and release status
 
-The 34 chapters are first substantive drafts, not reviewed or publication-ready. The book still requires independent fact-checking, source reconciliation, legal and jurisdictional review, developmental editing, independent subject review, copy-editing, proofreading, rights and permissions review, index verification, and a physical printer proof. The 500-page requirement is open until the final interior PDF is rendered and its page count independently measured.
+The 34 chapters are first drafts, not reviewed or publication-ready. The book still requires independent fact-checking, source reconciliation, legal and jurisdictional review, developmental editing, subject review, copy-editing, proofreading, rights and permissions review, index verification, and a physical printer proof. The 500-page requirement remains open until the final PDF is rendered and its page count independently measured.
 
 ## Next steps
 
 1. Assemble the interior and verify its exact page count and visible folios.
-2. Complete independent fact-checking, citation reconciliation, legal review, developmental editing, and subject review.
-3. Copy-edit and proofread the full manuscript against the final PDF.
+2. Complete claim-level source checks, legal review, developmental editing, and independent subject review.
+3. Copy-edit and proofread the full manuscript against the final interior.
 4. Finalise the index, image permissions, ISBN, publisher/imprint, printer-specific cover, and physical proof.
