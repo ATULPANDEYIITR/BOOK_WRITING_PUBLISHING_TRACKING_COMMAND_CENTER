@@ -166,6 +166,78 @@ The central standard is to understand the market without treating every connecte
 
 The work does not end with a final chapter. Markets change, institutions learn, laws evolve, and communities experience new pressures. The task for future research and public policy is to identify those changes early, test interventions rigorously, and keep the reduction of harm and protection of rights at the centre of the response.
 
+### 34.13 Research questions that follow the market through its full life cycle
+
+Future research should examine markets as processes rather than isolated events. A commodity or service may pass through stages of recruitment, production, aggregation, finance, transport, distribution, consumption, and disposal. The legal status and social consequences may change at each stage. Research that observes only the point of seizure or prosecution may miss the earlier decisions that created the market and the later consequences for people and places.
+
+A life-cycle approach asks where value is added, who controls each stage, where information is lost, and where harm becomes visible. In a labour market, for example, the relevant chain may begin with recruitment and a promise of work, continue through travel and placement, and extend into the conditions of employment and the ability to leave. Research should examine the relationship between the recruiter, employer, contractor, household, public authority, and worker rather than treating the workplace as the only relevant setting. It should also examine whether a worker can recover wages or obtain another job after an intervention.
+
+A commodity study should likewise examine both source and destination. It should ask how the product is produced or extracted, how ownership and origin are documented, what incentives shape intermediaries, how the goods are moved and sold, and what happens to consumers and legitimate producers. The same analysis should include demand. A supply-only account may describe enforcement activity without explaining why the market continues to attract buyers or why substitutes emerge.
+
+Research should also consider the periods before and after a major intervention. A network may appear stable before an operation, change rapidly during enforcement, and reorganise later. A one-time observation may incorrectly identify a temporary disruption as a permanent outcome. Repeated measurement, qualitative follow-up, and the comparison of connected locations can show whether market relationships have changed or merely become less visible.
+
+Life-cycle research should not become an operational guide. The purpose is to understand institutions, incentives, harms, and policy choices at an analytical level. Published findings should avoid details that would enable offending, expose witnesses, or reveal sensitive investigative capabilities. A high-quality study explains the system without teaching readers how to defeat oversight.
+
+### 34.14 Research priorities by market and by institution
+
+The research agenda should be specific enough to guide a study. For drug markets, priorities include the relationship between supply-side disruption and public-health outcomes, changes in access to essential medicines, the role of treatment and harm reduction, and the distribution of harm across age and income groups. Research should distinguish patterns of use from trafficking, and seizures from total supply. It should examine whether policy improves health and safety or merely increases contact with criminal justice institutions.
+
+For trafficking and forced labour, priorities include the quality of victim identification, access to wage recovery, the relationship between recruitment practices and employer control, the availability of safe alternatives, and the long-term outcomes of assistance. Studies should examine adults, children, women, men, and people whose experiences are not well represented in official data. Research should also test whether services remain accessible when a person does not participate in a prosecution.
+
+For counterfeit goods and unsafe products, research should examine consumer knowledge, product testing, harm to legitimate businesses, online distribution, and the effectiveness of market surveillance. Trade estimates should identify the reference period and assumptions. Seizures should be considered alongside inspection effort, product quality, consumer reports, and the availability of legitimate alternatives.
+
+For environmental and wildlife crime, research should connect ecological indicators with market incentives, local livelihoods, legal resource rights, and institutional governance. Remote sensing should be combined with field verification and legal analysis. Studies should examine who bears the cost of conservation rules, how commercial organisers benefit, and whether lawful livelihoods are supported. Communities living near protected areas should not be treated as presumptive offenders.
+
+For cultural property, the priority is to improve provenance records, lawful market transparency, due diligence, and access to restitution procedures. Research should distinguish theft, illicit excavation, lawful trade, disputed ownership, and ethical claims. The absence of a complete provenance record may raise questions, but it does not by itself establish a criminal offence. Comparative research can examine how museums, auction markets, source communities, and public agencies resolve competing interests.
+
+For illicit arms markets and security-related harms, research should remain focused on regulatory systems, tracing quality, diversion prevention, civilian protection, and the relationship between illicit supply and violence. Transfers, seizures, lawful possession, and homicide outcomes are different data categories. Evidence should be presented in ways that support prevention and accountability without disclosing operational details that could facilitate harm.
+
+For cyber-enabled markets, priorities include the effect of automation on fraud, the governance of platforms and digital services, the use of AI in both offending and defence, and the reliability of digital attribution. Studies should examine the human cost of digital fraud, including forced criminality, identity misuse, financial loss, and privacy violations. The ability to detect a technical event should not be confused with the ability to prove who was responsible.
+
+For logistics and global value chains, research should examine the quality of trade documentation, due diligence, labour conditions, environmental traceability, border coordination, and the costs imposed by enforcement on legitimate businesses. Small firms and workers should be included in evaluation. A programme that improves detection while making lawful trade inaccessible may require redesign.
+
+Institutional research should cut across these markets. It should examine how budgets, staffing, incentives, procurement, information-sharing, oversight, and political accountability shape outcomes. A specialist unit can improve expertise but may become isolated from services and local authorities. A national strategy can set priorities but may fail without local funding. A digital platform can improve coordination but may produce privacy and access risks. These are empirical questions that require evaluation rather than assumptions.
+
+### 34.15 Comparing policy systems without ranking societies
+
+Comparative research should explain institutional and social differences without converting them into a judgement about entire populations. A country may have high reporting rates because services are accessible, while another may have low recorded activity because the data system is limited. A higher index score may reflect a stronger assessment of criminality, but it does not mean that every institution or community within that country experiences the same conditions. A lower score does not guarantee safety.
+
+Comparison is strongest when the researcher identifies a shared mechanism and asks how context changes its effect. For example, the same labour recruitment arrangement may produce different outcomes depending on contract enforcement, access to legal aid, language support, worker organisation, and the ability to change employers. A similar digital platform may be governed differently depending on national law, regulatory capacity, and available remedies. These comparisons are more useful than assigning a single label to a country.
+
+The unit of comparison should match the question. If the aim is to compare national legal frameworks, the study should examine statutes, regulations, ratification status, and implementation. If the aim is to compare local service access, district or city-level information may be more relevant. If the aim is to compare market outcomes, the data should use consistent definitions and periods. A national average cannot answer a neighbourhood question.
+
+Researchers should be explicit about what cannot be compared. Differences in law, data collection, language, geography, and institutional reporting may make direct numerical comparison misleading. A qualitative comparison may be more defensible. Where a score or ranking is used, the methodology should be explained and its limitations retained in the text rather than relegated to a footnote.
+
+The purpose of comparison is learning, not shame or prestige. A jurisdiction may have a useful practice in one area while experiencing severe weaknesses elsewhere. Another may have limited resources but strong local cooperation. Policy transfer should examine the conditions that made an intervention work and whether those conditions can be recreated. A model should not be transplanted on the assumption that its label guarantees its effect.
+
+### 34.16 A standard for research integrity and public communication
+
+Research quality depends on the integrity of the entire process. The research question, sources, inclusion criteria, analysis, limitations, and funding should be documented. Conflicts of interest should be disclosed. Where a study relies on confidential data, the report should explain the restrictions and provide enough methodological detail for readers to assess the conclusions.
+
+Publication should distinguish clearly among allegations, investigative hypotheses, administrative findings, charges, convictions, and final judicial decisions. It should also distinguish an individual's association with a place or organisation from proof of involvement in a criminal offence. A report that uses labels carelessly may damage reputations, endanger people, and undermine public trust in research.
+
+Quantitative claims should state units, periods, denominators, and methods. Percentages should identify the population to which they refer. Financial estimates should state whether they concern revenue, profit, value added, loss, or wider social cost. A model should make its assumptions visible. If a result is based on expert assessment, that should be disclosed. If the source is a partial administrative record, the text should say so.
+
+Qualitative research should protect the identity and safety of participants. Quotations should not reveal people through unique combinations of location, occupation, family relationship, or event. Translating and editing an account should preserve its meaning. Researchers should not use a participant's story as a dramatic device without explaining its relevance and respecting the person's wishes. Where consent is limited, publication should be limited accordingly.
+
+Researchers should also communicate uncertainty in plain language. The reader should know what the study can support, what remains unknown, and which conclusions require further evidence. A study can be valuable even when it cannot estimate prevalence. It may reveal a mechanism, identify a policy failure, document an overlooked group, or show why a widely used measure is unsuitable. The value of research should be judged by the quality of the knowledge it produces, not by the size of its headline number.
+
+### 34.17 From a research agenda to a programme of learning
+
+The research agenda proposed in this book should be treated as a continuing programme rather than a closed list. Its priorities can be organised into a repeating cycle.
+
+The first stage is to identify a clearly bounded problem and the people affected. This requires consultation with relevant institutions and communities, but it should not assume that every actor shares the same view. The researcher should distinguish the legal problem, the social harm, and the evidence gap.
+
+The second stage is to select a method that can answer the question safely. Some questions require documentary and legal analysis. Others require surveys, interviews, fieldwork, network analysis, economic methods, or longitudinal evaluation. Mixed methods may be appropriate where the mechanisms and outcomes are interdependent. The research team should explain why a chosen method is suitable and what it cannot establish.
+
+The third stage is to collect and analyse evidence while monitoring risk and quality. Data quality, missingness, changes in definitions, and the possibility of selection bias should be assessed during the study, not only after the analysis is complete. Ethical decisions should be revisited when the setting changes or new risks emerge.
+
+The fourth stage is to publish findings in a way that allows scrutiny without exposing participants or enabling harmful conduct. Researchers should identify the difference between observation and inference, state limitations, and avoid unsubstantiated allegations. Where evidence cannot be shared, the reason should be explained.
+
+The fifth stage is to connect knowledge to action and evaluate the response. Public agencies and businesses should state how they use the findings, what changes they make, and how they measure results. Researchers should remain open to contradictory evidence and revise conclusions when necessary. Policy learning is not complete when a report is released; it is complete only when institutions can explain what they learned and whether people's lives improved.
+
+This cycle should be repeated as markets change. It supports a more realistic view of knowledge: research does not produce a permanent map of hidden markets. It produces evidence that is bounded by time, method, and context, and that must be updated as the world changes.
+
 ## Chapter references
 
 Global Initiative Against Transnational Organized Crime. 2025. *Global Organized Crime Index 2025: Methodology*. Geneva: GI-TOC. https://ocindex.net/assets/downloads/english/ocindex_methodology.pdf.
