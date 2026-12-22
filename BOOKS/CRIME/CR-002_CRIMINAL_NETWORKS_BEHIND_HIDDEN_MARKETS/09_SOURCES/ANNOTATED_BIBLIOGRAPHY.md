@@ -3,7 +3,7 @@
 **Book ID:** CR-002  
 **Author:** Atul Pandey  
 **Citation style:** Chicago author-date for scholarship; formal citations for legal instruments  
-**Status:** Initial bibliography; chapter-specific additions and a final citation audit remain required.
+**Status:** Working bibliography with chapter-specific additions through Chapter 34; final citation-by-citation audit remains required.
 
 ## Academic foundations
 
