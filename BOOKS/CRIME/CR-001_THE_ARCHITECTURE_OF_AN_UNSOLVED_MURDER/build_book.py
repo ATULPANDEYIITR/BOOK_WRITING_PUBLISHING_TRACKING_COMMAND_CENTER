@@ -164,7 +164,7 @@ def verify_page_numbers(pdf_path: str, expected_pages: int) -> int:
         capture_output=True,
         text=True,
     ).stdout
-    pages = extracted.split("\\f")
+    pages = extracted.split("\f")
     if pages and not pages[-1].strip():
         pages.pop()
     if len(pages) != expected_pages:
