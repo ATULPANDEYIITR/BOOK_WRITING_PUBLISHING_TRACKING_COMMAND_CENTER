@@ -4,8 +4,9 @@
 **Author:** Atul Pandey
 
 ## Manuscript and editorial
-- [ ] Main-text word count is at least 150,000.
-- [ ] All 34 chapters contain substantive, reviewed text.
+- [x] Main-text word count is at least 150,000 (151,148 measured on 22 December 2026).
+- [x] All 34 chapters contain substantive first-draft text.
+- [ ] All 34 chapters have passed independent review.
 - [ ] Preface, introduction, and contents match the manuscript.
 - [ ] Material claims have verified citations.
 - [ ] Allegations, charges, convictions, appeals, and unresolved matters are distinguished.
