@@ -42,6 +42,14 @@ jobs:
           test -s BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.epub
           test -s BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK_METRICS.md
 
+      - name: Regenerate command-center dashboard data
+        run: |
+          python AUTOMATION/dashboard/build_dashboard_data.py
+          python AUTOMATION/generate_dashboard.py
+          cp BOOK_TRACKER/BOOK_MASTER_TRACKER.csv dashboard/data/BOOK_MASTER_TRACKER.csv
+          test -s dashboard/data/dashboard-data.json
+          test -s BOOK_TRACKER/COMMAND_CENTER_DASHBOARD.md
+
       - name: Add measured build report to job summary
         run: |
           cat BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK_METRICS.md >> "$GITHUB_STEP_SUMMARY"
@@ -64,11 +72,18 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "+refs/heads/${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}"
+          git rebase "origin/${GITHUB_REF_NAME}"
           git add -f \
             BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.pdf \
             BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.epub \
             BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK_METRICS.md \
-            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/MANUSCRIPT.md
+            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/MANUSCRIPT.md \
+            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/cover.png
+          git add \
+            dashboard/data/dashboard-data.json \
+            dashboard/data/BOOK_MASTER_TRACKER.csv \
+            BOOK_TRACKER/COMMAND_CENTER_DASHBOARD.md
           if git diff --cached --quiet; then
             echo "Generated print outputs are unchanged."
           else
