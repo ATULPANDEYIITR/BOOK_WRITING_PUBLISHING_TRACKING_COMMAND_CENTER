@@ -384,6 +384,21 @@ Discusses protection from threats and secondary victimisation, assistance, and c
 **World Bank. 2025.** *Social Protection Response for Fragility, Conflict, and Violence: Social Protection to Build Stability and Resilience*. Washington, DC: World Bank. https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099951012222536979.  
 Examines social protection as a contributor to stability and resilience in fragile and conflict-affected settings. It is not a direct evaluation of organised-crime prevention.
 
+
+## Evaluation and technology
+
+**Europol. 2026.** *The Evolving Threat Landscape: How Encryption, Proxies and AI Are Expanding Cybercrime*. Internet Organised Crime Threat Assessment 2026. Luxembourg: Publications Office of the European Union. https://www.europol.europa.eu/publication-events/main-reports/iocta-2026-evolving-threat-landscape.  
+Analyses cybercrime trends affecting the European Union over the preceding year, including online fraud, cyber-attacks, online child sexual exploitation, encryption, proxies, and AI. It is a regional threat assessment, not a global prevalence study.
+
+**European Union. 2022.** *Regulation (EU) 2022/2065 of the European Parliament and of the Council of 19 October 2022 on a Single Market for Digital Services (Digital Services Act)*. Official Journal of the European Union L 277. https://eur-lex.europa.eu/eli/reg/2022/2065/oj.  
+Establishes a framework of obligations for intermediary services and online platforms in the European Union. Its duties apply within the scope and conditions of the Regulation and should not be generalised to all jurisdictions.
+
+**Financial Action Task Force. 2021.** *Opportunities and Challenges of New Technologies for AML/CFT*. Paris: FATF. https://www.fatf-gafi.org/en/publications/Digitaltransformation/Opportunities-challenges-new-technologies-aml-cft.html.  
+Examines the use of new technology in AML/CFT systems and associated operational and governance risks. Read alongside current FATF standards and domestic privacy and financial regulation.
+
+**Organisation for Economic Co-operation and Development. 2021.** *Applying Evaluation Criteria Thoughtfully*. Paris: OECD Publishing. https://doi.org/10.1787/543e84ed-en.  
+Explains relevance, coherence, effectiveness, efficiency, impact, and sustainability as complementary lenses for evaluating policies and programmes. The criteria should be interpreted in context rather than applied mechanically.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
