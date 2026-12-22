@@ -144,6 +144,34 @@ Justice systems should pursue accountability against those who organise and prof
 
 The next chapter asks how institutions can determine whether these responses and other interventions actually work. It moves from the design of safeguards to the evaluation of policy outcomes, including unintended effects, distribution, sustainability, and the difference between reported activity and durable reduction of harm.
 
+### 30.12 Complaints, compensation, and remedies
+
+Assistance is incomplete when people cannot obtain a remedy for the harm they experienced. Remedies may include unpaid wages, compensation, restitution, replacement documents, correction of official records, protection from retaliation, access to healthcare, or review of an unlawful decision. The appropriate mechanism depends on the harm, the legal framework, and the person’s circumstances.
+
+A person may need more than one remedy at the same time. A labour claim may address unpaid wages but not provide safe accommodation. A criminal case may hold an offender accountable but not provide compensation quickly. A civil claim may be available in law but inaccessible because the person cannot afford legal representation or travel. Victim-centred systems should explain the available routes and help people navigate them without requiring every issue to be resolved through one criminal proceeding.
+
+Complaints mechanisms need clear information about eligibility, evidence, deadlines, confidentiality, review, and appeal. They should be accessible in relevant languages and formats. People with disabilities may require adjustments. Children need age-appropriate support. Migrants may need assurance that reporting an employer or recruiter will not automatically expose them to unrelated penalties, subject to the applicable law and safeguards.
+
+Compensation schemes should communicate what they can and cannot provide. A decision should be reasoned, timely, and open to review. Where the person cannot meet a formal evidentiary requirement because the relevant records were controlled by an exploiter, the system should consider what alternative evidence is legally acceptable. The burden of proof and entitlement must remain consistent with law, but procedure should not make remedy impossible in practice.
+
+### 30.13 Long-term reintegration and the risk of repeat exploitation
+
+Reintegration is not a single event or a return to a previous address. A person may need stable housing, income, education, healthcare, family support, legal status, and protection from the people who controlled them. Their needs may change over time. A short programme may provide immediate safety but end before a person can secure work or rebuild social relationships.
+
+Support should be based on an individual plan. It should identify the person's goals, practical constraints, and the services available. Employment assistance should consider skills, childcare, transport, language, disability, and the risk of returning to an unsafe employer. Financial assistance should not create new debt or dependency. Family contact should be considered carefully where relatives may have contributed to coercion or remain exposed to threats.
+
+A person who leaves one exploitative setting may face renewed recruitment if the underlying pressures remain. Monitoring can help identify barriers, but it should not become intrusive control over the person's life. Services should respect privacy and choice while offering a way to re-enter support if circumstances change.
+
+Reintegration outcomes should not be measured only by whether a person has returned home or found a job immediately. Relevant outcomes include sustained safety, access to services, freedom to change employment, wage recovery, education continuity, family well-being, and absence of repeat exploitation. These measures require follow-up and the person's own assessment of whether the support was useful.
+
+### 30.14 Safeguarding staff and service organisations
+
+Service providers can themselves face threats, burnout, data breaches, and pressure from powerful actors. A system that depends on a small number of workers without adequate supervision or protection may become fragile. Organisations need staff training, safe referral arrangements, secure information systems, access to legal advice, and clear procedures for handling threats.
+
+Frontline staff should understand their role and limits. They should not promise protection that the organisation cannot deliver or conduct investigations beyond their mandate. They should know how to refer urgent safety concerns and how to record decisions. Supervision and staff well-being are part of service quality because exhausted or unsupported workers may make errors or become vulnerable to pressure.
+
+Independent oversight should examine complaints against service providers as well as public agencies. Confidentiality must be maintained, but a victim-centred approach does not remove the need for accountability. A person receiving assistance should be able to raise concerns without fear of losing shelter, healthcare, or legal support.
+
 ## Chapter references
 
 Office of the United Nations High Commissioner for Human Rights. 2021. *Report of the Special Rapporteur on Trafficking in Persons, Especially Women and Children: Implementation of the Non-Punishment Principle*. A/HRC/47/34. Geneva: United Nations. https://digitallibrary.un.org/record/3928739.
