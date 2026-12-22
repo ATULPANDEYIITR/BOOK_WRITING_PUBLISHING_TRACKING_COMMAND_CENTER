@@ -268,6 +268,30 @@ Provides global migration data and thematic analysis. Its estimate of approximat
 **NITI Aayog. 2026.** *States’ Framework: Advancing International Mobility for Skilled Workers*. NITI Working Paper Series, Working Paper No. P-12049/2/2026/SDE. May 2026. https://www.niti.gov.in/sites/default/files/2026-05/States-Framework-on-International-Mobility.pdf.  
 Examines state-led skills development, international mobility partnerships, preparation, post-placement monitoring, and returnee reintegration. The paper states that its views are those of its authors and should not be attributed to NITI Aayog or the Government of India.
 
+
+## Gender, labour, and unequal exposure
+
+**Government of India. 2026a.** *Economic Survey 2025–26*, Chapter 12: “Employment and Skill Development: Getting Skilling Right.” Ministry of Finance, Department of Economic Affairs. https://indiabudget.gov.in/economicsurvey/doc/eschapter/echap12.pdf.  
+Provides official labour-market context, including the female labour-force participation rate under the usual-status measure and discussion of structural barriers such as mobility, accommodation, and care responsibilities. Its labour indicators do not measure exploitation or criminal-market participation.
+
+**Government of India. 2026b.** “Government Attaches Highest Importance to the Matter of Preventing and Countering Crimes against Women and Children Including Crimes of Human Trafficking.” Press Information Bureau, Ministry of Women and Child Development, 6 February 2026. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224440.  
+Summarises the relevance of Bharatiya Nyaya Sanhita sections 143, 144, and 111 and the role of State Governments in investigation and prosecution. It is an official summary, not a substitute for the enacted statutory text or judicial interpretation.
+
+**International Labour Organization. 2025.** *Women and the Economy: 30 Years after the Beijing Declaration*. ILO Brief. Geneva: ILO. https://www.ilo.org/sites/default/files/2025-04/IWD_STATISTICS_GEDI_EN.pdf.  
+Presents labour-market indicators for 2024, including employment, paid and unpaid work, informality, managerial representation, and workplace sexual violence and harassment. The indicators describe wider labour-market inequalities and are not direct estimates of trafficking or criminal-market participation.
+
+**National Crime Records Bureau. 2025.** *Crime in India 2023: Snapshots (States/UTs)*. Ministry of Home Affairs, Government of India. https://www.ncrb.gov.in/uploads/files/9ACII2023Snapshots-StateandUTs2.pdf.  
+Provides national administrative statistics, including registered human-trafficking cases and recorded victims in 2023. Registration and detection data do not estimate all unreported trafficking.
+
+**United Nations Office on Drugs and Crime. 2019.** “Gender and Organized Crime.” Education for Justice, Organized Crime Module 15. Published April 2019. https://www.unodc.org/e4j/ar/organized-crime/module-15/key-issues/gender-and-organized-crime.html.  
+Explains gendered participation, authority, recruitment, masculinity, and intersectionality in organised crime. It synthesises selected research and should not be treated as a universal profile of participants.
+
+**United Nations Office on Drugs and Crime. 2019.** “Why Do We Know So Little about Gender in Organized Crime?” Education for Justice, Organized Crime Module 15. https://www.unodc.org/e4j/en/organized-crime/module-15/key-issues/why-do-we-know-so-little-about-gender-in-organized-crime.html.  
+Discusses the limited empirical evidence on gender and organised crime and the way enforcement priorities and research access can shape what is known.
+
+**United Nations Office on Drugs and Crime. 2024.** *Global Report on Trafficking in Persons 2024*. Vienna: United Nations. https://www.unodc.org/unodc/data-and-analysis/glotip.html.  
+Reports detected victims and trafficking patterns, including sex- and age-disaggregated profiles. Detections are not a measure of total prevalence and depend on national reporting and identification practices.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
