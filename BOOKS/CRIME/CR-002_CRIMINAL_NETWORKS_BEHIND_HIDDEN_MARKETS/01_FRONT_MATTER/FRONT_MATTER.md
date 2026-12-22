@@ -26,7 +26,7 @@ References to laws, institutions, publications, cases, and research findings are
 **ISBN:** Not yet assigned.  
 **Publisher / imprint:** Not yet selected.  
 **Edition:** First edition.  
-**Manuscript date:** 21 December 2026.
+**Manuscript date:** 22 December 2026.
 
 ## Disclaimer
 
