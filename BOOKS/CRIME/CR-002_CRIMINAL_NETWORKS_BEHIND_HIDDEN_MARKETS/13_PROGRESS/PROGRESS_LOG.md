@@ -40,18 +40,20 @@ Word counts below are measured from the main-text manuscript section in each cha
 | 28 | International Legal Cooperation | 2,765 | First substantive draft |
 | 29 | Disruption, Prevention, and Market Resilience | 2,489 | First substantive draft |
 | 30 | Victim-Centred Responses and Safeguards | 3,039 | First substantive draft |
-| **Total** | **Chapters 1–30** | **133,387** | **30 first drafts** |
+| 31 | Evaluating Policy Outcomes | 3,184 | First substantive draft |
+| 32 | Technology and the Changing Market Environment | 2,664 | First substantive draft |
+| **Total** | **Chapters 1–32** | **139,235** | **32 first drafts** |
 
 ## Current verified metrics
 
-- Main-text words: **133,387**
+- Main-text words: **139,235**
 - Minimum main-text requirement: 150,000 words
 - Working main-text target: 165,000 words
-- Progress against minimum word requirement: 88.92%
-- Progress against working word target: 80.84%
-- Remaining words to the minimum: **16,613**
+- Progress against minimum word requirement: 92.82%
+- Progress against working word target: 84.38%
+- Remaining words to the minimum: **10,765**
 - Planned chapters: 34
-- Substantive first-draft chapters: 30
+- Substantive first-draft chapters: 32
 - Chapters fully reviewed and completed: 0
 - Minimum print-interior pages: 500
 - Measured print-interior pages: 0; complete print interior not built
@@ -65,11 +67,11 @@ Word counts below are measured from the main-text manuscript section in each cha
 
 ## Editorial and production status
 
-The 30 chapter files are substantive first drafts, not reviewed chapters. No chapter should be labelled publication-ready until fact-checking, source reconciliation, developmental editing, subject review, copy-editing, and proofing are complete. The 500-page requirement must be measured from the final rendered interior PDF; it is not estimated from word count.
+The 32 chapter files are substantive first drafts, not reviewed chapters. No chapter should be labelled publication-ready until fact-checking, source reconciliation, developmental editing, subject review, copy-editing, and proofing are complete. The 500-page requirement must be measured from the final rendered interior PDF; it is not estimated from word count.
 
 ## Next steps
 
-1. Draft Chapter 31, **Evaluating Policy Outcomes**, against the approved contents.
-2. Continue chapter-specific research and add verified references to the source register and bibliography.
-3. Reconcile the full manuscript, conduct independent review, and correct any factual or legal changes before typesetting.
+1. Draft Chapter 33, **Methods for Studying Hidden Economies**, against the approved contents.
+2. Complete Chapter 34, **Synthesis and Research Agenda**, and reconcile the final manuscript.
+3. Conduct full-manuscript fact-checking, citation reconciliation, subject review, developmental editing, copy-editing, and proofing.
 4. Build and measure the print interior only after all chapters and back matter have passed review.
