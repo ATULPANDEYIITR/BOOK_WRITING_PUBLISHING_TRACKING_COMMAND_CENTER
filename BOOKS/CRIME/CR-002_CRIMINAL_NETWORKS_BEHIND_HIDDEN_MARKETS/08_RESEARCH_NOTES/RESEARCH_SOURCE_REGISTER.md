@@ -820,3 +820,30 @@ Chapter 29: UNODC *Handbook on the Crime Prevention Guidelines: Making Them Work
 ### Chapter 30 research map
 
 Chapter 30: UN General Assembly A/RES/80/9 (2025 Political Declaration on Trafficking in Persons); UNTOC Articles 24–25 and the Trafficking in Persons Protocol Article 6; UNODC working-group document CTOC/COP/WG.4/2025/2 on victim assistance and protection; OHCHR Special Rapporteur report A/HRC/47/34 on non-punishment; and applicable domestic victim-support, child-protection, labour, and privacy law. Assistance, safety, privacy, and remedies should not be made conditional solely on a person's usefulness as a witness; verify the exact domestic legal entitlement before asserting it.
+
+
+### S-143. Organisation for Economic Co-operation and Development. 2021. *Applying Evaluation Criteria Thoughtfully*. Paris: OECD Publishing.
+
+**Source type:** Official evaluation standards guidance  
+**Official record:** https://doi.org/10.1787/543e84ed-en  
+**Use and limitation:** Explains the six complementary criteria of relevance, coherence, effectiveness, efficiency, impact, and sustainability, and the principles for contextual use. The criteria are not a standalone evaluation design or mechanical checklist.
+
+### S-144. Europol. 2026. *The Evolving Threat Landscape: How Encryption, Proxies and AI Are Expanding Cybercrime*. Internet Organised Crime Threat Assessment 2026. Luxembourg: Publications Office of the European Union. Published 28 April 2026.
+
+**Source type:** Official European cybercrime threat assessment  
+**Official record:** https://www.europol.europa.eu/publication-events/main-reports/iocta-2026-evolving-threat-landscape  
+**Use and limitation:** Analyses cybercrime trends affecting the European Union over the preceding year, including online fraud, cyber-attacks, online child sexual exploitation, encryption, proxies, and AI. It is a threat assessment, not a global prevalence study.
+
+### S-145. Financial Action Task Force. 2021. *Opportunities and Challenges of New Technologies for AML/CFT*. Paris: FATF.
+
+**Source type:** International financial policy and technology guidance  
+**Official record:** https://www.fatf-gafi.org/en/publications/Digitaltransformation/Opportunities-challenges-new-technologies-aml-cft.html  
+**Use and limitation:** Examines opportunities and risks associated with new technologies in anti-money-laundering and counter-terrorist-financing systems. Its guidance should be interpreted alongside current FATF standards and applicable domestic privacy and financial laws.
+
+### Chapter 31 research map
+
+Chapter 31: OECD *Applying Evaluation Criteria Thoughtfully* (six criteria and principles for contextual use); UNODC *Handbook on the Crime Prevention Guidelines: Making Them Work*; and chapter-specific baseline, outcome, and impact measures. Distinguish outputs, outcomes, and impacts; assess counterfactuals, displacement, distribution, unintended effects, resource use, sustainability, and data quality. Do not attribute observed change to a programme without an appropriate evaluation design.
+
+### Chapter 32 research map
+
+Chapter 32: Europol *Internet Organised Crime Threat Assessment 2026*; FATF *Opportunities and Challenges of New Technologies for AML/CFT*; EU Digital Services Act (Regulation 2022/2065); UNTOC; and applicable domestic cybercrime, evidence, privacy, data-protection, financial, and platform regulation. Treat threat assessments as regional and time-bounded; distinguish digital risk indicators from proof of crime and automated scores from legal findings.
