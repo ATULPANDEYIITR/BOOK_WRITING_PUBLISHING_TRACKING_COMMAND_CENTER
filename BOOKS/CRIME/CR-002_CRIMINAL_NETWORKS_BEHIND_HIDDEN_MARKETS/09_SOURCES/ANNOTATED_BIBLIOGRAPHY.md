@@ -363,6 +363,27 @@ Calls for coordinated, victim-centred action on trafficking into forced labour a
 
 **United Nations Office on Drugs and Crime. 2025.** “Report on Regional and Subregional Cooperation to Address and Counter the World Drug Problem in South Asia.” UNODC/HONLAP/46/2. Vienna: United Nations. https://documents.un.org/doc/undoc/gen/v25/059/94/pdf/v2505994.pdf.  
 Summarises regional concerns and cooperation priorities involving drugs and related cross-border offences. The report is a regional policy document and not a comprehensive survey of illicit activity.
+
+## Prevention, victim safeguards, and international cooperation
+
+**Office of the United Nations High Commissioner for Human Rights. 2021.** *Report of the Special Rapporteur on Trafficking in Persons, Especially Women and Children: Implementation of the Non-Punishment Principle*. A/HRC/47/34. Geneva: United Nations. https://digitallibrary.un.org/record/3928739.  
+Examines inconsistent implementation of non-punishment safeguards for people compelled to engage in unlawful acts as a consequence of trafficking. Domestic legal application must be checked separately.
+
+**United Nations General Assembly. 2025.** *2025 Political Declaration on the Implementation of the United Nations Global Plan of Action to Combat Trafficking in Persons*. Resolution A/RES/80/9, adopted 24 November 2025. New York: United Nations. https://digitallibrary.un.org/record/4094711.  
+Reaffirms survivor participation, age- and gender-sensitive assistance, privacy and safety, access to protection that is not conditional on participation in criminal proceedings, and non-punishment/non-prosecution subject to national law. It is a political declaration rather than a directly enforceable domestic statute.
+
+**United Nations Office on Drugs and Crime. 2010.** *Handbook on the Crime Prevention Guidelines: Making Them Work*. Vienna: United Nations. https://www.unodc.org/pdf/criminal_justice/Handbook_on_Crime_Prevention_Guidelines_-_Making_them_work.pdf.  
+Explains crime-prevention strategies and the distinction between monitoring activities and evaluating outputs, outcomes, and impacts. Adapt its guidance to the local market and relevant rights framework.
+
+**United Nations Office on Drugs and Crime. 2018.** “Mutual Legal Assistance.” Education for Justice, Organized Crime Module 11. https://www.unodc.org/e4j/en/organized-crime/module-11/key-issues/mutual-legal-assistance.html.  
+Provides an accessible explanation of mutual legal assistance under the Organized Crime Convention. Current domestic procedures and treaty obligations should be checked for each state.
+
+**United Nations Office on Drugs and Crime. 2025.** *Provision of Victim Assistance and Protection in the Context of Trafficking in Persons*. CTOC/COP/WG.4/2025/2. Vienna: United Nations. https://documents.un.org/api/symbol/access?l=en&s=CTOC%2FCOP%2FWG.4%2F2025%2F2&t=pdf.  
+Discusses protection from threats and secondary victimisation, assistance, and cross-border cooperation under relevant treaty provisions. Read with the Convention, Protocol, and domestic law.
+
+**World Bank. 2025.** *Social Protection Response for Fragility, Conflict, and Violence: Social Protection to Build Stability and Resilience*. Washington, DC: World Bank. https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099951012222536979.  
+Examines social protection as a contributor to stability and resilience in fragile and conflict-affected settings. It is not a direct evaluation of organised-crime prevention.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
