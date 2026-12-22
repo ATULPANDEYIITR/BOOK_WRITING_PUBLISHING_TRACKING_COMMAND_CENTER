@@ -7,11 +7,12 @@ on:
       - cr001-full-length-rewrite
     paths:
       - "BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/**"
+      - "!BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/**"
       - ".github/workflows/build-book-cr001.yml"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-print-package:
@@ -37,6 +38,10 @@ jobs:
           test -s BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.epub
           test -s BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK_METRICS.md
 
+      - name: Add measured build report to job summary
+        run: |
+          cat BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK_METRICS.md >> "$GITHUB_STEP_SUMMARY"
+
       - name: Upload print package
         uses: actions/upload-artifact@v4
         with:
@@ -49,3 +54,20 @@ jobs:
             BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/cover.png
           if-no-files-found: error
           retention-days: 30
+
+      - name: Commit generated print outputs to the book branch
+        if: github.ref_name != 'main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f \
+            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.pdf \
+            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.epub \
+            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK_METRICS.md \
+            BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/MANUSCRIPT.md
+          if git diff --cached --quiet; then
+            echo "Generated print outputs are unchanged."
+          else
+            git commit -m "Publish verified CR-001 print outputs"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
