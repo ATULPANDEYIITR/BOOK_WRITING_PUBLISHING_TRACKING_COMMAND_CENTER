@@ -1,105 +1,193 @@
-# Chapter 20: [Chapter Title]
+# Chapter 20: Gender and Unequal Exposure to Harm
 
 **Book:** Criminal Networks Behind Hidden Markets  
 **Book ID:** CR-002  
-**Category:** Crime  
+**Author:** Atul Pandey  
+**Part:** III — Human, social, and economic consequences  
 **Chapter:** 20 of 34  
-**Target Chapter Length:** approximately 4,411 words  
-**Writing Status:** Not Started  
-**Editing Status:** Not Started  
+**Planned main-text allocation:** approximately 4,500–5,500 words  
+**Manuscript status:** First substantive draft  
+**Evidence cut-off:** 22 December 2026  
+**Editing status:** Requires independent developmental, subject, and copy editing
 
----
+## Chapter purpose
 
-## Chapter Purpose
+Explain how gender shapes participation, authority, vulnerability, criminalisation, victim identification, and access to remedies in hidden markets. Move beyond the assumption that men are offenders and women are victims by examining differentiated roles, the conditions that produce unequal exposure, and the gaps in available evidence. Connect gender analysis to prevention, accountability, and the wider political economy of illicit exchange.
 
-Define the main purpose of this chapter and explain how it contributes to the overall argument, narrative, or subject of the book.
+## Central question
 
-## Learning or Reading Objectives
+How do gendered expectations and unequal distributions of power shape who participates in hidden markets, who controls them, who bears their costs, and who is recognised or treated fairly by institutions?
 
-- Objective 1
-- Objective 2
-- Objective 3
-- Objective 4
+## Chapter argument
 
-## Introduction
-
-Introduce the central subject of the chapter and establish the context required for the reader.
-
-## Main Section 1
-
-Develop the first major idea of the chapter.
-
-### Supporting Topic
-
-Explain the supporting concept with sufficient depth, evidence, examples, and context.
-
-## Main Section 2
-
-Develop the second major idea of the chapter.
-
-### Supporting Topic
-
-Add detailed explanation, examples, comparisons, data, or historical context where appropriate.
-
-## Main Section 3
-
-Develop the third major idea of the chapter.
-
-### Supporting Topic
-
-Expand the discussion and connect it with the broader subject of the book.
-
-## Evidence and Analysis
-
-Add relevant evidence, research findings, historical records, statistics, primary sources, secondary sources, or analytical discussion.
-
-## Examples and Case Studies
-
-Include appropriate examples or case studies that help the reader understand the chapter.
-
-## Tables and Figures
-
-Add tables, charts, diagrams, or figures when they improve understanding.
-
-## Critical Discussion
-
-Examine important interpretations, limitations, disagreements, competing explanations, or unresolved questions.
-
-## Practical or Applied Perspective
-
-Explain how the ideas in this chapter can be applied or understood in real-world situations where relevant.
-
-## Chapter Summary
-
-Summarize the major ideas developed throughout the chapter.
-
-## Key Terms
-
-- Term 1
-- Term 2
-- Term 3
-- Term 4
-
-## Review Questions
-
-1. Question 1
-2. Question 2
-3. Question 3
-4. Question 4
-5. Question 5
-
-## References
-
-Add chapter-specific references here.
-
-## Research Notes
-
-Record important research observations, source notes, quotations, data, and ideas for future revisions.
+Gender is not a fixed predictor of criminality or victimhood. It is a social and institutional structure that can influence access to resources, economic alternatives, mobility, authority, exposure to coercion, and treatment by enforcement and support systems. Hidden markets draw on these conditions but can also reproduce and intensify them. A credible analysis must recognise women’s agency and leadership, the exploitation of men and boys, the experiences of gender-diverse people where evidence permits, and the way gender interacts with age, class, caste, disability, migration status, and location. Prevention requires role-specific evidence, safe routes to assistance, fair economic opportunity, and safeguards against both exploitation and discriminatory enforcement.
 
 ## Manuscript
 
-<!-- Write the completed chapter manuscript here. -->
+### 20.1 Why gender belongs in the study of hidden markets
+
+Hidden markets are often described through commodities, networks, financial flows, brokers, logistics, and state responses. Such descriptions are necessary, but incomplete if they treat the people who sustain those systems as interchangeable. The organisation of work, access to money, authority inside households, freedom of movement, exposure to violence, and likelihood of being believed by officials are not distributed equally across society. Gender can influence each of these conditions. It can shape who is recruited, who performs visible tasks, who manages relationships, who controls proceeds, who absorbs unpaid costs, and who is most likely to be arrested or identified as a victim.
+
+This does not mean that every market has a single gender structure. The organisation of a drug market in a large city may differ from that of a counterfeit-goods supply chain, an illegal wildlife network, a labour exploitation arrangement, or an online fraud operation. The relevant question is not whether one gender is naturally more likely to offend or to suffer. It is how particular social expectations and institutional arrangements are used within particular markets. Gender analysis is therefore a way of examining power and opportunity, not a method for assigning guilt or vulnerability to an individual.
+
+The distinction between sex and gender is useful. Sex is commonly used in official statistics to classify people through biological or administrative categories, although data systems do not always use the term consistently. Gender concerns the social meanings, roles, expectations, identities, and relationships associated with being a woman, man, girl, boy, or gender-diverse person. Many criminal justice datasets record only a binary sex category. They may not capture gender identity, the person's own description, or the way gendered discrimination shaped an event. A chapter that uses such data must describe what was actually recorded rather than treating an administrative label as a complete account of a person's life.
+
+Gender also operates through institutions. Employers may assume that women will accept lower-paid work because they have fewer alternatives. Families may restrict a woman's mobility while depending on her earnings. Criminal groups may assign tasks according to stereotypes about who appears suspicious, who can move through a particular social setting, or who can be trusted with relationships. Police officers, courts, health providers, and social services may interpret the same conduct differently depending on a person's gender, class, age, or perceived respectability. These are not universal rules. They are hypotheses that must be tested against evidence in each setting.
+
+The United Nations Office on Drugs and Crime's Education for Justice materials on gender and organised crime stress that criminal markets are not gender-neutral and that the subject has often been studied through the visible roles of male leaders. The same materials warn that women have too often been represented only as wives, partners, or dependants of male offenders, obscuring their independent participation and the gendered terms on which they may be included or excluded (UNODC 2019). This critique is important for the study of hidden markets: a narrow focus on famous leaders can hide both the labour performed by people at the margins and the authority exercised by people who do not fit the expected image of a criminal actor.
+
+Gender should therefore be treated as one analytical dimension alongside market structure, geography, law, and institutional capacity. It is not a substitute for evidence about conduct. It does not explain every difference between individuals. Its value lies in revealing how power and risk are organised, and why apparently similar people may have different choices and consequences.
+
+### 20.2 Roles, authority, and the unequal visibility of participation
+
+A hidden market is made up of more than its most visible decision-makers. It may include recruiters, sellers, transport workers, bookkeepers, intermediaries, service providers, household members, local protectors, and people who perform occasional tasks. A gender analysis asks how access to these positions is distributed, how much authority accompanies them, and which people bear responsibility when a network is disrupted.
+
+Research reviewed by UNODC records women occupying a range of positions in organised criminal groups, including leadership, organising, trafficking, recruitment, financial, administrative, and intermediary roles. It also describes women performing supporting tasks and being excluded from the most powerful positions. In trafficking cases, women have sometimes acted as intermediaries or supervisors, including in circumstances where a person previously exploited is later placed in a role that enables the exploitation of others (UNODC 2019). These observations should not be compressed into a claim that women are either leaders or victims. The same individual can experience coercion in one relationship and exercise authority in another; the legal and moral assessment must be based on conduct, knowledge, power, and available choices.
+
+The distribution of authority is especially important. A person may carry out repeated tasks without controlling prices, assets, recruitment, or decisions. Another may rarely appear in public but exercise influence through ownership, finance, family relationships, or access to legitimate institutions. If research measures participation only by arrest counts or street-level visibility, it may overstate the role of those who are easiest to apprehend and understate those who retain control. A gendered pattern can therefore be missed twice: first because work is divided by gender, and again because enforcement data capture the visible end of that division more readily than the decision-making structure above it.
+
+The reverse error is also possible. It is unsafe to infer that a woman involved in a market must occupy a subordinate role or that a man in a low-level role must be free from exploitation. Position should be assessed rather than assumed. Investigators and researchers need to establish who made decisions, who received the proceeds, who could refuse an assignment, who controlled movement, who recruited others, and what consequences followed non-compliance. These questions are more informative than a person's gender or relationship to another suspect.
+
+The same principle applies to the idea of a criminal household. A family connection may be used to recruit, conceal, discipline, or transfer resources, but kinship is not proof of participation. Women and men can be pressured by relatives, partners, employers, or community authorities. Some may knowingly participate; others may be deceived, threatened, or economically dependent. A careful account separates family association from evidence of an offence and avoids turning women’s domestic or caring roles into presumptive indicators of complicity.
+
+A further problem is that the work sustaining markets may be poorly recognised because it resembles ordinary social or economic activity. Relationship management, routine care, household labour, translation, hospitality, and informal administration can be economically significant without being recognised as skilled work. In lawful settings, much of this work is unpaid or underpaid. In unlawful settings, people who perform similar tasks may remain invisible in market descriptions even when their labour is essential. This does not mean that routine care work should be treated as criminal activity. It means that analysis should recognise how hidden markets can depend on labour and social relationships that formal accounts of the market leave out.
+
+### 20.3 Recruitment, coercion, care, and constrained choice
+
+Recruitment into hidden markets does not occur in a social vacuum. People encounter recruiters through workplaces, relatives, friends, neighbourhoods, online contacts, employers, debt relationships, or promises of income and protection. Gender may influence which promises appear credible and which forms of pressure are effective. A young man may be expected to earn, demonstrate toughness, or accept danger as proof of adulthood. A woman may be expected to provide care, obey a relative, preserve family reputation, or accept insecure work to meet household needs. These expectations differ across communities and should not be treated as universal characteristics of either women or men.
+
+Economic dependence can narrow choice. A worker who cannot afford to lose wages, housing, childcare, or access to a dependent family member may find it difficult to refuse an unsafe task or leave an abusive employer. The same issue can arise when an individual is responsible for relatives, lacks identity documents, faces discrimination in formal employment, or is excluded from social protection. A person may appear to agree to an arrangement while having very limited practical alternatives. The existence of constrained choice does not by itself prove a particular offence; it is evidence that must be considered alongside the legal definition, the person's circumstances, and the conduct of those exercising control.
+
+Unpaid care is a major part of this context. The International Labour Organization's 2025 brief, *Women and the Economy: 30 Years after the Beijing Declaration*, reports that in 2024 women performed approximately 3.2 times as many hours of unpaid care work as men. It estimated that excessive and unequal care responsibilities kept 708 million women outside the labour force globally. The brief also found that women worked fewer paid hours and remained overrepresented in informal employment in low- and lower-middle-income countries (ILO 2025a). These figures do not measure criminal-market participation. They describe the wider distribution of time and economic options within which recruitment and exploitation may occur.
+
+Care responsibilities may affect exposure in several directions. They can make a worker dependent on income close to home, increase the cost of migration, restrict the hours available for formal employment, or make an employer-provided room and transport arrangement attractive. They can also make it harder to attend interviews, cooperate with investigations, or enter a shelter if doing so separates a person from children or other dependants. A policy that asks a survivor to leave an abusive situation without providing safe accommodation or care arrangements may unintentionally make assistance inaccessible.
+
+Men also experience constraints linked to gender expectations. Pressure to act as a provider can lead some men to accept hazardous work, excessive debt, or criminal assignments that promise status or quick income. Men and boys may be less willing to disclose sexual violence or coercion because of stigma, fear of being disbelieved, or the belief that victimhood is incompatible with masculinity. These pressures do not affect all men in the same way, and they should not be used to explain away individual decisions. They help explain why some forms of exploitation remain under-reported.
+
+Recruitment should consequently be studied as a relationship, not simply as a transaction. Relevant questions include what was promised, what information was withheld, what debts or obligations were created, who controlled the person's access to money and documents, and whether the person could withdraw without threats or serious penalty. Gender analysis adds questions about care, household authority, discrimination, and the consequences of refusing work. Together, these questions reveal how apparently ordinary economic arrangements can be used to restrict autonomy.
+
+### 20.4 Different forms of exploitation and the danger of a single stereotype
+
+Public discussion often associates trafficking of women and girls primarily with sexual exploitation. This is an important and extensively documented form of harm, but it is not the only one. Women and girls may also be subjected to forced labour, domestic servitude, forced marriage, forced begging, or forced criminality. Men and boys may be exploited in agriculture, construction, fishing, manufacturing, domestic work, and criminal activities. The distribution differs by region, age, industry, and the capacity of institutions to detect and classify cases.
+
+UNODC's *Global Report on Trafficking in Persons 2024*, published in December 2024, reported 202,478 detected victims for the period 2020–2023. In the profile breakdown for 2022 or the most recent year available, women accounted for 39 per cent of detected victims, men 23 per cent, girls 22 per cent, and boys 16 per cent. The report's analysis of detected cases also showed different patterns by form of exploitation: sexual exploitation was reported disproportionately among women and girls, while forced labour detections included substantial numbers of men and boys. It documented women and girls in forced labour, including domestic work, and cases of women and girls trafficked for forced criminality and other forms of exploitation (UNODC 2024).
+
+These figures have to be read with care. They describe people identified by national authorities and included in the report's data, not every person being exploited. Differences in detection, legal definitions, reporting, and institutional priorities affect who appears in the dataset. The figures therefore cannot be used to calculate an individual's risk, infer the total number of victims, or rank the severity of harm by gender. They do demonstrate why a framework that recognises only women as victims of trafficking or only men as victims of labour exploitation is inadequate.
+
+The distinction between sexual exploitation and other forms of exploitation must also remain clear. Sexual exploitation is a serious category of harm, but it should not be used as a shorthand for all exploitation affecting women. A woman in domestic servitude may experience economic control, isolation, threats, and physical abuse without being trafficked for sexual exploitation. A boy compelled to commit offences may be both a victim of trafficking and an apparent offender. A man forced to work under threats may be overlooked if services presume that adult men are less likely to require victim identification. The form of harm and the person's circumstances must be established rather than inferred from gender.
+
+The report also documents trafficking for forced criminality, including cases involving children exploited in illicit drug distribution or other offences in Europe, and people trafficked into online scam operations in Southeast Asia. Such cases illustrate a crucial distinction: a person may be found performing an unlawful act while being under the control of those who profit from it. Whether the person is a victim, offender, or both in legally distinct respects requires careful assessment. Treating every person discovered in an illegal workplace as a willing criminal can obscure coercion and undermine the investigation of those directing the exploitation.
+
+The use of children demands particular care. Girls and boys can be exploited in different settings, and age interacts with gender in determining exposure, recruitment, and identification. Children may be recruited through peers, relatives, online contacts, or adults who offer protection or income. Their apparent agreement does not remove the need to apply child-protection and trafficking standards. The most useful response is not to compare which gender suffers more, but to identify the conditions and institutions that allow each form of exploitation to continue.
+
+### 20.5 Women as agents, participants, leaders, and people subjected to harm
+
+A victim-centred approach should not erase agency. Women can make decisions, build relationships, organise economic activity, exercise authority, and participate knowingly in offences. In some settings they are leaders or organisers; in others they undertake administrative, financial, recruitment, transport, or retail tasks. Some are exploited, some are not, and some occupy mixed positions in which the degree of control varies across relationships and over time. Recognising agency is necessary for an accurate account of criminal markets, but it must not be confused with assuming that every action was freely chosen.
+
+The challenge is to avoid two opposing stereotypes. The first depicts women only as innocent dependants who enter criminal settings through male partners. This makes independent participation difficult to see and can cause investigators to overlook women who exercise authority. The second depicts women who participate as exceptionally calculating or deceptive, applying a harsher moral standard than is applied to men performing comparable conduct. Both distort evidence. A person's responsibility should be judged by the same legal principles, with attention to individual conduct, intent, knowledge, coercion, and available defences.
+
+Women may also be positioned in lower-level or more exposed roles while decision-making and proceeds remain concentrated elsewhere. UNODC's teaching materials note that research has found women excluded from leadership positions in some gangs and exposed to sexual violence, incarceration, family separation, and other consequences that are not necessarily visible in accounts focused on the group's public conflict (UNODC 2019). These findings are context-specific, not a universal description of gangs. Their wider analytical value is to show how market participation and market authority can be separated.
+
+The consequences of enforcement can extend beyond the person arrested. A mother or other primary carer may lose access to children; children may experience separation, housing instability, or stigma; and a household may lose its main source of income. These consequences do not remove individual accountability, but they matter when assessing proportionality, detention, bail, sentencing, and rehabilitation. Family impact should not be used as an automatic excuse, nor should it be ignored simply because the offence occurred within an organised network.
+
+A gender-sensitive investigation should distinguish the person who directs an operation from the person whose visible role is easiest to prove. It should also avoid giving automatic credibility to or discounting a witness because of gender, marital status, occupation, or prior criminal involvement. People who have been exploited can later become recruiters or supervisors; that fact requires an individual assessment of coercion and responsibility. It does not justify treating every survivor as a reliable witness in every matter, or every former victim as an offender. Evidence remains essential.
+
+### 20.6 Men and boys: exploitation, pressure, and under-recognition
+
+Men and boys are sometimes absent from public narratives about victimisation because they are associated with physical strength, mobility, and economic independence. These assumptions can make certain forms of harm less visible. Men may be subjected to forced labour, debt-based control, dangerous work, confinement, threats, sexual violence, and trafficking. Boys may be exploited in street economies, forced begging, drug distribution, online fraud, and other criminal activities. The expectation that a male victim should be able to escape or resist can obscure the role of threats, debt, isolation, document control, and fear for relatives.
+
+The UNODC 2024 report's detected-victim profile includes both men and boys and documents forms of exploitation beyond sexual exploitation. It notes that male victims, including children, may be identified through labour inspections and social services, whereas women and girls may be detected through a different mix of law-enforcement, institutional, family, community, or self-reporting channels (UNODC 2024). These observations show that the way a victim comes to institutional attention can vary. They do not establish that one group is more or less willing to seek help; access to services and detection practices must also be considered.
+
+A person compelled to commit an offence presents a particularly difficult problem for criminal justice institutions. In some settings, adults and children are recruited through deceptive job offers, then forced to participate in fraud, drug distribution, theft, or other offences. The fact that an act has taken place does not settle whether the person who performed it was acting freely. Investigators must consider age, threats, control, financial benefit, ability to leave, and the role of the people who organised the activity. Victim identification should not become a blanket immunity from accountability, but nor should it be withheld merely because the person was found at the point where the offence occurred.
+
+Masculinity can also be used as a tool of recruitment and control. A promise of income may be paired with status, group belonging, protection, or a demand to demonstrate toughness. A person who refuses may fear humiliation or exclusion. These dynamics can be relevant in gangs, illicit markets, and exploitative workplaces, but they must be demonstrated through evidence rather than assumed from a person's age or sex. Gender norms may shape the context; they do not eliminate individual variation.
+
+Boys face specific protection concerns because their capacity to understand long-term consequences and resist adult authority is still developing. Institutions must avoid treating them simply as small-scale offenders when evidence suggests coercion or exploitation. Equally, boys who disclose sexual abuse or violence require confidential, accessible support that does not presume that male identity makes the disclosure improbable. A prevention system that recognises only female victims will miss boys; one that focuses only on male offending will miss the conditions that make boys vulnerable to recruitment.
+
+### 20.7 Intersectionality: why gender alone is not enough
+
+Gender does not operate separately from class, caste, race, ethnicity, age, disability, migration status, language, religion, rural or urban location, and access to legal identity. These factors can combine to shape a person's options and treatment. A woman with stable income, secure housing, accessible transport, and supportive institutions may have very different choices from a woman who is poor, isolated, responsible for dependants, and excluded from formal services. A man with secure employment may face different risks from a young migrant worker who cannot communicate with local authorities. A disabled person may face additional barriers to information, mobility, or accessible complaint systems.
+
+The concept of intersectionality is useful because it asks how multiple systems of inequality interact, rather than simply adding separate disadvantages together. UNODC's organised-crime teaching resources use intersectionality to examine how gender can combine with factors such as class, migration, indigeneity, disability, and age in shaping participation and access to justice (UNODC 2019). The practical lesson is that a policy designed for an imagined average woman or average man may not reach people whose circumstances differ from that average.
+
+Caste and social exclusion require particular attention in India and South Asia. Historical inequalities can shape access to education, secure employment, land, credit, political representation, and public institutions. People facing discrimination may rely on informal intermediaries because formal channels are inaccessible or unresponsive. That dependence can be exploited by recruiters, employers, moneylenders, or criminal actors. It would be inaccurate to describe any caste or community as inherently associated with illicit markets. The relevant issue is how unequal access to rights and resources can create opportunities for exploitation and how institutions respond to people who report harm.
+
+Disability can shape exposure and the ability to seek help. A person may need assistance with communication, mobility, medication, personal care, or decision-making. An exploitative actor may manipulate that dependence. A police station, shelter, court, or helpline that is physically inaccessible or unable to provide interpretation may make formal remedies ineffective. Gender-diverse people may face exclusion from formal employment, housing, family support, and public services in some settings, potentially increasing dependence on informal networks. Yet international data often fail to record gender identity consistently, and evidence about their specific experiences in hidden markets remains uneven. The appropriate response is to improve safe and voluntary data collection and service access, not to invent prevalence estimates.
+
+Intersectional analysis should not become an exercise in assigning labels to individuals. It should identify the specific barrier at issue: inaccessible accommodation, discriminatory hiring, language exclusion, lack of childcare, unsafe transport, absence of identity documents, or the inability to report abuse without losing work or housing. Each barrier suggests a different institutional response. Good research describes these mechanisms and avoids portraying a whole community as vulnerable, criminal, or passive.
+
+### 20.8 Detection, criminalisation, and the institutional production of evidence
+
+Hidden markets are difficult to observe. Administrative records are produced by institutions with limited resources, particular legal definitions, and their own priorities. They count people and events that have entered a reporting or enforcement process. A person who does not report, is not recognised as a victim, or is recorded under another offence may be absent from the dataset. Gender can influence each stage: whether a person is visible in public, whether an official asks the right questions, whether an account is considered credible, and whether a service is safe to approach.
+
+The UNODC trafficking report's 202,478 detected victims for 2020–2023 should therefore be read as a record of detections rather than a global population estimate. The report itself distinguishes the numbers reported by states from broader patterns and describes differences in victim profiles and forms of exploitation. Changes in detected cases may reflect changes in exploitation, in enforcement, in reporting, in identification procedures, or in the countries that supplied data. They cannot by themselves establish that the underlying activity rose or fell by the same proportion (UNODC 2024).
+
+The same caution applies to arrests and convictions. A higher number of women arrested for a particular market may reflect increased participation, greater surveillance of lower-level roles, a change in prosecutorial priorities, or a shift in the law. A lower number of male victims identified may reflect under-recognition or a concentration of detection in sectors where women are more visible. Without information about the denominator, definitions, investigation pathways, and case outcomes, simple comparisons can mislead.
+
+Institutional assumptions can influence whether a person is treated as a victim, witness, or suspect. An adult man found in an exploitative workplace may be viewed as an employee who chose the job. A woman found performing a task in a criminal market may be presumed to be a subordinate victim even where she exercises significant control. A person who has prior convictions may be considered unworthy of protection. A gender-diverse person may be recorded under an inaccurate category or avoid disclosure because of fear of discrimination. Each of these outcomes can undermine both fairness and the quality of intelligence.
+
+A credible evidence system needs to record the person's role, the nature of control exercised, access to proceeds, ability to leave, age, and relevant circumstances. Sex-disaggregated statistics can be useful, but they should not replace qualitative information and should not be interpreted as gender identity data unless that is what was collected. Where gender identity is relevant, collection should be voluntary, purpose-limited, secure, and designed to prevent exposure or retaliation. Small-cell data should be suppressed where disclosure could identify individuals or communities.
+
+Research methods also matter. Interviews with survivors require informed consent, privacy, a safe withdrawal process, and referral arrangements where appropriate. Researchers should not treat access through law enforcement or service providers as proof that the sample represents all affected people. Nor should they ask participants to repeat traumatic accounts when existing records are sufficient. A responsible evidence base combines administrative statistics with careful qualitative research, legal analysis, labour data, community knowledge, and independent scrutiny.
+
+### 20.9 India: participation, exploitation, and legal context
+
+India illustrates why broad labour indicators and criminal-justice statistics must be kept separate. The Economic Survey 2025–26 reports that the female labour force participation rate under the usual-status measure rose from 23.3 per cent in 2017–18 to 41.7 per cent in 2023–24. The same discussion notes continuing barriers, including limited mobility, insufficient affordable housing, inflexible work arrangements, and care responsibilities (Government of India 2026a). These indicators provide labour-market context. They do not measure women’s participation in illicit markets or the prevalence of exploitation.
+
+The International Labour Organization's 2025 brief adds a caution against treating informality as a uniform gender pattern. It reports that the global informal employment rate in 2024 was higher for men than women overall, but women had higher informal employment rates in low-income and lower-middle-income countries. The direction and scale of the gender gap therefore vary by country-income group and region (ILO 2025a). Informal work is not synonymous with criminal activity. It can nevertheless reduce access to enforceable contracts, social protection, collective representation, and effective remedies, which may matter when abusive actors operate within or alongside lawful economic activity.
+
+For criminal-justice context, the National Crime Records Bureau's *Crime in India 2023* reported 2,183 registered human-trafficking cases and 6,288 victims reported as trafficked during that year. The victim total comprised 2,687 children and 3,601 adults (NCRB 2025). These are recorded cases and reported victims under the relevant administrative categories. They do not represent all trafficking in India, and the headline figures alone do not provide a complete gender analysis. A final publication should consult the relevant NCRB tables and definitions rather than infer a gender distribution from the aggregate total.
+
+The legal framework must also be described accurately. Sections 143 and 144 of the Bharatiya Nyaya Sanhita, 2023 address trafficking in persons and exploitation of a trafficked person. Section 111 concerns organised crime and includes specified trafficking-related conduct. These provisions form part of a wider legal framework and must be applied to the facts and statutory elements of the particular case. The Ministry of Women and Child Development's February 2026 statement summarised the relevance of these sections and noted that investigation and prosecution responsibilities concerning trafficking and related crimes rest substantially with State Governments because police and public order are State subjects (Government of India 2026b). The statement is an official summary, not a substitute for the statutory text or judicial interpretation.
+
+A gender-responsive application of law should protect people from exploitation without assuming that every woman in a market is a victim or every man is an offender. It should recognise that trafficking can involve forced labour, sexual exploitation, and other forms of exploitation, and that people may be coerced into criminal activity. It should also distinguish trafficking from other labour violations, consensual adult conduct, irregular migration, and family association. The legal threshold for each offence must be established separately.
+
+The Indian context also demonstrates the need for cooperation among labour authorities, police, child-protection systems, social services, local governments, health providers, and civil society. A rescue operation without safe accommodation, translation, legal support, childcare, and a realistic route to income may not produce lasting protection. A criminal investigation that depends on a survivor's testimony but fails to protect the person from retaliation risks both human harm and evidentiary failure. Coordination is therefore not an administrative extra; it is central to effective prevention and prosecution.
+
+### 20.10 Prevention and accountability: designing responses around people and roles
+
+A gender-sensitive prevention strategy begins with the structure of the market and the conditions that allow exploitation to occur. It should identify who controls recruitment, contracts, money, accommodation, transport, communication, and the ability to leave. It should examine how lawful firms, contractors, labour intermediaries, financial actors, online platforms, and public authorities may reduce or unintentionally deepen dependency. It should also ask whether prevention measures shift risk onto workers or communities without changing the incentives of those who profit from exploitation.
+
+At the level of work, relevant safeguards include understandable contracts, transparent wages and deductions, access to identity documents, independent complaint channels, safe transport, accommodation that is not coercively tied to employment, and protection against retaliation. These measures are not exclusively for women. Their design should respond to the particular risks documented in each sector. For workers with care responsibilities, access to childcare and predictable scheduling may determine whether a job is genuinely accessible. For migrant workers, language support and access to assistance independent of the recruiter or employer may be decisive. For men and boys in forced criminality, victim identification must be integrated into responses to the offences they are compelled to perform.
+
+At the community level, prevention should expand credible economic alternatives without assuming that poverty automatically causes crime. Education, decent work, social protection, access to credit on fair terms, safe public transport, and responsive local services can reduce some of the conditions that allow coercive actors to gain leverage. These measures require attention to who can actually use them. A training programme may have little value to a person who cannot travel safely, obtain childcare, or access a bank account. A helpline may be inaccessible to a person who cannot speak the language or is monitored by an employer or family member.
+
+For criminal justice institutions, a gender-responsive approach requires role-specific investigation, consistent victim-identification procedures, protection from retaliation, access to interpreters, and fair treatment of witnesses and suspects. Officers and prosecutors should be trained to identify exploitation without relying on stereotypes. Courts should assess individual conduct and evidence, not moral judgements about a person's occupation, relationships, gender presentation, or perceived respectability. Where children are involved, safeguarding and age-sensitive procedures are essential.
+
+Accountability must include powerful actors. Investigations should not stop with the worker or intermediary who is easiest to identify. They should examine who designed the arrangement, controlled resources, benefited financially, used threats, and had the capacity to prevent harm. This is particularly important where market structures divide control and visibility among different people. A credible response distinguishes a person who performs a limited task under coercion from a person who directs and profits from an exploitative system, while still evaluating each case through evidence and law.
+
+Finally, policy should be evaluated by outcomes rather than activity counts alone. The number of raids, arrests, rescues, or training sessions does not reveal whether exploitation has declined or whether people can rebuild safe lives. Better indicators include access to remedy, wage recovery, sustained access to housing and education, reduction in repeat exploitation, protection against retaliation, fair case outcomes, and the ability of workers to change or leave employment. Outcomes should be disaggregated carefully and interpreted in light of reporting changes. A rise in identified victims may signal improved detection rather than a rise in underlying exploitation; a fall may indicate successful prevention or a failure to find people who remain at risk.
+
+### 20.11 A more complete account of unequal harm
+
+Gender reveals dimensions of hidden markets that are easy to miss when analysis concentrates only on commodities, transactions, and prominent offenders. It helps explain why roles can be divided unequally, why the most visible participants may not be the most powerful, why people with similar tasks can face different consequences, and why some victims remain unrecognised. It also makes clear that women can exercise authority and responsibility, men and boys can be exploited, and gender-diverse people may face barriers that existing data rarely capture adequately.
+
+The evidence does not support a simple ranking of victimhood or criminality by gender. It supports a more careful account of the conditions that shape choice, coercion, control, visibility, and institutional response. The UNODC trafficking data, ILO labour indicators, and Indian administrative records measure different populations and processes. Their value lies in showing patterns and prompting better questions, not in providing a single numerical measure of gendered harm across all hidden markets.
+
+Prevention is strongest when it recognises both agency and constraint. It protects people without assuming helplessness, holds offenders accountable without relying on stereotypes, and changes the economic and institutional arrangements that make exploitation profitable. It also asks whether institutions themselves reproduce unequal harm through selective detection, inaccessible services, or unequal credibility. This approach connects gender analysis to the book's wider argument: hidden markets are embedded in ordinary social and economic relations, and their consequences cannot be understood without examining who has power, who bears risk, and who has access to protection.
+
+The next chapter turns from unequal exposure to the broader communities that live alongside illicit markets. It considers how neighbourhoods, families, workers, local businesses, and public institutions adapt to the presence of hidden economies, and how these markets can reshape trust, safety, livelihoods, and collective action over time.
+
+## Chapter references
+
+Government of India. 2026a. *Economic Survey 2025–26*, Chapter 12: “Employment and Skill Development: Getting Skilling Right.” Ministry of Finance, Department of Economic Affairs. https://indiabudget.gov.in/economicsurvey/doc/eschapter/echap12.pdf.
+
+Government of India. 2026b. “Government Attaches Highest Importance to the Matter of Preventing and Countering Crimes against Women and Children Including Crimes of Human Trafficking.” Press Information Bureau, Ministry of Women and Child Development, 6 February 2026. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224440.
+
+International Labour Organization. 2025a. *Women and the Economy: 30 Years after the Beijing Declaration*. ILO Brief. Geneva: ILO. https://www.ilo.org/sites/default/files/2025-04/IWD_STATISTICS_GEDI_EN.pdf.
+
+National Crime Records Bureau. 2025. *Crime in India 2023: Snapshots (States/UTs)*. Ministry of Home Affairs, Government of India. https://www.ncrb.mha.gov.in/uploads/files/9ACII2023Snapshots-StateandUTs2.pdf.
+
+United Nations Office on Drugs and Crime. 2019. “Gender and Organized Crime,” “What Is Sex? What Is Gender? What Is Intersectionality? Why Should We Care?” and “Why Do We Know So Little about Gender in Organized Crime?” Education for Justice, Organized Crime Module 15. https://www.unodc.org/e4j/en/organized-crime/module-15/key-issues/why-do-we-know-so-little-about-gender-in-organized-crime.html.
+
+United Nations Office on Drugs and Crime. 2023. *Toolkit on Gender and Human Rights Mainstreaming in the Work of UNODC*. Vienna: United Nations. https://sherloc.unodc.org/cld/uploads/pdf/Tools_and_Publications/Toolkit-gender-_and-human-rights-mainstreaming-ebook-EN.pdf.
+
+United Nations Office on Drugs and Crime. 2024. *Global Report on Trafficking in Persons 2024*. Vienna: United Nations. https://www.unodc.org/unodc/data-and-analysis/glotip.html.
+
+United Nations Office of the High Commissioner for Human Rights. 2023. *Online Scam Operations and Trafficking into Forced Criminality in Southeast Asia: Recommendations for a Human Rights Response*. Geneva: United Nations. https://www.ohchr.org/en/documents/reports/online-scam-operations-and-trafficking-forced-criminality-southeast-asia.
 
 ---
 
-**Chapter completion:** 0%  
+**Chapter completion:** First substantive draft submitted for research and editorial review.  
+**Main-text word count:** To be measured by repository verification.  
+**Release status:** Not complete; this chapter requires independent subject review, fact-checking, source reconciliation, and editing.
