@@ -5,8 +5,8 @@
 **Author:** Atul Pandey  
 **Planned chapters:** 34  
 **Working main-text target:** 165,000 words  
-**Status:** Research in progress; Chapter 1 first draft completed  
-**Last reviewed:** 21 December 2026
+**Status:** All 34 chapter first drafts complete; claim-level source verification pending  
+**Last reviewed:** 22 December 2026
 
 This plan replaces the former generic template whose chapter topics did not match the book's subject-specific architecture. Every chapter must have its own evidence map and must distinguish primary facts, allegations, official assessments, scholarly interpretations, and the author's analysis.
 
@@ -301,4 +301,4 @@ For each claim, record source authority, date, jurisdiction, geographical and te
 
 ## Current chapter status
 
-Chapter 1 has a 5,894-word first substantive draft and chapter references. It is not yet independently fact-checked, subject-reviewed, or edited. Chapters 2–34 remain planned.
+All 34 chapters now contain substantive first drafts and chapter-specific reference sections. A consistent extraction of the `## Manuscript` sections records 151,148 main-text words as of 22 December 2026. The 150,000-word minimum is met by 1,148 words; the 165,000-word working target is not met. No chapter has completed independent subject review, claim-level fact-checking, developmental editing, or copy-editing. Final legal, statistical, and citation verification remains mandatory before publication.
