@@ -319,6 +319,27 @@ Uses survey evidence from 18 Latin American countries and qualitative validation
 **World Bank. 2025.** *Social Protection Response for Fragility, Conflict, and Violence: Social Protection to Build Stability and Resilience*. Washington, DC: World Bank. https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099951012222536979.  
 Examines how social protection can build stability and resilience in fragile and conflict-affected settings. It does not measure organised-crime prevalence.
 
+
+## Measuring hidden markets and data quality
+
+**Eurostat. 2026.** “Crime and Criminal Justice: Information on Data” and “Crime Statistics.” European Commission. https://ec.europa.eu/eurostat/web/crime.  
+Explains that recorded crime statistics reflect information captured by national authorities and that cross-country comparisons are affected by legal definitions, recording systems, reporting rates, and counting rules. It provides European methodological context rather than a universal data model.
+
+**Organisation for Economic Co-operation and Development and European Union Intellectual Property Office. 2025.** *Mapping Global Trade in Fakes 2025: Global Trends and Enforcement Challenges*. Paris: OECD Publishing. https://doi.org/10.1787/94d3b29f-en.  
+Estimates counterfeit trade using trade statistics and customs seizure data, with 2021 as the main data reference period. The report's estimates should not be described as direct observations of all current counterfeit activity.
+
+**United Nations Economic Commission for Europe and United Nations Office on Drugs and Crime. 2010.** *Manual on Victimization Surveys*. Geneva: United Nations. https://unece.org/statistics/publications/manual-victimization-surveys.  
+Provides methodological guidance for survey design, interviewing, analysis, and interpretation of victimisation data. Surveys can reveal incidents absent from police records but are subject to sampling, recall, disclosure, and coverage limits.
+
+**United Nations Office on Drugs and Crime. 2015.** *International Classification of Crime for Statistical Purposes, Version 1.0*. Vienna: United Nations. https://www.unodc.org/unodc/en/data-and-analysis/statistics/iccs.html.  
+A statistical classification intended to improve consistency across administrative and survey data. It does not harmonise national legal definitions or recording practice by itself.
+
+**United Nations Office on Drugs and Crime. 2025.** *Data UNODC: Metadata Information—Trafficking in Persons*. Vienna: United Nations. https://data.unodc.org/sites/dataunodc.un.org/files/metadata_trafficking_in_persons.pdf.  
+Defines detected trafficking victims and explains the data collection process. The measure reflects persons identified by national authorities, not all persons subjected to trafficking.
+
+**United Nations Statistics Division. 2024.** *SDG Indicator 16.2.2 Metadata: Detected Victims of Human Trafficking*. Last updated 29 July 2024. New York: United Nations. https://unstats.un.org/sdgs/metadata/files/Metadata-16-02-02.pdf.  
+Explains the current measurement limits of the trafficking indicator, including the lack of regularly available estimates for undetected victims in most countries. Changes in detections should not be interpreted automatically as changes in prevalence.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
