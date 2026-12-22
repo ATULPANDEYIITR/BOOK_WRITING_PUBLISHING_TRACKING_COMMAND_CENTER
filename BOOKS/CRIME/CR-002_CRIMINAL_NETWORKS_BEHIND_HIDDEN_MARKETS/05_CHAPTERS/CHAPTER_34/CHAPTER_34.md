@@ -254,6 +254,32 @@ Finally, institutions should publish what they learned and what will change. If 
 
 This approach closes the loop between research, public action, and accountability. Evidence should not be used only to justify decisions already taken. It should be capable of changing the design of a programme, redirecting resources, correcting institutional mistakes, and protecting people from avoidable harm. A measure of progress is not merely whether an organisation can demonstrate that it acted, but whether it can show what improved, whose lives changed, and what remains unresolved.
 
+### 34.19 A sequenced programme for stronger institutions
+
+A realistic institutional agenda should be sequenced because not every reform can be implemented at once. The first task is to clarify the problem and establish a reliable baseline. Agencies should identify which market and harm are being addressed, which institutions have legal authority, and what information is already available. They should also identify groups who are missing from the data and the risks that arise from additional collection.
+
+The second task is to improve access to essential services and remedies. This includes safe reporting channels, accessible labour and consumer complaints, health services, victim support, legal aid, and reliable local administration. These services improve people's ability to avoid coercive relationships and report harm. They also make enforcement more effective because people are more likely to seek help when institutions are trustworthy.
+
+The third task is to strengthen the institutions responsible for oversight and accountability. Regulators and investigators require trained staff, clear mandates, adequate resources, secure information systems, and independent review. Procurement, licensing, inspection, and case management should be transparent enough to detect conflicts of interest and arbitrary treatment. Officials who face intimidation should have safe ways to report it and receive protection.
+
+The fourth task is to focus enforcement on serious harm and those who control or profit from it. Investigations should distinguish between people who direct an operation, professional enablers, intermediaries, workers, consumers, witnesses, and victims. The legal basis for each action should be clear. Proportionate procedures, fair trials, and correction mechanisms for errors are essential to public confidence.
+
+The fifth task is to evaluate results and revise the approach. A programme should have a baseline, clear indicators, independent scrutiny, and a schedule for review. The evaluation should examine both the intended outcome and unintended consequences, including displacement, service disruption, inequality, privacy risks, and the effect on legitimate businesses. Reforms should be revised when evidence shows that the expected benefits are not occurring.
+
+This sequence is not rigid. An urgent risk may require immediate action, and some institutions may already have strong capacity. The point is to connect the stages so that enforcement does not operate without prevention, services, and evaluation. Reform should be adaptive rather than a checklist that assumes all places begin from the same position.
+
+### 34.20 Questions for the next generation of research
+
+Future studies should investigate whether market interventions change the distribution of power or merely change the people who are visible. They should examine whether removing a broker creates new entry points, whether disrupting one supplier increases concentration among others, and whether stronger compliance costs are passed to workers and small businesses. These questions require longitudinal data and careful comparison across markets.
+
+Research should also examine the relationship between institutional trust and reporting. People may avoid authorities because of past mistreatment, fear of retaliation, immigration concerns, or the belief that a complaint will not be acted upon. Studies should distinguish the effect of service accessibility from the effect of enforcement intensity. Increased reporting can be a sign of improved trust, not necessarily an increase in underlying harm.
+
+The relationship between technology and institutional discretion deserves further scrutiny. Automated systems may improve consistency, but they may also standardise historical bias. Researchers should examine how decisions are made, whether people can challenge errors, and how agencies use scores in practice. Evaluations should include the views of people affected by these systems, not only system operators and vendors.
+
+A further question concerns the distribution of gains and losses in global supply chains. Studies should trace who receives additional value when compliance improves, who pays for new requirements, and whether workers experience better wages and safety. It is possible for a supply chain to become more transparent on paper while conditions remain unchanged. Research should measure lived outcomes rather than only document completion.
+
+The research agenda must remain open to questions that are not yet well framed. Unexpected evidence may show that a familiar category is inadequate, that a proposed relationship does not hold, or that a new institutional actor is shaping the market. Research institutions should allow time for exploratory work and support local scholars who can develop context-sensitive methods. The objective is to build a cumulative evidence base rather than produce repeated reports that use different terms for the same phenomenon.
+
 ## Chapter references
 
 Global Initiative Against Transnational Organized Crime. 2025. *Global Organized Crime Index 2025: Methodology*. Geneva: GI-TOC. https://ocindex.net/assets/downloads/english/ocindex_methodology.pdf.
