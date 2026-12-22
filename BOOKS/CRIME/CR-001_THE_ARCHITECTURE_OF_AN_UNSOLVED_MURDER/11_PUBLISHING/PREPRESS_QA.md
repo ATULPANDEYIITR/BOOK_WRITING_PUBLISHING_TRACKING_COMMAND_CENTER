@@ -3,7 +3,7 @@
 **Book:** The Architecture of an Unsolved Murder  
 **Author:** Atul Pandey  
 **Book ID:** CR-001  
-**Manuscript audit date:** 21 December 2026  
+**Manuscript and PDF audit date:** 22 December 2026  
 **Branch:** cr001-full-length-rewrite
 
 ## Manuscript gates
@@ -29,21 +29,21 @@ The narrative word count is measured from the content within each chapter's Manu
 
 | Check | Current result |
 |---|---|
-| PDF page count | Pending GitHub Actions build |
+| PDF page count | 534 |
 | Required PDF pages | At least 500 |
 | Trim size | 5.5 × 8.5 inches, proposed |
-| Body typeface | TeX Gyre Pagella, 10.5 pt |
+| Body typeface | TeX Gyre Pagella, 10 pt |
 | Line spacing | 1.12 |
-| Page numbering | LaTeX header configured for centered footer on every page, including title and chapter-opening pages |
-| PDF fonts and metadata | To be verified on the new build |
-| Rendered-page inspection | To be completed on the new build |
-| EPUB integrity | To be verified on the new build |
+| Page numbering | Centered footer verified on all 534 of 534 pages, including title and chapter-opening pages |
+| PDF fonts and metadata | Title/author metadata present; TeX Gyre Pagella regular, bold and italic fonts embedded |
+| Rendered-page inspection | Representative pages rendered with PDFium and visually inspected |
+| EPUB integrity | ZIP integrity check passed; full EPUBCheck validation still outstanding |
 
-The previous proof recorded 25,496 narrative words and 116 pages. It is superseded and does not represent the current manuscript. No 500-page result is claimed until the new PDF is rendered and its page count is read from the produced file.
+The previous proof recorded 25,496 narrative words and 116 pages. It is superseded and does not represent the current manuscript. The generated PDF contains 534 pages. Extracted text confirms that the final non-empty line of every page is its own page number. Representative pages were visually inspected; this is not a substitute for reading every page.
 
 ## Required final visual and print checks
 
-1. Verify the exact PDF page count is at least 500.
+1. Keep the verified 534-page PDF as the current interior candidate and recheck pagination after any editorial change.
 2. Render the PDF and inspect the opening, middle, chapter-opening, figure, bibliography, and closing pages.
 3. Confirm page numbers appear on every page, including title and chapter-opening pages.
 4. Check the table of contents against actual pagination.
