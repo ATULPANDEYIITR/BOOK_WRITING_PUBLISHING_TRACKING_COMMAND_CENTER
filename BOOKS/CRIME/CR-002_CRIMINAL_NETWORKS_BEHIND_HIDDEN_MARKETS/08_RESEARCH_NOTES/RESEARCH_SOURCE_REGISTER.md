@@ -4,7 +4,7 @@
 **Author:** Atul Pandey  
 **Research focus:** criminal markets, hidden economies, networks, human harm, and accountable prevention  
 **Status:** Initial verified source base; further chapter-level research required  
-**Last checked:** 21 December 2026
+**Last checked:** 22 December 2026
 
 ## Research design
 
@@ -603,3 +603,38 @@ Chapter 17: EU Digital Services Act 2022, Digital Markets Act 2022, OECD E-Comme
 ### Chapter 19 research map
 
 Chapter 19: IOM *World Migration Report 2026*; ILO *Global Estimates on International Migrant Workers* (2022 reference year, published 2024); ILO/Walk Free/IOM *Global Estimates of Modern Slavery* (2021 reference period, published 2022); ILO fair-recruitment principles; ILO labour migration conventions and standards; India's Emigration Act 1983, draft Overseas Mobility Bill 2025, OSHWC Code 2020 and Code on Social Security 2020; official 2025–2026 Labour Code status updates; NITI Aayog's May 2026 international mobility framework; and December 2026 reporting on the proposed emigration-law reform. Keep migrant stocks, migrant-worker labour-force estimates, labour-abuse indicators, and detected cases separate.
+
+
+### S-115. United Nations Office on Drugs and Crime. 2019. “Gender and Organized Crime.” Education for Justice, Organized Crime Module 15. Published April 2019.
+
+**Source type:** Official educational and research synthesis  
+**Official record:** https://www.unodc.org/e4j/ar/organized-crime/module-15/key-issues/gender-and-organized-crime.html  
+**Use and limitation:** Examines gendered roles, recruitment, masculinity, women's participation, and intersectional conditions in organised crime. It synthesises selected research and illustrative cases; findings should not be treated as universal patterns or current prevalence statistics.
+
+### S-116. International Labour Organization. 2025. *Women and the Economy: 30 Years after the Beijing Declaration*. ILO Brief. Geneva: ILO.
+
+**Source type:** Official labour statistics and policy brief  
+**Official record:** https://www.ilo.org/sites/default/files/2025-04/IWD_STATISTICS_GEDI_EN.pdf  
+**Use and limitation:** Reports labour-market, paid-work, unpaid-care, management, informal-employment, and workplace harassment indicators, principally using 2024 reference data. These are labour-market indicators, not direct measures of criminal-market participation or trafficking prevalence. Regional and income-group differences must be retained.
+
+### S-117. National Crime Records Bureau. 2025. *Crime in India 2023: Snapshots (States/UTs)*. Ministry of Home Affairs, Government of India.
+
+**Source type:** Official national crime statistics  
+**Official record:** https://www.ncrb.gov.in/uploads/files/9ACII2023Snapshots-StateandUTs2.pdf  
+**Use and limitation:** Reports 2023 registered offences and recorded victims, including human-trafficking cases. Registered cases and detected victims are administrative observations affected by reporting, definitions, and institutional practice; they are not estimates of all trafficking in India.
+
+### S-118. Government of India. 2026. *Economic Survey 2025–26*, Chapter 12: “Employment and Skill Development: Getting Skilling Right.” Ministry of Finance, Department of Economic Affairs.
+
+**Source type:** Official economic and labour-market review  
+**Official record:** https://indiabudget.gov.in/economicsurvey/doc/eschapter/echap12.pdf  
+**Use and limitation:** Summarises employment trends and structural barriers, including the female labour-force participation rate of 41.7 per cent in 2023–24 under the usual-status measure. The figure is a defined labour-force indicator, not a measure of exploitation or participation in illicit markets.
+
+### S-119. Government of India. 2026. “Government Attaches Highest Importance to the Matter of Preventing and Countering Crimes against Women and Children Including Crimes of Human Trafficking.” Press Information Bureau, Ministry of Women and Child Development, 6 February 2026.
+
+**Source type:** Official government statement on law and policy  
+**Official record:** https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224440  
+**Use and limitation:** Summarises the relevance of Bharatiya Nyaya Sanhita sections 143, 144, and 111 and describes the division of responsibilities between the Union and State Governments. For legal interpretation, consult the enacted statutory text, commencement provisions, and relevant judgments rather than relying on a press release.
+
+### Chapter 20 research map
+
+Chapter 20: UNODC Education for Justice, Organized Crime Module 15 (gender, organised crime, intersectionality, and research gaps); UNODC *Global Report on Trafficking in Persons 2024* (detected cases and differentiated exploitation patterns); ILO *Women and the Economy: 30 Years after the Beijing Declaration* (2024 labour, care, informality, and workplace indicators); NCRB *Crime in India 2023* (registered Indian cases and recorded victims); India's *Economic Survey 2025–26* (female labour-force participation and structural barriers); and the Ministry of Women and Child Development's February 2026 statement on BNS sections 143, 144, and 111. Keep detected victims, registered cases, labour-force participation, informal work, and modelled or survey-based indicators distinct. Do not use aggregate figures to infer individual culpability or unobserved prevalence.
