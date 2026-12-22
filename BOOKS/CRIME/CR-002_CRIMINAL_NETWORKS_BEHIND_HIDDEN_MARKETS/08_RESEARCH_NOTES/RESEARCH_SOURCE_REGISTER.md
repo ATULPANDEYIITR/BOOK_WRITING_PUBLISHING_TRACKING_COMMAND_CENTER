@@ -3,7 +3,7 @@
 **Book ID:** CR-002  
 **Author:** Atul Pandey  
 **Research focus:** criminal markets, hidden economies, networks, human harm, and accountable prevention  
-**Status:** Initial verified source base; further chapter-level research required  
+**Status:** Chapter-specific source maps and references populated through all 34 first drafts; final claim-level verification and reconciliation pending  
 **Last checked:** 22 December 2026
 
 ## Research design
