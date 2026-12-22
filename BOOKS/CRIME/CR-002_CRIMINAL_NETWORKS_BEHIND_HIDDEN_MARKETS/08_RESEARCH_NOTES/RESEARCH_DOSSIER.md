@@ -3,8 +3,8 @@
 **Book ID:** CR-002  
 **Title:** Criminal Networks Behind Hidden Markets  
 **Author:** Atul Pandey  
-**Research cut-off:** 21 December 2026  
-**Status:** Active research
+**Research cut-off:** 22 December 2026  
+**Status:** 34 substantive first drafts complete; claim-level audit pending
 
 ## Purpose and thesis
 
@@ -45,3 +45,8 @@ Do not publish instructions for offending, exploitation, concealment, evasion, o
 ## Outstanding work
 
 Chapter-specific research for Chapters 2–34, complete claim verification, India and South Asia primary-law research where relevant, current legal-status checks, permissions records, and an independent citation audit remain outstanding.
+
+
+## Manuscript status — 22 December 2026
+
+All 34 chapters have substantive first drafts and chapter references. The measured main-text count is 151,148 words. The 150,000-word minimum is met. The source register and annotated bibliography are populated through the final chapter, but each material claim still requires verification against the cited primary source or underlying study. Independent subject review, legal audit, and copy-editing remain outstanding.
