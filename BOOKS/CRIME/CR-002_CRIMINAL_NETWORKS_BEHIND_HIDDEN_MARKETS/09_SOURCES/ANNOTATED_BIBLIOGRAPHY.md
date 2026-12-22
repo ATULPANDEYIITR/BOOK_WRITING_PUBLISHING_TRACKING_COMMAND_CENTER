@@ -340,6 +340,29 @@ Defines detected trafficking victims and explains the data collection process. T
 **United Nations Statistics Division. 2024.** *SDG Indicator 16.2.2 Metadata: Detected Victims of Human Trafficking*. Last updated 29 July 2024. New York: United Nations. https://unstats.un.org/sdgs/metadata/files/Metadata-16-02-02.pdf.  
 Explains the current measurement limits of the trafficking indicator, including the lack of regularly available estimates for undetected victims in most countries. Changes in detections should not be interpreted automatically as changes in prevalence.
 
+
+## Comparative regional studies and South Asia
+
+**Global Initiative Against Transnational Organized Crime. 2025.** *Global Organized Crime Index 2025: Crime at a Crossroads*. Geneva: GI-TOC. https://globalinitiative.net/wp-content/uploads/2025/11/Global-Organized-Crime-Index-2025-Crime-at-a-Crossroads-GI-TOC-November-2025.pdf.  
+Provides comparative analysis of criminal markets, actors, and resilience across countries and regions. Its scores are expert-led assessments and should not be interpreted as direct counts or as proof of local criminal activity.
+
+**Global Initiative Against Transnational Organized Crime. 2026a.** “Global Organized Crime Index 2025: Eastern Asia and South-Eastern Asia Overview.” 23 October 2026. https://globalinitiative.net/analysis/global-organized-crime-index-2025-eastern-and-southeastern-asia-overview/.  
+Summarises criminality and resilience patterns in Eastern and South-Eastern Asia. Regional differences and the Index methodology should be retained when interpreting scores.
+
+**Global Initiative Against Transnational Organized Crime. 2026b.** “Global Organized Crime Index 2025: Europe Overview.” 25 February 2026. https://globalinitiative.net/analysis/global-organized-crime-index-2025-europe/.  
+Reviews European criminality and resilience scores and trends. Index scores are structured comparative assessments, not direct counts of all criminal activity.
+
+**International Narcotics Control Board. 2025.** *Report of the International Narcotics Control Board for 2025*. Vienna: United Nations. https://www.incb.org/incb/en/publications/annual-reports/annual-report-2025.html.  
+Provides regional drug-use, seizure, trafficking, and cooperation analysis, including South Asia. Each measure has a separate reference period and should not be confused with counts of organised criminal actors.
+
+**Office of the United Nations High Commissioner for Human Rights. 2023.** *Online Scam Operations and Trafficking into Forced Criminality in Southeast Asia: Recommendations for a Human Rights Response*. Bangkok: OHCHR. https://bangkok.ohchr.org/reports/online-scam-operations-and-trafficking-forced-criminality-southeast-asia-recommendations.  
+Documents human-rights concerns connected to scam operations and trafficking for forced criminality in South-East Asia. Estimates are difficult to verify and must retain the source's methodological qualifications.
+
+**Office of the United Nations High Commissioner for Human Rights. 2025.** “UN Experts Urge Immediate Human Rights-Based Action to Tackle Forced Criminality in Southeast Asia Scam Centres.” 21 May 2025. https://www.ohchr.org/en/press-releases/2025/05/un-experts-urge-immediate-human-rights-based-action-tackle-forced.  
+Calls for coordinated, victim-centred action on trafficking into forced labour and forced criminality in scam compounds. It is an official statement, not an independent prevalence estimate.
+
+**United Nations Office on Drugs and Crime. 2025.** “Report on Regional and Subregional Cooperation to Address and Counter the World Drug Problem in South Asia.” UNODC/HONLAP/46/2. Vienna: United Nations. https://documents.un.org/doc/undoc/gen/v25/059/94/pdf/v2505994.pdf.  
+Summarises regional concerns and cooperation priorities involving drugs and related cross-border offences. The report is a regional policy document and not a comprehensive survey of illicit activity.
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
