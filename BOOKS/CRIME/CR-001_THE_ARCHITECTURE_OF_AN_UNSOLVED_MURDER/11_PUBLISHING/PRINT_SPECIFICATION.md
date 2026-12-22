@@ -53,6 +53,6 @@ The LaTeX header defines a centered page number in the footer and applies the sa
 - Narrative minimum: **150,000 words**.
 - Working narrative target: **160,000 words**.
 - Interior page requirement: **500 pages minimum**.
-- Actual PDF page count: **534** (GitHub Actions build).
+- Actual PDF page count: **533** (GitHub Actions build).
 
 The narrative and print-page gates have passed on the generated PDF. Footer page numbers were verified by text extraction on all 534 pages. Sampled rendered pages were visually inspected. A full-page-by-page proofread and printer-specific prepress approval remain outstanding.
