@@ -767,3 +767,56 @@ Chapter 25: GI-TOC *Global Organized Crime Index 2025* and regional reviews for 
 ### Chapter 26 research map
 
 Chapter 26: INCB *Report of 2025*; UNODC/HONLAP/46/2 (2025) on South Asia regional and subregional cooperation; UNODC *World Drug Report 2025*; OHCHR reporting on trafficking into forced criminality in South-East Asia as a comparative and interregional issue; and primary domestic legal sources for country-specific law. Keep drug-use estimates, seizures, trafficking detections, labour-mobility statistics, and criminal-justice cases separate. Avoid treating South Asia as a single institutional or legal system.
+
+
+### S-137. United Nations Office on Drugs and Crime. 2010. *Handbook on the Crime Prevention Guidelines: Making Them Work*. Vienna: United Nations.
+
+**Source type:** Official crime-prevention guidance  
+**Official record:** https://www.unodc.org/pdf/criminal_justice/Handbook_on_Crime_Prevention_Guidelines_-_Making_them_work.pdf  
+**Use and limitation:** Explains crime-prevention principles, monitoring, outputs, outcomes, and evaluation. Its guidance is broad and must be adapted to the market, jurisdiction, rights framework, and evidence base.
+
+### S-138. United Nations General Assembly. 2025. *2025 Political Declaration on the Implementation of the United Nations Global Plan of Action to Combat Trafficking in Persons*. Resolution A/RES/80/9, adopted 24 November 2025.
+
+**Source type:** General Assembly political declaration  
+**Official record:** https://digitallibrary.un.org/record/4094711  
+**Use and limitation:** Reaffirms survivor participation, victim-centred and trauma-informed assistance, privacy and safety, access to protection not conditional on participation in criminal proceedings, and non-punishment/non-prosecution subject to national laws. It is a political declaration, not a directly enforceable domestic statute.
+
+### S-139. United Nations Office on Drugs and Crime. 2025. *Provision of Victim Assistance and Protection in the Context of Trafficking in Persons*. CTOC/COP/WG.4/2025/2. Vienna: United Nations.
+
+**Source type:** Official intergovernmental working-group document  
+**Official record:** https://documents.un.org/api/symbol/access?l=en&s=CTOC%2FCOP%2FWG.4%2F2025%2F2&t=pdf  
+**Use and limitation:** Discusses victim and witness safety, assistance, protection across borders, and prevention of secondary victimisation under relevant treaty provisions. It is a working-group document and should be read with the treaty text and domestic law.
+
+### S-140. Organisation for Economic Co-operation and Development. 2021. *Applying Evaluation Criteria Thoughtfully*. Paris: OECD Publishing.
+
+**Source type:** Official evaluation guidance  
+**Official record:** https://doi.org/10.1787/543e84ed-en  
+**Use and limitation:** Explains how relevance, coherence, effectiveness, efficiency, impact, and sustainability can be applied as complementary criteria. The criteria are evaluative lenses, not a standalone evaluation method or a rigid checklist.
+
+### S-141. United Nations Office on Drugs and Crime. 2018. “Mutual Legal Assistance.” Education for Justice, Organized Crime Module 11.
+
+**Source type:** Official educational and legal resource  
+**Official record:** https://www.unodc.org/e4j/en/organized-crime/module-11/key-issues/mutual-legal-assistance.html  
+**Use and limitation:** Explains mutual legal assistance and the framework under the Organized Crime Convention. Domestic laws, treaty status, competent authorities, and current procedures must be checked for each case.
+
+### S-142. Office of the United Nations High Commissioner for Human Rights. 2021. *Report of the Special Rapporteur on Trafficking in Persons, Especially Women and Children: Implementation of the Non-Punishment Principle*. A/HRC/47/34. Geneva: United Nations.
+
+**Source type:** Official human-rights report  
+**Official record:** https://digitallibrary.un.org/record/3928739  
+**Use and limitation:** Analyses implementation challenges for the non-punishment principle and the treatment of people compelled to engage in unlawful acts as a consequence of trafficking. The report's recommendations must be read with applicable treaty and domestic law.
+
+### Chapter 27 research map
+
+Chapter 27: WTO Trade Facilitation Agreement and implementation guidance; WCO trade-facilitation materials; FATF/Egmont Group *Trade-Based Money Laundering: Risk Indicators* (2021); OECD/EUIPO *Mapping Global Trade in Fakes 2025* (2021 data period); UNTOC; and sector-specific labour, product safety, environmental, and supply-chain duties. Distinguish risk indicators from proof, seizure data from total trade, and voluntary standards from binding legal obligations.
+
+### Chapter 28 research map
+
+Chapter 28: UNTOC and UNCAC treaty texts; UNTOC mutual legal assistance and extradition provisions; UNCAC Articles 43–50 and asset recovery framework; OHCHR Special Rapporteur report A/HRC/47/34 on non-punishment; UNODC materials on mutual legal assistance and victim non-criminalisation; and UNODC 2025 working-group document on victim assistance and cross-border protection. Verify treaty status, domestic implementing law, competent authority, evidence requirements, and human-rights safeguards in every country-specific example.
+
+### Chapter 29 research map
+
+Chapter 29: UNODC *Handbook on the Crime Prevention Guidelines: Making Them Work*; GI-TOC *Global Organized Crime Index 2025* methodology; World Bank 2025 social protection and resilience brief; and relevant public-health, labour, environmental, consumer-protection, and institutional evidence for each market. Separate enforcement outputs from outcomes and impacts; assess displacement, unintended consequences, distribution, and sustainability.
+
+### Chapter 30 research map
+
+Chapter 30: UN General Assembly A/RES/80/9 (2025 Political Declaration on Trafficking in Persons); UNTOC Articles 24–25 and the Trafficking in Persons Protocol Article 6; UNODC working-group document CTOC/COP/WG.4/2025/2 on victim assistance and protection; OHCHR Special Rapporteur report A/HRC/47/34 on non-punishment; and applicable domestic victim-support, child-protection, labour, and privacy law. Assistance, safety, privacy, and remedies should not be made conditional solely on a person's usefulness as a witness; verify the exact domestic legal entitlement before asserting it.
