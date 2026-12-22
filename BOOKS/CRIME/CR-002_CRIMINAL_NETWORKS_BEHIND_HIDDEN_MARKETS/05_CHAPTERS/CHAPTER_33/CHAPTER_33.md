@@ -194,6 +194,48 @@ The book's wider framework connects markets, actors, institutions, communities, 
 
 The final chapter brings the book's main arguments together and identifies a future research agenda. It will return to the central proposition that hidden markets are embedded in ordinary economic and social systems, and that effective responses depend on understanding both the networks that cause harm and the institutions that can protect people.
 
+### 33.15 Legal and doctrinal research
+
+Legal research is necessary where a study examines how an offence is defined, which authority has jurisdiction, what powers a regulator possesses, or what rights and remedies are available. It differs from empirical research because its primary materials are legal texts and authoritative interpretations. A sound legal analysis starts with the correct jurisdiction and date, identifies the relevant statute, regulation, treaty, notification, and judgment, and explains how the materials relate to one another.
+
+The researcher should distinguish enacted law from a bill, draft policy, consultation paper, official announcement, or administrative guideline. A law may have been enacted but not yet commenced. A provision may have been amended or interpreted by a court. Central and state rules may differ in their timing or application. A government press release may summarise a change but cannot replace the text of the instrument. These distinctions are especially important when writing about migration, labour, digital services, financial regulation, and cross-border cooperation.
+
+Doctrinal analysis should identify the legal elements of a relevant offence or duty without pretending that the text determines every factual question. For example, a statute may define trafficking through specified elements, but whether those elements are established in a particular case depends on evidence and judicial application. A policy study can explain the framework and its implementation without declaring that a named person or organisation committed an offence.
+
+Comparative legal research needs a common question and a careful account of differences. Two countries may use similar terms but attach different elements, procedures, or remedies. A comparison should not assume that provisions are equivalent merely because their headings look similar. It should record treaty status, domestic incorporation, competent authorities, commencement, and the interpretation of the relevant courts. Translation issues should also be noted where the controlling legal text is not in the research language.
+
+### 33.16 Historical and archival research
+
+Historical research helps explain how markets and institutions developed. It can identify changes in demand, trade infrastructure, regulation, conflict, economic policy, technology, and public authority. It can also show that present arrangements are not inevitable. A market described today as modern may have developed through older forms of brokerage, labour organisation, or commodity exchange.
+
+Archival sources may include newspapers, court files, customs records, company documents, parliamentary debates, local histories, oral histories, trade directories, maps, and institutional correspondence. Each source has an author, audience, purpose, and historical context. A police archive may reflect the priorities of the agency that created it; a company record may emphasise commercial objectives; a newspaper may repeat an official claim that was never independently tested.
+
+The survival of records is not random. Institutions preserve some information and discard other material. Poorer communities may leave fewer written records than large firms or public agencies. The absence of documentation should not be interpreted automatically as the absence of activity. Oral histories can help recover experience, but memory, retrospective interpretation, and unequal power among interviewees must be considered.
+
+Historical comparison should avoid projecting current legal definitions backward without explanation. Conduct that is criminalised today may have been regulated differently in an earlier period, and terms may have changed meaning. The researcher should describe the law and social context at the time of the event and distinguish historical description from contemporary legal judgement.
+
+### 33.17 Research access, gatekeepers, and independence
+
+Access to hidden economies is often mediated by gatekeepers: public agencies, employers, service providers, community leaders, professional associations, or individuals who know potential participants. Gatekeepers can improve access and help a research team understand local conditions. They can also shape the sample by selecting participants who support a particular account or by excluding people who disagree.
+
+The research protocol should document who facilitated access and what influence they had over recruitment, interviews, and publication. Participants should be able to decline without the gatekeeper knowing the details of their response where practicable. A service provider should not be allowed to condition assistance on participation in a study. A public authority should not be allowed to review individual interview answers unless an approved and lawful arrangement specifically requires it.
+
+Independence is especially important when studying institutions. Interviews with officials can provide insight into procedures, but they should be compared with records, observations, and the perspectives of people who use the services. A policy document may describe an intended process, while frontline workers and community members describe how the process works in practice. Disagreement is a finding to examine rather than a reason to discard one source automatically.
+
+Researchers should not imply that they can provide legal protection, influence an investigation, or guarantee services. They should state their role, the purpose of the study, and the limits of confidentiality. These boundaries protect both participants and the credibility of the research.
+
+### 33.18 Quality assurance and peer scrutiny
+
+Quality assurance begins before analysis. Research instruments should be piloted. Interviewers and coders should be trained. Data collection should be monitored for inconsistencies and avoidable gaps. Statistical scripts should be checked, and qualitative coding decisions should be recorded. Where several researchers work on the same material, the team should discuss differences in interpretation and document how disagreements are resolved.
+
+Peer scrutiny is not limited to academic publication. Legal experts can review statutory interpretation; statisticians can examine sampling and estimates; local researchers can assess translation and context; subject specialists can identify missing literature; and service providers can comment on whether a proposed interpretation is plausible. The team should preserve independence and not give any one stakeholder control over the conclusions.
+
+Negative cases are important. If a theory predicts that a particular condition leads to market participation, researchers should seek cases where the condition exists but participation does not occur, and cases where participation occurs without that condition. Such comparisons help identify missing factors and avoid simplistic explanations. Researchers should also examine evidence that contradicts a preferred policy recommendation.
+
+A final quality review should check every major claim against its cited source. It should verify dates, legal status, geographic scope, denominators, data periods, and the wording of quotations. References should identify the source actually consulted. If a report cites an older underlying dataset, both the publication date and the data period should be clear. Dynamic web pages should be accessed and dated, and archived versions retained where possible.
+
+The study should state what was not done. If field interviews were not conducted, the report should not imply that the findings represent local experiences directly. If the data exclude certain populations, that limitation should appear in the interpretation. If the analysis is descriptive rather than causal, it should not use language that implies proven impact. Transparent limitations help readers understand what further research is needed.
+
 ## Chapter references
 
 Hobbs, Dick, and Georgios A. Antonopoulos. 2014. “How to Research Organized Crime.” In *The Oxford Handbook of Organized Crime*, edited by Letizia Paoli, 96–118. Oxford: Oxford University Press. https://doi.org/10.1093/oxfordhb/9780199730445.013.010.
