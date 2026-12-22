@@ -716,3 +716,54 @@ Chapter 23: UNODC International Classification of Crime for Statistical Purposes
 ### Chapter 24 research map
 
 Chapter 24: UNODC International Classification of Crime for Statistical Purposes; UNECE/UNODC *Manual on Victimization Surveys*; SDG indicator 16.2.2 metadata; Eurostat comparability and accuracy metadata; and UNODC trafficking and homicide data metadata. Examine selection, under-reporting, over-recording, classification changes, missingness, linkage error, and privacy. Do not treat administrative data as total prevalence or automated risk scores as evidence of individual conduct.
+
+
+### S-130. International Narcotics Control Board. 2025. *Report of the International Narcotics Control Board for 2025*. Vienna: United Nations.
+
+**Source type:** Official international drug-control report  
+**Official record:** https://www.incb.org/incb/en/publications/annual-reports/annual-report-2025.html  
+**Use and limitation:** Includes regional analysis of drug use, seizures, trafficking patterns, and international cooperation, including South Asia. Distinguish estimated drug use from seizures and enforcement observations; each indicator has its own reference year and method.
+
+### S-131. United Nations Office on Drugs and Crime. 2025. “Report on Regional and Subregional Cooperation to Address and Counter the World Drug Problem in South Asia.” UNODC/HONLAP/46/2. Vienna: United Nations.
+
+**Source type:** Official regional policy report  
+**Official record:** https://documents.un.org/doc/undoc/gen/v25/059/94/pdf/v2505994.pdf  
+**Use and limitation:** Summarises South Asia's reported challenges involving controlled substances, trafficking in persons, illicit financial flows, wildlife and forest crime, corruption, and related threats. It is a regional policy and cooperation document, not a comprehensive prevalence survey.
+
+### S-132. Office of the United Nations High Commissioner for Human Rights. 2023. *Online Scam Operations and Trafficking into Forced Criminality in Southeast Asia: Recommendations for a Human Rights Response*. Bangkok: OHCHR.
+
+**Source type:** Official human-rights briefing  
+**Official record:** https://bangkok.ohchr.org/reports/online-scam-operations-and-trafficking-forced-criminality-southeast-asia-recommendations  
+**Use and limitation:** Documents reported links between online scam operations, trafficking, forced labour, forced criminality, and abuse in Southeast Asia. Estimates cited in the briefing were difficult to verify due to clandestine activity and data gaps; retain the report's qualifications.
+
+### S-133. Office of the United Nations High Commissioner for Human Rights. 2025. “UN Experts Urge Immediate Human Rights-Based Action to Tackle Forced Criminality in Southeast Asia Scam Centres.” 21 May 2025.
+
+**Source type:** Official human-rights statement  
+**Official record:** https://www.ohchr.org/en/press-releases/2025/05/un-experts-urge-immediate-human-rights-based-action-tackle-forced  
+**Use and limitation:** Describes expert concerns about trafficking for forced labour and forced criminality in scam compounds across parts of Southeast Asia and calls for coordinated, victim-centred responses. It is a statement, not a comprehensive statistical survey.
+
+### S-134. Global Initiative Against Transnational Organized Crime. 2026. “Global Organized Crime Index 2025: Eastern Asia and South-Eastern Asia Overview.” 23 October 2026.
+
+**Source type:** Regional comparative assessment  
+**Official record:** https://globalinitiative.net/analysis/global-organized-crime-index-2025-eastern-and-southeastern-asia-overview/  
+**Use and limitation:** Reviews criminality and resilience patterns in Eastern and South-Eastern Asia, drawing on the 2025 Index. The comparative scores are expert-led assessments and should not be treated as direct counts or proof of country-specific offences.
+
+### S-135. Global Initiative Against Transnational Organized Crime. 2026. “Global Organized Crime Index 2025: Europe Overview.” 25 February 2026.
+
+**Source type:** Regional comparative assessment  
+**Official record:** https://globalinitiative.net/analysis/global-organized-crime-index-2025-europe/  
+**Use and limitation:** Summarises European criminality and resilience scores and trends in criminal markets. Scores are comparative assessments based on the Index methodology, not direct measures of all criminal activity.
+
+### S-136. Global Initiative Against Transnational Organized Crime. 2025. *Global Organized Crime Index 2025: Crime at a Crossroads*. Geneva: GI-TOC.
+
+**Source type:** Global comparative assessment  
+**Official record:** https://globalinitiative.net/wp-content/uploads/2025/11/Global-Organized-Crime-Index-2025-Crime-at-a-Crossroads-GI-TOC-November-2025.pdf  
+**Use and limitation:** Provides global and regional comparative analysis of criminal markets, criminal actors, and resilience. It uses the Index methodology and should be interpreted as a structured assessment rather than a census of illicit activity.
+
+### Chapter 25 research map
+
+Chapter 25: GI-TOC *Global Organized Crime Index 2025* and regional reviews for Europe and Eastern/South-Eastern Asia; UNDP *Regional Human Development Report 2025* for Latin America and the Caribbean; Uribe et al. (2025) on criminal governance; INCB *Report for 2025* and UNODC/HONLAP/46/2 for South Asia; OHCHR 2023 and 2025 reporting on scam operations and forced criminality in South-East Asia; and OECD/EUIPO *Mapping Global Trade in Fakes 2025*. Treat every regional case as illustrative and retain the geographic and temporal boundaries of each source.
+
+### Chapter 26 research map
+
+Chapter 26: INCB *Report of 2025*; UNODC/HONLAP/46/2 (2025) on South Asia regional and subregional cooperation; UNODC *World Drug Report 2025*; OHCHR reporting on trafficking into forced criminality in South-East Asia as a comparative and interregional issue; and primary domestic legal sources for country-specific law. Keep drug-use estimates, seizures, trafficking detections, labour-mobility statistics, and criminal-justice cases separate. Avoid treating South Asia as a single institutional or legal system.
