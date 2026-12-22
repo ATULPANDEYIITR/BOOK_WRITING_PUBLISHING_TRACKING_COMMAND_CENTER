@@ -1,0 +1,56 @@
+name: Build CR-002 Print and Reader Editions
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/**"
+      - ".github/workflows/build-book-cr002.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cr002-book-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install typesetting tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-texgyre librsvg2-bin
+
+      - name: Install PDF validation library
+        run: python -m pip install --upgrade pypdf
+
+      - name: Build manuscript and print interior
+        run: |
+          python "BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build_book.py" \
+            --output "BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build/dist"
+
+      - name: Upload complete book package
+        uses: actions/upload-artifact@v4
+        with:
+          name: CR-002-complete-book-package
+          path: |
+            BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build/dist/CR-002_PRINT_INTERIOR.pdf
+            BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build/dist/CR-002_EDITABLE_MANUSCRIPT.docx
+            BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build/dist/CR-002_READER_EDITION.epub
+            BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build/dist/CR-002_COMPLETE_MANUSCRIPT.md
+            BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build/dist/CR-002_BUILD_METRICS.json
+            BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build/dist/CR-002_BUILD_REPORT.md
+          if-no-files-found: error
+          retention-days: 30
