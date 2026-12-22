@@ -683,3 +683,36 @@ Chapter 21: UNODC overview of transnational organised crime and local effects; G
 ### Chapter 22 research map
 
 Chapter 22: UNTOC and UNCAC; UNODC CAC/COSP/2025/21 on corruption involving organised criminal groups; OECD *Anti-Corruption and Integrity Outlook 2026*; GI-TOC *Global Organized Crime Index 2025* methodology; World Bank 2025 work on social protection and fragile settings; and ACLED's analysis of violence targeting local officials in Latin America. Distinguish low administrative capacity, political interference, coercion, corruption, and institutional capture. Do not infer criminal conduct from institutional failure or an index score alone.
+
+
+### S-126. United Nations Economic Commission for Europe and United Nations Office on Drugs and Crime. 2010. *Manual on Victimization Surveys*. Geneva: United Nations.
+
+**Source type:** Official statistical methodology manual  
+**Official record:** https://unece.org/statistics/publications/manual-victimization-surveys  
+**Use and limitation:** Sets out methods for designing and analysing crime victimisation surveys and explains how survey data differ from police records. Its guidance predates newer technologies and should be adapted to current privacy, inclusion, and data-protection standards.
+
+### S-127. United Nations Office on Drugs and Crime. 2015. *International Classification of Crime for Statistical Purposes, Version 1.0*. Vienna: United Nations.
+
+**Source type:** International statistical classification standard  
+**Official record:** https://www.unodc.org/unodc/en/data-and-analysis/statistics/iccs.html  
+**Use and limitation:** Provides a common framework for classifying criminal events for statistical purposes across administrative and survey sources. It does not remove differences in national law, recording practices, counting rules, or institutional coverage.
+
+### S-128. United Nations Statistics Division. 2024. *SDG Indicator 16.2.2 Metadata: Detected Victims of Human Trafficking*. Last updated 29 July 2024. New York: United Nations.
+
+**Source type:** Official SDG statistical metadata  
+**Official record:** https://unstats.un.org/sdgs/metadata/files/Metadata-16-02-02.pdf  
+**Use and limitation:** Defines the detected-victim indicator and explains why current reporting does not measure total trafficking prevalence, including the absence of regularly available undetected-victim estimates for most countries. Interpretation of trends must account for changes in legislation and detection practices.
+
+### S-129. Eurostat. 2026. “Crime and Criminal Justice: Information on Data” and “Crime Statistics.” European Commission. Accessed 22 December 2026.
+
+**Source type:** Official statistical metadata and methodological notes  
+**Official record:** https://ec.europa.eu/eurostat/web/crime  
+**Use and limitation:** Describes the scope and comparability limitations of recorded crime statistics, including differences in legal definitions, justice systems, reporting rates, recording stages, and counting rules. European data practices should not be generalised automatically to other regions.
+
+### Chapter 23 research map
+
+Chapter 23: UNODC International Classification of Crime for Statistical Purposes; UNECE/UNODC *Manual on Victimization Surveys*; UN Statistics Division's SDG indicator 16.2.2 metadata; UNODC trafficking and homicide data metadata; Eurostat crime-statistics metadata; GI-TOC *Global Organized Crime Index 2025* methodology; and OECD/EUIPO *Mapping Global Trade in Fakes 2025*. Keep market scale, revenue, profits, detections, seizures, convictions, and social harm distinct. State the unit of measurement, reference period, geography, assumptions, and uncertainty for every estimate.
+
+### Chapter 24 research map
+
+Chapter 24: UNODC International Classification of Crime for Statistical Purposes; UNECE/UNODC *Manual on Victimization Surveys*; SDG indicator 16.2.2 metadata; Eurostat comparability and accuracy metadata; and UNODC trafficking and homicide data metadata. Examine selection, under-reporting, over-recording, classification changes, missingness, linkage error, and privacy. Do not treat administrative data as total prevalence or automated risk scores as evidence of individual conduct.
