@@ -9,7 +9,7 @@
 Word counts below are measured from the main-text manuscript section in each chapter file. They exclude chapter purpose, central question, chapter argument, references, and production notes.
 
 | Chapter | Title | Main-text words | Draft status |
-|---:|---|---:|---|
+|---:|---|---:|---:|
 | 1 | A Theory of Hidden Markets | 5,894 | First substantive draft |
 | 2 | Defining Illicit and Informal Exchange | 5,515 | First substantive draft |
 | 3 | Why Legal and Criminal Markets Intersect | 4,920 | First substantive draft |
@@ -34,18 +34,20 @@ Word counts below are measured from the main-text manuscript section in each cha
 | 22 | State Capacity and Local Political Economies | 3,338 | First substantive draft |
 | 23 | Measuring Hidden Markets and Estimating Harm | 3,581 | First substantive draft |
 | 24 | Data Quality, Bias, and Missingness | 3,241 | First substantive draft |
-| **Total** | **Chapters 1–24** | **116,425** | **24 first drafts** |
+| 25 | Comparative Regional Case Studies | 2,873 | First substantive draft |
+| 26 | South Asia in Comparative Perspective | 3,131 | First substantive draft |
+| **Total** | **Chapters 1–26** | **122,429** | **26 first drafts** |
 
 ## Current verified metrics
 
-- Main-text words: **116,425**
+- Main-text words: **122,429**
 - Minimum main-text requirement: 150,000 words
 - Working main-text target: 165,000 words
-- Progress against minimum word requirement: 77.62%
-- Progress against working word target: 70.56%
-- Remaining words to the minimum: **33,575**
+- Progress against minimum word requirement: 81.62%
+- Progress against working word target: 74.20%
+- Remaining words to the minimum: **27,571**
 - Planned chapters: 34
-- Substantive first-draft chapters: 24
+- Substantive first-draft chapters: 26
 - Chapters fully reviewed and completed: 0
 - Minimum print-interior pages: 500
 - Measured print-interior pages: 0; complete print interior not built
@@ -59,11 +61,11 @@ Word counts below are measured from the main-text manuscript section in each cha
 
 ## Editorial and production status
 
-The 24 chapter files are substantive first drafts, not reviewed chapters. No chapter should be labelled publication-ready until fact-checking, source reconciliation, developmental editing, subject review, copy-editing, and proofing are complete. The 500-page requirement must be measured from the final rendered interior PDF; it is not estimated from word count.
+The 26 chapter files are substantive first drafts, not reviewed chapters. No chapter should be labelled publication-ready until fact-checking, source reconciliation, developmental editing, subject review, copy-editing, and proofing are complete. The 500-page requirement must be measured from the final rendered interior PDF; it is not estimated from word count.
 
 ## Next steps
 
-1. Draft Chapter 25, **Comparative Regional Case Studies**, against the approved contents.
+1. Draft Chapter 27, **Global Value Chains and Cross-Border Enforcement**, against the approved contents.
 2. Continue chapter-specific research and add verified references to the source register and bibliography.
 3. Reconcile the full manuscript, conduct independent review, and correct any factual or legal changes before typesetting.
 4. Build and measure the print interior only after all chapters and back matter have passed review.
