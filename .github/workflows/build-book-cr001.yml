@@ -72,8 +72,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch origin "+refs/heads/${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}"
-          git rebase "origin/${GITHUB_REF_NAME}"
           git add -f \
             BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.pdf \
             BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/dist/BOOK.epub \
@@ -85,8 +83,17 @@ jobs:
             dashboard/data/BOOK_MASTER_TRACKER.csv \
             BOOK_TRACKER/COMMAND_CENTER_DASHBOARD.md
           if git diff --cached --quiet; then
-            echo "Generated print outputs are unchanged."
-          else
-            git commit -m "Publish verified CR-001 print outputs"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
+            echo "Generated print outputs and dashboard data are unchanged."
+            exit 0
           fi
+          git commit -m "Publish verified CR-001 print outputs and dashboard data"
+          for attempt in 1 2 3; do
+            git fetch origin "+refs/heads/${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}"
+            git rebase "origin/${GITHUB_REF_NAME}"
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            echo "Push attempt ${attempt} failed; refreshing the branch before retry."
+          done
+          echo "Unable to push generated outputs after three attempts."
+          exit 1
