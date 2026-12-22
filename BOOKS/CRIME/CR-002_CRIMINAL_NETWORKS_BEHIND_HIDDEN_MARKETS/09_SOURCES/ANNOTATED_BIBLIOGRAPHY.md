@@ -399,6 +399,21 @@ Examines the use of new technology in AML/CFT systems and associated operational
 **Organisation for Economic Co-operation and Development. 2021.** *Applying Evaluation Criteria Thoughtfully*. Paris: OECD Publishing. https://doi.org/10.1787/543e84ed-en.  
 Explains relevance, coherence, effectiveness, efficiency, impact, and sustainability as complementary lenses for evaluating policies and programmes. The criteria should be interpreted in context rather than applied mechanically.
 
+
+## Research methods and synthesis
+
+**Hobbs, Dick, and Georgios A. Antonopoulos. 2014.** “How to Research Organized Crime.” In *The Oxford Handbook of Organized Crime*, edited by Letizia Paoli, 96–118. Oxford: Oxford University Press. https://doi.org/10.1093/oxfordhb/9780199730445.013.010.  
+Reviews official data, interviews, economic analysis, archival research, network analysis, ethnography, and interviews with participants and affected people. It explains methodological possibilities and limitations rather than prescribing a universal method.
+
+**Office for National Statistics. 2026.** “Testing Smartphone-Based Respondent-Driven Sampling.” ONS Working Paper Series. https://www.ons.gov.uk/methodology/methodologicalpublications/generalmethodology/onsworkingpaperseries/testingsmartphonebasedrespondentdrivensampling.  
+Evaluates digital respondent-driven sampling for rarely heard groups, based on work conducted between February 2024 and March 2025. The method's representativeness depends on assumptions about networks, recruitment, and participation.
+
+**United Nations Office on Drugs and Crime. 2018.** “How Much Organized Crime Is There?” Education for Justice, Organized Crime Module 5. https://www.unodc.org/e4j/en/organized-crime/module-5/key-issues/how-much-organized-crime.html.  
+Explains the difficulty of measuring hidden activity, including concealment, non-reporting, and administrative detection limits. It is an educational synthesis and should be supplemented with original studies.
+
+**World Health Organization. 2026.** *Putting Women First: Ethical and Safety Recommendations for Research on Violence against Women*. Second edition. Geneva: WHO. https://www.who.int/publications/i/item/9789240125582.  
+Updates WHO's guidance on safety, privacy, confidentiality, participant well-being, and research-team safety, including qualitative, intervention, emergency, conflict, and remote research. It is specifically focused on violence against women and should be adapted carefully to other research contexts.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
