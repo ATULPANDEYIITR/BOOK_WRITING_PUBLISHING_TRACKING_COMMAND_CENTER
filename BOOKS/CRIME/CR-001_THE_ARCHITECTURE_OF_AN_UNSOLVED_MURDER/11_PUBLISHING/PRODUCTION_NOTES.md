@@ -4,7 +4,7 @@
 
 The 28-chapter narrative contains 160,261 words, measured from the content within the chapter Manuscript sections. Every chapter exceeds 4,500 words; the shortest chapter contains 5,031 words. The narrative minimum of 150,000 words and the 160,000-word working target have been met.
 
-The repository contains the front matter, preface, introduction, 28 chapters, original SVG diagrams, research notes, annotated bibliography, glossary, metadata, and a repeatable typesetting process. The GitHub Actions build produced a 534-page PDF. PDF text extraction confirmed page numbers on all 534 pages, and representative pages were rendered and inspected.
+The repository contains the front matter, preface, introduction, 28 chapters, original SVG diagrams, research notes, annotated bibliography, glossary, metadata, and a repeatable typesetting process. The GitHub Actions build produced a 533-page PDF. PDF text extraction confirmed page numbers on all 533 pages, and representative pages were rendered and inspected.
 
 ## Print and publication limitations
 
