@@ -15,14 +15,14 @@ narrative_word_count_at_commit: 160261
 minimum_chapter_words: 4500
 minimum_chapter_words_measured: 5031
 narrative_revision_status: "Full-length manuscript gate passed"
-current_print_pages: 534
+current_print_pages: 533
 minimum_print_pages_met: true
 pdf_page_size: "5.5 x 8.5 inches"
 trim_size: "5.5 x 8.5 inches"
 body_font: "TeX Gyre Pagella"
 body_font_size: "10pt"
 line_spacing: 1.12
-page_numbers: "Centered footer; text extraction verified all 534 of 534 pages, including title and chapter-opening pages"
+page_numbers: "Centered footer; text extraction verified all 533 of 533 pages, including title and chapter-opening pages"
 isbn: "To be assigned by publisher"
 publisher: "To be selected"
 cover_art: "../07_TABLES_AND_FIGURES/FIGURES/cover.svg"
