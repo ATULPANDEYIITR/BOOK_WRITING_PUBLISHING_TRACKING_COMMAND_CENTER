@@ -1,6 +1,6 @@
 # Annotated bibliography and research sources
 
-**Research access date:** 21 December 2026  
+**Research access date:** 22 December 2026  
 **Purpose:** These sources inform general principles in the fictional narrative. The novel is not a true-crime reconstruction, a forensic manual, or legal advice. Where a source describes United States practice, it is used only for broad evidential principles, not as a statement of Indian law.
 
 ## Crime-scene documentation and evidence continuity
@@ -41,7 +41,7 @@
 
 ## Indian legal context
 
-11. Government of India. *The Bharatiya Nagarik Suraksha Sanhita, 2023* (Act No. 46 of 2023), section 176(3). India Code. https://www.indiacode.nic.in/bitstream/123456789/20335/1/a2023-46.pdf  
+11. Government of India. *The Bharatiya Nagarik Suraksha Sanhita, 2023* (Act No. 46 of 2023), section 176(3). India Code. https://www.indiacode.nic.in/bitstream/123456789/20099/1/eng.pdf  
     Section 176(3) provides for forensic-expert visits and videography for qualifying offences punishable by seven years or more, from the date notified by the State Government within the statutory five-year period. The provision is conditional on the relevant notification and facility arrangements; the novel does not imply that it operates identically in every State or case.
 
 12. Government of India. *The Bharatiya Sakshya Adhiniyam, 2023* (Act No. 47 of 2023), sections 61–63. India Code. https://www.indiacode.nic.in/bitstream/123456789/20063/1/aa202347.pdf  
