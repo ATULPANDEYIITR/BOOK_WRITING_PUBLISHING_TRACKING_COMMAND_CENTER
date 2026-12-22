@@ -292,6 +292,33 @@ Discusses the limited empirical evidence on gender and organised crime and the w
 **United Nations Office on Drugs and Crime. 2024.** *Global Report on Trafficking in Persons 2024*. Vienna: United Nations. https://www.unodc.org/unodc/data-and-analysis/glotip.html.  
 Reports detected victims and trafficking patterns, including sex- and age-disaggregated profiles. Detections are not a measure of total prevalence and depend on national reporting and identification practices.
 
+
+## Communities, governance, and public institutions
+
+**Armed Conflict Location & Event Data (ACLED). 2026.** “Latin America: Organized Crime, Civil Unrest, and Political Rivalry Threaten Local Officials.” Analysis of events recorded in 2025. https://acleddata.com/report/latin-america-organized-crime-civil-unrest-and-political-rivalry-threaten-local-officials.  
+Analyses recorded violence targeting local officials in Latin America. Its event counts depend on ACLED's collection and coding definitions and are not a global measure of all threats.
+
+**Badillo-Sarmiento, Reynell, and Luis Fernando Trejos-Rosero. 2025.** “Governing the Underworld: How Organized Crime Governs Other Criminals in Colombian Cities.” *Trends in Organized Crime* 28: 359–385. https://doi.org/10.1007/s12117-023-09507-z.  
+Examines criminal governance over other offenders in Colombian cities through fieldwork and event data. The findings are case-specific and should not be equated with community consent or legitimate public authority.
+
+**Global Initiative Against Transnational Organized Crime. 2025.** *Global Organized Crime Index 2025: Methodology*. Geneva: GI-TOC. https://ocindex.net/assets/downloads/english/ocindex_methodology.pdf.  
+Explains the expert-led measurement of criminality and resilience across countries. Country scores are comparative assessments, not direct counts of criminal activity or local institutional performance.
+
+**Organisation for Economic Co-operation and Development. 2026.** *Anti-Corruption and Integrity Outlook 2026*. Paris: OECD Publishing. https://www.oecd.org/en/publications/anti-corruption-and-integrity-outlook-2026_16708b78-en.html.  
+Discusses organised crime's reliance on corruption, coercion, private-sector structures, and public-sector vulnerabilities. It is a policy synthesis and does not establish misconduct by particular entities.
+
+**United Nations Development Programme. 2025.** *Regional Human Development Report 2025: Under Pressure—Recalibrating the Future of Development in Latin America and the Caribbean*. New York: UNDP. https://www.undp.org/latin-america/publications/regional-human-development-report-2025.  
+Examines social fragmentation, human development, governance, organised crime, migration, and resilience in Latin America and the Caribbean. Regional conclusions should not be generalised without comparative evidence.
+
+**United Nations Office on Drugs and Crime. 2025.** *Corruption Involving Organized Criminal Groups*. Conference of the States Parties to the United Nations Convention against Corruption, CAC/COSP/2025/21. Vienna: United Nations. https://track.unodc.org/uploads/documents/UNCAC/COSP/session11/CAC-COSP-2025-21/2520266E.pdf.  
+Reviews institutional vulnerabilities, coercion, corruption, and preventive measures based on country submissions and policy experience. It is not a prevalence survey.
+
+**Uribe, Andres, Benjamin Lessing, Noah Schouela, and Elayne Stecher. 2025.** “Criminal Governance in Latin America: Prevalence and Correlates.” *Perspectives on Politics*. Published online 12 August 2025. https://www.cambridge.org/core/journals/perspectives-on-politics/article/criminal-governance-in-latin-america-prevalence-and-correlates/A9B2D491806C26DB0F42869B2D81AB19.  
+Uses survey evidence from 18 Latin American countries and qualitative validation to estimate the reported prevalence of criminal governance under a specific definition. The estimate is not a global prevalence statistic.
+
+**World Bank. 2025.** *Social Protection Response for Fragility, Conflict, and Violence: Social Protection to Build Stability and Resilience*. Washington, DC: World Bank. https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099951012222536979.  
+Examines how social protection can build stability and resilience in fragile and conflict-affected settings. It does not measure organised-crime prevalence.
+
 ## Citation and verification policy
 
 Each chapter must add sources directly supporting its claims. The final bibliography must reconcile all in-text citations, include complete publication details, and record versions and access dates for dynamic resources. Legal claims must be checked against current primary texts. Data claims must state the period, definition, geography, and limitations.
