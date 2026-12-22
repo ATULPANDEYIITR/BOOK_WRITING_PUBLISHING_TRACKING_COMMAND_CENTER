@@ -30,18 +30,20 @@ Word counts below are measured from the main-text manuscript section in each cha
 | 18 | Logistics, Borders, and Commodity Flows | 4,843 | First substantive draft |
 | 19 | Labour, Migration, and Vulnerability | 7,065 | First substantive draft |
 | 20 | Gender and Unequal Exposure to Harm | 5,709 | First substantive draft |
-| **Total** | **Chapters 1–20** | **102,321** | **20 first drafts** |
+| 21 | Communities Living with Illicit Markets | 3,944 | First substantive draft |
+| 22 | State Capacity and Local Political Economies | 3,338 | First substantive draft |
+| **Total** | **Chapters 1–22** | **109,603** | **22 first drafts** |
 
 ## Current verified metrics
 
-- Main-text words: **102,321**
+- Main-text words: **109,603**
 - Minimum main-text requirement: 150,000 words
 - Working main-text target: 165,000 words
-- Progress against minimum word requirement: 68.21%
-- Progress against working word target: 62.01%
-- Remaining words to the minimum: **47,679**
+- Progress against minimum word requirement: 73.07%
+- Progress against working word target: 66.43%
+- Remaining words to the minimum: **40,397**
 - Planned chapters: 34
-- Substantive first-draft chapters: 20
+- Substantive first-draft chapters: 22
 - Chapters fully reviewed and completed: 0
 - Minimum print-interior pages: 500
 - Measured print-interior pages: 0; complete print interior not built
@@ -55,11 +57,11 @@ Word counts below are measured from the main-text manuscript section in each cha
 
 ## Editorial and production status
 
-The 20 chapter files are substantive first drafts, not reviewed chapters. No chapter should be labelled publication-ready until fact-checking, source reconciliation, developmental editing, subject review, copy-editing, and proofing are complete. The 500-page requirement must be measured from the final rendered interior PDF; it is not estimated from word count.
+The 22 chapter files are substantive first drafts, not reviewed chapters. No chapter should be labelled publication-ready until fact-checking, source reconciliation, developmental editing, subject review, copy-editing, and proofing are complete. The 500-page requirement must be measured from the final rendered interior PDF; it is not estimated from word count.
 
 ## Next steps
 
-1. Draft Chapter 21, **Communities Living with Illicit Markets**, against the approved contents.
+1. Draft Chapter 23, **Measuring Hidden Markets and Estimating Harm**, against the approved contents.
 2. Continue chapter-specific research and add verified references to the source register and bibliography.
 3. Reconcile the full manuscript, conduct independent review, and correct any factual or legal changes before typesetting.
 4. Build and measure the print interior only after all chapters and back matter have passed review.
