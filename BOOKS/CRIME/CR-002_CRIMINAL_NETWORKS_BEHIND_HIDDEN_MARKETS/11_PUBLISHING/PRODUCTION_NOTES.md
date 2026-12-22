@@ -1,16 +1,25 @@
 # Production Notes
 
 **Book ID:** CR-002  
-**Author:** Atul Pandey
+**Author:** Atul Pandey  
+**Last updated:** 22 December 2026
 
 ## Current state
 
-Chapter 1 has a first substantive draft of 5,894 main-text words. It requires independent subject review, fact-checking, and editing. Chapters 2–34 remain planned. Working front matter, preface, introduction, contents, initial bibliography, glossary, research plan, and one original conceptual figure are being prepared.
+- All 34 chapter files contain substantive first drafts.
+- Verified main-text words: **151,148**
+- Minimum main-text requirement: **150,000**; met by **1,148** words.
+- Working target: 165,000; remaining **13,852** words.
+- Independently reviewed chapters: 0.
+- Fully copy-edited and proofread chapters: 0.
+- Measured print-interior pages: 0; final PDF build and pagination verification pending.
 
 ## Build policy
 
-The compiler must assemble approved front matter and every chapter's manuscript section in order. It must fail on missing chapters or unresolved placeholders. It must measure substantive main-text words separately from front and back matter and fail below 150,000 words. After rendering, it must measure the actual PDF page count and fail below 500 pages. It must generate a page-numbered print interior, EPUB, assembled manuscript, and metrics report. Software must never mark legal review, editing, fact-checking, or proofreading complete automatically.
+The production build must assemble approved front matter, preface, introduction, all 34 chapter manuscript sections, chapter references, glossary, bibliography, and index. It must fail for missing chapters, missing manuscript sections, or unresolved placeholders. It must measure substantive main-text words separately from front and back matter and fail below 150,000 words. After rendering, it must measure the actual PDF page count and fail below 500 pages. Every interior page must carry a visible folio. The build should also produce an editable DOCX, EPUB, assembled Markdown source, and metrics report where the toolchain permits.
+
+Software must never mark legal review, independent editing, fact-checking, privacy review, rights clearance, or printer-proof approval complete automatically.
 
 ## Release status
 
-The book remains in Drafting. ISBN, publisher, imprint, release date, final permissions audit, specialist review, copyedit, proofread, index, and printer proof remain outstanding.
+The 34 first drafts are complete and the minimum word count is met. The manuscript is not publication-ready. ISBN, publisher, imprint, publication date, specialist review, fact-check, copy-edit, proofread, final rights audit, complete index, printer proof, and printer-specific cover remain outstanding.
