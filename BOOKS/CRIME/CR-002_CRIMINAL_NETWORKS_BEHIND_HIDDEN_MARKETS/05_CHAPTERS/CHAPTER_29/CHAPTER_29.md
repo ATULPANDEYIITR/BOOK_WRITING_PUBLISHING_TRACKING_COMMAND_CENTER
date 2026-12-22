@@ -126,6 +126,22 @@ Resilience is not the ability to live indefinitely with criminal control. It is 
 
 The next chapter focuses on the people most directly affected by hidden markets. It examines victim-centred responses, safeguards, assistance, and the conditions under which protection can be effective without turning survivors into instruments of enforcement.
 
+### 29.11 Matching prevention portfolios to the market
+
+Prevention is most effective when its components are matched to the mechanism sustaining a market. A programme designed for labour exploitation should identify the recruitment and employment relationships through which control is exercised. A response to unsafe counterfeit products should combine product testing, consumer information, market surveillance, and action against responsible suppliers. A strategy addressing drug-related harm should include public-health services and access to treatment alongside lawful action against serious offences. A programme focused on environmental crime should connect monitoring with community resource rights, lawful livelihoods, and accountability for commercial organisers.
+
+A portfolio is not simply a list of agencies. It is a set of interventions whose functions fit together. Each part should have a responsible institution, a defined population, a legal basis, a timetable, and a way to assess contribution. Coordination meetings are useful only when they resolve practical issues such as referral, evidence handling, funding, and accountability. Where responsibilities overlap, the programme should specify who leads and how disputes are resolved.
+
+The portfolio should also consider the market's demand side. If a prohibited or harmful service remains in demand, disruption may create opportunities for substitute suppliers. Consumer awareness, lawful alternatives, public health, product safety, and accessible services can change the conditions sustaining demand. The relevance of each measure depends on the market and should be tested rather than assumed.
+
+### 29.12 Avoiding displacement and measuring adaptation
+
+Displacement should be monitored as a possible outcome, not treated as an automatic reason to reject enforcement. Activity may move to another location, platform, commodity, intermediary, or population. It may become less visible while the harm continues. A programme should therefore identify connected areas and groups before intervention and monitor them afterwards using independent sources where possible.
+
+Adaptation may also include a change in organisational form. A network may become more decentralised, rely on new intermediaries, or shift responsibilities to people who are less visible to enforcement. Researchers should distinguish a genuine reduction in the capacity to cause harm from a change in the distribution of visible roles. The objective is not to map every tactical adjustment but to understand whether the intervention has changed the market's incentives and consequences.
+
+A learning system should allow authorities to revise the programme when evidence shows that a measure is displacing harm, imposing disproportionate costs, or failing to reach its intended population. That requires leadership willing to acknowledge limitations, independent evaluation, and communication with affected communities. Prevention is a continuing process of testing and adjustment, not a one-time announcement.
+
 ## Chapter references
 
 Global Initiative Against Transnational Organized Crime. 2025. *Global Organized Crime Index 2025: Methodology*. Geneva: GI-TOC. https://ocindex.net/assets/downloads/english/ocindex_methodology.pdf.
