@@ -638,3 +638,48 @@ Chapter 19: IOM *World Migration Report 2026*; ILO *Global Estimates on Internat
 ### Chapter 20 research map
 
 Chapter 20: UNODC Education for Justice, Organized Crime Module 15 (gender, organised crime, intersectionality, and research gaps); UNODC *Global Report on Trafficking in Persons 2024* (detected cases and differentiated exploitation patterns); ILO *Women and the Economy: 30 Years after the Beijing Declaration* (2024 labour, care, informality, and workplace indicators); NCRB *Crime in India 2023* (registered Indian cases and recorded victims); India's *Economic Survey 2025–26* (female labour-force participation and structural barriers); and the Ministry of Women and Child Development's February 2026 statement on BNS sections 143, 144, and 111. Keep detected victims, registered cases, labour-force participation, informal work, and modelled or survey-based indicators distinct. Do not use aggregate figures to infer individual culpability or unobserved prevalence.
+
+
+### S-120. World Bank. 2025. *Social Protection Response for Fragility, Conflict, and Violence: Social Protection to Build Stability and Resilience*. Washington, DC: World Bank.
+
+**Source type:** Official development policy brief  
+**Official record:** https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099951012222536979  
+**Use and limitation:** Examines how social-protection systems can support stability and resilience in fragile and conflict-affected settings. It concerns a defined World Bank group of settings and does not estimate the prevalence of organised crime.
+
+### S-121. Uribe, Andres, Benjamin Lessing, Noah Schouela, and Elayne Stecher. 2025. “Criminal Governance in Latin America: Prevalence and Correlates.” *Perspectives on Politics*. Published online 12 August 2025.
+
+**Source type:** Peer-reviewed political science research  
+**Publisher record:** https://www.cambridge.org/core/journals/perspectives-on-politics/article/criminal-governance-in-latin-america-prevalence-and-correlates/A9B2D491806C26DB0F42869B2D81AB19  
+**Use and limitation:** Uses nationally representative survey evidence from 18 Latin American countries and validates findings against qualitative sources to study criminal governance. The reported estimate is specific to the study's definition, sample, and region and should not be generalised globally.
+
+### S-122. United Nations Development Programme. 2025. *Regional Human Development Report 2025: Under Pressure—Recalibrating the Future of Development in Latin America and the Caribbean*. New York: UNDP.
+
+**Source type:** Regional development research report  
+**Official record:** https://www.undp.org/latin-america/publications/regional-human-development-report-2025  
+**Use and limitation:** Examines social fragmentation, human development, governance, organised crime, migration, and resilience in Latin America and the Caribbean. Its regional findings are not a universal model for other regions.
+
+### S-123. United Nations Office on Drugs and Crime. 2025. *Corruption Involving Organized Criminal Groups*. Conference of the States Parties to the United Nations Convention against Corruption, CAC/COSP/2025/21. Vienna: United Nations.
+
+**Source type:** Official intergovernmental report  
+**Official record:** https://track.unodc.org/uploads/documents/UNCAC/COSP/session11/CAC-COSP-2025-21/2520266E.pdf  
+**Use and limitation:** Reviews corruption risks involving organised criminal groups, including intimidation, infiltration, public-sector vulnerabilities, and preventive measures. It synthesises country submissions and policy evidence; it is not a prevalence survey or proof of misconduct by any particular official.
+
+### S-124. Organisation for Economic Co-operation and Development. 2026. *Anti-Corruption and Integrity Outlook 2026*. Paris: OECD Publishing.
+
+**Source type:** Official international policy report  
+**Official record:** https://www.oecd.org/en/publications/anti-corruption-and-integrity-outlook-2026_16708b78-en.html  
+**Use and limitation:** Discusses organised crime, corruption, global supply chains, public-sector vulnerabilities, private-sector enablers, and strategic anti-corruption responses. General risk analysis must not be converted into allegations about particular institutions or firms.
+
+### S-125. Armed Conflict Location & Event Data (ACLED). 2026. “Latin America: Organized Crime, Civil Unrest, and Political Rivalry Threaten Local Officials.” Analysis of events recorded in 2025.
+
+**Source type:** Event-data analysis  
+**Record:** https://acleddata.com/report/latin-america-organized-crime-civil-unrest-and-political-rivalry-threaten-local-officials  
+**Use and limitation:** Analyses recorded violence targeting local officials in Latin America in 2025. Counts depend on ACLED's event definitions, collection, and coding and should not be treated as a global estimate or a measure of all threats.
+
+### Chapter 21 research map
+
+Chapter 21: UNODC overview of transnational organised crime and local effects; GI-TOC *Global Organized Crime Index 2025*; UNDP *Regional Human Development Report 2025*; World Bank 2025 social protection and resilience brief; Uribe et al. (2025) research on criminal governance in Latin America; and Badillo-Sarmiento and Trejos-Rosero's study of criminal governance over other offenders in Colombian cities. Keep regional and local findings within their evidence boundaries; do not equate residents' compliance with consent or a market's local spending with net community benefit.
+
+### Chapter 22 research map
+
+Chapter 22: UNTOC and UNCAC; UNODC CAC/COSP/2025/21 on corruption involving organised criminal groups; OECD *Anti-Corruption and Integrity Outlook 2026*; GI-TOC *Global Organized Crime Index 2025* methodology; World Bank 2025 work on social protection and fragile settings; and ACLED's analysis of violence targeting local officials in Latin America. Distinguish low administrative capacity, political interference, coercion, corruption, and institutional capture. Do not infer criminal conduct from institutional failure or an index score alone.
