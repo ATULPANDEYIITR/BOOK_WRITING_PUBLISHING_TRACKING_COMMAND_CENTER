@@ -620,7 +620,7 @@ Chapter 19: IOM *World Migration Report 2026*; ILO *Global Estimates on Internat
 ### S-117. National Crime Records Bureau. 2025. *Crime in India 2023: Snapshots (States/UTs)*. Ministry of Home Affairs, Government of India.
 
 **Source type:** Official national crime statistics  
-**Official record:** https://www.ncrb.gov.in/uploads/files/9ACII2023Snapshots-StateandUTs2.pdf  
+**Official record:** https://www.ncrb.mha.gov.in/uploads/files/9ACII2023Snapshots-StateandUTs2.pdf  
 **Use and limitation:** Reports 2023 registered offences and recorded victims, including human-trafficking cases. Registered cases and detected victims are administrative observations affected by reporting, definitions, and institutional practice; they are not estimates of all trafficking in India.
 
 ### S-118. Government of India. 2026. *Economic Survey 2025–26*, Chapter 12: “Employment and Skill Development: Getting Skilling Right.” Ministry of Finance, Department of Economic Affairs.
