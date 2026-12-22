@@ -238,6 +238,22 @@ The fifth stage is to connect knowledge to action and evaluate the response. Pub
 
 This cycle should be repeated as markets change. It supports a more realistic view of knowledge: research does not produce a permanent map of hidden markets. It produces evidence that is bounded by time, method, and context, and that must be updated as the world changes.
 
+### 34.18 What institutions should disclose when they claim progress
+
+Public institutions should be able to explain the evidence behind claims that a hidden market has been reduced or that a programme has improved safety. A statement that a network has been dismantled, a market has been disrupted, or a community has become more resilient should identify the outcome being claimed and the method used to assess it. Where the evidence concerns only arrests, seizures, inspections, or accounts closed, the statement should describe those as activities or outputs rather than as proof that the market has ended.
+
+A useful public account should include the intervention's objective, the period covered, the geographical scope, and the population or market to which the result refers. It should identify which agencies took part and the legal framework under which they acted. It should explain whether the information comes from administrative records, surveys, audits, financial analysis, service data, or independent evaluation. It should also disclose important changes in definitions, recording systems, or enforcement effort that could affect comparison over time.
+
+Institutions should report the difference between immediate outputs and observed outcomes. If an operation resulted in arrests, the report can describe the number of arrests and the procedural status of the cases, while making clear that an arrest is not a conviction. If people were identified as potential victims, the report should describe the identification process, referral arrangements, and whether assistance was available. If goods were seized, the report should explain the reference period and relevant inspection context where possible. The data should not be converted into a total market estimate unless a valid estimation method supports that step.
+
+A public account should also consider the effects of the intervention on people who were not the intended targets. Did lawful businesses experience delays or unfair exclusion? Were workers paid or left without income? Did people who use health services become less willing to seek care? Did activity move to another location? Were complaints about excessive force, discrimination, privacy, or wrongful classification received and reviewed? These questions do not diminish a successful intervention. They provide a more complete account of its consequences.
+
+The reporting process should protect privacy and safety. A transparent report does not require the publication of witness identities, sensitive locations, personal financial records, or details that could compromise a lawful investigation. It requires disclosure of the method, governance, and outcomes at a level that allows public scrutiny without exposing people. Where information cannot be published, the institution should explain the reason and identify the type of independent oversight available.
+
+Finally, institutions should publish what they learned and what will change. If a programme missed a group, produced displacement, or failed to deliver an expected outcome, the response should include corrective measures and a date for review. A public authority's credibility is strengthened when it can explain both success and failure. The same standard should apply to businesses and international programmes that claim to improve supply-chain integrity or reduce exploitation.
+
+This approach closes the loop between research, public action, and accountability. Evidence should not be used only to justify decisions already taken. It should be capable of changing the design of a programme, redirecting resources, correcting institutional mistakes, and protecting people from avoidable harm. A measure of progress is not merely whether an organisation can demonstrate that it acted, but whether it can show what improved, whose lives changed, and what remains unresolved.
+
 ## Chapter references
 
 Global Initiative Against Transnational Organized Crime. 2025. *Global Organized Crime Index 2025: Methodology*. Geneva: GI-TOC. https://ocindex.net/assets/downloads/english/ocindex_methodology.pdf.
