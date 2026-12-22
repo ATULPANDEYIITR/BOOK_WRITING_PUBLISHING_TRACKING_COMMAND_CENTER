@@ -847,3 +847,36 @@ Chapter 31: OECD *Applying Evaluation Criteria Thoughtfully* (six criteria and p
 ### Chapter 32 research map
 
 Chapter 32: Europol *Internet Organised Crime Threat Assessment 2026*; FATF *Opportunities and Challenges of New Technologies for AML/CFT*; EU Digital Services Act (Regulation 2022/2065); UNTOC; and applicable domestic cybercrime, evidence, privacy, data-protection, financial, and platform regulation. Treat threat assessments as regional and time-bounded; distinguish digital risk indicators from proof of crime and automated scores from legal findings.
+
+
+### S-146. World Health Organization. 2026. *Putting Women First: Ethical and Safety Recommendations for Research on Violence against Women*. Second edition. Geneva: WHO. Published 4 October 2026.
+
+**Source type:** Current normative research ethics guidance  
+**Official record:** https://www.who.int/publications/i/item/9789240125582  
+**Use and limitation:** Updates the 2001 WHO guidance and extends ethical and safety considerations to prevalence, intervention, qualitative, emergency, conflict, and remote research. Its specific focus is research involving violence against women; adapt its safeguards carefully to other populations and research contexts.
+
+### S-147. Office for National Statistics. 2026. “Testing Smartphone-Based Respondent-Driven Sampling.” ONS Working Paper Series.
+
+**Source type:** Official statistical methods working paper  
+**Official record:** https://www.ons.gov.uk/methodology/methodologicalpublications/generalmethodology/onsworkingpaperseries/testingsmartphonebasedrespondentdrivensampling  
+**Use and limitation:** Evaluates smartphone-based respondent-driven sampling for rarely heard groups, using work conducted between February 2024 and March 2025. It discusses the potential and limitations of network-based recruitment and should not be treated as proof that digital referral samples are representative in all settings.
+
+### S-148. Hobbs, Dick, and Georgios A. Antonopoulos. 2014. “How to Research Organized Crime.” In *The Oxford Handbook of Organized Crime*, edited by Letizia Paoli, 96–118. Oxford: Oxford University Press.
+
+**Source type:** Scholarly methods chapter  
+**Publisher record:** https://doi.org/10.1093/oxfordhb/9780199730445.013.010  
+**Use and limitation:** Reviews official data, interviews, economic and quantitative analysis, historical and archival research, network analysis, and ethnography for the study of organised crime. The chapter's examples illustrate methods and limitations rather than establish one universally preferred design.
+
+### S-149. United Nations Office on Drugs and Crime. 2018. “How Much Organized Crime Is There?” Education for Justice, Organized Crime Module 5.
+
+**Source type:** Official educational and methodological resource  
+**Official record:** https://www.unodc.org/e4j/en/organized-crime/module-5/key-issues/how-much-organized-crime.html  
+**Use and limitation:** Explains why the true extent of organised crime is unknown and discusses concealment, victim non-reporting, administrative detection, and indirect indicators. It is an educational synthesis and should be used as a methodological starting point, with important claims traced to original research.
+
+### Chapter 33 research map
+
+Chapter 33: UNODC *Organized Crime Strategy Toolkit* and Education for Justice Module 5 on measurement; Hobbs and Antonopoulos (2014) on methods for researching organised crime; ONS 2026 working paper on smartphone-based respondent-driven sampling; WHO 2026 updated safety recommendations for research on violence against women; UNECE/UNODC victimisation survey manual; ICCS; and relevant data-protection and research-ethics standards. Match methods to questions, disclose sampling and access limits, and protect participants and research teams. Do not infer prevalence from convenience samples or criminal intent from network association.
+
+### Chapter 34 research map
+
+Chapter 34: Synthesis of the book's core source base, including UNTOC and UNCAC, GI-TOC *Global Organized Crime Index 2025*, OECD evaluation criteria, UNODC crime-prevention and strategy toolkits, UN General Assembly A/RES/80/9 (2025), and WHO 2026 research-safety guidance. Treat the chapter as a bounded synthesis and research agenda, not a global census or a definitive ranking. Update legal, statistical, and technology claims at the final pre-publication fact-check.
