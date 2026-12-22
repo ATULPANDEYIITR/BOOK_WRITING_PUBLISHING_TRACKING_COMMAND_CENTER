@@ -30,6 +30,7 @@ The Crime series standard is documented in [CRIME_SERIES_EDITORIAL_STANDARD.md](
 
 | Book ID | Title | Workspace |
 |---|---|---|
+| CR-001 | The Architecture of an Unsolved Murder | [Open book](BOOKS/CRIME/CR-001_THE_ARCHITECTURE_OF_AN_UNSOLVED_MURDER/) |
 | CR-002 | Criminal Networks Behind Hidden Markets | [Open book](BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/) |
 | CR-003 | Forensics Evidence and Criminal Investigation | [Open book](BOOKS/CRIME/CR-003_FORENSICS_EVIDENCE_AND_CRIMINAL_INVESTIGATION/) |
 | CR-004 | The Psychology Behind Organized Crime | [Open book](BOOKS/CRIME/CR-004_THE_PSYCHOLOGY_BEHIND_ORGANIZED_CRIME/) |
@@ -42,7 +43,7 @@ The Crime series standard is documented in [CRIME_SERIES_EDITORIAL_STANDARD.md](
 
 ## Current Crime-series status
 
-**Status as of 21 December 2026:** CR-002 through CR-010 have subject-specific chapter architectures and initial research-source registers. Their existing chapter files are drafting scaffolds, not completed manuscript chapters. Main-text writing, full chapter research, editing, page layout, and print validation remain outstanding. The tracker records this distinction.
+**Status as of 22 December 2026:** CR-001 has 160,261 narrative words across 28 chapters, a shortest chapter length of 5,031 words, and a 533-page print-interior PDF. The build verified page numbers on all 533 pages. Independent literary copyediting, a complete PDF proofread, ISBN assignment, printer-specific full-wrap cover, and a physical proof remain outstanding. CR-002 through CR-010 have subject-specific chapter architectures and initial research-source registers; their chapter files remain drafting scaffolds, not completed manuscripts.
 
 ## Standard workflow
 
