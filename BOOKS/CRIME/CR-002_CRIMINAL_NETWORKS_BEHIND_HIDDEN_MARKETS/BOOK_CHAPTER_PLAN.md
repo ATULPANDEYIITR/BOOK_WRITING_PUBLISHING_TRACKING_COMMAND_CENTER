@@ -8,7 +8,7 @@
 **Working main-text target:** 165,000 words  
 **Minimum print-interior length:** 500 pages  
 **Working page target:** 525 pages  
-**Status:** Outline architecture; manuscript drafting not yet complete
+**Status:** All 34 chapters contain substantive first drafts; 151,148 main-text words verified; editorial and print-production gates remain open
 
 ## Book proposition
 
@@ -312,3 +312,8 @@ The final book must include title and copyright pages, dedication and acknowledg
 The final print interior must be typeset to the approved trim size and show a visible page number on every interior page. The build report must count main-text words separately from front matter and back matter and report the exact PDF page count. Release is blocked below 150,000 main-text words or 500 rendered pages, and also blocked by incomplete citation, rights, legal, editorial, proofreading, or prepress checks.
 
 **Plan status:** Structure defined; full research, chapter drafting, editing, and print production remain outstanding.
+
+
+## Verified manuscript status — 22 December 2026
+
+All 34 planned chapter files contain substantive first drafts. A consistent extraction of the `## Manuscript` sections records **151,148 main-text words**, meeting the 150,000-word minimum by 1,148 words. The working 165,000-word target is not met. No chapter has completed independent review, fact-checking, copy-editing, or proofing. The 500-page requirement remains unverified until the final interior PDF is rendered and counted.
