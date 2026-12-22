@@ -17,4 +17,4 @@ This is a research-led manuscript, not a claim of institutional endorsement or c
 The first chapter establishes the theoretical approach. The chapters that follow test and refine it across different markets, institutional settings, and forms of harm. The aim is to help readers see the connections that are easily missed when crime is treated only as a set of isolated events.
 
 **Atul Pandey**  
-21 December 2026
+22 December 2026
