@@ -42,36 +42,39 @@ Word counts below are measured from the main-text manuscript section in each cha
 | 30 | Victim-Centred Responses and Safeguards | 3,039 | First substantive draft |
 | 31 | Evaluating Policy Outcomes | 3,184 | First substantive draft |
 | 32 | Technology and the Changing Market Environment | 2,664 | First substantive draft |
-| **Total** | **Chapters 1–32** | **139,235** | **32 first drafts** |
+| 33 | Methods for Studying Hidden Economies | 5,654 | First substantive draft |
+| 34 | Synthesis and Research Agenda | 7,048 | First substantive draft |
+| **Total** | **Chapters 1–34** | **151,937** | **34 first drafts** |
 
 ## Current verified metrics
 
-- Main-text words: **139,235**
+- Main-text words: **151,937**
 - Minimum main-text requirement: 150,000 words
 - Working main-text target: 165,000 words
-- Progress against minimum word requirement: 92.82%
-- Progress against working word target: 84.38%
-- Remaining words to the minimum: **10,765**
+- Progress against minimum word requirement: 101.29%
+- Progress against working word target: 92.08%
+- Margin above minimum: **1,937 words**
+- Remaining words to working target: **13,063**
 - Planned chapters: 34
-- Substantive first-draft chapters: 32
+- Substantive first-draft chapters: 34
 - Chapters fully reviewed and completed: 0
 - Minimum print-interior pages: 500
-- Measured print-interior pages: 0; complete print interior not built
+- Measured print-interior pages: 0; final print interior not yet built
 
 ## Other production records
 
 - Approved 34-chapter contents file: present
 - Front matter, preface, and introduction: working drafts; review pending
 - Original figure and glossary: present; final rights and consistency review pending
-- Research-source register and annotated bibliography: updated by chapter as drafting proceeds
+- Research-source register and annotated bibliography: updated through Chapter 34
 
 ## Editorial and production status
 
-The 32 chapter files are substantive first drafts, not reviewed chapters. No chapter should be labelled publication-ready until fact-checking, source reconciliation, developmental editing, subject review, copy-editing, and proofing are complete. The 500-page requirement must be measured from the final rendered interior PDF; it is not estimated from word count.
+All 34 chapter files now contain substantive first drafts. They are not reviewed or publication-ready. The full manuscript still requires chapter-by-chapter fact-checking, source reconciliation, developmental editing, independent subject review, copy-editing, and proofing. The 500-page requirement must be measured from the final rendered interior PDF and is not estimated from word count.
 
 ## Next steps
 
-1. Draft Chapter 33, **Methods for Studying Hidden Economies**, against the approved contents.
-2. Complete Chapter 34, **Synthesis and Research Agenda**, and reconcile the final manuscript.
-3. Conduct full-manuscript fact-checking, citation reconciliation, subject review, developmental editing, copy-editing, and proofing.
-4. Build and measure the print interior only after all chapters and back matter have passed review.
+1. Audit all front matter, preface, introduction, glossary, appendices, and back matter for completeness and consistency.
+2. Conduct full-manuscript source and citation reconciliation, legal status checks, and independent subject review.
+3. Build the 5.5 x 8.5 inch print interior, verify every page number, and measure the rendered PDF page count against the 500-page minimum.
+4. Complete final copy-editing, proofing, rights review, and publishing metadata only after the preceding gates are satisfied.
