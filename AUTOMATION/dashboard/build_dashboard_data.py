@@ -157,6 +157,9 @@ def chapter_status(chapter_file):
 
     words = chapter_word_count(chapter_file)
 
+    if words >= 4500:
+        return "Completed"
+
     if words < 25:
         return "Started"
 
