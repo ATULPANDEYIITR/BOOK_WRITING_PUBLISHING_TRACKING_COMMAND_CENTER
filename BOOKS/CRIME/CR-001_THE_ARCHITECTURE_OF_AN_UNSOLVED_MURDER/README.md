@@ -4,7 +4,7 @@
 **Book ID:** CR-001  
 **Category:** Crime fiction  
 **Edition:** First full-length manuscript edition, 2026  
-**Status:** Full-length narrative gates passed; final PDF pagination and visual inspection pending
+**Status:** Full-length narrative and PDF page gates passed; interior PDF built and sampled for visual QA
 
 ## Book at a glance
 
@@ -17,7 +17,7 @@
 | Shortest chapter | 5,031 words |
 | Minimum chapter requirement | 4,500 words |
 | Required print interior | 500 pages minimum |
-| Verified PDF page count | Pending new build |
+| Verified PDF page count | 534 |
 | Page size | 5.5 × 8.5 inches, proposed |
 | ISBN | To be assigned |
 | Publisher/imprint | To be selected |
@@ -64,7 +64,7 @@ The workflow artifact is named CR-001-print-package and is retained for 30 days.
 
 ## Editorial and publication status
 
-The full-length narrative and chapter word-count gates have passed. The final PDF must still be built, its page count verified, and the rendered pages visually inspected. The manuscript has not undergone an independent literary copyedit or proofread. Before commercial printing, complete an independent copyedit, continuity review, proofread of the final PDF, legal-reference review, ISBN and publisher metadata, printer-specific full-wrap cover, and physical proof.
+The full-length narrative and chapter word-count gates have passed. The PDF build reports 534 pages. Page-number extraction verified 534/534 pages. Representative opening, chapter, figure, table, bibliography, and glossary pages were rendered and inspected. The manuscript has not undergone an independent literary copyedit or full-page-by-page proofread. Before commercial printing, complete an independent copyedit, continuity review, proofread of the final PDF, legal-reference review, ISBN and publisher metadata, printer-specific full-wrap cover, and physical proof.
 
 ## Research policy
 
