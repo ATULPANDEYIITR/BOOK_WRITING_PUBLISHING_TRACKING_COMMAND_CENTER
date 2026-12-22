@@ -280,7 +280,7 @@ Summarises the relevance of Bharatiya Nyaya Sanhita sections 143, 144, and 111 a
 **International Labour Organization. 2025.** *Women and the Economy: 30 Years after the Beijing Declaration*. ILO Brief. Geneva: ILO. https://www.ilo.org/sites/default/files/2025-04/IWD_STATISTICS_GEDI_EN.pdf.  
 Presents labour-market indicators for 2024, including employment, paid and unpaid work, informality, managerial representation, and workplace sexual violence and harassment. The indicators describe wider labour-market inequalities and are not direct estimates of trafficking or criminal-market participation.
 
-**National Crime Records Bureau. 2025.** *Crime in India 2023: Snapshots (States/UTs)*. Ministry of Home Affairs, Government of India. https://www.ncrb.gov.in/uploads/files/9ACII2023Snapshots-StateandUTs2.pdf.  
+**National Crime Records Bureau. 2025.** *Crime in India 2023: Snapshots (States/UTs)*. Ministry of Home Affairs, Government of India. https://www.ncrb.mha.gov.in/uploads/files/9ACII2023Snapshots-StateandUTs2.pdf.  
 Provides national administrative statistics, including registered human-trafficking cases and recorded victims in 2023. Registration and detection data do not estimate all unreported trafficking.
 
 **United Nations Office on Drugs and Crime. 2019.** “Gender and Organized Crime.” Education for Justice, Organized Crime Module 15. Published April 2019. https://www.unodc.org/e4j/ar/organized-crime/module-15/key-issues/gender-and-organized-crime.html.  
