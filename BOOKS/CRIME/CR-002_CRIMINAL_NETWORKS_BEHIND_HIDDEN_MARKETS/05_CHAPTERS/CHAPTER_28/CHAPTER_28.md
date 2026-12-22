@@ -138,6 +138,30 @@ The strongest cooperation systems are predictable and transparent. They have cle
 
 The next chapter turns to disruption, prevention, and market resilience. International cooperation can help identify networks and preserve evidence, but the central policy question is what forms of intervention reduce harm over time without merely displacing activity or weakening legitimate livelihoods.
 
+### 28.11 Implementing treaties through domestic institutions
+
+International cooperation depends on domestic implementation. A treaty provision may authorise or require cooperation, but a central authority, prosecutor, court, police unit, or regulator must have the domestic competence and procedures needed to act. A government should therefore maintain a clear map of treaty status, implementing legislation, designated authorities, forms, evidentiary requirements, judicial approvals, and review mechanisms.
+
+The legal map must be current. Ratification, reservations, declarations, amendments, and changes in domestic law can affect what assistance is available. A treaty relationship between two states may be different from a relationship involving a state that has not ratified the relevant instrument. A bilateral agreement may supplement a multilateral framework, but it should not be assumed to override domestic constitutional protections or human-rights obligations.
+
+Central authorities benefit from standardised request guidance and access to legal expertise. Requests can be delayed when they do not identify the relevant offence, legal basis, evidence sought, connection to the investigation, or required form of assistance. Early communication can resolve practical questions before a formal request is transmitted. Translation and secure document handling should be planned in advance.
+
+### 28.12 Conflicts of law and fair-trial safeguards
+
+Cross-border cases may involve different definitions of offences, limitation periods, evidentiary rules, privacy protections, and standards for compulsory measures. Dual criminality requirements may affect extradition or assistance in particular jurisdictions. A state may be willing to share information but not be able to use the requested procedure for conduct that is not criminalised in a comparable way. These differences should be addressed through competent legal advice rather than informal assumptions.
+
+Fair-trial safeguards should be built into the cooperation plan. Evidence must be obtained lawfully, its provenance recorded, and any limitations disclosed. The defence must have the opportunity to challenge evidence under the applicable procedure. A request should not be used to obtain material that could not lawfully be collected domestically through an equivalent process. Where a person faces a risk of torture, persecution, or other prohibited treatment, the relevant safeguards must be applied before surrender or transfer.
+
+International cooperation should also consider the rights of third parties. A financial record may contain information about family members or customers who are not implicated. A device may hold personal communications unrelated to the offence. A corporate record may include trade secrets. Requests should be limited to relevant information and include appropriate handling conditions.
+
+### 28.13 Asset recovery and public benefit
+
+Asset recovery is often described through the value of property frozen or confiscated. These figures are only one part of the result. The process should also examine whether assets were lawfully restrained, whether innocent owners had access to remedies, whether confiscation survived judicial review, and whether recovered resources were managed transparently.
+
+Returning or using recovered assets can raise difficult questions. The state that recovers property may need to coordinate with the state or people harmed by the underlying offence. Agreements should specify how funds will be protected from diversion, how beneficiaries will be identified, and what independent oversight applies. Public reporting should make the process visible without exposing people to risk or disclosing sensitive information.
+
+Asset recovery is most credible when it follows a traceable legal process and when recovered resources contribute to lawful public purposes or remedies recognised by law. A large financial figure without information about final outcomes may overstate the practical benefit of cooperation.
+
 ## Chapter references
 
 Office of the United Nations High Commissioner for Human Rights. 2021. *Report of the Special Rapporteur on Trafficking in Persons, Especially Women and Children: Implementation of the Non-Punishment Principle*. A/HRC/47/34. Geneva: United Nations. https://digitallibrary.un.org/record/3928739.
