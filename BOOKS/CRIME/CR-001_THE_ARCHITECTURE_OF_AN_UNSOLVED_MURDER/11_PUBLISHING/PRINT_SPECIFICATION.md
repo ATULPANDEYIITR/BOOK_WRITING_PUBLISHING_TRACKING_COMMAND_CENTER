@@ -11,7 +11,7 @@
 | Trim size | 5.5 × 8.5 inches |
 | Interior | Black and white text; grayscale-compatible diagrams |
 | Body typeface | TeX Gyre Pagella |
-| Body size | 10.5 pt |
+| Body size | 10 pt |
 | Leading | 1.12 |
 | Inner margin | 0.78 in plus 0.10 in binding allowance |
 | Outer margin | 0.62 in |
@@ -53,6 +53,6 @@ The LaTeX header defines a centered page number in the footer and applies the sa
 - Narrative minimum: **150,000 words**.
 - Working narrative target: **160,000 words**.
 - Interior page requirement: **500 pages minimum**.
-- Actual PDF page count: **Pending the full-length GitHub Actions build**.
+- Actual PDF page count: **534** (GitHub Actions build).
 
-The word-count gates have passed. The print-page gate remains pending until the generated PDF is counted. Do not claim a 500-page result from an estimate.
+The narrative and print-page gates have passed on the generated PDF. Footer page numbers were verified by text extraction on all 534 pages. Sampled rendered pages were visually inspected. A full-page-by-page proofread and printer-specific prepress approval remain outstanding.
