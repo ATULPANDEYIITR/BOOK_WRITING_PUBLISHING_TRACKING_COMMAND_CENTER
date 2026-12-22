@@ -2,7 +2,7 @@
 
 **Book ID:** CR-002  
 **Author:** Atul Pandey  
-**Last reconciled:** 21 December 2026
+**Last reconciled:** 22 December 2026
 
 ## Chapter-level manuscript audit
 
@@ -29,17 +29,19 @@ Word counts below are measured from the main-text manuscript section in each cha
 | 17 | Online Brokerage and Platform Governance | 4,209 | First substantive draft |
 | 18 | Logistics, Borders, and Commodity Flows | 4,843 | First substantive draft |
 | 19 | Labour, Migration, and Vulnerability | 7,065 | First substantive draft |
-| **Total** | **Chapters 1–19** | **96,612** | **19 first drafts** |
+| 20 | Gender and Unequal Exposure to Harm | 5,709 | First substantive draft |
+| **Total** | **Chapters 1–20** | **102,321** | **20 first drafts** |
 
 ## Current verified metrics
 
-- Main-text words: **96,612**
+- Main-text words: **102,321**
 - Minimum main-text requirement: 150,000 words
 - Working main-text target: 165,000 words
-- Progress against minimum word requirement: 64.41%
-- Progress against working word target: 58.55%
+- Progress against minimum word requirement: 68.21%
+- Progress against working word target: 62.01%
+- Remaining words to the minimum: **47,679**
 - Planned chapters: 34
-- Substantive first-draft chapters: 19
+- Substantive first-draft chapters: 20
 - Chapters fully reviewed and completed: 0
 - Minimum print-interior pages: 500
 - Measured print-interior pages: 0; complete print interior not built
@@ -53,11 +55,11 @@ Word counts below are measured from the main-text manuscript section in each cha
 
 ## Editorial and production status
 
-The 19 chapter files are substantive first drafts, not reviewed chapters. No chapter should be labelled publication-ready until fact-checking, source reconciliation, developmental editing, subject review, copy-editing, and proofing are complete. The 500-page requirement must be measured from the final rendered interior PDF; it is not estimated from word count.
+The 20 chapter files are substantive first drafts, not reviewed chapters. No chapter should be labelled publication-ready until fact-checking, source reconciliation, developmental editing, subject review, copy-editing, and proofing are complete. The 500-page requirement must be measured from the final rendered interior PDF; it is not estimated from word count.
 
 ## Next steps
 
-1. Draft Chapter 20, **Gender and Unequal Exposure to Harm**, against the approved contents.
+1. Draft Chapter 21, **Communities Living with Illicit Markets**, against the approved contents.
 2. Continue chapter-specific research and add verified references to the source register and bibliography.
 3. Reconcile the full manuscript, conduct independent review, and correct any factual or legal changes before typesetting.
 4. Build and measure the print interior only after all chapters and back matter have passed review.
