@@ -130,6 +130,30 @@ Governments should invest in technical expertise, secure infrastructure, lawful 
 
 The next chapter turns from the technologies themselves to the research methods needed to study hidden economies. It examines how researchers can combine qualitative and quantitative evidence, conduct ethical fieldwork, analyse networks, and develop findings that are transparent, reproducible, and safe for participants.
 
+### 32.11 Cybersecurity and the integrity of public systems
+
+Technology used to address hidden markets can itself become a target. Public databases, evidence systems, identity services, financial platforms, and inter-agency networks hold information that may be sensitive or valuable. A breach can expose victims, witnesses, officials, investigations, businesses, and communities. A system that improves analytical capability while failing to protect confidentiality can create new forms of harm.
+
+Cybersecurity should be part of procurement and system design. Institutions should identify the information they hold, the consequences of unauthorised access, the roles that require access, and the procedures for responding to a breach. Security controls should include access management, authentication, encryption where appropriate, system monitoring, backups, staff training, and incident response. These controls require maintenance and independent testing.
+
+A data breach response should prioritise the safety of affected people. Notification should be timely and should explain what information may have been exposed, what steps have been taken, and where assistance is available. The institution should preserve the evidence needed to understand the incident while avoiding further disclosure. Lessons should be incorporated into system design and staff practice.
+
+### 32.12 Procurement, vendor dependence, and public oversight
+
+Digital systems are often purchased from private vendors. Public agencies need to understand not only what a product can do, but how it was developed, what information it uses, who can access the data, and how the agency can audit or discontinue it. A vendor's claim of accuracy should not replace independent testing. Contracts should identify data ownership, permitted processing, retention, subcontractors, security duties, audit rights, breach notification, and exit arrangements.
+
+Vendor dependence can become an institutional risk when the agency cannot understand or maintain the system without the supplier. Procurement should consider interoperability, data portability, documentation, ongoing costs, training, and the ability to transfer operations if a contract ends. Proprietary technology may be appropriate in some settings, but it should not prevent meaningful oversight of high-impact decisions.
+
+Public authorities should maintain responsibility for decisions made with technology. A contract cannot transfer legal accountability to a software provider. Officials must understand system limits and ensure that affected people can challenge inaccurate information or decisions. Where the system's logic cannot be explained sufficiently for the intended use, the agency should reconsider whether it is appropriate.
+
+### 32.13 Measuring technology's contribution
+
+The contribution of technology should be measured against a clearly defined public outcome. Faster processing may be useful, but the system should also be assessed for error rates, access, fairness, privacy, security, and the burden placed on users. A tool that saves staff time but increases mistaken referrals may not improve overall performance. A platform that removes harmful content quickly but has no appeal process may create significant procedural costs.
+
+Evaluations should compare the digital process with feasible alternatives. They should consider whether the benefit comes from the technology itself, additional staff, revised procedures, or a broader institutional change. A new database introduced alongside a major training programme cannot be credited automatically with every improvement that follows.
+
+Technology should be discontinued or redesigned when evidence shows that it creates unacceptable risks or fails to produce the intended benefit. Public institutions should not continue using a system only because it was expensive or politically visible. The standard is whether it serves a lawful purpose effectively and proportionately, with safeguards that can be demonstrated.
+
 ## Chapter references
 
 Europol. 2026. *The Evolving Threat Landscape: How Encryption, Proxies and AI Are Expanding Cybercrime*. Internet Organised Crime Threat Assessment 2026. Luxembourg: Publications Office of the European Union. https://www.europol.europa.eu/publication-events/main-reports/iocta-2026-evolving-threat-landscape.
