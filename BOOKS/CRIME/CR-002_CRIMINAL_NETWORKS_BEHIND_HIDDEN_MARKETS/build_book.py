@@ -103,8 +103,9 @@ def extract_section(text: str, heading: str) -> str:
     return m.group(1).strip() if m else ""
 
 def word_count(text: str) -> int:
-    return len(re.findall(r"\b[\w][\w'’-]*\b", text, flags=re.UNICODE))
-
+    # Match the repository's Unicode letter/number tokenisation. Underscores
+    # are not treated as words; apostrophes and hyphens may join a token.
+    return len(re.findall(r"[^\W_]+(?:['’-][^\W_]+)*", text, flags=re.UNICODE))
 def chapter_source(number: int) -> tuple[str, str, str, int]:
     folder = CHAPTER_ROOT / f"CHAPTER_{number:02d}"
     path = folder / f"CHAPTER_{number:02d}.md"
