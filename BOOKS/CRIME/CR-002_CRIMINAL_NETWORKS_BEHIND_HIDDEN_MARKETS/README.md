@@ -10,9 +10,9 @@
 
 | Measure | Minimum | Working target | Verified current |
 |---|---:|---:|---:|
-| Main-text words | 150,000 | 165,000 | 96,612 |
+| Main-text words | 150,000 | 165,000 | 102,321 |
 | Print-interior pages | 500 | 525+ | 0 / not built |
-| Planned chapters | 34 | 34 | 19 substantive drafts |
+| Planned chapters | 34 | 34 | 20 substantive drafts |
 | Fully reviewed chapters | All 34 | All 34 | 0 |
 
 Main-text counting excludes front matter, preface, introduction, notes, bibliography, glossary, appendices, captions, and index. The 500-page requirement is measured from the final rendered interior PDF, not estimated. Every interior page must display a page number.
@@ -39,7 +39,7 @@ Main-text counting excludes front matter, preface, introduction, notes, bibliogr
 
 ## Current manuscript
 
-Chapters 1–19 contain **96,612 measured main-text words** across 19 substantive first drafts, with chapter-specific reference lists. All 19 require independent fact-checking, subject-matter review, and editing. Chapters 20–34 remain planned. No chapter is marked fully reviewed or publication-ready.
+Chapters 1–20 contain **102,321 measured main-text words** across 20 substantive first drafts, with chapter-specific reference lists. All 20 require independent fact-checking, subject-matter review, and editing. Chapters 21–34 remain planned. No chapter is marked fully reviewed or publication-ready.
 
 ## Research policy
 
