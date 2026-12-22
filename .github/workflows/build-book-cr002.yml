@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: cr002-book-build
@@ -17,6 +17,7 @@ concurrency:
 
 jobs:
   build:
+    if: "!contains(github.event.head_commit.message, '[skip cr002 build]')"
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -54,3 +55,18 @@ jobs:
             BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build/dist/CR-002_BUILD_REPORT.md
           if-no-files-found: error
           retention-days: 30
+
+
+      - name: Store build metrics in the repository
+        if: always() && steps.build.outcome == 'success'
+        run: |
+          cp "BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build/dist/CR-002_BUILD_METRICS.json" \
+             "BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/11_PUBLISHING/BUILD_METRICS.json"
+          cp "BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/build/dist/CR-002_BUILD_REPORT.md" \
+             "BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/11_PUBLISHING/BUILD_REPORT.md"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/11_PUBLISHING/BUILD_METRICS.json"
+          git add "BOOKS/CRIME/CR-002_CRIMINAL_NETWORKS_BEHIND_HIDDEN_MARKETS/11_PUBLISHING/BUILD_REPORT.md"
+          git commit -m "Store CR-002 build metrics [skip cr002 build]"
+          git push
