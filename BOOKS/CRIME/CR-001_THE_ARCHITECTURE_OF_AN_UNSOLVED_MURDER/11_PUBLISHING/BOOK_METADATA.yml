@@ -15,17 +15,17 @@ narrative_word_count_at_commit: 160261
 minimum_chapter_words: 4500
 minimum_chapter_words_measured: 5031
 narrative_revision_status: "Full-length manuscript gate passed"
-current_print_pages: "Pending verified PDF build"
-minimum_print_pages_met: "Pending PDF build"
+current_print_pages: 534
+minimum_print_pages_met: true
 pdf_page_size: "5.5 x 8.5 inches"
 trim_size: "5.5 x 8.5 inches"
 body_font: "TeX Gyre Pagella"
-body_font_size: "10.5pt"
+body_font_size: "10pt"
 line_spacing: 1.12
-page_numbers: "Centered footer on every PDF page, including title and chapter-opening pages"
+page_numbers: "Centered footer; text extraction verified all 534 of 534 pages, including title and chapter-opening pages"
 isbn: "To be assigned by publisher"
 publisher: "To be selected"
 cover_art: "../07_TABLES_AND_FIGURES/FIGURES/cover.svg"
 publication_date: "Not assigned"
 editorial_status: "Full-length manuscript assembled; independent copyedit, continuity review and proofread remain"
-print_status: "PDF pagination and visual proof pending; not approved for commercial print until ISBN, printer template and physical proof are complete"
+print_status: "534-page interior PDF built; sampled visual inspection passed; not approved for commercial print until independent edit, full proofread, ISBN, printer-specific cover and physical proof are complete"
