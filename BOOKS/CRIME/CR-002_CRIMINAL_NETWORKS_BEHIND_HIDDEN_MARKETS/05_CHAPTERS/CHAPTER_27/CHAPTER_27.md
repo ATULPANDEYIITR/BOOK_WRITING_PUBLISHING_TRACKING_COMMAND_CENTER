@@ -128,6 +128,26 @@ The best enforcement systems protect the integrity of trade and the rights of th
 
 The next chapter examines the international legal cooperation required when evidence, people, assets, and offences cross national borders. It considers how treaties and domestic systems can support investigations while respecting sovereignty, due process, and human rights.
 
+### 27.11 Due diligence as a continuing process
+
+Supply-chain due diligence should be treated as a continuing process rather than a document collected at the beginning of a commercial relationship. Suppliers, products, ownership, production sites, and labour arrangements can change. A firm that relied on accurate information at the time of contracting may later receive credible evidence of a problem. The relevant question is what the firm does when its knowledge changes and what steps it can reasonably take within its role and legal duties.
+
+A credible process identifies the parts of the chain where serious risks may arise, prioritises them according to severity and likelihood, and establishes a way to verify information. A questionnaire may provide a starting point, but it cannot replace independent evidence. Worker interviews, grievance records, inspection findings, product testing, ownership records, and credible civil-society information may all contribute. The weight given to a source depends on its proximity to the issue, reliability, independence, and the possibility of retaliation or manipulation.
+
+The response to a problem should be proportionate to the firm's relationship and leverage. Where a supplier can correct a condition and workers can be protected, improvement plans and follow-up may be appropriate. Where there is serious harm, deliberate obstruction, or repeated non-compliance, stronger action may be needed, including suspension or responsible disengagement where required. Abrupt termination can sometimes leave workers unpaid or make conditions less visible. Remediation should consider the people affected rather than only the buyer's legal or reputational exposure.
+
+Due diligence also needs a grievance mechanism that people can use in practice. A channel that exists only on a corporate website may be inaccessible to workers who lack digital access, fear retaliation, cannot read the language, or do not trust the company. A useful mechanism explains confidentiality, response times, escalation, and protection against retaliation. It should provide feedback to complainants and connect serious allegations to competent authorities where legally required.
+
+A firm's report should distinguish between risks identified, corrective actions attempted, verified improvements, and unresolved harms. A completed audit is not a completed remedy. Publishing a supplier list is not proof of fair working conditions. Claims should be supported by evidence and should not identify workers or communities unnecessarily.
+
+### 27.12 Small suppliers, purchasing practices, and fair compliance
+
+Compliance systems can unintentionally concentrate market power when they impose complex requirements that small suppliers cannot meet. A buyer may demand extensive documentation while paying prices or setting delivery schedules that make compliance difficult. Small firms may exit the market, while larger firms consolidate their position. Such a result may improve formal documentation without improving labour or environmental outcomes.
+
+The distribution of compliance costs should be examined. Buyers with greater resources and influence may be better placed to support training, record systems, independent verification, and corrective action. Public programmes can also simplify guidance and coordinate inspections so that businesses are not asked to provide the same information repeatedly to different agencies. Proportionate requirements can preserve small-firm participation while maintaining meaningful standards.
+
+Fair compliance does not mean lowering standards for small operators. It means providing a realistic route to meeting them, applying rules consistently, and directing sanctions toward serious and deliberate misconduct. The aim is a supply chain in which transparency and decent work are commercially feasible, not merely contractually promised.
+
 ## Chapter references
 
 Financial Action Task Force and Egmont Group. 2021. *Trade-Based Money Laundering: Risk Indicators*. Paris: FATF. https://www.fatf-gafi.org/en/publications/Methodsandtrends/Trade-based-money-laundering-risk-indicators.html.
