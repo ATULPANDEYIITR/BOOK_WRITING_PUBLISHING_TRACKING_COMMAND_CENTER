@@ -158,6 +158,30 @@ The central standard is not whether an intervention generated impressive statist
 
 The next chapter examines technology and the changing market environment. It considers how digital systems, automation, artificial intelligence, data infrastructure, and other technologies affect the organisation of hidden markets and the capacity of public institutions to respond.
 
+### 31.12 Adaptive management and learning during implementation
+
+Evaluation should not occur only after a programme has ended. Hidden markets can change quickly, and interventions may produce early signals that require adjustment. Adaptive management uses monitoring information and feedback to revisit assumptions, change implementation, and test whether the revised approach improves outcomes. It does not mean changing objectives whenever the first result is disappointing. It means responding systematically to evidence.
+
+A programme should define in advance which conditions would trigger review. These may include repeated failure to reach a target group, a rise in unsafe referrals, evidence of displacement, high rates of mistaken identification, delays in remedy, or complaints about disproportionate impact. The institution should specify who can authorise changes and how the reasons will be recorded. This helps distinguish principled adaptation from ad hoc political reaction.
+
+Learning should include frontline staff and people affected by the programme. They may identify practical barriers that are invisible in central reporting: a form that cannot be completed safely, an appointment time that excludes shift workers, a referral that requires repeated travel, or a data-sharing rule that discourages people from seeking care. Feedback should be collected without placing participants at risk and should result in visible changes where justified.
+
+### 31.13 Data governance and the integrity of evaluation
+
+Evaluation depends on data governance. The team should identify the legal basis for access, the purpose of each dataset, permitted users, retention periods, security arrangements, and procedures for correction. Personal data should not be collected simply because they might be useful later. Linkage across agencies should be justified by a defined question and subject to legal and privacy review.
+
+The evaluator should also assess the quality of the administrative system itself. Are records complete? Are definitions consistent? Are duplicates identified? Have reporting rules changed? Are some locations or groups less likely to appear? Data quality should be reported as part of the findings because weak records can alter the apparent result.
+
+When evaluation involves automated analytics, the model and decision process should be documented. The team should state whether the system was used to classify, prioritise, predict, or recommend. Performance should be tested on relevant groups and time periods, and the consequences of false positives and false negatives should be assessed. A model that predicts recorded arrests cannot be described as predicting all offending.
+
+### 31.14 Publishing mixed and negative results
+
+Evaluation reports often face pressure to provide a simple answer. Yet complex programmes may have mixed results: one group benefits while another is excluded; a local improvement occurs while activity shifts elsewhere; a service expands but quality declines; or a programme reduces one harm while creating a privacy risk. These findings should be reported rather than averaged into an unqualified success statement.
+
+Negative findings are useful when they identify why an intervention failed and what may be changed. A null result can show that the theory of change was incomplete or that implementation did not reach the intended population. It may also indicate that the outcome measure was not sensitive to the expected change. Reports should distinguish a programme that was poorly implemented from one that was implemented well but did not work.
+
+Public communication should provide a summary of the evidence, the limitations, and the changes that decision-makers intend to make. It should not overstate causal certainty or conceal results that conflict with institutional expectations. The credibility of an evaluation depends on the independence of the analysis and the willingness of the commissioning body to learn from it.
+
 ## Chapter references
 
 Organisation for Economic Co-operation and Development. 2021. *Applying Evaluation Criteria Thoughtfully*. Paris: OECD Publishing. https://doi.org/10.1787/543e84ed-en.
