@@ -1,6 +1,6 @@
 # Book Writing, Publishing & Tracking Command Center
 
-**Last updated:** 2026-09-22 01:37:11
+**Last updated:** 2026-12-22 14:32:19
 
 ## Portfolio overview
 
@@ -8,15 +8,15 @@
 |---|---:|
 | Total books | 180 |
 | Planned books | 0 |
-| Books in progress | 180 |
+| Books in progress | 171 |
 | Completed books | 0 |
-| Planned words | 27,000,000 |
-| Written words | 38,304 |
+| Planned words | 27,010,000 |
+| Written words | 212,890 |
 | Planned chapters | 6,384 |
-| Completed chapters | 0 |
-| Word completion | 0.14% |
-| Chapter completion | 0.00% |
-| Overall writing completion | 0.07% |
+| Completed chapters | 28 |
+| Word completion | 0.79% |
+| Chapter completion | 0.44% |
+| Overall writing completion | 0.61% |
 
 ## Books by category
 
@@ -45,7 +45,7 @@
 | Status | Books |
 |---|---:|
 | Planned | 0 |
-| In Progress | 180 |
+| In Progress | 171 |
 | Completed | 0 |
 
 ## Source
